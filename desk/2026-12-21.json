@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-21",
+ "meta": {
+  "started_at": "2026-12-21T18:58:00Z",
+  "finished_at": "2026-12-21T19:25:00Z",
+  "subagents": 5,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 1
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Ideas",
+    "model": "opus",
+    "candidates": 2
+   }
+  ],
+  "sources": 38,
+  "notes": "Lunes: cuatro helpers Sonnet en paralelo más la mesa de ideas (Opus) e investigación del hilo de oficios dentro del beat de IA y negocios. Devolvieron 14 noticias y 2 ideas; dejo 11 + 2. Fuera: el calendario de investidura (metido en la pieza de las Mesas), lo que caduca el 31 de diciembre (fuentes contradictorias y sin abrir) y los 43.000 agentes de Anthropic (repite lo que ya leyó). Páginas abiertas: unas 25 por los helpers (España 4 con un 403, Mercados 2 más ~23 llamadas a las APIs de Yahoo, Coinbase y EDGAR, Mundo 6 con un 403, IA 6, Ideas 7), más 3 comprobaciones mías (8-K de Strategy, Telemadrid/EFE, El Español). La corrida arrancó a las 19:58 de Madrid, no de madrugada, así que los cierres de Wall Street son del viernes y el lunes va intradía."
+ },
+ "notes_for_editor": "- **Lunes: ideas y hilos.** No hay señales nuevas desde el 15 dic a las 19:52 ni buzón nuevo; no consta que Carlos haya leído la edición del 18. No hubo edición del 19 ni del 20, así que la mesa del sábado (Mesas casi cerradas, pensiones +3,5 %, BoJ, Novo) no la ha visto: no la he repetido aquí salvo la novedad (las Mesas ya están cerradas). Si quieres recuperar pensiones o BoJ, están en desk/2026-12-19.json.\n- **Corrida temprana:** arrancó a las 19:58 de Madrid. El S&P, Alphabet y bitcoin del lunes son intradía (~20:00); el IBEX sí es cierre. Si puedes, refresca la pieza de cartera (mercados-2) y el pulso con el cierre del lunes en EE. UU.\n- **Mesas (espana-1):** comprobado yo en Telemadrid (que firma EFE) y El Español; los nombres (Gamarra, Álvarez de Toledo, Rollán) son quinielas, no confirmados. Las consultas del Rey el 28–29 son «previsiblemente», según El Español. El reparto 5 de 9 en el Congreso viene de Telemadrid y Ara. Fuentes: EFE vía Telemadrid, El Español (derecha) y Ara (izquierda catalana); sin El País, elDiario.es, Europa Press ni RTVE en la búsqueda, y sin reacción del PSOE.\n- **Lo que caduca el 31 dic (escudo social, desahucios, bono social):** lo he tirado. El helper solo tenía resúmenes de búsqueda de 2025–26, contradictorios (uno dice que el decreto no se convalidó en febrero). Vale la pena hacerlo bien otra noche, abriendo el BOE o La Moncloa. Tampoco encontramos un Consejo de Ministros el 21.\n- **Strategy (mercados-1):** cifras comprobadas por mí en el 8-K de EDGAR. Es la novedad de cartera del día; la tabla de valores (mercados-2) es secundaria: si solo cabe una pieza de cartera, une las dos (el gráfico de mercados-2 dentro de la de Strategy, o al revés).\n- **Macro (mercados-3):** Kitco/Reuters dice que la Fed subió en diciembre (segunda subida de 2026) y que el S&P estaba ~8 % por debajo de su máximo del 6 oct; lo primero coincide con lo que ya publicamos, lo segundo no lo he comprobado y no está en el resumen.\n- **Mundo:** Ormuz (mundo-1) con Al Jazeera; el Brent de 88,3 $ es intradía de Yahoo (futuros), no cierre. Ucrania (mundo-3) usa una página del 14 dic más el ISW del 17: las pausas se anunciaron antes, pero Carlos no las ha leído. Irán energía (mundo-4) es contexto: úsala solo si te sobra sitio. No encontramos una sorpresa fuera de lo habitual que se pudiera confirmar.\n- **Santander (ia-1):** fuente secundaria (euribor.com.es citando a Reuters y UGT); el banco no confirma. **ChatGPT en directo (ia-2):** solo un resumen semanal secundario; el editor decide si cabe como herramienta para no programadores. **BusUp (negocios-1):** floja, importancia 1.\n- **Ideas:** build de la 0006 (corrige el formulario suizo para España: es el 90, no el 86; Divizend 17,5 % a éxito pero sin confirmar que acepte residentes en España; Renta 4 lo hace para sus clientes; BZSt de 6 a más de 20 meses). El importe medio por cliente no tiene dato y la idea depende de él: lo dice el cuerpo. Exploración nueva: microtrasteros de barrio, línea propuesta «barrio» (Negocios físicos de barrio automatizados); su cuenta depende del alquiler del local en Madrid, que no encontramos. Precios de Bluespace y Box2box de la nota de OCU abierta; Zebrabox, JLL e iberian.property solo de resúmenes de búsqueda.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "44.792 $",
+   "change": "−2,0 % vs cierre UTC vie",
+   "asof": "lun 21 dic, ~20:00",
+   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.138,5",
+   "change": "+0,7 %",
+   "asof": "cierre 21 dic",
+   "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIBEX?range=5d&interval=1d"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.338",
+   "change": "+0,5 % (intradía)",
+   "asof": "lun 21 dic, ~20:00",
+   "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,0702",
+   "change": "−0,3 %",
+   "asof": "lun 21 dic, ~20:00",
+   "source": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=5d&interval=1d"
+  },
+  {
+   "label": "Brent",
+   "value": "88,34 $",
+   "change": "−1,9 %",
+   "asof": "lun 21 dic, ~20:00",
+   "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=5d&interval=1d"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "2026-12-21-espana-1",
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-21",
+   "lang": "es",
+   "tags": [
+    "política",
+    "Cortes",
+    "PP",
+    "Vox"
+   ],
+   "title": "PP y Vox cierran el reparto de las Mesas: el PP presidirá Congreso y Senado y Vox entra en ambas; el pacto de Gobierno, aplazado",
+   "summary": "PP y Vox cerraron el lunes 21 su primer acuerdo de la legislatura: el PP presidirá Congreso y Senado y Vox tendrá sitio en las dos Mesas (en el Congreso, una vicepresidencia y una secretaría; buscan cinco de nueve puestos). Suenan Cuca Gamarra o Cayetana Álvarez de Toledo para el Congreso y Pedro Rollán repetiría en el Senado; Feijóo no ha dado nombres. Las Cortes se constituyen el miércoles 23 a las 10:00; las consultas del Rey se esperan el 28 y 29 de diciembre y la investidura, en enero (Feijóo ve «muy difícil» antes de Reyes). El acuerdo programático, con la «prioridad nacional» pendiente, no llegará antes del 23.",
+   "why": "Es el primer pacto firmado de la nueva mayoría: fija quién controla el Congreso desde el miércoles y el calendario hasta que haya Gobierno.",
+   "sources": [
+    {
+     "name": "Telemadrid / EFE",
+     "url": "https://telemadrid.es/noticias/nacional/pp-vox-cierran-reparto-mesas-congreso-y-senado_1_2887914.html"
+    },
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html"
+    },
+    {
+     "name": "Ara",
+     "url": "https://es.ara.cat/politica/acuerdo-pp-vox-presidencias-congreso-senado_1_5950278.html"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mercados-1",
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-21",
+   "lang": "en",
+   "tags": [
+    "MSTR",
+    "bitcoin",
+    "8-K"
+   ],
+   "title": "Strategy bought 1,500 BTC last week, but most of the $630M it raised went to preferred buybacks and cash",
+   "summary": "Strategy's 8-K of 21 Dec says it bought 1,500 BTC between 14 and 20 Dec for $68.3M (average $45,551), taking it to 855,000 BTC at an average cost of $75,340. It sold 10.9M MSTR shares for $629.5M net: $328.3M went to buy back STRC preferred stock, $68.3M to bitcoin and $232.9M to cash. Bitcoin was at about $44,800 on Monday evening, some 40% below Strategy's average cost.",
+   "why": "Strategy is now mostly using its share sales to defend its preferreds and build cash, not to buy bitcoin: a shift that matters for MSTR's premium.",
+   "sources": [
+    {
+     "name": "Strategy 8-K, 21 Dec (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Where Strategy's $629.5M went (14–20 Dec)",
+    "unit": " M$",
+    "data": [
+     [
+      "STRC buyback",
+      328.3
+     ],
+     [
+      "USD cash",
+      232.9
+     ],
+     [
+      "Bitcoin",
+      68.3
+     ]
+    ],
+    "highlight": "Bitcoin",
+    "source": {
+     "name": "Strategy 8-K (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+    }
+   },
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mercados-2",
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-21",
+   "lang": "es",
+   "tags": [
+    "cartera",
+    "bitcoin"
+   ],
+   "title": "Tu cartera: el viernes cerró con Kaspi y Microsoft al frente (+3 %) y Novo a la cola (−4,3 %); hoy bitcoin cae a ~44.800 $",
+   "summary": "En el último cierre completo de Wall Street (viernes 18 dic) lideraron Kaspi (+3,0 %) y Microsoft (+2,95 %), seguidos de Amazon, Domino's y Oxy (~+1,9 %); Novo Nordisk cayó un 4,3 % y OHLA un 2,6 % (0,394 €). El lunes, a las 20:00 de Madrid, Alphabet subía un 2,6 % (289,8 $) y el S&P un 0,5 %; el IBEX cerró en 19.138,5 (+0,7 %). Bitcoin bajaba a unos 44.800 $, un 3,5 % menos que el sábado.",
+   "why": "Tu cartera de un vistazo; el editor puede refrescarla con el cierre del lunes en EE. UU.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (chart API)",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1d"
+    },
+    {
+     "name": "Coinbase spot",
+     "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Tus valores, viernes 18 dic (% en el día)",
+    "unit": "%",
+    "data": [
+     [
+      "Kaspi.kz",
+      3.0
+     ],
+     [
+      "Microsoft",
+      2.95
+     ],
+     [
+      "Amazon",
+      1.91
+     ],
+     [
+      "Domino's",
+      1.89
+     ],
+     [
+      "Oxy",
+      1.83
+     ],
+     [
+      "Uber",
+      1.53
+     ],
+     [
+      "Alphabet",
+      0.92
+     ],
+     [
+      "Coca-Cola",
+      0.64
+     ],
+     [
+      "Strategy",
+      0.6
+     ],
+     [
+      "YPF",
+      0.28
+     ],
+     [
+      "OHLA",
+      -2.57
+     ],
+     [
+      "Novo Nordisk",
+      -4.28
+     ]
+    ],
+    "highlight": "Novo Nordisk",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVO?range=5d&interval=1d"
+    }
+   },
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mercados-3",
+   "section": "mercados",
+   "importance": 2,
+   "published": "2026-12-18",
+   "lang": "en",
+   "tags": [
+    "macro",
+    "PCE"
+   ],
+   "title": "Short Christmas week: US PCE inflation and Q3 GDP land on Wednesday, in thin markets",
+   "summary": "Wednesday 23 Dec brings November PCE, the Q3 GDP revision and consumer confidence; Reuters' consensus has core PCE at +3.3% year on year. Wall Street closes early on Thursday and is shut on Friday for Christmas, so volumes will be thin.",
+   "why": "A hot PCE in a thin market can move rate bets, tech and bitcoin more than usual.",
+   "sources": [
+    {
+     "name": "Kitco / Reuters, Week Ahead",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+    },
+    {
+     "name": "Newsquawk, Week in Focus",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mundo-1",
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-21",
+   "lang": "en",
+   "tags": [
+    "Iran",
+    "Hormuz",
+    "oil"
+   ],
+   "title": "Two more ships hit in Hormuz; Rubio says the US is 'no closer' to a deal with Iran",
+   "summary": "A tanker and a bulk carrier were hit by projectiles in the Strait of Hormuz on 20 Dec (UKMTO); the tanker fire was put out and nobody was hurt. The IRGC claimed four vessels struck on Saturday after a record of at least eight on Thursday; CENTCOM says it has redirected 174 vessels and disabled seven under its blockade. Brent was around $88.3 on Monday evening, down 1.9% from Friday's $90.",
+   "why": "No diplomatic exit in sight: oil stays a live risk for OXY and YPF (upside) and IAG (fuel costs).",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+    },
+    {
+     "name": "Yahoo Finance (Brent futures)",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=5d&interval=1d"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mundo-2",
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-18",
+   "lang": "en",
+   "tags": [
+    "US-China",
+    "tariffs",
+    "BYD"
+   ],
+   "title": "China confirms it is working with the US to extend the trade truce before 10 January",
+   "summary": "China's Commerce Ministry confirmed on 17 Dec that it is working with Washington to extend the truce that expires on 10 Jan 2027, which caps US tariffs on Chinese goods at 20% and keeps Chinese waivers on rare-earth export controls. No terms are public; ING expects an extension before the deadline, Natixis a short one of about a month.",
+   "why": "New since the Miami dinner: Beijing's formal confirmation. A short extension keeps a recurring cliff for BYD and the EM ETF.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mundo-3",
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-17",
+   "lang": "en",
+   "tags": [
+    "Ukraine",
+    "Russia"
+   ],
+   "title": "Russia announces holiday pauses in the war with Ukraine, while Putin vows to reach his goals by force",
+   "summary": "Russia's Defence Ministry announced pauses on 24–26 Dec (reportedly at Trump's request), 31 Dec–2 Jan and 6–8 Jan, conditional on Ukraine reciprocating; Zelensky responded positively. On 17 Dec Putin told his generals he would achieve all goals by force. ISW counts about 113 km² of verified Russian gains in 2026, against the 8,352 km² claimed by Defence Minister Belousov. No talks are scheduled before 2027.",
+   "why": "A truce is not peace: European defence spending and pressure on Russian energy stay in place.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+     "name": "ISW / Critical Threats",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-17-2026"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-mundo-4",
+   "section": "mundo",
+   "importance": 2,
+   "published": "2026-12-20",
+   "lang": "en",
+   "tags": [
+    "Iran",
+    "energy"
+   ],
+   "title": "Iran's winter energy crisis: an extra gas shortfall of 130 million m³ a day and blackouts in Tehran",
+   "summary": "Iran's Interior Ministry says the war added a gas shortfall of 130 million m³ a day, which could reach 430 million at peak demand; Israeli strikes in March knocked out about 230 million m³ a day of South Pars processing. Tehran and other cities have blackouts, gas rationing and shorter office hours until March. The World Bank projected in October a 7.7% contraction and 74.2% inflation for 2026-27.",
+   "why": "Domestic strain makes Tehran's next move (escalate or concede) harder to read, so oil risk runs both ways.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-ia-1",
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-16",
+   "lang": "es",
+   "tags": [
+    "empleo",
+    "banca",
+    "IA",
+    "España"
+   ],
+   "title": "Santander rebaja a 1.952 los despidos en su filial tecnológica española, cerca del 30 % de la plantilla",
+   "summary": "Según UGT (vía Reuters), Santander ha presentado una oferta revisada que reduce los despidos en Santander Global Technology and Operations (SGTO) de 2.308 a 1.952, cerca del 30 % de sus unos 6.577 empleados en España. El banco no lo ha confirmado. El contexto es automatización, nube e IA, aunque la fuente no atribuye los recortes explícitamente a la IA; UGT sigue negociando.",
+   "why": "Es el caso español más concreto, con números, de automatización tocando empleos de tecnología y back-office en una gran empresa.",
+   "sources": [
+    {
+     "name": "euribor.com.es (cita Reuters/UGT)",
+     "url": "https://www.euribor.com.es/2026/12/16/santander-rebaja-a-1-952-los-despidos-en-su-filial-tecnologica/"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Despidos propuestos en SGTO (Santander, España)",
+    "unit": "",
+    "data": [
+     [
+      "Plan inicial",
+      2308
+     ],
+     [
+      "Oferta revisada",
+      1952
+     ]
+    ],
+    "highlight": "Oferta revisada",
+    "source": {
+     "name": "euribor.com.es (Reuters/UGT)",
+     "url": "https://www.euribor.com.es/2026/12/16/santander-rebaja-a-1-952-los-despidos-en-su-filial-tecnologica/"
+    }
+   },
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-ia-2",
+   "section": "ia",
+   "importance": 2,
+   "published": "2026-12-18",
+   "lang": "es",
+   "tags": [
+    "ChatGPT",
+    "voz",
+    "Europa"
+   ],
+   "title": "ChatGPT ya ve en directo por la cámara del móvil y habla con voces de español de España",
+   "summary": "Según un resumen semanal (no la nota oficial), GPT-Live-1.2 (18 dic) añade vídeo en directo en ChatGPT (cámara o pantalla del iPhone) y 15 voces nuevas, entre ellas español de España, con una versión ligera para usuarios gratuitos. En cambio, Skydive, el agente que controla el Mac, no está disponible en el EEE, Reino Unido ni Suiza.",
+   "why": "Es una herramienta que un no programador puede usar ya en España (por ejemplo, enseñar una avería y preguntar), y otro recordatorio de que Europa recibe la IA más tarde.",
+   "sources": [
+    {
+     "name": "Reviblog (resumen semanal, secundaria)",
+     "url": "https://reviblog.net/2026/12/21/resumen-tech-semanal-21-diciembre-2026/"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-21-negocios-1",
+   "section": "negocios",
+   "importance": 1,
+   "published": "2026-12-21",
+   "lang": "es",
+   "tags": [
+    "startups",
+    "España"
+   ],
+   "title": "BusUp, que profesionaliza el transporte de empleados, levanta 3,5 M€ con BBVA Spark para ir a EE. UU.",
+   "summary": "BusUp (Cataluña), que organiza rutas de autobús para plantillas, cierra 3,5 M€ con BBVA Spark para crecer en EE. UU. y añadir IA. Fue la mayor ronda de una semana floja: las cinco mayores sumaron menos de 12 M€.",
+   "why": "Un servicio «aburrido» profesionalizado con software, el tipo de modelo que te interesa.",
+   "sources": [
+    {
+     "name": "Startups Españolas",
+     "url": "https://startups-espanolas.es/las-5-mayores-rondas-de-la-semana-busup-lidera-con-35-millones-de-euros/"
+    }
+   ],
+   "kind": "news"
+  },
+  {
+   "title": "Retenciones suizas y alemanas: prueba con un cliente este mes antes de construir nada",
+   "summary": "El hueco existe, pero no está vacío. Renta 4 reclama el exceso de retención a sus propios clientes si les compensa, y Divizend cobra un 17,5 % a éxito, aunque no está claro que acepte residentes en España. Lo que más condiciona el negocio son los plazos: Suiza suele tardar semanas o pocos meses, Alemania entre 6 y más de 20. Conviene empezar por Suiza y cobrar una tarifa mínima.",
+   "why": "Es el siguiente paso barato de una idea que ya marcaste con «me gusta»: una sola reclamación real y una lista de espera cuestan menos de 100 € y dicen si hay negocio.",
+   "kind": "idea",
+   "idea": "idea-0006",
+   "mode": "build",
+   "line": "inversores",
+   "parent": null,
+   "sources": [
+    {
+     "name": "Divizend – Maximizer (precio)",
+     "url": "https://divizend.com/platform/maximizer"
+    },
+    {
+     "name": "Renta 4 – retención de dividendos",
+     "url": "https://www.r4.com/centro-de-ayuda/articulo/como-funciona-retencion-dividendos"
+    },
+    {
+     "name": "ESTV – formularios de reembolso, residentes en el extranjero",
+     "url": "https://www.estv.admin.ch/en/forms-refund-of-anticipatory-tax-residence-abroad"
+    },
+    {
+     "name": "Bundespublikationen – Formulario 90 (España)",
+     "url": "https://www.bundespublikationen.admin.ch/it/product/000000000862674092/Peticion%20de%20Devolucion%20Formulario%2090"
+    },
+    {
+     "name": "EY – Überlange Verfahrensdauer beim BZSt",
+     "url": "https://www.ey.com/de_de/technical/steuernachrichten/ueberlange-verfahrensdauer-beim-bzst-und-die-verzinsungsfolgen"
+    },
+    {
+     "name": "verwaltung.bund.de – Erstattung Kapitalertragsteuer",
+     "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99102074058000"
+    },
+    {
+     "name": "Grant Thornton – FG Köln, intereses por retraso",
+     "url": "https://www.grantthornton.de/themen/2026/fg-koln-staerkt-zinsanspruche-bei-verspaeteten-kapitalertragsteuer-erstattungen/"
+    },
+    {
+     "name": "Hacienda – Límites de imposición en los CDI",
+     "url": "https://www.hacienda.gob.es/SGT/NormativaDoctrina/Tributaria/CDI/Documentacion/Limites_Imposicion_CDI.pdf"
+    },
+    {
+     "name": "Rothschild & Co – recuperación del impuesto (ES)",
+     "url": "https://www.rothschildandco.com/siteassets/publications/rothschildandco/wealth_management/client_corner/tax-services/informacion-al-cliente-sobre-la-recuperacion-del-impuesto-es.pdf"
+    }
+   ],
+   "lang": "es",
+   "tags": [
+    "ideas"
+   ],
+   "body": "**Cuánto se recupera.** De cada 1.000 € brutos de dividendo suizo se retienen 350 € y España solo deduce 150 €, así que quedan **200 € por reclamar**. En Alemania se retienen 263,75 € y quedan **113,75 €** por reclamar.\n\n**Competidores**\n- **Divizend:** 17,5 % del importe recuperado, mínimo 0,50 €, y devuelve la comisión si la reclamación se rechaza. Su web no dice si acepta residentes en España.\n- **Renta 4:** lo hace bajo petición, solo para sus clientes y solo «si el importe compensa los gastos». No publica tarifa.\n- **Banca privada (Rothschild):** cobra por formulario; hasta 450 CHF en algunos mercados (dato de un resumen de búsqueda, sin abrir el PDF).\n\n**Trámite y plazos**\n- **Suiza:** el formulario para residentes en España es el **90** (no el 86). La ESTV habla de «hasta varios meses»; algunos clientes de Divizend cuentan 2–3 semanas.\n- **Alemania (BZSt):** «mínimo 6 meses» según el portal federal, y el BZSt avisa de que puede pasar de **20 meses**. Plazo para reclamar: 4 años. Hay intereses a favor del contribuyente por el retraso (las fuentes discrepan entre 3 y 6 meses).\n\n**Primer paso este mes (<100 €)**\n1. Presentar tu propia reclamación suiza (Formulario 90) y apuntar cada paso y lo que tarda.\n2. Una web con calculadora y un post en Rankia para medir interés. Objetivo: 30 inscritos con su importe estimado.\n\nPrecio de partida (hipótesis): 15 % con un mínimo de 25 €, primero solo Suiza.\n\n**Riesgo principal.** El importe medio por cliente puede ser pequeño (no hay dato: la idea depende de él), en Alemania se cobra tarde y Divizend podría abrirse a España.",
+   "chart": {
+    "type": "bar",
+    "title": "Retención en origen frente al límite del convenio (% del dividendo)",
+    "unit": "%",
+    "data": [
+     [
+      "Suiza retiene",
+      35
+     ],
+     [
+      "Alemania retiene",
+      26.375
+     ],
+     [
+      "Límite CDI España",
+      15
+     ]
+    ],
+    "highlight": "Límite CDI España",
+    "source": {
+     "name": "Hacienda, límites de imposición en los CDI",
+     "url": "https://www.hacienda.gob.es/SGT/NormativaDoctrina/Tributaria/CDI/Documentacion/Limites_Imposicion_CDI.pdf"
+    }
+   },
+   "id": "2026-12-21-ideas-1",
+   "section": "ideas",
+   "importance": 3,
+   "published": "2026-12-21"
+  },
+  {
+   "title": "Microtrasteros de barrio en un local alquilado, con acceso por app",
+   "summary": "Se alquila un bajo o sótano sin salida comercial en un barrio denso de Madrid y se divide en unos 20 trasteros de 2 a 4 m², con cerradura inteligente. Las reservas, los contratos, los cobros y WhatsApp los lleva una IA, así que se puede gestionar a tiempo parcial. Pagan los vecinos de pisos pequeños, que hoy pagan 99–248 € al mes por 4 m² en las grandes cadenas. España tiene la mitad de metros de trastero por habitante que el Reino Unido, y la oferta crece rápido.",
+   "why": "Un negocio físico de barrio que se puede hacer entre dos y validar antes de firmar el local, lejos de los oficios, los inversores y el papeleo, con la IA de recepcionista.",
+   "kind": "idea",
+   "idea": "new",
+   "mode": "explore",
+   "line": "barrio",
+   "parent": null,
+   "sources": [
+    {
+     "name": "OCU – nota de prensa trasteros (mayo 2026)",
+     "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/trasteros120526"
+    },
+    {
+     "name": "OCU – Transformar un local en trasteros",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2023/05/transformar-local-en-trasteros"
+    },
+    {
+     "name": "OCU – Rentabilidad de trasteros en alquiler",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/gestion-patrimonial/analisis/2023/05/rentabilidad-trasteros-alquiler"
+    },
+    {
+     "name": "iberian.property – Self-storage en España, 1,95 M m²",
+     "url": "https://iberian.property/news/market-updates/self-storage-facilities-in-spain-now-cover-1-95-million-sqm/"
+    },
+    {
+     "name": "JLL – La oferta de trasteros creció un 14% en dos años",
+     "url": "https://www.jll.com/es-es/newsroom/la-oferta-de-trasteros-en-espana-ha-crecido-un-14-en-los-ultimos-dos-anos"
+    },
+    {
+     "name": "yaencontre – Zebrabox",
+     "url": "https://www.yaencontre.com/inmobiliarias/zebrabox-87118"
+    }
+   ],
+   "lang": "es",
+   "tags": [
+    "ideas"
+   ],
+   "body": "**Mercado.** España tiene unos 1,95 millones de m² de trasteros de alquiler, **0,040 m² por habitante**, frente a 0,083 en el Reino Unido; según JLL, la oferta creció un 14 % en dos años (ambos datos de resúmenes de búsqueda).\n\n**Precios en Madrid (OCU, mayo 2026), 4 m² al mes**\n- **Bluespace:** 248 €\n- **Box2box:** 99 € por 4 semanas, con recogida y entrega\n- **Zebrabox:** anuncia 2 m² entre 39 y 90 € (sin abrir)\n\n**Inversión (OCU).** Convertir un local cuesta unos **2.575 € por trastero de 4 m²** (Palencia) y **4.650 € por trastero de 10 m²** (San Sebastián de los Reyes), con honorarios, licencias e ICIO. Para 20 trasteros, unos 51.000–93.000 €. Hacen falta proyecto técnico, protección contra incendios, ventilación y licencia de actividad.\n\n**Hipótesis (sin verificar):** 20 trasteros × 80 €/mes × 85 % de ocupación ≈ 1.360 €/mes. Todo depende del **alquiler del local en Madrid**, dato que no he encontrado.\n\n**Primer paso este mes (<300 €)**\n1. Elegir 2–3 barrios con muchos pisos pequeños (Tetuán, Lavapiés).\n2. Consulta urbanística al Ayuntamiento sobre dos locales concretos.\n3. Web de prerreserva anunciada en Google y Wallapop dos semanas. Meta: 15 prerreservas a 70–90 €.\n\n**Riesgo principal.** Que el Ayuntamiento no permita el uso o tarde con la licencia en un local ya alquilado: no se firma nada sin la consulta respondida.",
+   "chart": {
+    "type": "hbar",
+    "title": "Trastero de 4 m² en Madrid, € al mes (OCU, mayo 2026)",
+    "unit": " €",
+    "data": [
+     [
+      "Bluespace",
+      248
+     ],
+     [
+      "Box2box (4 semanas)",
+      99
+     ]
+    ],
+    "source": {
+     "name": "OCU, nota de prensa (mayo 2026)",
+     "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/trasteros120526"
+    }
+   },
+   "line_proposal": {
+    "id": "barrio",
+    "title": "Negocios físicos de barrio automatizados"
+   },
+   "id": "2026-12-21-ideas-2",
+   "section": "ideas",
+   "importance": 3,
+   "published": "2026-12-21"
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Sin novedades de competidores en diciembre** (HomeServe, IKEA Home, Habitissimo, Cronoshare, Webel, Vivofácil): la búsqueda no devolvió nada fechado en dic 2026. Ojo: la compra de ReformAyuda por Cronoshare es de 2018.\n- **Programa del PP (presentado hacia el 9 nov):** cupos anuales de entrada por sector, revisados según paro y vacantes, y contratación en origen solo con países que cooperen en devoluciones; sin cifras, países ni sectores (la construcción no se nombra) ([Que.es](https://que.es/2026/11/11/cupo-inmigrantes-pp-programa/)). Con el pacto PP–Vox aún sin texto, sigue sin concretarse.\n- **Por verificar:** el convenio de la construcción vigente acabaría en dic 2026 (snippet de [Xataka](https://www.xataka.com/empresas-y-economia/sector-construccion-ha-descubierto-algo-quieres-albaniles-hay-que-pagarles-darles-vacaciones), sin abrir): si es así, en 2027 habría negociación salarial en el sector."
+  }
+ ],
+ "topic_ideas": [
+  "Qué caduca el 31 de diciembre con el cambio de Gobierno (escudo social, moratoria de desahucios, bono social) y qué tendrá que convalidar la mayoría PP–Vox: una pieza útil de verdad, si se hace con el BOE y La Moncloa delante.",
+  "Una línea de ideas «barrio»: negocios físicos pequeños (trasteros, lavanderías, taquillas) que la IA puede atender a tiempo parcial."
+ ]
+}
