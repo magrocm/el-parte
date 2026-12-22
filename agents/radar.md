@@ -38,8 +38,11 @@ Exit code 2 means there's no key and 3 means the cap is reached: go on without X
 **Always, with or without X** (these pages may change or block you; use what works and
 write in `meta.notes` what didn't):
 
-- Trend lists: trends24.in and getdaytrends.com (Spain, US), Google Trends (daily RSS, ES and US).
-- Money: ApeWisdom (most-mentioned stocks on Reddit), Stocktwits trending, unusual movers on Yahoo.
+- What's trending on X, free: `https://getdaytrends.com/spain/` and `/united-states/` (names and
+  rank only, so it shows *what* is moving, not why). Also trends24.in and Google Trends (RSS, ES and US).
+- Bluesky: `https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrendingTopics` (one-line explanations).
+- Money: `https://api.stocktwits.com/api/2/trending/symbols.json` (with scores; use
+  `curl -A 'Mozilla/5.0'`), ApeWisdom (most-mentioned stocks on Reddit), unusual movers on Yahoo.
 - Tech and AI: Hacker News, Techmeme, GitHub trending, Hugging Face trending.
 - Prediction markets (Polymarket, Kalshi) when odds move sharply.
 - Spain: Google News ES, Menéame, breaking-news pages.
