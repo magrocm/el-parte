@@ -142,7 +142,7 @@
       },
       "role": "Reads what you got right, wrong and found dull in the Aula, reworks lessons that didn't land, and writes the next one with its own interactive visual.",
       "file": "agents/teacher.md",
-      "paused": true,
+      "paused": false,
       "helpers": [
         {
           "id": "alumno",

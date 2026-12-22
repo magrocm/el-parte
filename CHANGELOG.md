@@ -5,7 +5,7 @@
 - **New tab: Aula.** Advanced maths, cryptography, neural networks, physics and thinking with AI, in lessons of about five minutes. You move things, try to solve a small challenge, and then the formula arrives.
 - **A map of 35 ideas** shows what builds on what. Six lessons are ready. Tap any idea that isn't written yet to ask for it next.
 - **It goes at your speed.** If you already know something, tap *I know this, just test me*. What you miss comes back at the end of the lesson, and every question returns days and weeks later so it sticks.
-- **A new agent, the Teacher,** will read your answers each night, rework what didn't land and write what you need next. It shows as paused until its nightly run is switched on.
+- **A new agent, the Teacher,** reads your answers every night at 3:26, reworks what didn't land and writes what you need next.
 
 ## 22 Dec 2026 · Radar and Cartera
 
