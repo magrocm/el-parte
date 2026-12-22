@@ -1,0 +1,370 @@
+{
+ "updated": "2026-12-22T22:00:00Z",
+ "tracks": [
+  {
+   "id": "math",
+   "name": "Mathematics",
+   "short": "Maths"
+  },
+  {
+   "id": "crypto",
+   "name": "Cryptography",
+   "short": "Crypto"
+  },
+  {
+   "id": "neural",
+   "name": "Neural networks",
+   "short": "Neural"
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "short": "Physics"
+  },
+  {
+   "id": "era",
+   "name": "Thinking with AI",
+   "short": "With AI"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "math-vectors",
+   "track": "math",
+   "title": "Meaning is a direction",
+   "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
+   "needs": [],
+   "lesson": true,
+   "min": 6,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "math-matrices",
+   "track": "math",
+   "title": "Machines that bend space",
+   "hook": "A grid of numbers is a movement: it turns, stretches and folds everything at once.",
+   "needs": [
+    "math-vectors"
+   ]
+  },
+  {
+   "id": "math-derivatives",
+   "track": "math",
+   "title": "The slope of everything",
+   "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
+   "needs": [
+    "math-vectors"
+   ]
+  },
+  {
+   "id": "math-probability",
+   "track": "math",
+   "title": "The shape of chance",
+   "hook": "Why so many different things end up following the same bell curve.",
+   "needs": [
+    "math-derivatives"
+   ]
+  },
+  {
+   "id": "math-information",
+   "track": "math",
+   "title": "Surprise, measured",
+   "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
+   "needs": [
+    "math-probability"
+   ]
+  },
+  {
+   "id": "math-eigen",
+   "track": "math",
+   "title": "The directions that don't turn",
+   "hook": "Every transformation has favourites. Google's first ranking of the web was one of them.",
+   "needs": [
+    "math-matrices"
+   ]
+  },
+  {
+   "id": "math-groups",
+   "track": "math",
+   "title": "The algebra of symmetry",
+   "hook": "What a clock, a Rubik's cube and a particle have in common.",
+   "needs": [
+    "math-eigen"
+   ]
+  },
+  {
+   "id": "crypto-clock",
+   "track": "crypto",
+   "title": "The clock that keeps secrets",
+   "hook": "A sum anyone can do forwards and nobody knows how to undo. The internet's keys grew out of it.",
+   "needs": [],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "crypto-dh",
+   "track": "crypto",
+   "title": "A secret agreed in public",
+   "hook": "Two strangers shout numbers across a crowded room and end up sharing a secret nobody else has.",
+   "needs": [
+    "crypto-clock"
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "crypto-hash",
+   "track": "crypto",
+   "title": "Fingerprints for anything",
+   "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
+   "needs": [
+    "crypto-clock"
+   ]
+  },
+  {
+   "id": "crypto-curves",
+   "track": "crypto",
+   "title": "Adding points on a curve",
+   "hook": "A strange way to add that gives stronger locks with much smaller keys.",
+   "needs": [
+    "crypto-dh"
+   ]
+  },
+  {
+   "id": "crypto-signatures",
+   "track": "crypto",
+   "title": "Proof it was you",
+   "hook": "How you spend a bitcoin without showing the key that owns it.",
+   "needs": [
+    "crypto-curves",
+    "crypto-hash"
+   ]
+  },
+  {
+   "id": "crypto-zero",
+   "track": "crypto",
+   "title": "Prove it without showing it",
+   "hook": "Convince anyone you know a secret while giving away nothing about it. The idea behind Zcash.",
+   "needs": [
+    "crypto-signatures"
+   ]
+  },
+  {
+   "id": "crypto-quantum",
+   "track": "crypto",
+   "title": "Locks for the quantum age",
+   "hook": "Lattices: hiding a secret in a forest of points that even a quantum computer gets lost in.",
+   "needs": [
+    "crypto-dh",
+    "math-matrices"
+   ]
+  },
+  {
+   "id": "nn-descent",
+   "track": "neural",
+   "title": "Learning is rolling downhill",
+   "hook": "The one rule behind every model you've used: find which way is down, take a small step, repeat.",
+   "needs": [],
+   "lesson": true,
+   "min": 6,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "nn-backprop",
+   "track": "neural",
+   "title": "Blame, sent backwards",
+   "hook": "One sweep tells a billion weights how much each of them was at fault.",
+   "needs": [
+    "nn-descent",
+    "math-derivatives"
+   ]
+  },
+  {
+   "id": "nn-layers",
+   "track": "neural",
+   "title": "Folding paper to draw lines",
+   "hook": "Why stacking simple layers can separate what no single line can.",
+   "needs": [
+    "nn-backprop",
+    "math-matrices"
+   ]
+  },
+  {
+   "id": "nn-attention",
+   "track": "neural",
+   "title": "Which words matter now",
+   "hook": "The step where every word looks at every other. It's the heart of modern AI.",
+   "needs": [
+    "nn-layers",
+    "math-vectors"
+   ]
+  },
+  {
+   "id": "nn-transformer",
+   "track": "neural",
+   "title": "A language model, end to end",
+   "hook": "Follow one word from your keyboard to the next word on screen.",
+   "needs": [
+    "nn-attention",
+    "math-information"
+   ]
+  },
+  {
+   "id": "nn-scaling",
+   "track": "neural",
+   "title": "Why bigger kept working",
+   "hook": "The straight lines on a chart that moved hundreds of billions of dollars.",
+   "needs": [
+    "nn-transformer"
+   ]
+  },
+  {
+   "id": "nn-inside",
+   "track": "neural",
+   "title": "Opening the black box",
+   "hook": "Finding readable ideas inside a trained network, and turning them up and down.",
+   "needs": [
+    "nn-transformer"
+   ]
+  },
+  {
+   "id": "phys-entropy",
+   "track": "physics",
+   "title": "Why time only runs one way",
+   "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
+   "needs": [],
+   "lesson": true,
+   "min": 6,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "phys-waves",
+   "track": "physics",
+   "title": "Everything is a sum of waves",
+   "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
+   "needs": [
+    "phys-entropy"
+   ]
+  },
+  {
+   "id": "phys-light",
+   "track": "physics",
+   "title": "Light is a consequence",
+   "hook": "Four equations about magnets and charges turned out to contain light itself.",
+   "needs": [
+    "phys-waves"
+   ]
+  },
+  {
+   "id": "phys-quantum",
+   "track": "physics",
+   "title": "One electron, two paths",
+   "hook": "The experiment that ordinary logic can't survive.",
+   "needs": [
+    "phys-waves",
+    "math-vectors"
+   ]
+  },
+  {
+   "id": "phys-chips",
+   "track": "physics",
+   "title": "How sand learned to switch",
+   "hook": "The quantum trick inside a transistor, and why making it smaller is getting so hard.",
+   "needs": [
+    "phys-quantum"
+   ]
+  },
+  {
+   "id": "phys-qubits",
+   "track": "physics",
+   "title": "What a quantum computer really does",
+   "hook": "Not trying everything at once: making the wrong answers cancel out.",
+   "needs": [
+    "phys-quantum",
+    "math-matrices"
+   ]
+  },
+  {
+   "id": "phys-relativity",
+   "track": "physics",
+   "title": "Your phone corrects for Einstein",
+   "hook": "GPS works because clocks in orbit run at a different speed.",
+   "needs": [
+    "phys-light"
+   ]
+  },
+  {
+   "id": "era-base-rate",
+   "track": "era",
+   "title": "The 99% detector that's usually wrong",
+   "hook": "The one calculation that protects you from most claims about how accurate an AI is.",
+   "needs": [],
+   "lesson": true,
+   "min": 5,
+   "version": 1,
+   "updated": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "era-calibration",
+   "track": "era",
+   "title": "Being right about how sure you are",
+   "hook": "A skill you can measure and train. Good forecasters have it, and most people and models don't.",
+   "needs": [
+    "era-base-rate"
+   ]
+  },
+  {
+   "id": "era-causality",
+   "track": "era",
+   "title": "Did it cause it, or just come first?",
+   "hook": "How to tell what works when all you have is data.",
+   "needs": [
+    "era-base-rate"
+   ]
+  },
+  {
+   "id": "era-checking",
+   "track": "era",
+   "title": "Checking what you couldn't have done",
+   "hook": "How to trust an answer that took a machine an hour and would take you a year.",
+   "needs": [
+    "era-calibration"
+   ]
+  },
+  {
+   "id": "era-agents",
+   "track": "era",
+   "title": "AIs that act",
+   "hook": "What changes when a model stops answering and starts doing, and where it breaks.",
+   "needs": [
+    "era-checking"
+   ]
+  },
+  {
+   "id": "era-games",
+   "track": "era",
+   "title": "Games where cheating pays",
+   "hook": "Prisoner's dilemmas, auctions and arms races: the maths of getting along.",
+   "needs": [
+    "era-causality"
+   ]
+  },
+  {
+   "id": "era-energy",
+   "track": "era",
+   "title": "What a thought costs",
+   "hook": "From the electricity in one answer to the race for power stations.",
+   "needs": [
+    "phys-entropy",
+    "era-agents"
+   ]
+  }
+ ]
+}

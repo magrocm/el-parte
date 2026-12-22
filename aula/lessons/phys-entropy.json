@@ -1,0 +1,103 @@
+{
+ "id": "phys-entropy",
+ "track": "physics",
+ "title": "Why time only runs one way",
+ "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
+ "minutes": 6,
+ "version": 1,
+ "updated": "2026-12-22T22:00:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "A film you can't tell is reversed",
+   "md": "Film two billiard balls colliding and play it backwards. Nobody can tell. The laws of motion have no preferred direction of time.\n\nNow film an egg breaking. Everyone can tell. Yet an egg is only a great many particles, each obeying those same reversible laws. Where does the arrow come from?"
+  },
+  {
+   "t": "play",
+   "h": "Let the gas out",
+   "md": "All the particles start on the left. Remove the wall and watch the curve. Then press **Reverse time**, which flips every speed exactly.",
+   "viz": "gas-box",
+   "goal": "Remove the wall, let it mix, then reverse time and see where they end up.",
+   "hint": "After the wall is gone, wait a few seconds, then press Reverse time and let it run to the end."
+  },
+  {
+   "t": "ask",
+   "id": "rev",
+   "q": "They all went back. So a gas *can* gather itself in one half. Why do you never see it?",
+   "options": [
+    {
+     "t": "A law of motion forbids it",
+     "why": "You just watched it happen using only the ordinary laws of motion."
+    },
+    {
+     "t": "It needs one exact set of speeds among a vast number that keep it mixed",
+     "ok": true,
+     "why": "Nothing forbids it. It's a matter of counting: almost every possible arrangement looks mixed, so that's what you get unless someone sets every speed by hand."
+    },
+    {
+     "t": "Friction uses up the energy",
+     "why": "These particles lose no energy at all, and they still spread out."
+    }
+   ],
+   "review": false
+  },
+  {
+   "t": "say",
+   "h": "Counting is destiny",
+   "md": "Each particle can be left or right. With $N$ particles there are $2^N$ arrangements, and only **one** has all of them on the left.\n\nLudwig Boltzmann saw that this *is* entropy: the number of ways, $W$, that the small parts can be arranged while the whole looks the same.\n\n$$S = k \\ln W$$\n\n\"Entropy increases\" says little more than this: things drift towards what can happen in more ways.",
+   "deep": "Why the logarithm? Put two boxes side by side. The number of arrangements *multiplies*, $W_1W_2$, but we want entropy to *add*, the way volume does. The logarithm is the function that turns products into sums: $\\ln(W_1W_2)=\\ln W_1+\\ln W_2$. The constant $k$ (Boltzmann's) only sets the units."
+  },
+  {
+   "t": "num",
+   "id": "ten",
+   "q": "With 10 particles that move at random, one snapshot in how many shows all of them on the left?",
+   "answer": 1024,
+   "why": "$2^{10}=1024$. With 10 you'd see it if you were patient. With 100, one in about $10^{30}$. A glass of air holds more than $10^{21}$ particles.",
+   "hint": "Two choices for each particle: $2\\times2\\times2\\cdots$"
+  },
+  {
+   "t": "ask",
+   "id": "fridge",
+   "q": "A fridge makes its inside colder and more orderly. Does it break the rule?",
+   "options": [
+    {
+     "t": "Yes, but only by a little",
+     "why": "No exception to this rule has ever been found, large or small."
+    },
+    {
+     "t": "No: it makes the kitchen gain more entropy than the inside loses",
+     "ok": true,
+     "why": "The rule covers the total. Order in one place is paid for with more disorder elsewhere, here as heat out of the back. Living things pay the same way."
+    },
+    {
+     "t": "No, because entropy only applies to gases",
+     "why": "It applies to anything with many parts: solids, stars and hard disks too."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "The smallest possible price of forgetting",
+   "md": "In 1961 Rolf Landauer joined entropy to computing. Erasing one bit merges two possibilities into one, so the lost entropy must go somewhere, as heat:\n\n$$E \\ge kT\\ln 2 \\approx 3\\times10^{-21}\\ \\text{joules at room temperature}$$\n\nToday's chips use far more than that for each operation. The gap says that physics leaves a lot of room for cheaper computing, and with data centres competing for electricity, that room matters."
+  }
+ ],
+ "recap": [
+  "The laws of motion are reversible. The arrow of time comes from counting arrangements.",
+  "$S=k\\ln W$: entropy measures in how many ways something can be arranged.",
+  "Local order is always paid for with more disorder elsewhere.",
+  "Erasing a bit has a minimum cost, $kT\\ln2$."
+ ],
+ "sources": [
+  {
+   "name": "Stanford Encyclopedia of Philosophy: Thermodynamic asymmetry in time",
+   "url": "https://plato.stanford.edu/entries/time-thermo/",
+   "what": "Where the argument gets subtle"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-22",
+   "t": "First version"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "crypto-dh",
+ "track": "crypto",
+ "title": "A secret agreed in public",
+ "hook": "Two strangers shout numbers across a crowded room and end up sharing a secret nobody else has.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-22T22:00:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "The problem that looked impossible",
+   "md": "To send you a secret message, I need a key we both know. To give you the key, I need a secure way to send it. For centuries the answer was a courier.\n\nIn 1976 Whitfield Diffie and Martin Hellman published a way out: agree on the key **in the open**, with everyone listening. All it takes is the clock that only runs forwards."
+  },
+  {
+   "t": "play",
+   "h": "Watch it happen",
+   "md": "Everyone knows $g=5$ and the clock $p=23$. Alice and Bob each pick a secret exponent and shout only the result. Then each raises *the other's* number to their *own* secret. Move the sliders and compare the bottom corners.",
+   "viz": "dh-exchange",
+   "goal": "Get Alice and Bob to share the secret **9**.",
+   "opts": {
+    "mode": "swap",
+    "target": 9
+   },
+   "hint": "Set both secrets low and move one step at a time. Small secrets are enough."
+  },
+  {
+   "t": "say",
+   "h": "Why they always match",
+   "md": "Alice computes $B^a$ and Bob computes $A^b$. Unfold both:\n\n$$B^a=(g^b)^a=g^{ab}=(g^a)^b=A^b$$\n\nThe order of the exponents doesn't matter, so they meet at the same place. They never sent $a$, $b$ or the shared secret."
+  },
+  {
+   "t": "num",
+   "id": "dhnum",
+   "q": "Now you're Alice, with $p=23$. Your secret is $a=2$ and Bob shouts $B=7$. What is your shared secret, $7^2 \\bmod 23$?",
+   "answer": 3,
+   "why": "$7^2=49$ and $49-46=3$. Bob gets the same 3 from his side without ever learning your 2.",
+   "hint": "How many times does 23 fit into 49?"
+  },
+  {
+   "t": "ask",
+   "id": "eve",
+   "q": "Eve hears everything: $g$, $p$, $A$ and $B$. She multiplies $A\\times B$. What does she get?",
+   "options": [
+    {
+     "t": "The shared secret $g^{ab}$",
+     "why": "Multiplying powers *adds* the exponents. She needs them multiplied."
+    },
+    {
+     "t": "$g^{a+b}$, which is no use to her",
+     "ok": true,
+     "why": "$g^a\\cdot g^b=g^{a+b}$. To reach $g^{ab}$ the known route is to recover $a$ or $b$ first, and that means running the clock backwards."
+    },
+    {
+     "t": "Alice's secret $a$",
+     "why": "That would need the discrete logarithm, the step nobody knows how to do fast."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Be Eve",
+   "md": "Eve's simplest attack is to try every exponent. Start with 2 digits and work up to a real key.",
+   "viz": "dh-exchange",
+   "goal": "Attack the real 617-digit key and read the estimate.",
+   "opts": {
+    "mode": "attack"
+   },
+   "deep": "Trying everything isn't the best attack. A method called the *number field sieve* is far quicker, which is why real keys of this kind need 2,048 bits (617 digits) or more. Most connections today use the same exchange on an **elliptic curve**, where no such shortcut is known, so 256 bits are enough."
+  },
+  {
+   "t": "ask",
+   "id": "mitm",
+   "q": "Mallory can *change* messages, not just hear them. She sits between Alice and Bob and runs the exchange separately with each. What do Alice and Bob notice?",
+   "options": [
+    {
+     "t": "Their two keys won't work, so they notice at once",
+     "why": "Each has a perfectly good key, but shared with Mallory. She decrypts, reads and re-encrypts as messages pass."
+    },
+    {
+     "t": "Nothing: each shares a key with Mallory",
+     "ok": true,
+     "why": "The exchange gives you a secret with *someone*. It doesn't say who. Proving who is on the other end takes a **digital signature**, and that is what the certificate behind your browser's padlock is for."
+    },
+    {
+     "t": "Nothing, but Mallory can't read anything either",
+     "why": "She made both keys herself, so she reads everything."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Why it's being replaced right now",
+   "md": "A large quantum computer could run the clock backwards. None that size exists yet, but someone can record your traffic today and decrypt it later.\n\nSo the replacement has already begun. In August 2024 the US standards body NIST published **ML-KEM**, a way to agree on keys that rests on a different hard problem, about lattices. It's on your map as *Locks for the quantum age*."
+  }
+ ],
+ "recap": [
+  "Each side publishes $g^a$ or $g^b$, and both reach $g^{ab}$.",
+  "A listener would have to undo a power on the clock, which nobody knows how to do fast.",
+  "The exchange doesn't prove identity. That's the job of signatures.",
+  "Quantum computers threaten it, so ML-KEM is taking over."
+ ],
+ "sources": [
+  {
+   "name": "Diffie and Hellman, New Directions in Cryptography (1976)",
+   "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
+   "what": "The original paper. Its first page is still a thrill"
+  },
+  {
+   "name": "NIST FIPS 203: ML-KEM",
+   "url": "https://csrc.nist.gov/pubs/fips/203/final",
+   "what": "The post-quantum replacement"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-22",
+   "t": "First version"
+  }
+ ]
+}

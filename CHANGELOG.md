@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 22 Dec 2026 · Aula
+
+- **New tab: Aula.** Advanced maths, cryptography, neural networks, physics and thinking with AI, in lessons of about five minutes. You move things, try to solve a small challenge, and then the formula arrives.
+- **A map of 35 ideas** shows what builds on what. Six lessons are ready. Tap any idea that isn't written yet to ask for it next.
+- **It goes at your speed.** If you already know something, tap *I know this, just test me*. What you miss comes back at the end of the lesson, and every question returns days and weeks later so it sticks.
+- **A new agent, the Teacher,** will read your answers each night, rework what didn't land and write what you need next. It shows as paused until its nightly run is switched on.
+
 ## 22 Dec 2026 · Radar and Cartera
 
 - **New tab: Radar.** Twice a day (6:52 and 18:37) a new agent looks for what's starting to move, says how it knows, whether it's confirmed or a rumour, and whether there's an opportunity in it. It keeps following each trend, so you'll see if it really catches things early.

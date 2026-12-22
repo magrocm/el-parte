@@ -13,6 +13,7 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 | Friday ~13:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md`. Runs before Carlos's weekly usage resets (Friday 17:00) |
 | Mon–Fri ~05:52 | **Adviser** (`agents/adviser.md`) | Opus, with two Sonnet helpers and an Opus sceptic | Turns macro, the edition and the radar into an opinion on each holding, writes `cartera/YYYY-MM-DD.json` and keeps score of its calls |
 | Daily ~06:52 and ~18:37 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X trend lists, forums, press; free sources only), writes `radar/YYYY-MM-DD-1am.json` / `-2pm.json` and follows each trend |
+| Nightly ~03:26 | **Teacher** (`agents/teacher.md`) | Opus, with a Sonnet test pupil and an Opus checker | Reads how Carlos did in the Aula, reworks lessons and visuals that didn't land, writes the next ones in `aula/` |
 | Morning | **Carlos** | | Reads on his iPhone, reacts, rates ideas, writes to the editor |
 
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
@@ -38,11 +39,14 @@ sees every change.
 | `agents/editor.md` | Architect (logged in `CHANGELOG.md`), Carlos |
 | `agents/reporter.md`, `agents/ideas.md` | Editor (nightly coaching), architect (process), Carlos |
 | `agents/radar.md`, `agents/adviser.md` | Editor (their "Editor's notes"), architect (process), Carlos |
+| `agents/teacher.md` | Architect, Carlos |
 | `SYSTEM.md`, `RUN.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
 | `radar/` | Radar |
 | `cartera/` | Adviser |
+| `aula/lessons/`, `aula/visuals/`, `aula/map.json`, `aula/learner.json` | Teacher |
+| `aula/aula.js`, `aula/aula.css`, `aula/kit.js` | Architect, Carlos |
 | `reviews/`, `CHANGELOG.md` | Architect |
 
 Never delete history (past editions, desks, ideas, log entries, scans, notes, calls). Git keeps
@@ -65,6 +69,11 @@ cartera/index.json       list of the adviser's notes, newest first
 cartera/YYYY-MM-DD.json  the adviser's note
 cartera/calls.json       every call the adviser has made and how it turned out
 cartera/holdings.json    symbols for tools/prices.js (ME.md decides what Carlos owns)
+aula/map.json            the ideas of each path, what each builds on, which have a lesson
+aula/lessons/<id>.json   one lesson
+aula/visuals/<name>.js   interactive visuals, each run in a sandbox with aula/kit.js
+aula/learner.json        the teacher's model of Carlos as a learner, its picks and its log
+aula/aula.js, aula.css   the lesson player (katex/ draws the maths)
 threads/index.json       list of threads (long-running research on one topic)
 threads/<id>.md          one thread
 memory/reader.md         the editor's model of Carlos as a reader (shown in the app)
@@ -243,6 +252,39 @@ The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is delet
   "result": {"date", "pct": 4.2, "bench_pct": 1.1, "verdict": "acertó", "lesson"}}]}`. `status`: `abierta` | `cerrada`
   (only closed calls have `result`). `verdict`: `acertó` | `falló` | `tablas`.
 
+### Aula: `aula/`
+
+**`map.json`**: `{"updated": "ISO", "tracks": [{id, name, short}], "nodes": [...]}`. Node: `id`, `track`,
+`title`, `hook` (one line), `needs` (ids it builds on, no loops). Once its lesson exists, also `"lesson": true`,
+`min`, `version`, `updated` (ISO) and, after a rewrite, `change` (one line for Carlos: what's better).
+Those match the lesson file. Bump the map's `updated` on every change: it lights the dot on the tab.
+Ids are forever. At most 9 nodes per track, 5 tracks.
+
+**`lessons/<id>.json`**: `id, track, title, hook, minutes, version, updated, steps, recap (2–5 lines),
+sources [{name, url, what}], changes [{d, t}]`. Text is Markdown with `$inline$` and `$$display$$` LaTeX
+(`\$` for a dollar sign; double every backslash in JSON). Steps, 4–14:
+
+| `t` | Fields |
+|---|---|
+| `say` | `h`, `md`, optional `viz`, `opts`, `after`, `deep` ("Go deeper", folded) |
+| `play` | same, plus `viz` and `goal` (what to achieve; the visual calls `K.solved()`), optional `hint` |
+| `ask` | `id`, `q`, `options` (2–4: `{t, why}`, exactly one with `"ok": true`; `why` explains each) |
+| `num` | `id`, `q`, `answer`, `why`, optional `tol`, `unit`, `hint`, `show` (how to print the answer) |
+
+Options are shuffled. Questions come back alone for months, so they must make sense without the lesson, or
+carry `"review": false`. A question's `id` is unique in its lesson and stays while it tests the same thing; if it
+tests something else, give it a new one.
+
+**`visuals/<name>.js`**: plain JavaScript in a sandboxed iframe: no network, storage, imports or HTML files.
+It gets `K` (`aula/kit.js`): `K.svg(h)`, `K.canvas(h)` (340 units wide), `K.el`, `K.set`, `K.drag`, `K.slider`,
+`K.button`, `K.read`, `K.legend`, `K.caption`, `K.loop`, `K.opts` (the step's `opts`), `K.solved()`, `K.still`
+(reduced motion) and the theme colours `K.C` (`s1`, `s2`, `s3` for data, `ink`, `ink2`, `muted`, `grid`, `dim`…).
+
+**`learner.json`**: `updated`, `signals_until` (ISO), `level`, `note` (Markdown, to Carlos), `next`
+(`[{id, why}]`, best first), `lessons` (`{id: {done, score, v, at}}`, from his signals: this restores his progress on
+a new phone), `weak` (`[{id, q, what}]`), `answers` (`[{q, a}]`, newest first), `log` (`[{d, t}]`, one line a night).
+His day-to-day progress and review dates live on his phone.
+
 ### Threads: `threads/index.json`
 
 `{"threads": [{"id": "oficios-madrid", "title": "...", "status": "activo", "updated": "2026-12-14", "summary": "one line"}]}`
@@ -267,6 +309,13 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `thread` | opened a thread | `id` |
 | `end` | scrolled to the end of the edition | `ed` |
 | `archive` | opened a past edition | `ed` |
+| `lesson` | Aula: a lesson moved. `act`: `start`, `done`, `quit` (at `step`), `failtest`; `mode`: `lesson`, `test`, `review` | `id`, `v`, `act`, `mode`, `score`, `ms`, `step` |
+| `quiz` | Aula: first answer to a question. `c`: option index or what he typed; `how`: `lesson`, `test`, `review` | `id` (lesson), `q`, `ok`, `c`, `how`, `ms` |
+| `play` | Aula: solved (`ok` 1) or skipped (0) a challenge | `id`, `viz`, `ok`, `ms` |
+| `feel` | Aula: how a lesson was: `easy`, `right`, `hard` | `id`, `v` |
+| `want` / `node` | Aula: asked for an unwritten idea / looked at one on the map | `id` |
+| `asktutor` | Aula: a question or wish for the teacher | `text`, `id` (lesson, optional) |
+| `level` | Aula: his own view of his maths: `rusty`, `school`, `uni` | `v` |
 | `tab` | switched tab | `v` |
 | `team` | opened a node in the Redacción diagram | `id` |
 | `theme` | switched light/dark mode | `v` (`light` / `dark` / `auto`) |
@@ -319,5 +368,6 @@ resumes agents; the change to `team.json` and to the scheduled task happen toget
   just to make everything Spanish.
 - The paper's own voice (masthead, Lo esencial, section titles, the editor's note
   and question, reaction buttons) is Spanish.
+- The Aula (lessons, the teacher's notes and answers) is in English.
 - Anything that explains how the app or the team works (Redacción, "How it works",
   "Connect GitHub", tips and toasts that say what will happen) is English.

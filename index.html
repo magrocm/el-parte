@@ -315,6 +315,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 .tabbar .bdg.dot{min-width:9px;width:9px;height:9px;padding:0;top:1px}
 .tabbar svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .tabbar a.on{color:var(--accent)}
+@media (max-width:400px){.tabbar{padding-left:3px;padding-right:3px}.tabbar a{font-size:10px;letter-spacing:-.025em}}
 .toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));transform:translate(-50%,12px);opacity:0;pointer-events:none;
   background:var(--ink);color:var(--paper);font:500 13.5px/1.35 var(--sans);padding:10px 16px;border-radius:12px;max-width:calc(100% - 40px);transition:opacity .2s,transform .2s;z-index:20;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -398,6 +399,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
   <section class="view" id="v-radar" aria-label="Radar"></section>
   <section class="view" id="v-cartera" aria-label="Cartera"></section>
   <section class="view" id="v-ideas" aria-label="Ideas"></section>
+  <section class="view" id="v-aula" aria-label="Aula"></section>
   <section class="view" id="v-hilos" aria-label="Hilos"></section>
   <section class="view" id="v-redaccion" aria-label="Redacción"></section>
   <section class="view" id="v-archivo" aria-label="Archivo"></section>
@@ -409,6 +411,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
   <a href="#radar" data-tab="radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r=".6"/></svg>Radar</a>
   <a href="#cartera" data-tab="cartera"><svg viewBox="0 0 24 24"><path d="M4 19.5h16"/><path d="M4.5 15l5-5 3.5 3.5 6.5-7"/><path d="M15 6.5h4.5V11"/></svg>Cartera</a>
   <a href="#ideas" data-tab="ideas"><svg viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 00-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0012 3z"/></svg>Ideas</a>
+  <a href="#aula" data-tab="aula"><svg viewBox="0 0 24 24"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6v4.6c1.5 1.5 3.4 2.3 5.5 2.3s4-.8 5.5-2.3v-4.6M21.5 9.5v5"/></svg>Aula</a>
   <a href="#redaccion" data-tab="redaccion"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.3"/><circle cx="5.2" cy="18.5" r="2.3"/><circle cx="18.8" cy="18.5" r="2.3"/><path d="M11 7l-4.8 9.3M13 7l4.8 9.3M7.6 18.5h8.8"/></svg>Redacción</a>
   <a href="#buzon" data-tab="buzon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Buzón</a>
 </div></nav>
@@ -780,7 +783,7 @@ async function showCartera(date) {
 }
 // a dot on the tab when there's a scan or a note he hasn't opened
 async function dots() {
-  for (const [tab, get, key, seen] of [["radar", latestScan, "id", "radarSeen"], ["cartera", latestNote, "date", "carteraSeen"]]) {
+  for (const [tab, get, key, seen] of [["radar", latestScan, "id", "radarSeen"], ["cartera", latestNote, "date", "carteraSeen"], ["aula", latestAula, "updated", "aulaSeen"]]) {
     const x = await get().catch(() => null), a = $(`.tabbar a[data-tab="${tab}"]`);
     let b = $(".bdg", a);
     const on = !!x && LS.get(seen, "") !== x[key];
@@ -790,10 +793,16 @@ async function dots() {
 }
 // on the front page: one line each from the latest scan and the latest note, only while they're fresh
 async function fastStrip() {
-  const [g, n] = await Promise.all([latestScan().catch(() => null), latestNote().catch(() => null)]), el = $("#fast"); if (!el) return;
+  const [g, n, au] = await Promise.all([latestScan().catch(() => null), latestNote().catch(() => null), latestAula().catch(() => null)]), el = $("#fast"); if (!el) return;
   const rows = [];
   if (g && Date.now() - new Date(g.at) < 14 * 3600e3) rows.push(`<a href="#radar"><b>Radar · ${esc(whenES2(g.at))}</b>${inline(esc(g.summary))}</a>`);
   if (n && n.date === madrid().date) rows.push(`<a href="#cartera"><b>Cartera</b>${inline(esc(n.headline))}</a>`);
+  if (au) { // questions due today, or else a lesson written in the last day
+    const st = LS.get("aula", {}), due = Object.values(st.cards || {}).filter(c => c.due <= madrid().date).length;
+    const nl = (au.nodes || []).filter(x => x.lesson && !st.done?.[x.id] && Date.now() - new Date(x.updated) < 26 * 3600e3)[0];
+    if (due) rows.push(`<a href="#aula/review" lang="en"><b>Aula</b>${due} ${due === 1 ? "question" : "questions"} to review before you forget</a>`);
+    else if (nl) rows.push(`<a href="#aula/${esc(nl.id)}" lang="en"><b>Aula · ${esc(nl.min)} min</b>${esc(nl.title)}</a>`);
+  }
   el.innerHTML = rows.join(""); el.hidden = !rows.length;
 }
 
@@ -823,6 +832,23 @@ async function showIdeas() {
     (n ? G.map(([k, t]) => { const xs = ideas.filter(i => group(i) === k); return xs.length ? `<section class="sec"><h2 class="kicker rule">${t}</h2>${xs.map(card).join("")}</section>` : ""; }).join("")
        : `<p class="empty">Aún no hay ideas. La mesa de ideas propone las primeras esta noche; aparecerán aquí y en la edición, y podrás puntuarlas.</p>`);
 }
+
+/* ---------- Aula: lives in aula/, loaded the first time it's opened ---------- */
+function loadAula() {
+  return S.aula ||= new Promise((ok, no) => {
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "aula/aula.css";
+    const css = new Promise(r => { l.onload = l.onerror = r; }); document.head.appendChild(l);
+    const s = document.createElement("script"); s.src = "aula/aula.js"; s.onload = () => css.then(ok); s.onerror = no; document.head.appendChild(s);
+  }).catch(e => { S.aula = null; throw e; });
+}
+async function showAula(arg) {
+  const v = $("#v-aula"), h = location.hash;
+  if (!v.innerHTML) v.innerHTML = `<div class="loading">Opening the Aula…</div>`;
+  try { await loadAula(); if (location.hash === h) await Aula.show(arg); }
+  catch (e) { console.warn(e); document.body.classList.remove("inlesson"); v.innerHTML = `<p class="empty" lang="en">Couldn't load this. Check your connection and <a href="#aula" onclick="setTimeout(() => route())">try again</a>.</p>`; }
+}
+function freshAula() { S.aulaMap = null; if (S.aula) S.aula.then(() => Aula.refresh()).catch(() => {}); }
+async function latestAula() { S.aulaMap ||= await getJSON("aula/map.json"); return S.aulaMap; }
 
 /* ---------- Hilos ---------- */
 async function showThreads(id) {
@@ -874,6 +900,7 @@ function showMailbox() {
     <p>Every night around 2:15, <strong>the reporter</strong> splits the reading among several helpers, one per beat, runs the ideas desk and leaves the candidates on the desk. Around 4:45 <strong>the editor</strong> judges them: drops repeats, weak stories and anything that doesn't add to your day, and publishes the edition. Each story stays in the language of its source; nothing is translated for the sake of it.</p>
     <p>The editor learns from how you use El Parte: what you read and for how long, what you open, which stories you <strong>swipe right</strong> (like) or <strong>left</strong> (less of this), which ones you <strong>double-tap</strong> (more of this, dig deeper, in blue), how you rate ideas and what you write here. Any of those marks the story as read: it folds into one line, and when a whole section is read it folds too. The chips at the top show what's left in each section, and the number on <em>Hoy</em> what's left in the edition. It uses all that to coach the reporter and the ideas desk.</p>
     <p>Twice a day, <strong>the radar</strong> looks for what's starting to move in X's trend lists, forums and the press, and follows it to see whether it was really something. On weekdays <strong>the adviser</strong> turns the macro picture and the news into an opinion on your holdings, has a sceptic attack it, and keeps score of its own calls. It's a friend's view, not financial advice.</p>
+    <p>In <a href="#aula">Aula</a>, <strong>the teacher</strong> turns advanced maths, cryptography, neural networks and physics into short visual lessons. Every night it reads what you got right and wrong, reworks what didn't land and writes what you need next. Questions come back over days and weeks so they stick.</p>
     <p>On Friday afternoons, before your weekly usage resets, <strong>the architect</strong> looks at the whole week and improves the app and how the team works. No agent edits its own instructions; every change shows up under <em>Novedades</em>.</p>
     <p>See it all, visually, in <a href="#redaccion">Redacción</a>.</p>
     <p>Everything lives on GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Your interests are in <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edit it whenever you like.</p>
@@ -1162,7 +1189,7 @@ async function loadTeamData() {
   const now = madrid();
   const [team, idx] = await Promise.all([getJSON("team.json"), S.index || getJSON("editions/index.json").catch(() => ({editions:[]}))]);
   S.index = idx;
-  await Promise.all([latestScan().catch(() => {}), latestNote().catch(() => {})]);
+  await Promise.all([latestScan().catch(() => {}), latestNote().catch(() => {}), getJSON("aula/learner.json").then(x => { S.aulaLog = x.log || []; }, () => {})]);
   const list = idx.editions || [];
   const src = qfile("src");
   const ed = src ? await getJSON(src).catch(() => null) : list[0] ? await getJSON(`editions/${list[0].date}.json`).catch(() => null) : null;
@@ -1181,13 +1208,14 @@ function teamBeats(team, desk) {
   return beats.slice(0, 12);
 }
 async function liveStatus(team, list, now) {
-  const today = now.date, MAXW = {reporter:150, editor:90, architect:200, radar:45, adviser:60};
+  const today = now.date, MAXW = {reporter:150, editor:90, architect:200, radar:45, adviser:60, teacher:90};
   const done = {
     reporter: () => getJSON(`desk/${today}.json`).then(() => true, () => false),
     editor: async () => list.some(e => e.date === today),
     architect: () => getText(`reviews/${today}.md`).then(() => true, () => false),
     radar: async t => (S.radarIdx || []).some(x => { const m = madrid(new Date(x.at)); return m.date === today && m.min >= t; }),
     adviser: async () => (S.notesIdx || []).some(x => x.date === today),
+    teacher: () => getJSON("aula/learner.json").then(x => (x.log || []).some(l => l.d === today), () => false),
   };
   for (const a of team.agents) {
     if (!runsOn(a, now.wd)) continue;
@@ -1198,14 +1226,14 @@ async function liveStatus(team, list, now) {
   }
   return {live:null};
 }
-const LIVE_TXT = {reporter:"The reporter and its helpers are reading the world.", editor:"The editor is choosing and writing your edition.", architect:"The architect is reviewing the week.", radar:"The radar is looking for what's starting to move.", adviser:"The adviser is going through your portfolio."};
+const LIVE_TXT = {reporter:"The reporter and its helpers are reading the world.", editor:"The editor is choosing and writing your edition.", architect:"The architect is reviewing the week.", radar:"The radar is looking for what's starting to move.", adviser:"The adviser is going through your portfolio.", teacher:"The teacher is preparing your lessons."};
 function statusHTML(team, st, now, edToday) {
   if (st.live) return `<div class="status live"><i></i><span><b>Working now.</b> ${LIVE_TXT[st.live] || ""} Started ${inDur(st.since)} ago.</span></div>`;
   const nx = team.agents.map(a => ({a, m:nextRun(a, now)})).filter(x => x.m != null).sort((x, y) => x.m - y.m)[0];
   let day = "";
   if (nx) { const k = Math.floor((now.min + nx.m) / 1440); day = k === 0 ? "" : k === 1 ? "tomorrow " : "on " + DAY_EN[(now.wd + k) % 7] + " "; }
   const paused = team.agents.filter(a => a.paused).map(a => a.name);
-  return `<div class="status"><i></i><span>${paused.length ? `<b>${esc(paused.join(" and "))} ${paused.length > 1 ? "are" : "is"} paused</b> to save credits. ` : ""}${edToday ? "Today's edition is ready." : paused.length ? "" : "The newsroom is resting."}${nx ? ` Next shift: <b>${esc(nx.a.name)}</b>, ${day}at ${clock(now.min + nx.m)} (in ${inDur(nx.m)}).` : ""}</span></div>`;
+  return `<div class="status"><i></i><span>${paused.length ? `<b>${esc(paused.join(" and "))} ${paused.length > 1 ? "are" : "is"} paused</b>. ` : ""}${edToday ? "Today's edition is ready." : paused.length ? "" : "The newsroom is resting."}${nx ? ` Next shift: <b>${esc(nx.a.name)}</b>, ${day}at ${clock(now.min + nx.m)} (in ${inDur(nx.m)}).` : ""}</span></div>`;
 }
 
 function nightSVG(ctx, live) {
@@ -1386,7 +1414,7 @@ function dialSVG(ctx) {
     const [x, y] = P(mid, r), an = x > cx + 6 ? "start" : x < cx - 6 ? "end" : "middle";
     return `<text x="${f1(x)}" y="${f1(y)}" text-anchor="${an}" font-size="12" font-weight="700" fill="var(--ink)">${esc(name)}</text><text x="${f1(x)}" y="${f1(y + 13)}" text-anchor="${an}" font-size="11" fill="var(--muted)">${esc(sub)}</text>`;
   };
-  const DEF = {reporter:90, editor:45, radar:20, adviser:30};
+  const DEF = {reporter:90, editor:45, radar:20, adviser:30, teacher:40};
   for (const a of team.agents) for (const sh of shifts(a)) {
     const st = hm(sh);
     if (a.when?.days !== "fri") {
@@ -1433,7 +1461,7 @@ function weekSVG(ctx) {
       for (const sh of shifts(a)) {
       const pos = (wd * 1440 + hm(sh) - START + WEEK) % WEEK, x = X(pos);
       const when = new Date(Date.now() + (pos - since) * 60000), date = madrid(when).date;
-      const past = pos <= since, done = past && (a.id === "architect" || (a.id === "radar" ? (S.radarIdx || []).some(x => { const m = madrid(new Date(x.at)); return m.date === date && m.min >= hm(sh) && m.min < hm(sh) + 360; }) : a.id === "adviser" ? (S.notesIdx || []).some(x => x.date === date) : eds.has(date)));
+      const past = pos <= since, done = past && (a.id === "architect" || (a.id === "radar" ? (S.radarIdx || []).some(x => { const m = madrid(new Date(x.at)); return m.date === date && m.min >= hm(sh) && m.min < hm(sh) + 360; }) : a.id === "adviser" ? (S.notesIdx || []).some(x => x.date === date) : a.id === "teacher" ? (S.aulaLog || []).some(x => x.d === date) : eds.has(date)));
       if (done) s += `<circle cx="${f1(x)}" cy="${y}" r="4.5" fill="var(--opus)"/>`;
       else if (past) s += `<line x1="${f1(x - 3)}" x2="${f1(x + 3)}" y1="${y}" y2="${y}" stroke="var(--dim)" stroke-width="2" stroke-linecap="round"/>`;
       else s += `<circle cx="${f1(x)}" cy="${y}" r="4" fill="var(--paper)" stroke="var(--opus)" stroke-width="1.6"/>`;
@@ -1499,7 +1527,7 @@ async function showTeam() {
     ${numbersHTML(desk, ed)}
     ${cutHTML(desk, ed)}
     <section class="block"><h2 class="kicker rule">A day at El Parte</h2><p class="hint" style="margin-top:10px">When each of them works${readingWindow() ? ", and when you usually read" : ". After a few days of reading you'll also see here when you read"}.</p>${dialSVG(ctx)}</section>
-    <section class="block"><h2 class="kicker rule">Your usage week</h2><p class="hint" style="margin-top:10px">Your weekly usage resets on Friday at 17:00 (↻). The reporter and the editor work every night, the radar twice a day and the adviser on weekdays; the architect on Friday just before the reset.</p>
+    <section class="block"><h2 class="kicker rule">Your usage week</h2><p class="hint" style="margin-top:10px">Your weekly usage resets on Friday at 17:00 (↻). The reporter and the editor work every night, the radar twice a day, the teacher nightly and the adviser on weekdays; the architect on Friday just before the reset.</p>
       <div class="keys"><span><i class="dot"></i>Done</span><span><i class="dot ring"></i>Scheduled</span><span><i class="bar"></i>Now</span></div>${weekSVG(ctx)}</section>
     <section class="block"><h2 class="kicker rule">Who coaches whom</h2>${chainHTML(team)}</section>
     <p class="hint" style="margin:26px 0 8px">The team is described in <a href="https://github.com/${OWNER}/${REPO}/blob/main/team.json" target="_blank" rel="noopener">team.json</a>; the architect keeps it true to how the team really works.</p>`;
@@ -1713,7 +1741,7 @@ document.addEventListener("click", e => {
     Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
     return;
   }
-  if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; route(true); dots(); }
+  if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; freshAula(); route(true); dots(); }
 });
 document.addEventListener("submit", e => {
   const f = e.target.closest(".note-form"); if (!f) return;
@@ -1734,7 +1762,8 @@ document.addEventListener("toggle", e => {
 function route(force) {
   const h = decodeURIComponent(location.hash.slice(1)) || "hoy";
   const [v, arg] = h.split("/");
-  const view = {hoy:"hoy", ed:"hoy", radar:"radar", cartera:"cartera", ideas:"ideas", hilos:"hilos", redaccion:"redaccion", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
+  document.body.classList.remove("inlesson");
+  const view = {hoy:"hoy", ed:"hoy", radar:"radar", cartera:"cartera", ideas:"ideas", aula:"aula", hilos:"hilos", redaccion:"redaccion", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
   const tab = v === "ed" || view === "archivo" ? "hoy" : view === "hilos" ? "ideas" : view;
   Dwell.pause();
   $$(".view").forEach(x => x.classList.toggle("on", x.id === "v-" + view));
@@ -1744,6 +1773,7 @@ function route(force) {
   if (view === "hoy") { if (force !== false) scrollTo(0, 0); return showEdition(v === "ed" ? arg : null); }
   if (view === "radar") { scrollTo(0, 0); return showRadar(arg); }
   if (view === "cartera") { scrollTo(0, 0); return showCartera(arg); }
+  if (view === "aula") { scrollTo(0, 0); return showAula(arg); }
   if (view === "ideas") return showIdeas();
   if (view === "hilos") return showThreads(arg);
   if (view === "archivo") return showArchive();
@@ -1757,7 +1787,7 @@ function onHide() { Dwell.pause(); Sig.flush(true); }
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") onHide();
   else {
-    if (Date.now() - S.loadedAt > 30 * 60 * 1000) { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.loadedAt = Date.now(); route(false); dots(); Sig.add("open", {ed:S.ed?.date}); markOpen(); }
+    if (Date.now() - S.loadedAt > 30 * 60 * 1000 && !document.body.classList.contains("inlesson")) { freshAula(); S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.loadedAt = Date.now(); route(false); dots(); Sig.add("open", {ed:S.ed?.date}); markOpen(); }
     else if (["hoy", "radar", "cartera"].includes(S.view)) Dwell.observe($$(`#v-${S.view} .item`));
   }
 });

@@ -1,0 +1,109 @@
+{
+ "id": "crypto-clock",
+ "track": "crypto",
+ "title": "The clock that keeps secrets",
+ "hook": "A sum anyone can do forwards and nobody knows how to undo. The internet's keys grew out of it.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-22T22:00:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Numbers that wrap around",
+   "md": "It's 10 o'clock. In 5 hours it will be 3, not 15. On a clock, numbers go round, and only the **remainder** matters:\n\n$$15 \\bmod 12 = 3$$\n\nSwap the 12 for a prime number and this childish idea turns into something remarkable: a machine that is easy to run forwards and seems hopeless to run backwards."
+  },
+  {
+   "t": "num",
+   "id": "mod1",
+   "q": "What is $7\\times 8 \\bmod 10$?",
+   "answer": 6,
+   "why": "$7\\times8=56$, and 56 leaves 6 when divided by 10. You can also take remainders halfway through a calculation, so the numbers never grow large.",
+   "hint": "Divide 56 by 10. What's left over?"
+  },
+  {
+   "t": "play",
+   "h": "Walk the clock",
+   "md": "This clock has 23 hours. Start at 1 and keep multiplying by 5. Each step jumps to $5^x \\bmod 23$. Slide the exponent and watch both the path and the dots below.",
+   "viz": "clock-powers",
+   "goal": "Find the exponent that lands on **3**.",
+   "opts": {
+    "target": 3
+   },
+   "hint": "There's no trick, and that's the point. Try them."
+  },
+  {
+   "t": "ask",
+   "id": "oneway",
+   "q": "You had to hunt for that exponent. Why couldn't you home in on it, the way you would with ordinary powers?",
+   "options": [
+    {
+     "t": "Because 5 is too small a number",
+     "why": "A bigger base gives the same scattered dots."
+    },
+    {
+     "t": "Because nearby exponents land in unrelated places",
+     "ok": true,
+     "why": "Ordinary powers only grow, so \"too high\" or \"too low\" tells you where to look. On the clock the dots jump about, so a near miss tells you nothing. Undoing it is called the **discrete logarithm** problem."
+    },
+    {
+     "t": "Because some hours are never reached",
+     "why": "This walk visits all 22 hours from 1 to 22 before it repeats. That's why 5 was chosen."
+    }
+   ],
+   "review": false
+  },
+  {
+   "t": "say",
+   "h": "Forwards is absurdly cheap",
+   "md": "Going forwards you don't take the steps one at a time. You **square**:\n\n$$5 \\to 5^2 \\to 5^4 \\to 5^8 \\to 5^{16} \\to \\cdots$$\n\nEvery squaring doubles the exponent. Taking the remainder each time keeps the numbers small. Any other exponent is a product of a few of these.",
+   "deep": "To get $5^{13}$, write 13 in binary: $13 = 8+4+1$. So $5^{13}=5^8\\cdot5^4\\cdot5^1$. An exponent with $k$ binary digits needs at most about $2k$ multiplications. For 2,048 binary digits that's around 4,000, done in a few thousandths of a second."
+  },
+  {
+   "t": "num",
+   "id": "sq",
+   "q": "Starting from $5$, how many squarings take you to $5^{1024}$?",
+   "answer": 10,
+   "why": "$1024 = 2^{10}$, so ten doublings. A thousand steps cost ten. For an exponent of 600 digits, the shortcut takes about 2,000 squarings, while the walk would outlast the universe.",
+   "hint": "How many times do you double 1 to reach 1,024?"
+  },
+  {
+   "t": "ask",
+   "id": "hard",
+   "q": "How sure are we that nobody can run this clock backwards quickly?",
+   "options": [
+    {
+     "t": "It has been proved impossible",
+     "why": "No such proof exists. It would settle one of the deepest open questions in computer science."
+    },
+    {
+     "t": "Decades of trying have failed on ordinary computers, but a large quantum computer could",
+     "ok": true,
+     "why": "Cryptography often rests on problems that have resisted attack, not on proofs. In 1994 Peter Shor showed that a big enough quantum computer would solve this one, which is why new standards are replacing it."
+    },
+    {
+     "t": "It's only hard because computers are still slow",
+     "why": "At these sizes no ordinary speed-up is enough. What would break it is a better *idea*, and Shor found one for quantum machines."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "$a \\bmod n$ is the remainder: numbers on a clock with $n$ hours.",
+  "Powers on a clock scatter, so a near miss gives no clue.",
+  "Forwards takes a handful of squarings. Backwards, the discrete logarithm, has no known fast method on ordinary computers.",
+  "That gap between easy and hard is the raw material of public-key cryptography."
+ ],
+ "sources": [
+  {
+   "name": "Cryptopals challenges",
+   "url": "https://cryptopals.com",
+   "what": "Learn by breaking real cryptography, if you like to code"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-22",
+   "t": "First version"
+  }
+ ]
+}

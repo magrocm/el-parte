@@ -130,6 +130,33 @@
           "role": "tries to destroy every call before you see it"
         }
       ]
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "model": "Opus",
+      "tab": "aula",
+      "when": {
+        "days": "daily",
+        "time": "03:26"
+      },
+      "role": "Reads what you got right, wrong and found dull in the Aula, reworks lessons that didn't land, and writes the next one with its own interactive visual.",
+      "file": "agents/teacher.md",
+      "paused": true,
+      "helpers": [
+        {
+          "id": "alumno",
+          "name": "Test pupil",
+          "model": "Sonnet",
+          "role": "takes the lesson cold and says where it got lost"
+        },
+        {
+          "id": "corrector",
+          "name": "Checker",
+          "model": "Opus",
+          "role": "solves every question without seeing the answers and hunts for wrong facts"
+        }
+      ]
     }
   ],
   "coaching": [
@@ -168,6 +195,12 @@
       "to": "adviser",
       "file": "agents/adviser.md",
       "how": "every night"
+    },
+    {
+      "from": "architect",
+      "to": "teacher",
+      "file": "agents/teacher.md",
+      "how": "every Friday"
     }
   ]
 }

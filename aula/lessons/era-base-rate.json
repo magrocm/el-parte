@@ -1,0 +1,97 @@
+{
+ "id": "era-base-rate",
+ "track": "era",
+ "title": "The 99% detector that's usually wrong",
+ "hook": "The one calculation that protects you from most claims about how accurate an AI is.",
+ "minutes": 5,
+ "version": 1,
+ "updated": "2026-12-22T22:00:00Z",
+ "steps": [
+  {
+   "t": "ask",
+   "id": "guess",
+   "q": "A tool catches 99% of AI-written essays and wrongly flags only 5% of honest ones. Suppose 1% of students cheat. An essay is flagged. How likely is it to be cheating?",
+   "options": [
+    {
+     "t": "About 99%",
+     "why": "99% is how often a *cheat gets flagged*. The question runs the other way: how often is a *flag* a cheat?"
+    },
+    {
+     "t": "About 95%",
+     "why": "5% is the share of *honest essays* that get flagged, not the share of flags that are wrong."
+    },
+    {
+     "t": "About 17%",
+     "ok": true,
+     "why": "Most people say 95% or more. But of 1,000 essays, about 10 flags are right and 50 are wrong, because honest essays are so many. That's about one in six."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "See the crowd",
+   "md": "Here are 1,000 essays. The orange ones are cheats. Honest essays are so many that 5% of them outnumbers all the cheats together.",
+   "viz": "base-rate",
+   "goal": "Change anything you like until a flag is right at least 90% of the time.",
+   "opts": {
+    "base": 1,
+    "hit": 99,
+    "fa": 5,
+    "target": 90,
+    "bad": "Cheats",
+    "ok": "Honest"
+   },
+   "hint": "Improving the 99% does almost nothing. Try the other two sliders."
+  },
+  {
+   "t": "say",
+   "h": "Three numbers, not one",
+   "md": "What a flag is worth depends on:\n\n- the **base rate**: how common the thing is\n- the **hit rate**: how many real cases it catches\n- the **false alarm rate**: how many innocent ones it flags\n\n$$P(\\text{cheat}\\mid\\text{flag})=\\frac{\\text{true flags}}{\\text{true flags}+\\text{false flags}}$$\n\nThis is **Bayes' rule**. When something is rare, the false alarm rate decides almost everything. \"99% accurate\" leaves out the two numbers you need.",
+   "deep": "There's a version you can do in your head, using odds:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere the old odds are 1 to 99, and the detector multiplies them by $0.99/0.05\\approx20$. That gives 20 to 99, or about 1 in 6. A second *independent* test would multiply by 20 again, to 400 to 99, about 80%. That's why doctors repeat tests."
+  },
+  {
+   "t": "num",
+   "id": "inv",
+   "q": "An AI checks 2,000 invoices, of which 10 are fraudulent. It catches all 10 and wrongly flags 1% of the rest. Roughly what percentage of its flags are real fraud?",
+   "answer": 33.4,
+   "why": "1% of the 1,990 honest invoices is about 20 false flags. So $10/(10+20)\\approx33\\%$. Still useful: a person now checks 30 invoices, not 2,000. It would be a disaster only if flags led straight to accusations.",
+   "tol": 1,
+   "unit": "%",
+   "show": "about 33",
+   "hint": "Count false flags first: 1% of about 2,000."
+  },
+  {
+   "t": "ask",
+   "id": "use",
+   "q": "A company says its AI detects a rare disease \"with 99.5% accuracy\". What should you ask first?",
+   "options": [
+    {
+     "t": "Which model it uses",
+     "why": "Interesting, but it won't tell you what a positive result means."
+    },
+    {
+     "t": "How rare the disease is and how many healthy people it flags",
+     "ok": true,
+     "why": "If 1 person in 1,000 has it, a program that always says \"healthy\" is 99.9% accurate and useless. The base rate and the false alarms tell you what a positive result is worth."
+    },
+    {
+     "t": "Whether 99.5% could be raised to 99.9%",
+     "why": "\"Accuracy\" is the wrong number to raise. Always answering \"healthy\" would score that well."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "\"How often a cheat is flagged\" and \"how often a flag is a cheat\" are different questions.",
+  "For rare things, false alarms from the large innocent group swamp the real hits.",
+  "Ask for three numbers: base rate, hit rate and false alarm rate.",
+  "A weak flag can still be a good filter if a person checks it."
+ ],
+ "sources": [],
+ "changes": [
+  {
+   "d": "2026-12-22",
+   "t": "First version"
+  }
+ ]
+}

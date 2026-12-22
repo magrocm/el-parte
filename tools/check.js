@@ -8,6 +8,9 @@
  *   node tools/check.js --shot-team t.png  screenshot the Redacción tab too
  *   add --radar tools/fixture-radar.json --watch tools/fixture-watch.json --shot-radar r.png
  *   and --cartera tools/fixture-cartera.json --calls tools/fixture-calls.json --shot-cartera c.png
+ *   node tools/check.js --lesson crypto-dh --shot-lesson dir   open every step of one Aula lesson and
+ *     save screenshots there (--dark for dark mode). Without --lesson, the 3 newest are opened;
+ *     --all-lessons opens all. --shot-aula a.png saves the Aula's front page.
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -213,6 +216,73 @@ if (opt("--watch")) checkWatch(opt("--watch"));
 if (opt("--cartera")) checkNote(opt("--cartera"));
 if (opt("--calls")) checkCalls(opt("--calls"));
 
+/* aula: map, lessons, visuals, learner */
+const amap = readJSON("aula/map.json"), lessons = {};
+if (amap) {
+  const nodes = Array.isArray(amap.nodes) ? amap.nodes : [], tracks = Array.isArray(amap.tracks) ? amap.tracks : [], by = new Map(nodes.map(n => [n.id, n]));
+  if (!nodes.length || !tracks.length || tracks.length > 5) errors.push("aula/map.json: needs nodes and 1–5 tracks");
+  if (!isTime(amap.updated)) errors.push('aula/map.json: "updated" must be an ISO time');
+  if (by.size !== nodes.length) errors.push("aula/map.json: duplicate node ids");
+  for (const t of tracks) { const n = nodes.filter(x => x.track === t.id).length; if (!n || n > 9) errors.push(`aula/map.json: track ${t.id} has ${n} nodes (1–9)`); }
+  const seen = {}, loop = id => { if (seen[id] === 1) return true; if (seen[id] === 2) return false; seen[id] = 1; const bad = (by.get(id)?.needs || []).some(loop); seen[id] = 2; return bad; };
+  for (const n of nodes) {
+    const w = `aula/map.json ${n.id}`;
+    if (!/^[a-z0-9-]+$/.test(n.id || "") || !n.title || !n.hook) errors.push(`${w}: needs id, title and hook`);
+    if (!tracks.some(t => t.id === n.track)) errors.push(`${w}: unknown track ${n.track}`);
+    for (const x of n.needs || []) if (!by.has(x)) errors.push(`${w}: needs ${x}, which isn't on the map`);
+    if (loop(n.id)) errors.push(`${w}: its "needs" go round in a loop`);
+    const has = fs.existsSync(path.join(root, "aula/lessons", n.id + ".json"));
+    if (!!n.lesson !== has) errors.push(`${w}: "lesson" is ${!!n.lesson} but the file ${has ? "exists" : "doesn't exist"}`);
+    if (has) lessons[n.id] = checkLesson(n);
+  }
+  for (const f of fs.readdirSync(path.join(root, "aula/lessons"))) if (!by.has(f.replace(/\.json$/, ""))) errors.push(`aula/lessons/${f} isn't on the map`);
+  const l = readJSON("aula/learner.json");
+  if (l) {
+    for (const x of l.next || []) if (!by.get(x.id)?.lesson || !x.why) errors.push(`aula/learner.json: next ${x.id} needs a written lesson and a why`);
+    for (const x of l.answers || []) if (!x.q || !x.a) errors.push("aula/learner.json: every answer needs q and a");
+    for (const x of l.log || []) if (!isDate(x.d) || !x.t) errors.push("aula/learner.json: every log line needs d (date) and t");
+    for (const k of Object.keys(l.lessons || {})) if (!by.has(k)) errors.push(`aula/learner.json: unknown lesson ${k}`);
+    if (l.signals_until && !isTime(l.signals_until)) errors.push('aula/learner.json: "signals_until" must be an ISO time');
+  }
+}
+function checkTex(txt, w) {
+  let katex; try { katex = require(path.join(root, "aula/katex/katex.min.js")); } catch { return errors.push("aula/katex/katex.min.js doesn't load"); }
+  const t = String(txt || "").replace(/\\\$/g, ""), m = [...t.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)];
+  for (const x of m) try { katex.renderToString(x[1] || x[2], { throwOnError: true, displayMode: !!x[1] }); } catch (e) { errors.push(`${w}: bad maths ${x[0]}: ${e.message}`); }
+  if (t.replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, "").includes("$")) errors.push(`${w}: a $ without its pair (write \\$ for dollars)`);
+}
+function checkLesson(n) {
+  const p = `aula/lessons/${n.id}.json`, L = readJSON(p); if (!L) return null;
+  for (const k of ["id", "track", "title"]) if (L[k] !== n[k]) errors.push(`${p}: "${k}" doesn't match the map`);
+  if (L.version !== n.version || L.updated !== n.updated || L.minutes !== n.min) errors.push(`${p}: version, updated and minutes must match the map (min)`);
+  if (!isTime(L.updated) || !(L.version >= 1) || !L.hook) errors.push(`${p}: needs hook, version and updated`);
+  if (!Array.isArray(L.recap) || L.recap.length < 2 || L.recap.length > 5) errors.push(`${p}: "recap" needs 2–5 lines`);
+  else L.recap.forEach(x => checkTex(x, p + " recap"));
+  if (!Array.isArray(L.sources) || L.sources.some(x => !x.name || !isUrl(x.url))) errors.push(`${p}: "sources" must be [{name, url}]`);
+  if (!Array.isArray(L.steps) || L.steps.length < 4 || L.steps.length > 14) { errors.push(`${p}: needs 4–14 steps`); return L; }
+  const ids = new Set(); let asks = 0, longest = 0;
+  L.steps.forEach((s, i) => {
+    const w = `${p} step ${i + 1}`;
+    for (const k of ["h", "md", "q", "why", "hint", "deep", "after", "goal"]) checkTex(s[k], w);
+    if (s.viz && (!/^[\w-]+$/.test(s.viz) || !fs.existsSync(path.join(root, "aula/visuals", s.viz + ".js")))) errors.push(`${w}: aula/visuals/${s.viz}.js doesn't exist`);
+    if (s.t === "say" || s.t === "play") { if (!s.h || !s.md) errors.push(`${w}: needs h and md`); if (s.t === "play" && (!s.viz || !s.goal)) errors.push(`${w}: a "play" step needs viz and goal`); if ((s.md || "").length > 900) warns.push(`${w}: long for one screen (${s.md.length} characters)`); }
+    else if (s.t === "ask" || s.t === "num") {
+      if (!/^[\w-]+$/.test(s.id || "") || ids.has(s.id)) errors.push(`${w}: needs its own question id`); ids.add(s.id);
+      if (!s.q) errors.push(`${w}: needs "q"`);
+      if (s.t === "num" && (typeof s.answer !== "number" || !s.why)) errors.push(`${w}: needs a numeric answer and why`);
+      if (s.t === "ask") {
+        const o = s.options || [];
+        if (o.length < 2 || o.length > 4 || o.filter(x => x.ok === true).length !== 1 || o.some(x => !x.t || !x.why)) errors.push(`${w}: needs 2–4 options with t and why, exactly one of them ok`);
+        else { asks++; o.forEach(x => { checkTex(x.t, w); checkTex(x.why, w); }); const g = o.find(x => x.ok); if (o.every(x => x === g || g.t.length > x.t.length)) longest++; }
+      }
+    } else errors.push(`${w}: "t" must be say, play, ask or num`);
+  });
+  if (!ids.size) errors.push(`${p}: needs questions`);
+  if (!L.steps.some(s => s.viz)) errors.push(`${p}: needs at least one visual`);
+  if (asks > 2 && longest === asks) warns.push(`${p}: the right option is always the longest, which gives it away`);
+  return L;
+}
+
 readJSON("memory/state.json");
 const team = readJSON("team.json");
 if (team) {
@@ -231,7 +301,7 @@ if (team) {
   }
   for (const e of team.coaching || []) if (!known.has(e.from) || !known.has(e.to)) errors.push(`team.json: coaching edge ${e.from} → ${e.to} names someone not on the team`);
 }
-for (const f of ["ME.md", "SYSTEM.md", "RUN.md", "team.json", "agents/reporter.md", "agents/editor.md", "agents/radar.md", "agents/adviser.md", "memory/reader.md", "index.html"])
+for (const f of ["ME.md", "SYSTEM.md", "RUN.md", "team.json", "agents/reporter.md", "agents/editor.md", "agents/radar.md", "agents/adviser.md", "agents/teacher.md", "memory/reader.md", "index.html"])
   if (!fs.existsSync(path.join(root, f))) errors.push(`${f} is missing`);
 
 let src = opt("--src");
@@ -243,7 +313,7 @@ async function render() {
   let chromium;
   try { ({ chromium } = require("playwright")); }
   catch { warns.push("playwright not available: skipped the render test"); return; }
-  const types = { ".html": "text/html", ".json": "application/json", ".md": "text/markdown; charset=utf-8", ".png": "image/png", ".js": "text/javascript" };
+  const types = { ".html": "text/html", ".json": "application/json", ".md": "text/markdown; charset=utf-8", ".png": "image/png", ".js": "text/javascript", ".css": "text/css", ".woff2": "font/woff2" };
   const server = http.createServer((req, res) => {
     let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
     if (p.endsWith("/")) p += "index.html";
@@ -286,9 +356,43 @@ async function render() {
     if (!(await page.$("#v-redaccion svg.flow"))) errors.push("app: the Redacción diagram didn't render");
     const shotTeam = opt("--shot-team");
     if (shotTeam) { await page.waitForTimeout(600); await page.screenshot({ path: shotTeam, fullPage: true }); }
+    await aula(page, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();
+}
+
+async function aula(page, base) {
+  if (!amap) return;
+  if (args.includes("--dark")) await page.evaluate(() => applyTheme("dark"));
+  await page.evaluate(() => location.hash = "#aula");
+  await page.waitForSelector("#v-aula .amap", { timeout: 15000 });
+  if (!(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--t-math").trim()))) errors.push("app: aula.css didn't load");
+  const wide = () => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  if (await wide() > 1) errors.push("app: the Aula is wider than the screen");
+  if (opt("--shot-aula")) { await page.waitForTimeout(400); await page.screenshot({ path: opt("--shot-aula"), fullPage: true }); }
+  const all = Object.keys(lessons).filter(k => lessons[k]).sort((a, b) => String(lessons[b].updated).localeCompare(String(lessons[a].updated)));
+  const one = opt("--lesson"), ids = one ? [one] : args.includes("--all-lessons") ? all : all.slice(0, 3), dir = opt("--shot-lesson");
+  if (dir) fs.mkdirSync(dir, { recursive: true });
+  for (const id of ids) {
+    if (!lessons[id]) { errors.push(`no lesson called ${id}`); continue; }
+    await page.evaluate(x => location.hash = "#aula/" + x, id);
+    await page.waitForSelector("#v-aula .a-in", { timeout: 15000 });
+    if (dir) await page.screenshot({ path: path.join(dir, `${id}-00.png`), fullPage: true });
+    for (let i = 0; i < lessons[id].steps.length; i++) {
+      const s = lessons[id].steps[i], w = `aula ${id} step ${i + 1}`;
+      await page.evaluate(n => Aula.test.step(n), i);
+      if (s.viz) await page.waitForSelector(".vz iframe[data-ready]", { timeout: 8000 }).then(() => page.waitForTimeout(250), () => errors.push(`${w}: the visual ${s.viz} didn't start`));
+      if (s.t === "ask" || s.t === "num") { await page.evaluate(ok => Aula.test.answer(ok), i % 2 === 0); if (!(await page.$(".fb"))) errors.push(`${w}: no feedback`); }
+      if (await page.$(".katex-error")) errors.push(`${w}: maths didn't render`);
+      if (await wide() > 1) errors.push(`${w}: wider than the screen`);
+      if (dir) await page.screenshot({ path: path.join(dir, `${id}-${String(i + 1).padStart(2, "0")}.png`), fullPage: true });
+    }
+    await page.evaluate(() => Aula.test.finish());
+    if (!(await page.$("#v-aula .big"))) errors.push(`aula ${id}: the last screen didn't render`);
+    if (dir) await page.screenshot({ path: path.join(dir, `${id}-99.png`), fullPage: true });
+    await page.evaluate(() => location.hash = "#aula"); await page.waitForSelector("#v-aula .amap", { timeout: 15000 });
+  }
 }
 
 render().then(() => {

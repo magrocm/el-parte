@@ -11,6 +11,8 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
   No es asesoramiento financiero.
 - **El radar** (cada día, ~6:52 y ~18:37, Opus): busca lo que empieza a moverse en X, foros y
   prensa, y lo sigue para ver si era algo de verdad. Escribe en `radar/`.
+- **El profesor** (cada noche, ~3:26, Opus): lee cómo me ha ido en el Aula, mejora las lecciones que no
+  funcionaron y escribe las siguientes, con visuales interactivos. Escribe en `aula/`.
 - **El arquitecto** (viernes, ~13:40, Opus, antes de que se renueve el uso semanal a las
   17:00): mira la semana entera y mejora la app y la forma de trabajar del equipo.
   Cuenta los cambios en `CHANGELOG.md`.

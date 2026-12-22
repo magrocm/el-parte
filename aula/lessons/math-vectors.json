@@ -1,0 +1,119 @@
+{
+ "id": "math-vectors",
+ "track": "math",
+ "title": "Meaning is a direction",
+ "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
+ "minutes": 6,
+ "version": 1,
+ "updated": "2026-12-22T22:00:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Everything becomes a list of numbers",
+   "md": "A neural network can't read. Before it touches a word, a photo or a share price, it turns it into a list of numbers, like $(4, 1)$.\n\nSuch a list is a **vector**, and the trick that makes it useful is to draw it: 4 to the right, 1 up. The list is now an *arrow*. Two things that mean something similar get arrows that point the same way.\n\nSo \"how similar are these?\" becomes \"how close are these directions?\". One small calculation answers that, and it runs trillions of times inside every AI answer."
+  },
+  {
+   "t": "play",
+   "h": "Feel the calculation",
+   "md": "Drag the tips. The number under the drawing is the **dot product**: multiply the matching parts, then add. Watch when it's large, when it's negative, and when it vanishes.",
+   "viz": "vectors-dot",
+   "goal": "Make the dot product exactly 0, then look at the angle.",
+   "opts": {
+    "goal": "zero"
+   },
+   "hint": "Put $a$ on $(4, 0)$, then lift $b$ straight up. Then try to find a tilted pair."
+  },
+  {
+   "t": "say",
+   "h": "What you just found",
+   "md": "Zero means a right angle: neither arrow says anything about the other's direction. The full rule ties the arithmetic to the geometry:\n\n$$a\\cdot b = a_1b_1+a_2b_2 = |a|\\,|b|\\cos\\theta$$\n\n$|a|$ is the arrow's length and $\\theta$ is the angle between them. The left side is cheap for a computer. The right side is what we care about.",
+   "deep": "Why are the two sides equal? Apply the law of cosines to the triangle made by $a$, $b$ and $a-b$:\n\n$$|a-b|^2=|a|^2+|b|^2-2|a||b|\\cos\\theta$$\n\nNow expand the left side by coordinates: $|a-b|^2=|a|^2+|b|^2-2(a_1b_1+a_2b_2)$. Compare the two lines and the rule drops out. The same argument works in any number of dimensions."
+  },
+  {
+   "t": "num",
+   "id": "dot1",
+   "q": "What is $(2, 3)\\cdot(4, -1)$?",
+   "answer": 5,
+   "why": "$2\\times4 + 3\\times(-1) = 8-3 = 5$. It's positive, so the arrows lean the same way.",
+   "hint": "First times first, second times second, then add."
+  },
+  {
+   "t": "ask",
+   "id": "cos1",
+   "q": "You double the length of $a$ without turning it. What happens to $a\\cdot b$ and to the angle?",
+   "options": [
+    {
+     "t": "Both double",
+     "why": "The angle only depends on direction, and you didn't turn anything."
+    },
+    {
+     "t": "The dot product doubles, the angle stays",
+     "ok": true,
+     "why": "Length scales the dot product. Dividing by both lengths leaves $\\cos\\theta$, a pure measure of direction. That is **cosine similarity**, the usual way to compare meanings."
+    },
+    {
+     "t": "Neither changes",
+     "why": "The dot product multiplies by every coordinate of $a$, and those have doubled."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Search by meaning",
+   "md": "Here is a tiny dictionary where direction stands for meaning. Turn the arrow. The three closest words by cosine light up. This is how modern search finds a document that never uses your exact words.",
+   "viz": "word-map",
+   "goal": "Point the arrow so that **gold** is the closest match.",
+   "opts": {
+    "target": "gold"
+   }
+  },
+  {
+   "t": "ask",
+   "id": "dims",
+   "q": "Real models use thousands of dimensions, not two. Pick two random arrows there. What angle would you expect between them?",
+   "options": [
+    {
+     "t": "Anything from 0° to 180°, all equally likely",
+     "why": "That's true in 2 dimensions. In thousands, almost everything lands at one angle."
+    },
+    {
+     "t": "Very close to 90°",
+     "ok": true,
+     "why": "With many coordinates the products cancel out, so random arrows are nearly perpendicular. A high-dimensional space has room for a huge number of almost unrelated directions, which is why it can hold so many separate meanings."
+    },
+    {
+     "t": "Very close to 0°",
+     "why": "Sharing a direction by accident gets harder with every dimension you add, not easier."
+    }
+   ]
+  },
+  {
+   "t": "num",
+   "id": "spread",
+   "q": "For random arrows in $n$ dimensions, the cosine is typically about $1/\\sqrt{n}$ away from 0. How big is that for $n = 10{,}000$?",
+   "answer": 0.01,
+   "why": "$\\sqrt{10{,}000}=100$, and $1/100 = 0.01$. So a similarity of 0.3, weak in a flat drawing, is a strong signal in 10,000 dimensions.",
+   "tol": 0.0005,
+   "hint": "What number times itself gives 10,000?"
+  }
+ ],
+ "recap": [
+  "A vector is a list of numbers you can picture as an arrow.",
+  "$a\\cdot b=|a||b|\\cos\\theta$: cheap arithmetic that measures direction. Zero means perpendicular.",
+  "Cosine similarity ignores length, so it compares meaning.",
+  "In high dimensions random directions are nearly perpendicular, so there's room for many meanings."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: Dot products and duality",
+   "url": "https://www.3blue1brown.com/lessons/dot-products",
+   "what": "The same idea, animated"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-22",
+   "t": "First version"
+  }
+ ]
+}
