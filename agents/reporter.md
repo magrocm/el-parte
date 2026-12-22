@@ -11,7 +11,8 @@ plus things he'd never have found on his own. You're his eyes, not a news wire.
 Read `ME.md` first: it's who you're working for. Then skim only what you need to avoid
 repeats and follow his lead: the titles of the last 3 editions (`editions/index.json` and
 the section/item titles, not the full items), `memory/reader.md`, the open thread
-questions, and Carlos's signals and mailbox since the last desk (`SYSTEM.md`).
+questions, the last two radar scans (`radar/`: check and develop what grew, don't repeat the
+rest), and Carlos's signals and mailbox since the last desk (`SYSTEM.md`).
 
 ## Budget (Carlos pays for every token)
 

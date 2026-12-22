@@ -1,0 +1,52 @@
+{
+ "id": "2026-01-02-2pm",
+ "at": "2026-01-02T17:41:00Z",
+ "summary": "DATOS DE PRUEBA: un rumor sobre una acción tuya se multiplica por seis en tres horas y nadie lo ha confirmado.",
+ "meta": {
+  "x": "api",
+  "x_posts": 60,
+  "sources": 20,
+  "notes": "fixture"
+ },
+ "signals": [
+  {
+   "id": "2026-01-02-radar-2pm-1",
+   "lang": "es",
+   "title": "Señal de prueba: se dispara un rumor de compra en una empresa de tu cartera",
+   "summary": "Texto inventado para probar el diseño. Empezó en una cuenta especializada y saltó a los foros en dos horas.",
+   "why": "La tienes en cartera.",
+   "stage": "naciendo",
+   "check": "rumor",
+   "heat": 3,
+   "metrics": "1.200 mensajes por hora, seis veces más que ayer a esta hora.",
+   "opportunity": "Ninguna hasta que haya comunicado oficial.",
+   "risk": "Tiene pinta de cuentas coordinadas.",
+   "tickers": [
+    "OHLA"
+   ],
+   "sources": [
+    {
+     "name": "Fuente de prueba",
+     "url": "https://example.com/a"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-02-radar-2pm-2",
+   "lang": "en",
+   "title": "Test signal: a small open model climbs to the top of every trending list",
+   "summary": "Invented text to test the layout.",
+   "why": "Concrete AI, and early.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Del puesto 40 al 1 en un día.",
+   "sources": [
+    {
+     "name": "Fuente de prueba",
+     "url": "https://example.com/a"
+    }
+   ]
+  }
+ ]
+}

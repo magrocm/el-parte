@@ -6,6 +6,8 @@
  *   node tools/check.js --src tools/fixture.json   render a specific edition file
  *   node tools/check.js --src tools/fixture.json --ledger tools/fixture-ledger.json --desk tools/fixture-desk.json
  *   node tools/check.js --shot-team t.png  screenshot the Redacción tab too
+ *   add --radar tools/fixture-radar.json --watch tools/fixture-watch.json --shot-radar r.png
+ *   and --cartera tools/fixture-cartera.json --calls tools/fixture-calls.json --shot-cartera c.png
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -132,6 +134,86 @@ if (th) {
     else if (!fs.existsSync(path.join(root, "threads", t.id + ".md"))) errors.push(`threads/index.json: threads/${t.id}.md is missing`);
   });
 }
+/* radar: the scans, the trends it follows and what X has cost */
+const isTime = s => typeof s === "string" && !isNaN(new Date(s)) && /T/.test(s);
+function checkIndex(dir, key, idKey, extra) {
+  const x = readJSON(`${dir}/index.json`), list = x?.[key];
+  if (!Array.isArray(list)) { errors.push(`${dir}/index.json: needs a "${key}" array`); return; }
+  const ids = list.map(e => e[idKey]);
+  if (new Set(ids).size !== ids.length) errors.push(`${dir}/index.json: duplicate entries`);
+  if (ids.join() !== [...ids].sort().reverse().join()) errors.push(`${dir}/index.json: must be newest first`);
+  list.forEach(e => { if (!fs.existsSync(path.join(root, dir, e[idKey] + ".json"))) errors.push(`${dir}/index.json: ${dir}/${e[idKey]}.json doesn't exist`); extra(e); });
+  for (const f of fs.readdirSync(path.join(root, dir))) if (/^\d{4}-\d{2}-\d{2}/.test(f) && !ids.includes(f.replace(/\.json$/, ""))) errors.push(`${dir}/${f} isn't in ${dir}/index.json, so the app won't show it`);
+}
+const newIds = new Set();
+function checkScan(p) {
+  const d = readJSON(p); if (!d) return;
+  if (!/^\d{4}-\d{2}-\d{2}-(1am|2pm)$/.test(d.id || "")) errors.push(`${p}: "id" must be DATE-1am or DATE-2pm`);
+  if (!isTime(d.at)) errors.push(`${p}: "at" must be an ISO time`);
+  if (!d.summary) errors.push(`${p}: needs a one-line "summary"`);
+  if (!["api", "web"].includes(d.meta?.x)) errors.push(`${p}: meta.x must be "api" (read X directly) or "web"`);
+  if (!Array.isArray(d.signals)) return errors.push(`${p}: needs a "signals" array (it can be empty)`);
+  if (d.signals.length > 6) warns.push(`${p}: ${d.signals.length} signals is a lot; keep the best`);
+  d.signals.forEach((g, i) => {
+    const w = `${p} signal ${i + 1}`; checkItem(g, w, newIds);
+    if (!["naciendo", "subiendo", "masivo"].includes(g.stage)) errors.push(`${w}: "stage" must be naciendo, subiendo or masivo`);
+    if (!["confirmado", "parcial", "rumor"].includes(g.check)) errors.push(`${w}: "check" must be confirmado, parcial or rumor`);
+    if (![1, 2, 3].includes(g.heat)) errors.push(`${w}: "heat" must be 1, 2 or 3`);
+    if (!g.metrics) errors.push(`${w}: needs "metrics": what shows it's moving`);
+  });
+}
+checkIndex("radar", "scans", "id", e => { if (!isTime(e.at) || !e.summary) errors.push(`radar/index.json: ${e.id} needs "at" and "summary"`); });
+for (const f of fs.readdirSync(path.join(root, "radar"))) if (/^\d{4}/.test(f)) checkScan("radar/" + f);
+function checkWatch(p) {
+  const w = readJSON(p); if (!w) return;
+  if (!Array.isArray(w.trends)) return errors.push(`${p}: needs a "trends" array`);
+  w.trends.forEach(t => {
+    if (!t.id || !t.title || !isTime(t.first_seen) || !Array.isArray(t.log) || t.log.some(l => !isTime(l.at) || !l.t)) errors.push(`${p}: ${t.id || "a trend"} needs id, title, first_seen (ISO) and log [{at (ISO), t}]`);
+    if (t.verdict != null && !["cuajó", "se apagó"].includes(t.verdict)) errors.push(`${p}: ${t.id} verdict must be null, "cuajó" or "se apagó"`);
+  });
+}
+checkWatch("radar/watch.json"); readJSON("radar/x-usage.json");
+
+/* cartera: the adviser's notes and its scoreboard */
+const STANCES = ["reforzar", "mantener", "vigilar", "reducir", "explorar"];
+function checkNote(p) {
+  const d = readJSON(p); if (!d) return;
+  if (!isDate(d.date)) errors.push(`${p}: bad "date"`);
+  if (!d.headline) errors.push(`${p}: needs a "headline"`);
+  if (!Array.isArray(d.views) || !d.views.length) return errors.push(`${p}: needs "views"`);
+  d.views.forEach((x, i) => {
+    const w = `${p} view ${i + 1} (${x.ticker})`, act = x.stance !== "mantener" || x.changed;
+    if (!STANCES.includes(x.stance)) errors.push(`${w}: "stance" must be one of ${STANCES.join(", ")}`);
+    if (!x.id || !x.ticker || !x.name || !x.summary) errors.push(`${w}: needs id, ticker, name and summary`);
+    if (newIds.has(x.id)) errors.push(`${w}: duplicate id ${x.id}`); newIds.add(x.id);
+    if (act && (!x.bull || !x.bear || !x.trigger || ![1, 2, 3].includes(x.conviction) || !x.sources?.length || x.sources.some(s => !isUrl(s.url)))) errors.push(`${w}: anything but an unchanged "mantener" needs bull, bear, trigger, conviction 1–3 and real sources`);
+  });
+  for (const x of d.macro || []) if (!x.label || !x.now || !x.means) errors.push(`${p}: every macro line needs label, now and means`);
+  for (const x of d.calendar || []) if (!isDate(x.d) || !x.t) errors.push(`${p}: every calendar line needs d (date) and t`);
+  for (const x of d.answers || []) if (!x.q || !x.a) errors.push(`${p}: every answer needs q and a`);
+}
+function checkCalls(p) {
+  const c = readJSON(p); if (!c) return;
+  if (!Array.isArray(c.calls)) return errors.push(`${p}: needs a "calls" array`);
+  const ids = new Set();
+  c.calls.forEach(x => {
+    if (!x.id || ids.has(x.id)) errors.push(`${p}: missing or duplicate id ${x.id}`); ids.add(x.id);
+    for (const k of ["symbol", "name", "benchmark", "thesis", "wrong_if"]) if (!x[k]) errors.push(`${p}: ${x.id} needs "${k}"`);
+    if (!STANCES.includes(x.stance) || !isDate(x.opened) || !isDate(x.review)) errors.push(`${p}: ${x.id} needs a valid stance, opened and review`);
+    if (!["abierta", "cerrada"].includes(x.status)) errors.push(`${p}: ${x.id} status must be abierta or cerrada`);
+    if (x.status === "cerrada" && (!isDate(x.result?.date) || typeof x.result?.pct !== "number" || !["acertó", "falló", "tablas"].includes(x.result?.verdict))) errors.push(`${p}: ${x.id} is closed, so it needs result {date, pct, bench_pct, verdict, lesson}`);
+  });
+}
+checkIndex("cartera", "notes", "date", e => { if (!e.headline) errors.push(`cartera/index.json: ${e.date} needs a "headline"`); });
+for (const f of fs.readdirSync(path.join(root, "cartera"))) if (/^\d{4}/.test(f)) checkNote("cartera/" + f);
+checkCalls("cartera/calls.json");
+const holdings = readJSON("cartera/holdings.json");
+if (holdings && (!Array.isArray(holdings.holdings) || holdings.holdings.some(h => !h.ticker || !h.symbol || !h.name))) errors.push(`cartera/holdings.json: every holding needs ticker, symbol and name`);
+if (opt("--radar")) checkScan(opt("--radar"));
+if (opt("--watch")) checkWatch(opt("--watch"));
+if (opt("--cartera")) checkNote(opt("--cartera"));
+if (opt("--calls")) checkCalls(opt("--calls"));
+
 readJSON("memory/state.json");
 const team = readJSON("team.json");
 if (team) {
@@ -140,6 +222,7 @@ if (team) {
   for (const a of team.agents || []) {
     if (!a.id || !a.name || !a.model) errors.push(`team.json: every agent needs id, name and model`);
     if (!/^\d{2}:\d{2}$/.test(a.when?.time || "")) errors.push(`team.json: ${a.id} needs when.time as HH:MM (Madrid)`);
+    for (const t of a.when?.also || []) if (!/^\d{2}:\d{2}$/.test(t)) errors.push(`team.json: ${a.id} when.also must be HH:MM times`);
     const days = a.when?.days || "daily";
     if (days !== "daily" && !days.split(",").every(d => ["mon", "tue", "wed", "thu", "fri", "sat", "sun"].includes(d.trim()))) errors.push(`team.json: ${a.id} when.days must be "daily" or e.g. "fri" / "mon,thu"`);
     if (a.file && !fs.existsSync(path.join(root, a.file))) errors.push(`team.json: ${a.id} points to ${a.file}, which doesn't exist`);
@@ -149,7 +232,7 @@ if (team) {
   }
   for (const e of team.coaching || []) if (!known.has(e.from) || !known.has(e.to)) errors.push(`team.json: coaching edge ${e.from} → ${e.to} names someone not on the team`);
 }
-for (const f of ["ME.md", "SYSTEM.md", "RUN.md", "team.json", "agents/reporter.md", "agents/editor.md", "memory/reader.md", "index.html"])
+for (const f of ["ME.md", "SYSTEM.md", "RUN.md", "team.json", "agents/reporter.md", "agents/editor.md", "agents/radar.md", "agents/adviser.md", "memory/reader.md", "index.html"])
   if (!fs.existsSync(path.join(root, f))) errors.push(`${f} is missing`);
 
 let src = opt("--src");
@@ -183,6 +266,7 @@ async function render() {
     if (src) q.set("src", src);
     if (opt("--ledger")) q.set("ledger", opt("--ledger"));
     if (opt("--desk")) q.set("desk", opt("--desk"));
+    for (const k of ["radar", "watch", "cartera", "calls"]) if (opt("--" + k)) q.set(k, opt("--" + k));
     await page.goto(base + (q.toString() ? "?" + q : ""), { waitUntil: "domcontentloaded" });
     await page.waitForSelector("body[data-ready]", { timeout: 15000 });
     const shown = Number(await page.getAttribute("body", "data-items"));
@@ -192,6 +276,12 @@ async function render() {
     const shot = opt("--shot");
     if (shot) await page.screenshot({ path: shot, fullPage: true });
     for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); }
+    for (const [k, idx, key] of [["radar", "radar/index.json", "scans"], ["cartera", "cartera/index.json", "notes"]]) {
+      await page.evaluate(x => location.hash = x, "#" + k);
+      await page.waitForFunction(x => document.querySelector(`#v-${x} .lede, #v-${x} .empty`), k, { timeout: 15000 });
+      if ((opt("--" + k) || readJSON(idx)?.[key]?.length) && !(await page.$(`#v-${k} .lede`))) errors.push(`app: ${k} didn't render`);
+      const sh = opt("--shot-" + k); if (sh) { await page.waitForTimeout(300); await page.screenshot({ path: sh, fullPage: true }); }
+    }
     await page.evaluate(() => location.hash = "#redaccion");
     await page.waitForSelector("#v-redaccion[data-ready]", { state: "attached", timeout: 15000 });
     if (!(await page.$("#v-redaccion svg.flow"))) errors.push("app: the Redacción diagram didn't render");

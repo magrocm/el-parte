@@ -1,0 +1,57 @@
+{
+ "calls": [
+  {
+   "id": "call-0001",
+   "ticker": "X",
+   "symbol": "X",
+   "name": "Uber",
+   "stance": "reforzar",
+   "benchmark": "^GSPC",
+   "opened": "2025-11-03",
+   "review": "2026-02-03",
+   "thesis": "Tesis de prueba.",
+   "wrong_if": "x",
+   "status": "cerrada",
+   "result": {
+    "date": "2025-12-20",
+    "pct": 8.4,
+    "bench_pct": 2.1,
+    "verdict": "acertó",
+    "lesson": "Lección de prueba."
+   }
+  },
+  {
+   "id": "call-0002",
+   "ticker": "X",
+   "symbol": "X",
+   "name": "Novo Nordisk",
+   "stance": "reducir",
+   "benchmark": "^GSPC",
+   "opened": "2025-11-03",
+   "review": "2026-02-03",
+   "thesis": "Tesis de prueba.",
+   "wrong_if": "x",
+   "status": "cerrada",
+   "result": {
+    "date": "2025-12-10",
+    "pct": 6.0,
+    "bench_pct": -1.5,
+    "verdict": "falló",
+    "lesson": "Vendí por miedo."
+   }
+  },
+  {
+   "id": "call-0003",
+   "ticker": "X",
+   "symbol": "X",
+   "name": "Strategy",
+   "stance": "reducir",
+   "benchmark": "^GSPC",
+   "opened": "2025-11-03",
+   "review": "2026-02-03",
+   "thesis": "Tesis de prueba.",
+   "wrong_if": "x",
+   "status": "abierta"
+  }
+ ]
+}

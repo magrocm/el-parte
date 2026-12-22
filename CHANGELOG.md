@@ -1,5 +1,13 @@
 # Novedades de El Parte
 
+## 22 Dec 2026 · Radar and Cartera
+
+- **New tab: Radar.** Twice a day (6:52 and 18:37) a new agent looks for what's starting to move, says how it knows, whether it's confirmed or a rumour, and whether there's an opportunity in it. It keeps following each trend, so you'll see if it really catches things early.
+- **New tab: Cartera.** Monday to Friday, before you wake up, an adviser gives its opinion on each of your holdings: hold, watch, add or trim, with the best argument against and what would change its mind. A second agent attacks every call first, and the page keeps score of hits and misses. It's a friend's view, not financial advice.
+- **Hoy shows one line from each** when they're fresh, and a dot on the tab tells you there's something new.
+- **Swipe works there too:** right if it's useful, left if it isn't.
+- **Hilos moved into Ideas** to make room.
+
 ## 22 Dec 2026 · A tidier Buzón
 
 - **Old messages fold away.** "Tus mensajes" now shows only what you wrote, or the editor answered, in the last 24 hours. Everything else sits under "Anteriores", which also says how many are still open. Nothing is deleted, and the editor still sees it all.

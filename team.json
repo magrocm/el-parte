@@ -64,6 +64,72 @@
       },
       "role": "Looks at the whole week and improves the app and how the team works together. Runs on Friday just before your weekly usage resets (17:00).",
       "file": "agents/architect.md"
+    },
+    {
+      "id": "radar",
+      "name": "Radar",
+      "model": "Opus",
+      "tab": "radar",
+      "when": {
+        "days": "daily",
+        "time": "06:52",
+        "also": [
+          "18:37"
+        ]
+      },
+      "role": "Looks for what's starting to move before it's everywhere: X (when connected), trend lists, forums and the press. Checks what's real, says what could be an opportunity, and follows each trend to see whether it was really something.",
+      "file": "agents/radar.md",
+      "paused": false,
+      "helpers": [
+        {
+          "id": "radar-mercados",
+          "name": "Markets & crypto",
+          "model": "Sonnet"
+        },
+        {
+          "id": "radar-ia",
+          "name": "AI, tech & business",
+          "model": "Sonnet"
+        },
+        {
+          "id": "radar-mundo",
+          "name": "Spain & the world",
+          "model": "Sonnet"
+        }
+      ]
+    },
+    {
+      "id": "adviser",
+      "name": "Adviser",
+      "model": "Opus",
+      "tab": "cartera",
+      "when": {
+        "days": "mon,tue,wed,thu,fri",
+        "time": "05:52"
+      },
+      "role": "Turns the macro picture, the edition and the radar into an honest opinion on each of your holdings, like a friend would. Keeps score of its own calls.",
+      "file": "agents/adviser.md",
+      "paused": false,
+      "helpers": [
+        {
+          "id": "empresas",
+          "name": "Company desk",
+          "model": "Sonnet",
+          "role": "news, filings and dates for each holding"
+        },
+        {
+          "id": "fuera",
+          "name": "Outside view",
+          "model": "Sonnet",
+          "role": "what bulls and bears say, and ideas you don't own"
+        },
+        {
+          "id": "esceptico",
+          "name": "Sceptic",
+          "model": "Opus",
+          "role": "tries to destroy every call before you see it"
+        }
+      ]
     }
   ],
   "coaching": [
@@ -89,6 +155,18 @@
       "from": "editor",
       "to": "ideas",
       "file": "agents/ideas.md",
+      "how": "every night"
+    },
+    {
+      "from": "editor",
+      "to": "radar",
+      "file": "agents/radar.md",
+      "how": "every night"
+    },
+    {
+      "from": "editor",
+      "to": "adviser",
+      "file": "agents/adviser.md",
       "how": "every night"
     }
   ]

@@ -6,6 +6,11 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
   subagentes Sonnet, uno por tema, dirige la mesa de ideas y deja candidatos en `desk/`.
 - **El editor** (cada noche, ~4:45, Opus): aprende de cómo uso la app, decide qué merece
   mi tiempo, publica la edición en `editions/`, lleva el cuaderno de ideas y entrena al reportero.
+- **El asesor** (de lunes a viernes, ~5:52, Opus): da su opinión sobre cada cosa de mi cartera,
+  como un amigo que sigue la macro, y lleva la cuenta de sus aciertos y fallos en `cartera/`.
+  No es asesoramiento financiero.
+- **El radar** (cada día, ~6:52 y ~18:37, Opus): busca lo que empieza a moverse en X, foros y
+  prensa, y lo sigue para ver si era algo de verdad. Escribe en `radar/`.
 - **El arquitecto** (viernes, ~13:40, Opus, antes de que se renueve el uso semanal a las
   17:00): mira la semana entera y mejora la app y la forma de trabajar del equipo.
   Cuenta los cambios en `CHANGELOG.md`.

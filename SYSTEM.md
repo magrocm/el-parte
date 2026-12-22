@@ -11,6 +11,8 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 | Nightly ~02:15 | **Reporter** (`agents/reporter.md`) | Opus, leading Sonnet subagents | Plans the night, sends four Sonnet helpers (one per beat, on a page budget) to read the world, runs the ideas desk (`agents/ideas.md`) with an Opus subagent on Mon/Wed/Fri/Sun, verifies and writes `desk/YYYY-MM-DD.json` |
 | Nightly ~04:45 | **Editor** (`agents/editor.md`) | Opus | Learns from Carlos's signals, judges the desk, publishes `editions/YYYY-MM-DD.json`, keeps the ideas ledger and threads, coaches the reporter and ideas desk |
 | Friday ~13:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md`. Runs before Carlos's weekly usage resets (Friday 17:00) |
+| Mon–Fri ~05:52 | **Adviser** (`agents/adviser.md`) | Opus, with two Sonnet helpers and an Opus sceptic | Turns macro, the edition and the radar into an opinion on each holding, writes `cartera/YYYY-MM-DD.json` and keeps score of its calls |
+| Daily ~06:52 and ~18:37 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X when there's a key, trend lists, forums, press), writes `radar/YYYY-MM-DD-1am.json` / `-2pm.json` and follows each trend |
 | Morning | **Carlos** | | Reads on his iPhone, reacts, rates ideas, writes to the editor |
 
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
@@ -35,12 +37,15 @@ sees every change.
 | `agents/architect.md` | Carlos only |
 | `agents/editor.md` | Architect (logged in `CHANGELOG.md`), Carlos |
 | `agents/reporter.md`, `agents/ideas.md` | Editor (nightly coaching), architect (process), Carlos |
+| `agents/radar.md`, `agents/adviser.md` | Editor (their "Editor's notes"), architect (process), Carlos |
 | `SYSTEM.md`, `RUN.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
+| `radar/` | Radar (`cap_usd` in `radar/x-usage.json`: Carlos only) |
+| `cartera/` | Adviser |
 | `reviews/`, `CHANGELOG.md` | Architect |
 
-Never delete history (past editions, desks, ideas, log entries). Git keeps
+Never delete history (past editions, desks, ideas, log entries, scans, notes, calls). Git keeps
 everything, so any change can be reverted.
 
 ## Files
@@ -53,6 +58,14 @@ desk/YYYY-MM-DD.json     reporter's candidates for the night
 editions/YYYY-MM-DD.json the published edition (what the app shows)
 editions/index.json      list of editions, newest first
 ideas/ledger.json        every idea El Parte has proposed, its lineage and Carlos's ratings
+radar/index.json         list of radar scans, newest first
+radar/<date>-1am.json    morning scan (-2pm.json: evening scan)
+radar/watch.json         trends the radar follows, and how each one ended
+radar/x-usage.json       estimated spend on the X API and the monthly cap
+cartera/index.json       list of the adviser's notes, newest first
+cartera/YYYY-MM-DD.json  the adviser's note
+cartera/calls.json       every call the adviser has made and how it turned out
+cartera/holdings.json    symbols for tools/prices.js (ME.md decides what Carlos owns)
 threads/index.json       list of threads (long-running research on one topic)
 threads/<id>.md          one thread
 memory/reader.md         the editor's model of Carlos as a reader (shown in the app)
@@ -62,6 +75,8 @@ reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
 team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción tab)
 tools/check.js           validator + headless render test. Run before every push.
+tools/x.js               reads X through its official API (needs a key; counts what it costs)
+tools/prices.js          prices and changes for the holdings, and how open calls are doing
 ```
 
 ## Formats
@@ -175,6 +190,61 @@ figures read on a source page from the last trading day, with the source.
 latest rating (`love` | `like` | `meh` | `no`). `parent` is the idea it grew from.
 The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is deleted.
 
+### Radar scan: `radar/YYYY-MM-DD-1am.json` (06:52) and `-2pm.json` (18:37)
+
+```json
+{
+  "id": "2026-12-23-1am",
+  "at": "ISO",
+  "summary": "Una línea que se entiende sola (sale en la portada).",
+  "meta": {"started_at": "ISO", "finished_at": "ISO", "x": "api", "x_posts": 60, "sources": 25, "notes": "what worked and what didn't"},
+  "signals": [{
+    "...item fields...": "id is <date>-radar-<1am|2pm>-<n>; title, summary, why, sources, lang, optional body and chart",
+    "stage": "naciendo", "check": "parcial", "heat": 2,
+    "metrics": "El número que lo demuestra, y frente a qué.",
+    "opportunity": "Opcional.", "risk": "Opcional.", "tickers": ["MSTR"]
+  }]
+}
+```
+
+- `stage`: `naciendo` | `subiendo` | `masivo`. `check`: `confirmado` | `parcial` | `rumor`.
+  `heat`: 1–3 (how fast it's moving). `meta.x`: `api` (X was read directly) or `web` (it wasn't).
+- `radar/index.json`: `{"scans": [{"id": "2026-12-23-1am", "at": "ISO", "summary": "same line"}]}`, newest first.
+- `radar/watch.json`: `{"trends": [{"id": "slug", "title": "…", "stage": "subiendo", "first_seen": "ISO",
+  "log": [{"at": "ISO", "t": "what changed"}], "verdict": null}]}`. `verdict`: `null` | `cuajó` | `se apagó`.
+
+### Adviser's note: `cartera/YYYY-MM-DD.json`
+
+```json
+{
+  "date": "2026-12-23",
+  "at": "ISO",
+  "prices_asof": "cierre del 22 dic",
+  "headline": "Lo único que hay que recordar hoy (sale en la portada).",
+  "mood": "Markdown, 2–3 párrafos cortos.",
+  "views": [{
+    "id": "2026-12-23-cartera-MSTR", "ticker": "MSTR", "name": "Strategy",
+    "stance": "vigilar", "changed": true, "conviction": 2, "price": "57,98 $",
+    "title": "La opinión en una frase", "summary": "2–3 frases con los hechos.",
+    "bull": "A favor", "bear": "En contra (el mejor argumento del escéptico)",
+    "trigger": "Qué hecho me haría cambiar de idea", "horizon": "6–12 meses",
+    "sources": [{"name": "…", "url": "https://…"}]
+  }],
+  "macro": [{"label": "Bono EE. UU. a 10 años", "now": "5,01 %", "means": "Qué significa para él"}],
+  "risks": ["…"],
+  "calendar": [{"d": "2026-12-23", "t": "PCE de EE. UU."}],
+  "answers": [{"q": "Su pregunta", "a": "La respuesta"}]
+}
+```
+
+- `stance`: `mantener` | `vigilar` | `reforzar` | `reducir` | `explorar` (not owned). An unchanged
+  `mantener` only needs id, ticker, name, price and a one-line `summary`; everything else needs all the fields.
+- `cartera/index.json`: `{"notes": [{"date": "2026-12-23", "headline": "same line"}]}`, newest first.
+- `cartera/calls.json`: `{"calls": [{"id": "call-0001", "ticker", "symbol", "name", "stance", "benchmark": "^GSPC",
+  "opened": "date", "review": "date", "thesis", "wrong_if", "status": "abierta",
+  "result": {"date", "pct": 4.2, "bench_pct": 1.1, "verdict": "acertó", "lesson"}}]}`. `status`: `abierta` | `cerrada`
+  (only closed calls have `result`). `verdict`: `acertó` | `falló` | `tablas`.
+
 ### Threads: `threads/index.json`
 
 `{"threads": [{"id": "oficios-madrid", "title": "...", "status": "activo", "updated": "2026-12-14", "summary": "one line"}]}`
@@ -193,6 +263,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `up` / `down` / `more` | On a news item: swipe right = like (`up`), swipe left = less of this (`down`), double-tap = more of this, dig deeper (`more`). Desktop shows buttons | `id`, `how` (`swipe` / `doubletap` / `button`) |
 | `clear` | undid a reaction or rating | `id` |
 | `rate` | rated an idea: `love` Me encanta, `like` Me gusta, `meh` No sé, `no` No | `id` (ledger id), `v` |
+| `view` / `up` / `down` / `more` on ids with `-radar-` or `-cartera-` | the same, on a radar signal or on an adviser's view (`up` = useful or agrees, `down` = no) | `id`, `how` |
 | `note` | wrote a note on an idea or item | `id`, `text` |
 | `answer` | answered the edition's question | `id`, `v` |
 | `thread` | opened a thread | `id` |

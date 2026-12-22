@@ -1,0 +1,47 @@
+{
+ "trends": [
+  {
+   "id": "a",
+   "title": "Tendencia de prueba que sigue viva",
+   "stage": "subiendo",
+   "first_seen": "2025-12-30T06:00:00Z",
+   "log": [
+    {
+     "at": "2025-12-30T06:00:00Z",
+     "t": "Primera vez que aparece."
+    },
+    {
+     "at": "2026-01-02T17:00:00Z",
+     "t": "Ya la recogen dos medios."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "b",
+   "title": "Otra",
+   "stage": "masivo",
+   "first_seen": "2025-12-20T06:00:00Z",
+   "log": [
+    {
+     "at": "2025-12-20T06:00:00Z",
+     "t": "x"
+    }
+   ],
+   "verdict": "cuajó"
+  },
+  {
+   "id": "c",
+   "title": "Otra más",
+   "stage": "naciendo",
+   "first_seen": "2025-12-20T06:00:00Z",
+   "log": [
+    {
+     "at": "2025-12-20T06:00:00Z",
+     "t": "x"
+    }
+   ],
+   "verdict": "se apagó"
+  }
+ ]
+}

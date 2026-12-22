@@ -1,0 +1,157 @@
+{
+ "about": "Symbols for tools/prices.js. ME.md decides what Carlos owns; the adviser keeps this list in step with it.",
+ "holdings": [
+  {
+   "ticker": "GOOGL",
+   "symbol": "GOOGL",
+   "name": "Alphabet"
+  },
+  {
+   "ticker": "MSFT",
+   "symbol": "MSFT",
+   "name": "Microsoft"
+  },
+  {
+   "ticker": "AMZN",
+   "symbol": "AMZN",
+   "name": "Amazon"
+  },
+  {
+   "ticker": "UBER",
+   "symbol": "UBER",
+   "name": "Uber"
+  },
+  {
+   "ticker": "OXY",
+   "symbol": "OXY",
+   "name": "Occidental"
+  },
+  {
+   "ticker": "YPF",
+   "symbol": "YPF",
+   "name": "YPF"
+  },
+  {
+   "ticker": "BYDDF",
+   "symbol": "BYDDF",
+   "name": "BYD"
+  },
+  {
+   "ticker": "NVO",
+   "symbol": "NVO",
+   "name": "Novo Nordisk"
+  },
+  {
+   "ticker": "KO",
+   "symbol": "KO",
+   "name": "Coca-Cola"
+  },
+  {
+   "ticker": "DPZ",
+   "symbol": "DPZ",
+   "name": "Domino's"
+  },
+  {
+   "ticker": "MSTR",
+   "symbol": "MSTR",
+   "name": "Strategy"
+  },
+  {
+   "ticker": "IAG",
+   "symbol": "IAG.MC",
+   "name": "IAG"
+  },
+  {
+   "ticker": "OHLA",
+   "symbol": "OHLA.MC",
+   "name": "OHLA"
+  },
+  {
+   "ticker": "TRG",
+   "symbol": "TRG.MC",
+   "name": "Tubos Reunidos"
+  },
+  {
+   "ticker": "KSPI",
+   "symbol": "KSPI",
+   "name": "Kaspi.kz"
+  },
+  {
+   "ticker": "HHH",
+   "symbol": "HHH",
+   "name": "Howard Hughes"
+  },
+  {
+   "ticker": "SPCX",
+   "symbol": "SPCX",
+   "name": "SpaceX"
+  },
+  {
+   "ticker": "MSCI EM",
+   "symbol": "EEM",
+   "name": "MSCI Emerging Markets (ETF)",
+   "note": "EEM is only a proxy: we don't know which ETF Carlos holds."
+  },
+  {
+   "ticker": "BTC",
+   "symbol": "BTC-USD",
+   "name": "Bitcoin"
+  },
+  {
+   "ticker": "ETH",
+   "symbol": "ETH-USD",
+   "name": "Ethereum"
+  },
+  {
+   "ticker": "DOT",
+   "symbol": "DOT-USD",
+   "name": "Polkadot"
+  }
+ ],
+ "macro": [
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "Nasdaq"
+  },
+  {
+   "symbol": "^IBEX",
+   "name": "IBEX 35"
+  },
+  {
+   "symbol": "^STOXX50E",
+   "name": "Euro Stoxx 50"
+  },
+  {
+   "symbol": "^VIX",
+   "name": "VIX"
+  },
+  {
+   "symbol": "^TNX",
+   "name": "US 10-year yield"
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "name": "Dollar index"
+  },
+  {
+   "symbol": "EURUSD=X",
+   "name": "EUR/USD"
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent"
+  },
+  {
+   "symbol": "GC=F",
+   "name": "Gold"
+  },
+  {
+   "symbol": "HG=F",
+   "name": "Copper"
+  }
+ ]
+}

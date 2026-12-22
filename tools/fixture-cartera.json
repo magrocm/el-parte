@@ -1,0 +1,93 @@
+{
+ "date": "2026-01-02",
+ "at": "2026-01-02T05:20:00Z",
+ "prices_asof": "cierre del 1 ene (datos de prueba)",
+ "headline": "DATOS DE PRUEBA: yo hoy solo miraría una cosa, y es cuánto pesa el bitcoin en el conjunto.",
+ "mood": "Párrafo inventado sobre los tipos y el dólar, para ver cómo queda.\n\nSegundo párrafo, con lo que significa **para tu mezcla**.",
+ "views": [
+  {
+   "id": "2026-01-02-cartera-MSTR",
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "stance": "reducir",
+   "changed": true,
+   "conviction": 2,
+   "price": "100,00 $",
+   "title": "Tendría menos Strategy: ya tienes bitcoin por otro lado",
+   "summary": "Texto de prueba con dos frases. La segunda da el dato que importa.",
+   "bull": "Si bitcoin sube, sube más.",
+   "bear": "Puede que ya esté en el precio.",
+   "trigger": "Que vuelva a cotizar por debajo de lo que tiene en bitcoin.",
+   "horizon": "6–12 meses",
+   "sources": [
+    {
+     "name": "Fuente de prueba",
+     "url": "https://example.com/a"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-02-cartera-OXY",
+   "ticker": "OXY",
+   "name": "Occidental",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "50,00 $",
+   "title": "Occidental: esperaría a la reunión de la OPEP",
+   "summary": "Texto de prueba.",
+   "bull": "Barata si aguanta el crudo.",
+   "bear": "El crudo puede caer.",
+   "trigger": "Brent por debajo de 60 $ un mes.",
+   "horizon": "3 meses",
+   "sources": [
+    {
+     "name": "Fuente de prueba",
+     "url": "https://example.com/a"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-02-cartera-KO",
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "stance": "mantener",
+   "changed": false,
+   "price": "70,00 $",
+   "summary": "Sin novedades. Hace lo que se le pide."
+  },
+  {
+   "id": "2026-01-02-cartera-HHH",
+   "ticker": "HHH",
+   "name": "Howard Hughes",
+   "stance": "mantener",
+   "changed": false,
+   "price": "80,00 $",
+   "summary": "Nada nuevo.",
+   "bull": "Suelo barato.",
+   "bear": "Tipos altos."
+  }
+ ],
+ "macro": [
+  {
+   "label": "Bono EE. UU. a 10 años",
+   "now": "4,00 %",
+   "means": "Tipos altos pesan sobre lo que promete beneficios lejanos."
+  }
+ ],
+ "risks": [
+  "Bitcoin y Strategy son la misma apuesta."
+ ],
+ "calendar": [
+  {
+   "d": "2026-01-09",
+   "t": "Empleo de EE. UU."
+  }
+ ],
+ "answers": [
+  {
+   "q": "¿Vendo Coca-Cola?",
+   "a": "Yo no la tocaría."
+  }
+ ]
+}
