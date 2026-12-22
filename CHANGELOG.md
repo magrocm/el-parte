@@ -1,6 +1,8 @@
 # Novedades de El Parte
 
+## 22 Dec 2026 · A tidier Buzón
 
+- **Old messages fold away.** "Tus mensajes" now shows only what you wrote, or the editor answered, in the last 24 hours. Everything else sits under "Anteriores", which also says how many are still open. Nothing is deleted, and the editor still sees it all.
 
 ## 18 Dec 2026 · Back on
 

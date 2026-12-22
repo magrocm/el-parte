@@ -200,6 +200,11 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 .msgs .t{font-size:17px;line-height:1.35}
 .msgs .s{font:500 12px var(--sans);color:var(--muted);margin-top:4px}
 .msgs .s b{color:var(--accent)}
+.oldmsgs{margin-top:6px}
+.oldmsgs>summary{font:600 13px var(--sans);color:var(--accent);cursor:pointer;list-style:none;padding:8px 0;display:inline-block}
+.oldmsgs>summary::-webkit-details-marker{display:none}
+.oldmsgs>summary::after{content:' ↓'}
+.oldmsgs[open]>summary::after{content:' ↑'}
 .ok{color:var(--up);font-weight:700}
 
 /* ---------- Charts ---------- */
@@ -734,7 +739,7 @@ function showMailbox() {
     <textarea id="mailtext" placeholder="Una idea, un tema nuevo, «menos de esto», una pregunta…" aria-label="Mensaje al editor"></textarea>
     <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${t ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div>
   </form>
-  <section class="block"><h2 class="kicker rule">Tus mensajes</h2><ul class="msgs" id="msgs"><li class="hint">Cargando…</li></ul></section>
+  <section class="block"><h2 class="kicker rule">Tus mensajes</h2><ul class="msgs" id="msgs"><li class="hint">Cargando…</li></ul><details class="oldmsgs" id="oldmsgs" hidden><summary></summary><ul class="msgs"></ul></details></section>
   <section class="block" id="props-wrap" hidden><h2 class="kicker rule">Propuestas para ti</h2><ul class="msgs" id="props"></ul></section>
   <section class="block"><h2 class="kicker rule">Novedades</h2><div class="md" id="news"><p class="hint">Cargando…</p></div></section>
   <section class="block"><h2 class="kicker rule">Lo que el editor sabe de ti</h2><div class="md" id="reader"><p class="hint">Cargando…</p></div></section>
@@ -795,14 +800,22 @@ function renderConn() {
     };
   }
 }
+// Only messages written or answered in the last day stay in view; the rest fold into "Anteriores".
+const MSG_FRESH = 24 * 3600e3;
 async function loadMsgs() {
-  const ul = $("#msgs"); if (!ul) return;
+  const ul = $("#msgs"), old = $("#oldmsgs"); if (!ul) return;
   try {
-    const list = await GHT.api(`/issues?labels=buzon&state=all&creator=${OWNER}&per_page=8&sort=created`);
-    ul.innerHTML = list.length ? list.map(i => {
+    const list = await GHT.api(`/issues?labels=buzon&state=all&creator=${OWNER}&per_page=100&sort=created`);
+    const row = i => {
       const st = i.state === "closed" ? "Hecho" : i.comments ? "<b>Respondido</b>" : "Pendiente";
       return `<li><a href="${esc(i.html_url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s">${st} · ${esc(dRel(i.created_at))}${i.comments ? ` · ${i.comments} ${i.comments === 1 ? "respuesta" : "respuestas"}` : ""}</div></a></li>`;
-    }).join("") : `<li class="hint">Aún no le has escrito.</li>`;
+    };
+    const isFresh = i => Date.now() - new Date(i.updated_at || i.created_at) < MSG_FRESH;
+    const fresh = list.filter(isFresh), past = list.filter(i => !isFresh(i)), open = past.filter(i => i.state !== "closed").length;
+    ul.innerHTML = fresh.length ? fresh.map(row).join("") : `<li class="hint">${past.length ? "Nada nuevo en las últimas 24 horas." : "Aún no le has escrito."}</li>`;
+    old.hidden = !past.length;
+    $("summary", old).textContent = `Anteriores (${past.length}${open ? ` · ${open} sin cerrar` : ""})`;
+    $("ul", old).innerHTML = past.map(row).join("");
   } catch { ul.innerHTML = `<li class="hint">No se han podido cargar.</li>`; }
 }
 async function sendMail(ev) {
