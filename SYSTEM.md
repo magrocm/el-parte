@@ -12,7 +12,7 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 | Nightly ~04:45 | **Editor** (`agents/editor.md`) | Opus | Learns from Carlos's signals, judges the desk, publishes `editions/YYYY-MM-DD.json`, keeps the ideas ledger and threads, coaches the reporter and ideas desk |
 | Friday ~13:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md`. Runs before Carlos's weekly usage resets (Friday 17:00) |
 | Mon–Fri ~05:52 | **Adviser** (`agents/adviser.md`) | Opus, with two Sonnet helpers and an Opus sceptic | Turns macro, the edition and the radar into an opinion on each holding, writes `cartera/YYYY-MM-DD.json` and keeps score of its calls |
-| Daily ~06:52 and ~18:37 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X when there's a key, trend lists, forums, press), writes `radar/YYYY-MM-DD-1am.json` / `-2pm.json` and follows each trend |
+| Daily ~06:52 and ~18:37 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X trend lists, forums, press; free sources only), writes `radar/YYYY-MM-DD-1am.json` / `-2pm.json` and follows each trend |
 | Morning | **Carlos** | | Reads on his iPhone, reacts, rates ideas, writes to the editor |
 
 `YYYY-MM-DD` is always today's date in Madrid: `TZ=Europe/Madrid date +%F`.
@@ -41,7 +41,7 @@ sees every change.
 | `SYSTEM.md`, `RUN.md`, `tools/`, `index.html`, `manifest.json`, icons, `team.json` | Architect (one tested app change per week; `team.json` kept true to how the team works), Carlos |
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
-| `radar/` | Radar (`cap_usd` in `radar/x-usage.json`: Carlos only) |
+| `radar/` | Radar |
 | `cartera/` | Adviser |
 | `reviews/`, `CHANGELOG.md` | Architect |
 
@@ -61,7 +61,6 @@ ideas/ledger.json        every idea El Parte has proposed, its lineage and Carlo
 radar/index.json         list of radar scans, newest first
 radar/<date>-1am.json    morning scan (-2pm.json: evening scan)
 radar/watch.json         trends the radar follows, and how each one ended
-radar/x-usage.json       estimated spend on the X API and the monthly cap
 cartera/index.json       list of the adviser's notes, newest first
 cartera/YYYY-MM-DD.json  the adviser's note
 cartera/calls.json       every call the adviser has made and how it turned out
@@ -75,7 +74,6 @@ reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
 team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción tab)
 tools/check.js           validator + headless render test. Run before every push.
-tools/x.js               reads X through its official API (needs a key; counts what it costs)
 tools/prices.js          prices and changes for the holdings, and how open calls are doing
 ```
 
@@ -197,7 +195,7 @@ The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is delet
   "id": "2026-12-23-1am",
   "at": "ISO",
   "summary": "Una línea que se entiende sola (sale en la portada).",
-  "meta": {"started_at": "ISO", "finished_at": "ISO", "x": "api", "x_posts": 60, "sources": 25, "notes": "what worked and what didn't"},
+  "meta": {"started_at": "ISO", "finished_at": "ISO", "sources": 25, "notes": "what worked and what didn't"},
   "signals": [{
     "...item fields...": "id is <date>-radar-<1am|2pm>-<n>; title, summary, why, sources, lang, optional body and chart",
     "stage": "naciendo", "check": "parcial", "heat": 2,
@@ -208,7 +206,7 @@ The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is delet
 ```
 
 - `stage`: `naciendo` | `subiendo` | `masivo`. `check`: `confirmado` | `parcial` | `rumor`.
-  `heat`: 1–3 (how fast it's moving). `meta.x`: `api` (X was read directly) or `web` (it wasn't).
+  `heat`: 1–3 (how fast it's moving).
 - `radar/index.json`: `{"scans": [{"id": "2026-12-23-1am", "at": "ISO", "summary": "same line"}]}`, newest first.
 - `radar/watch.json`: `{"trends": [{"id": "slug", "title": "…", "stage": "subiendo", "first_seen": "ISO",
   "log": [{"at": "ISO", "t": "what changed"}], "verdict": null}]}`. `verdict`: `null` | `cuajó` | `se apagó`.

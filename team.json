@@ -77,7 +77,7 @@
           "18:37"
         ]
       },
-      "role": "Looks for what's starting to move before it's everywhere: X (when connected), trend lists, forums and the press. Checks what's real, says what could be an opportunity, and follows each trend to see whether it was really something.",
+      "role": "Looks for what's starting to move before it's everywhere: X trend lists, forums and the press. Checks what's real, says what could be an opportunity, and follows each trend to see whether it was really something.",
       "file": "agents/radar.md",
       "paused": false,
       "helpers": [

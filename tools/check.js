@@ -134,7 +134,7 @@ if (th) {
     else if (!fs.existsSync(path.join(root, "threads", t.id + ".md"))) errors.push(`threads/index.json: threads/${t.id}.md is missing`);
   });
 }
-/* radar: the scans, the trends it follows and what X has cost */
+/* radar: the scans and the trends it follows */
 const isTime = s => typeof s === "string" && !isNaN(new Date(s)) && /T/.test(s);
 function checkIndex(dir, key, idKey, extra) {
   const x = readJSON(`${dir}/index.json`), list = x?.[key];
@@ -151,7 +151,6 @@ function checkScan(p) {
   if (!/^\d{4}-\d{2}-\d{2}-(1am|2pm)$/.test(d.id || "")) errors.push(`${p}: "id" must be DATE-1am or DATE-2pm`);
   if (!isTime(d.at)) errors.push(`${p}: "at" must be an ISO time`);
   if (!d.summary) errors.push(`${p}: needs a one-line "summary"`);
-  if (!["api", "web"].includes(d.meta?.x)) errors.push(`${p}: meta.x must be "api" (read X directly) or "web"`);
   if (!Array.isArray(d.signals)) return errors.push(`${p}: needs a "signals" array (it can be empty)`);
   if (d.signals.length > 6) warns.push(`${p}: ${d.signals.length} signals is a lot; keep the best`);
   d.signals.forEach((g, i) => {
@@ -172,7 +171,7 @@ function checkWatch(p) {
     if (t.verdict != null && !["cuajó", "se apagó"].includes(t.verdict)) errors.push(`${p}: ${t.id} verdict must be null, "cuajó" or "se apagó"`);
   });
 }
-checkWatch("radar/watch.json"); readJSON("radar/x-usage.json");
+checkWatch("radar/watch.json");
 
 /* cartera: the adviser's notes and its scoreboard */
 const STANCES = ["reforzar", "mantener", "vigilar", "reducir", "explorar"];

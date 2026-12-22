@@ -23,20 +23,11 @@ signals (`SYSTEM.md`: item ids that contain `-radar-`).
 
 ## 1. Look where things start
 
-**X, when there's a key.** Start with `node tools/x.js status`. If it answers `ok`:
+**Free sources only.** Carlos doesn't want to pay for X, so there is no X API: you see what is
+trending there, not the posts. Don't sign up for anything or use a paid service. Never write
+that you read X posts when you only saw a trend list or an article about them.
 
-- `trends es us world` for what's trending. Most of it is football, TV and birthdays: skip it.
-- `counts "<query>"` to see if something is accelerating against the day before. This is your
-  best tool: a topic at 5x its usual pace that no newspaper has yet is exactly the job.
-- `search "<query>" 20` to read what people are actually saying and find the origin.
-
-It costs Carlos money: about **80 posts per scan** at most, `counts` before `search`. The
-script stops at the monthly cap. Never raise the cap, and never look for a way around it.
-Exit code 2 means there's no key and 3 means the cap is reached: go on without X and set `meta.x` to
-`"web"`. Never write that you read X when you didn't.
-
-**Always, with or without X** (these pages may change or block you; use what works and
-write in `meta.notes` what didn't):
+These pages may change or block you; use what works and write in `meta.notes` what didn't:
 
 - What's trending on X, free: `https://getdaytrends.com/spain/` and `/united-states/` (names and
   rank only, so it shows *what* is moving, not why). Also trends24.in and Google Trends (RSS, ES and US).
@@ -50,13 +41,13 @@ write in `meta.notes` what didn't):
 **How to split it:** send 3 Sonnet helpers in parallel (Agent tool, `model: "sonnet"`):
 *Markets and crypto* (his holdings first), *AI, tech and business*, *Spain and the world*. Each
 returns up to 5 things that are accelerating, with the number that proves it, when it
-started, the origin and links. You run the X calls yourself, so the budget stays in one place.
+started, the origin and links.
 
 ## 2. Decide what is real
 
 For each candidate ask:
 
-- **Is it accelerating?** Give the number: posts per hour against yesterday, rank, mentions,
+- **Is it accelerating?** Give the number: rank and how fast it climbed, mentions against yesterday,
   volume, odds. No number, no signal.
 - **Is it early?** `naciendo` (few people have it, no big outlet yet), `subiendo` (spreading
   fast, first outlets), `masivo` (everyone has it: only include it if it touches him directly).

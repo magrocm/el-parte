@@ -3,8 +3,6 @@
  "at": "2026-01-02T17:41:00Z",
  "summary": "DATOS DE PRUEBA: un rumor sobre una acción tuya se multiplica por seis en tres horas y nadie lo ha confirmado.",
  "meta": {
-  "x": "api",
-  "x_posts": 60,
   "sources": 20,
   "notes": "fixture"
  },
