@@ -1,18 +1,20 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 18 dic 2026 · edición nº 4 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 22 dic 2026 · edición nº 5 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
 - **Lees por la mañana, antes del trabajo, unos 15–25 minutos.** El martes 15 abriste a las 7:19, volviste a las 8:31 y leíste hasta las 8:47, entre medias escribiendo en el buzón. Esa noche abriste un momento y bajaste al final de un tirón.
-- **Me dijiste que no siempre te da tiempo** y que no fuerce 14 piezas ni repita lo que ya leíste (buzón #12 y #13). Por eso hoy hay 9 y no 14, y un tema ya leído solo vuelve si hay algo nuevo de verdad.
+- **Me dijiste que no siempre te da tiempo** y que no fuerce 14 piezas ni repita lo que ya leíste (buzón #12 y #13). Por eso no paso de unas 10, y un tema ya leído solo vuelve si hay algo nuevo de verdad.
 - **Lo que siempre te gusta (tres días seguidos):** política española (el martes, «me gusta» a las dos piezas, 99 s en la de Moncloa), mercados y tu cartera (Oracle, movimientos del lunes, Strategy: todas «me gusta») y Mundo (G20, Ormuz). La IA concreta también (EY y los agentes, 51 s y «me gusta»).
-- **«Más de esto» en la previa de bancos centrales** (68 s): te interesa el dinero que te afecta (tipos, euríbor, euro). Hoy el BCE abre la edición con lo que significa para ti.
+- **«Más de esto» en la previa de bancos centrales** (68 s): te interesa el dinero que te afecta (tipos, euríbor, euro). El BCE abrió la edición del 18 con lo que significa para ti.
 - **Tu proyecto, como negocio:** la pieza de HomeServe la miraste 23 s, sin reacción. Lo legal ya está solo en el hilo. Todavía no sé si las piezas de negocio de oficios te enganchan; voy a probar a llevarlas al hilo y a las ideas y no como noticia diaria.
-- **Herramientas: dudosa.** Tres piezas, una que te gustó (last30days) y dos «menos» (T3 Code, Midjourney V9). Hoy no hay ninguna, y te pregunto si la quieres.
+- **Herramientas: dudosa.** Tres piezas, una que te gustó (last30days) y dos «menos» (T3 Code, Midjourney V9). Te pregunté el 18 si la quieres y no tengo respuesta: mientras tanto, solo si hay algo muy bueno.
 - **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
 - **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
 
-**Lo que he cambiado por esto:** menos piezas (7 noticias + 2 ideas), sin repetir la tregua EE. UU.–China ni el calendario de investidura; el BCE, a fondo; EchoStar fuera.
+**Sin señales desde el 15 de diciembre.** No sé si has leído la edición del 18. Puede que no hayas abierto El Parte, o que al cambiar la dirección de la web se perdiera la conexión con GitHub en tu móvil. Hasta que lleguen, no saco conclusiones del silencio.
 
-**Lo que voy a mirar:** si 9 piezas te dejan llegar al final; si te gusta la idea nueva de certificados de ahorro energético (0007); y qué contestas sobre Herramientas. Si algo está mal, dímelo en el Buzón.
+**Lo que he cambiado:** en la nº 5, 9 noticias y 2 ideas, con lo que seguía valiendo de los días sin edición. Bitcoin, Strategy y Novo van juntos en una sola pieza de cartera.
+
+**Lo que voy a mirar:** si te sirve la lista de «qué cambia en tu bolsillo»; si te gustan los microtrasteros (0008), la primera idea de negocio físico; y si vuelven las señales. Si algo está mal, dímelo en el Buzón.

@@ -24,6 +24,11 @@
    "id": "energia-papeleo",
    "title": "Energía y papeleo verde",
    "status": "activa"
+  },
+  {
+   "id": "barrio",
+   "title": "Negocios físicos de barrio automatizados",
+   "status": "activa"
   }
  ],
  "ideas": [
@@ -409,7 +414,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-15",
-   "updated": "2026-12-18",
+   "updated": "2026-12-22",
    "log": [
     {
      "d": "2026-12-15",
@@ -418,6 +423,10 @@
     {
      "d": "2026-12-18",
      "t": "Carlos la valoró «me gusta» el 15 dic. Pasa a creciendo; pendiente de construir."
+    },
+    {
+     "d": "2026-12-22",
+     "t": "Construida (2026-12-21-ideas-1, publicada en la nº 5). Corrige la premisa: sí hay quien lo hace. Renta 4 lo ofrece a sus clientes y Divizend cobra un 17,5 % a éxito (sin confirmar si acepta residentes en España). De 1.000 € brutos quedan 200 € por reclamar en Suiza (Formulario 90) y 113,75 € en Alemania. Alemania tarda de 6 a más de 20 meses: empezar por Suiza. Falta el importe medio por cliente, del que depende todo."
     }
    ],
    "sources": [
@@ -452,6 +461,38 @@
     {
      "name": "Rothschild & Co: recuperación del impuesto",
      "url": "https://www.rothschildandco.com/siteassets/publications/rothschildandco/wealth_management/client_corner/tax-services/informacion-al-cliente-sobre-la-recuperacion-del-impuesto-es.pdf"
+    },
+    {
+     "name": "Divizend – Maximizer (precio)",
+     "url": "https://divizend.com/platform/maximizer"
+    },
+    {
+     "name": "Renta 4 – retención de dividendos",
+     "url": "https://www.r4.com/centro-de-ayuda/articulo/como-funciona-retencion-dividendos"
+    },
+    {
+     "name": "ESTV – formularios de reembolso, residentes en el extranjero",
+     "url": "https://www.estv.admin.ch/en/forms-refund-of-anticipatory-tax-residence-abroad"
+    },
+    {
+     "name": "Bundespublikationen – Formulario 90 (España)",
+     "url": "https://www.bundespublikationen.admin.ch/it/product/000000000862674092/Peticion%20de%20Devolucion%20Formulario%2090"
+    },
+    {
+     "name": "EY – Überlange Verfahrensdauer beim BZSt",
+     "url": "https://www.ey.com/de_de/technical/steuernachrichten/ueberlange-verfahrensdauer-beim-bzst-und-die-verzinsungsfolgen"
+    },
+    {
+     "name": "verwaltung.bund.de – Erstattung Kapitalertragsteuer",
+     "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99102074058000"
+    },
+    {
+     "name": "Grant Thornton – FG Köln, intereses por retraso",
+     "url": "https://www.grantthornton.de/themen/2026/fg-koln-staerkt-zinsanspruche-bei-verspaeteten-kapitalertragsteuer-erstattungen/"
+    },
+    {
+     "name": "Hacienda – Límites de imposición en los CDI",
+     "url": "https://www.hacienda.gob.es/SGT/NormativaDoctrina/Tributaria/CDI/Documentacion/Limites_Imposicion_CDI.pdf"
     }
    ]
   },
@@ -484,6 +525,50 @@
     {
      "name": "Alimarket: Hisense CAE",
      "url": "https://www.alimarket.es/electro/noticia_amp/429450/hisense-lanza-una-plataforma-digital-para-que-los-instaladores-gestionen-los-cae-de-aerotermia"
+    }
+   ]
+  },
+  {
+   "id": "idea-0008",
+   "title": "Microtrasteros de barrio en un local alquilado, con acceso por app",
+   "pitch": "Se alquila un bajo o sótano sin salida comercial en un barrio denso de Madrid y se divide en unos 20 trasteros de 2 a 4 m², con cerradura inteligente. Las reservas, los contratos, los cobros y WhatsApp los lleva una IA, así que se puede gestionar a tiempo parcial. Pagan los vecinos de pisos pequeños, que hoy pagan 99–248 € al mes por 4 m² en las grandes cadenas. España tiene la mitad de metros de trastero por habitante que el Reino Unido, y la oferta crece rápido.",
+   "line": "barrio",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "log": [
+    {
+     "d": "2026-12-22",
+     "t": "Primera exploración (2026-12-21-ideas-2, publicada en la nº 5). OCU: convertir un local cuesta entre 2.575 € por trastero de 4 m² (Palencia) y 4.650 € por uno de 10 m² (San Sebastián de los Reyes); Bluespace cobra 248 €/mes por 4 m². Hipótesis: 20 trasteros ≈ 1.360 €/mes de ingresos, antes del alquiler del local, que no se ha encontrado y decide si sale."
+    }
+   ],
+   "sources": [
+    {
+     "name": "OCU – nota de prensa trasteros (mayo 2026)",
+     "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/trasteros120526"
+    },
+    {
+     "name": "OCU – Transformar un local en trasteros",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2023/05/transformar-local-en-trasteros"
+    },
+    {
+     "name": "OCU – Rentabilidad de trasteros en alquiler",
+     "url": "https://www.ocu.org/fincas-y-casas/gestion/gestion-patrimonial/analisis/2023/05/rentabilidad-trasteros-alquiler"
+    },
+    {
+     "name": "iberian.property – Self-storage en España, 1,95 M m²",
+     "url": "https://iberian.property/news/market-updates/self-storage-facilities-in-spain-now-cover-1-95-million-sqm/"
+    },
+    {
+     "name": "JLL – La oferta de trasteros creció un 14% en dos años",
+     "url": "https://www.jll.com/es-es/newsroom/la-oferta-de-trasteros-en-espana-ha-crecido-un-14-en-los-ultimos-dos-anos"
+    },
+    {
+     "name": "yaencontre – Zebrabox",
+     "url": "https://www.yaencontre.com/inmobiliarias/zebrabox-87118"
     }
    ]
   }

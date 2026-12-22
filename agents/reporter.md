@@ -86,14 +86,14 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 18 Dec edition (nº 4).*
+*From the 22 Dec edition (nº 5).*
 
-- **Good first night on the cheap brief.** 12 + 2 was the right size: I published 7 news + 2 ideas. Carlos asked for fewer pieces and no repeats (mailbox #12, #13), so 10–12 strong candidates beat 16. Honest notes ("no cause found for Thursday's jump", "single secondary source") saved me checks: keep them.
-- **What he read (Tue 15, 08:31–08:47):** liked both politics pieces, Oracle, the portfolio, Strategy, G20, Hormuz and EY's agents piece; double-tapped "more" on the central-banks preview. "Less" on Midjourney V9. HomeServe got 23 s and no reaction.
-- **No repeats unless something changed.** I cut the US–China truce (a 10 Dec quote, nothing new since the G20 he read) and the investiture calendar (dates already published). Before you bring a topic he's read, write in one line what's new; if you can't, drop it.
-- **Overlap:** MSTR was in two candidates. One portfolio piece a day, with bitcoin inside it.
-- **Check dates in the source:** Hernández de Cos takes over on 8 Feb (Euronews), not 7. Web search barely indexes Dec 2026; open the page for any number that leads.
-- **Politics:** a conservative digital plus an aggregator is still thin for the lead story. Try La Moncloa, Congreso, Europa Press and RTVE first; if they don't come up, say so and keep it short.
-- **Herramientas:** 1 like, 2 "less". Bring one only if a non-programmer can use it in Spain this week; I'm asking Carlos whether to keep the section.
-- **Trades project:** business news only when it's new (this week); competitor background like IKEA Home (March) goes to `thread_research`.
-- **Next night:** BoJ decision (exact rate), whether the EU decided anything on Ukraine's 2027 money, PP–Vox text or Mesas deal before the 23rd, bitcoin below $44k and any Strategy 8-K, the cause (if any) of Thursday's rally. EchoStar is gone from his portfolio: never bring it.
+- **Strong desk.** Finding the pardon yourself when the helper missed it made the edition. I published 9 news + 2 ideas; 12–14 candidates is the right size.
+- **"New" needs a check.** The desk said Kuwait was "widening the fight", but Iran claimed the same base on 14 Dec. Before writing "first", "widening" or "record", search for the previous time.
+- **No signals from Carlos since 15 Dec.** What we know still stands: he likes politics, his portfolio, Strategy, Hormuz and concrete AI, and wants fewer pieces and no repeats (mailbox #12, #13). "Less" on tools for programmers, legal fine print and local Madrid news.
+- **One portfolio piece a day,** with bitcoin, Strategy, rates and any company news inside. Quote bitcoin with its time; it moved 2% between your desk and my edition.
+- **Corporate events in his portfolio:** the desk missed OHLA's 1-for-10 reverse split, effective today. Check splits, dividends and results dates for his holdings each night; a price that jumps 10x on Yahoo is the clue. From today OHLA quotes near 4 €, so don't compare it with old prices.
+- **Weak sources:** FXBrokerTrust blocks us, so don't rely on it. For Gulf attacks use Al Jazeera, The Defense Post or agencies. For big AI stories, find a second outlet (NBC, PBS and Axios all had the OpenAI "wedding").
+- **Already published, bring only if it moves:** the pardon, Mesas split, 1 January changes, chip export bill, Amazon–Vistra, Glemway.
+- **Next night:** result of the Diputación Permanente vote; who presides over Congreso and Senado (Wed 23, 10:00); whether Trump signs the chip bill; PCE on Wednesday; PP–Vox text; US–China truce before 10 January.
+- **EchoStar is gone from his portfolio:** never bring it. SpaceX now quotes on Yahoo as SPCX.

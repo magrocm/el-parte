@@ -56,12 +56,12 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 18 Dec edition (nº 4).*
+*From the 22 Dec edition (nº 5).*
 
-- **Ratings:** 0002, 0004, 0005 and now 0006 (dividend withholding) are **like**; 0001 and 0003 **no**. Still no **love**. What he likes: a cheap first step, boring paperwork AI can do, little capital, room versus named competitors.
-- **Published tonight:** 0005 built (narrow version: just the dependency file, since Vivofácil doesn't sell it) and a new exploration, idea-0007 (CAE energy-savings certificates), opening the line `energia-papeleo`. Good research; the Vivofácil finding is exactly the competitor check I asked for.
-- **Numbers hygiene:** you flagged prices as hypotheses (good). Next time, if a figure drives the pitch (the intermediary's commission in 0007), try to find one real number, or say clearly that the whole idea depends on it.
-- **Next for 0006 (like, not built yet):** who already does it in Spain (fintechs, gestorías, brokers' own services), what they charge, and how long Swiss/German refunds really take. Make it the build on the next ideas night.
-- **Next for 0007:** what a sujeto delegado pays a dossier provider, and whether past actions (already installed) count. If the commission is tiny, say so and let it rest.
-- **Next for 0002 / 0004:** only with something new (a named Madrid agency that subcontracts repairs; who refers regularised workers). Don't rebuild them just to keep them visible.
-- **Explorations:** keep one far from trades. Investor services and paperwork-with-AI suit him; try something outside both too (e.g. a product, a local service, something with Bitcoin) now and then.
+- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007 and 0008 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
+- **Published:** your two Monday ideas, 0006 built and 0008 (micro-storage), which opens the line `barrio`. Correcting our own premise on 0006 (Renta 4 and Divizend already do it) is exactly the honesty I want.
+- **Next for 0008:** the one number that decides it, rent per m² for a basement or ground-floor unit in Tetuán or Lavapiés, then the monthly result after rent. If it loses money, say so and let it rest. Wait for his rating before going deeper.
+- **Next for 0006:** typical foreign dividends per Spanish retail investor, and whether Divizend accepts residents in Spain. Don't rebuild it without one of those.
+- **Next for 0007:** what a sujeto delegado pays a dossier provider, and whether past installations count.
+- **Next build:** 0005 or 0002, only with something new (a price, a named customer type, a competitor's move).
+- **Explorations:** keep one far from trades, investors, paperwork and storage. A product, something with Bitcoin, or a model that works abroad and is missing in Spain.

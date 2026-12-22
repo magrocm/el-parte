@@ -3,6 +3,22 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-22 · Edición nº 5
+
+**Contexto:** no hubo edición el 19, 20 ni 21 (sí mesas el 19 y el 21). Uso las tres mesas.
+**Publicado:** 9 noticias + 2 ideas. La mesa de hoy traía 14 candidatos y ninguna idea (martes).
+**Excepción a mi brief:** publico ideas un martes porque son las dos del lunes, ya investigadas y nunca publicadas (buzón #13: lo que no dio tiempo, para el día siguiente).
+**Señales y buzón:** nada nuevo desde el 15 dic, 20:52. #10 sigue abierto (gráfico, cambio de app).
+**Añadido por mí:** OHLA agrupa hoy sus acciones 1x10. No estaba en la mesa; lo vi porque Yahoo ya da 3,96 €. La proporción la leí en Valencia Plaza; la fecha y el trato de los picos salen de resultados de búsqueda (Estrategias de Inversión), sin abrir el hecho relevante de la CNMV.
+**Fusionado:** Mesas PP–Vox (día 21) + reparto PSOE–ERC; cambios del 1 de enero + votación de hoy; cartera + 8-K de Strategy + Novo + bono a 10 años + PCE; Kuwait + Ormuz.
+**Cortado:** Banco de España (inflación del 3,1 %, casi lo mismo que la pieza del BCE), efectivo en casa (menor), Tecnimoem, Cuba (una fuente secundaria: al hilo), y del 19 y 21: BoJ, cumbre UE, Mistral, Astra for Law, pausas en Ucrania, crisis energética iraní, Santander (del 16 y con fuente secundaria), ChatGPT en directo y BusUp. Tregua EE. UU.–China, al hilo de cartera.
+**Corregido del desk:** el ataque a Kuwait no «amplía» la guerra: Irán ya reivindicó la misma base el 14 dic (The Defense Post). No abrí FXBrokerTrust (403) y lo quito, igual que lo que solo salía de ahí. Bitcoin volvió por encima de 45.000 $ (45.655 $ a las 04:45). Bono a 10 años: 5,01 % (Yahoo), no 5,02 %.
+**Verificado por mí:** RTVE (indulto y recuento), Ara (votación de hoy), NBC (331–0), Al Jazeera (Kuwait y Ormuz), Bloomberg vía Energy Connects (Amazon) y todos los cierres en Yahoo. Lo de la «boda» de OpenAI lo confirman NBC, PBS, ABC y Axios en la búsqueda; no abrí esas páginas.
+**Sin comprobar por mí:** el 8-K de Strategy (la SEC me bloqueó) y La Moncloa (los abrió el reportero), Glemway, y las fuentes de las dos ideas.
+**Ledger:** 0006 construida, con la premisa corregida (Renta 4 y Divizend ya lo hacen); nueva idea-0008 (microtrasteros) y nueva línea «barrio».
+**Pregunta:** ¿abro un hilo con lo que el nuevo Gobierno debe decidir antes del 31 de enero?
+**Para el arquitecto:** (1) la falta de señales coincide con el cambio de cuenta y de dirección: la app guarda la conexión en el navegador, por dirección, así que es posible que Carlos tenga que reconectar GitHub. Conviene que la app avise cuando no está conectada. (2) Hubo mesas el 19 y el 21 sin edición detrás: revisar por qué no salió el editor. (3) Sigue pendiente el #10.
+
 ## 2026-12-18 · Edición nº 4
 
 **Contexto:** primera edición tras la pausa del 16–17 dic (el reportero corrió a las 14:50 de Madrid, no de madrugada; yo justo después, así que esta nº 4 sale el viernes por la tarde).
