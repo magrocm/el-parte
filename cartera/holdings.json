@@ -64,12 +64,14 @@
   {
    "ticker": "OHLA",
    "symbol": "OHLA.MC",
-   "name": "OHLA"
+   "name": "OHLA",
+   "note": "1-for-10 reverse split on 22 Dec 2026. Yahoo's history isn't adjusted: ignore changes that span it until it is."
   },
   {
    "ticker": "TRG",
    "symbol": "TRG.MC",
-   "name": "Tubos Reunidos"
+   "name": "Tubos Reunidos",
+   "note": "Trading suspended since May 2026 (insolvency). Yahoo has no data: expected to fail."
   },
   {
    "ticker": "KSPI",

@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-22",
+ "at": "2026-12-22T21:06:22Z",
+ "prices_asof": "cierre del 22 dic; cripto, hacia las 22:00 de Madrid",
+ "headline": "Yo no tocaría nada esta semana. Si haces una sola cosa, suma Strategy y todas tus criptos: es casi la misma apuesta varias veces.",
+ "mood": "**Es mi primera nota, así que parto de no tocar nada.** No hago ninguna recomendación de comprar o vender. Sí hay seis nombres que miraría de cerca, abajo.\n\nEl dinero está caro y puede seguir así: el bono de EE. UU. a 10 años paga un 5 % y la Fed prevé dos subidas más en 2027. Aun así, la bolsa ha rebotado un 6 % en una semana. Hoy se ha tomado un respiro (S&P −0,4 %, Nasdaq −1,1 %) por los nuevos límites a vender chips a China. No perseguiría el rebote. Tampoco vendería por el dato de inflación de mañana.\n\n**En tu mezcla veo tres apuestas grandes.** Bitcoin, Strategy, Ethereum y Polkadot suelen caer juntas. OXY e YPF ganan con el petróleo caro e IAG sufre, así que ahí te compensas un poco. Y mucho de lo que tienes está en dólares, con el euro a 1,07, cerca de su mínimo del año: si se recupera, tus acciones valdrán menos en euros aunque no se muevan. No sé cuánto pesa cada cosa. Si Strategy y las criptos juntas suman más de lo que podrías ver caer a la mitad, yo empezaría a recortar por Strategy.\n\n*Si ya pensabas vender algo con pérdidas:* hacerlo este año puede compensar ganancias de 2026, pero no si compras la misma acción dos meses antes o después ([guía de la CNMV](https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadAcciones2026.pdf)). No vendería solo por impuestos.",
+ "views": [
+  {
+   "id": "2026-12-22-cartera-MSTR",
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 2,
+   "price": "61,51 $",
+   "title": "Si quieres bitcoin, prefiero bitcoin a secas; pero no lo llamo «reducir» tras un −69 %",
+   "summary": "Ya tienes bitcoin, y esto es la misma apuesta con unos 18.000 M$ de deuda y preferentes que cobran antes que tú. La semana pasada vendió 629,5 M$ en acciones nuevas: 328,3 M$ fueron a recomprar preferentes, 232,9 M$ a caja y 68,3 M$ a bitcoin. Cotiza más o menos por lo que vale su bitcoin neto (1,02–1,03 veces a mediados de mes), así que no te hacen descuento por ese riesgo extra.",
+   "bull": "Tiene unos 4.700 M$ en dólares, que cubren más de tres años de dividendos e intereses. Recomprar preferentes por debajo de su valor nominal es razonable. Si bitcoin rebota, subirá más que él.",
+   "bear": "Contra mi recelo: ya ha caído un 69 % desde su máximo del año, y decir «reduce» ahora sería sobre todo apostar a que bitcoin no rebota, cosa que no sé. Contra la acción: esa misma caja no da para los dividendos y, además, los 5.900 M$ de deuda que le pueden reclamar entre septiembre de 2027 y septiembre de 2028.",
+   "trigger": "Pasaría a «reducir» si cotiza claramente por debajo de 0,92 veces su valor neto y sigue emitiendo acciones para recomprar preferentes, o si empieza a gastar la reserva de dividendos en otra cosa. Me tranquilizaría que refinanciara la deuda de 2027 sin emitir acciones baratas.",
+   "horizon": "6–12 meses",
+   "sources": [
+    {
+     "name": "Strategy, 8-K del 21 dic (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+    },
+    {
+     "name": "Trefis, 14 dic",
+     "url": "https://www.trefis.com/stock/mstr/articles/614378/mstr-stock-down-60-to-60-why-strategy-isnt-a-bitcoin-discount/2026-12-14"
+    },
+    {
+     "name": "Strategy, informe a inversores del 13 dic",
+     "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1f4287c4d66f52986ad1b2/MSTR_Investor_Briefing_As_of_2026-12-13.pdf"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-TRG",
+   "ticker": "TRG",
+   "name": "Tubos Reunidos",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 2,
+   "price": "Suspendida",
+   "title": "Yo la daría casi por perdida; la decisión ya no es tuya",
+   "summary": "La cotización está suspendida desde mayo, así que no puedes vender en bolsa. En octubre el consejo pidió al juzgado liquidar la matriz, que es justo la sociedad de la que tienes acciones: nadie ofertó por ella. Las ofertas que quedan son por la planta de Trápaga, no por tus acciones. No he encontrado la decisión del juez sobre la liquidación.",
+   "bull": "Si la venta de las plantas diera más de lo que se debe, el accionista cobraría el resto. No he visto nada que apunte a eso.",
+   "bear": "En una liquidación el accionista cobra el último, detrás de todos los acreedores. Lo habitual es que no quede nada.",
+   "trigger": "Que el juez apruebe la liquidación, o que apareciera una oferta por la matriz. Se espera que elija oferta para Trápaga el 7 de enero. Cuándo puedes declarar la pérdida en la renta no lo he comprobado: pregúntalo antes de darla por deducible.",
+   "horizon": "Meses",
+   "sources": [
+    {
+     "name": "elDiario.es, 20 oct",
+     "url": "https://www.eldiario.es/euskadi/tubos-reunidos-acuerda-liquidacion-sociedad-holding-cotizaba-bolsa-falta-ofertas-cerrara-oficina-madrid_1_13598938.html"
+    },
+    {
+     "name": "Crónica Vasca, 21 dic",
+     "url": "https://cronicavasca.elespanol.com/empresas/20261221/inversores-apuestan-tubos-reunidos-trapagan-amurrio-condenada/1003742822477_0.html"
+    },
+    {
+     "name": "Deia, 22 dic (fecha del 7 de enero, vista en búsqueda)",
+     "url": "https://www.deia.eus/economia/2026/12/22/tubacex-welspun-ofertas-formales-tubos-11885656.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-YPF",
+   "ticker": "YPF",
+   "name": "YPF",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "38,69 $",
+   "title": "Ha subido un 13 % en una semana: ni la perseguiría ni la vendería, pero el 8 de enero hay cita",
+   "summary": "No he encontrado una noticia propia que explique la subida; coinciden el petróleo, un pago del FMI y un riesgo país por debajo de 800 puntos. El 8 de enero el Supremo de EE. UU. estudia si admite el recurso por la expropiación de YPF. La condena de 16.100 M$, anulada en marzo, era contra Argentina, no contra la empresa.",
+   "bull": "El Supremo rechaza la gran mayoría de los recursos, y un rechazo cerraría la vía estadounidense. El petróleo a 91 $ ayuda.",
+   "bear": "Buena parte de la semana es petróleo, y lo que sube por Ormuz puede bajar igual de rápido. Además, hay elecciones en octubre de 2027.",
+   "trigger": "Que el Supremo admita el caso, que el riesgo país vuelva por encima de 1.000 puntos, o el Brent por debajo de 75 $ durante un mes.",
+   "horizon": "1–10 meses",
+   "sources": [
+    {
+     "name": "Tribunal Supremo de EE. UU., expediente 26-442",
+     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-442.html"
+    },
+    {
+     "name": "La Nación, 22 dic",
+     "url": "https://www.lanacion.com.ar/economia/las-acciones-y-los-bonos-argentinos-resisten-a-las-bajas-en-las-bolsas-globales-nid22122026/"
+    },
+    {
+     "name": "The Rio Times, 17 dic",
+     "url": "https://www.riotimesonline.com/argentina-stocks-bonds-rally-ypf-jumps-6-7-percent/"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/YPF/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-UBER",
+   "ticker": "UBER",
+   "name": "Uber",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "60,91 $",
+   "title": "El miedo al coche sin conductor es serio, pero ya no es un secreto: esperaría a febrero",
+   "summary": "Está un 30 % por debajo de su máximo del último año. Wells Fargo le quitó la recomendación de compra este mes: cree que Waymo y Tesla tendrán el 13 % de los viajes en EE. UU. en 2028, frente a cerca del 2 % hoy. Es la previsión de una sola casa y no cuenta ni el reparto de comida ni el resto del mundo.",
+   "bull": "El negocio sigue creciendo, y las flotas sin conductor también necesitan clientes: Uber puede ser quien se los lleve.",
+   "bear": "Si Tesla puede ofrecer viajes mucho más baratos, Uber pierde su ventaja justo en su mejor mercado. Y que casi todos los analistas digan «compra» no prueba nada: casi siempre lo dicen.",
+   "trigger": "Que las reservas del cuarto trimestre queden por debajo de 63.250 M$, el mínimo de su previsión, o que caigan los viajes en EE. UU. Resultados a principios de febrero.",
+   "horizon": "Hasta febrero; la duda de fondo, 2–3 años",
+   "sources": [
+    {
+     "name": "CNBC, 16 dic",
+     "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
+    },
+    {
+     "name": "Stocktwits, 11 dic",
+     "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9"
+    },
+    {
+     "name": "TIKR (previsión de reservas, vista en búsqueda)",
+     "url": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-uber-wall-street-still-sees-97"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/UBER/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-NVO",
+   "ticker": "NVO",
+   "name": "Novo Nordisk",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "38,78 $",
+   "title": "Parece barata, pero solo lo es si el beneficio aguanta",
+   "summary": "Cotiza a unas 12 veces el beneficio esperado. Su nueva inyección, Glemway, ya tiene permiso en EE. UU., pero perdió en la comparación directa con Zepbound, de Lilly: 20,2 % de peso perdido frente a 23,6 %. A principios de febrero dirá qué espera ganar en 2027, y ese es el dato que importa.",
+   "bull": "Ha mejorado su previsión de 2026, tiene la pastilla de Wegovy en marcha y el precio ya recoge mucho pesimismo.",
+   "bear": "El beneficio reciente está inflado por un ajuste único de 26.800 M de coronas. Las ventas crecieron solo un 4 % en el tercer trimestre, y Lilly va por delante.",
+   "trigger": "Que prevea para 2027 ventas o beneficio a la baja, o que las recetas de la pastilla dejen de crecer.",
+   "horizon": "Hasta febrero",
+   "sources": [
+    {
+     "name": "24/7 Wall St. en Yahoo Finance, 21 dic",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/NVO/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-BYDDF",
+   "ticker": "BYDDF",
+   "name": "BYD",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "7,20 $",
+   "title": "Fuera de China vuela; en casa vende una cuarta parte menos",
+   "summary": "Hasta noviembre vendió 4,12 millones de coches, un 1,4 % menos que el año pasado. Esa cifra tan tranquila esconde dos mundos: fuera de China, +85 %; dentro, −25 %. En noviembre la caída en casa se frenó al −6 %, pero también el crecimiento exterior, al +31 %.",
+   "bull": "Si China deja de caer y el exterior sigue creciendo, el año que viene se parecerá poco a este. La acción vale la mitad que en su máximo del último año.",
+   "bear": "En China la guerra de precios sigue, y fuera depende de los aranceles de cada país. Un mes de ventas no decide nada.",
+   "trigger": "Que las ventas en China vuelvan a caer a doble dígito a la vez que el exterior baja del +30 %. Las de diciembre suelen salir a principios de enero.",
+   "horizon": "3–6 meses",
+   "sources": [
+    {
+     "name": "Quartz, 1 dic",
+     "url": "https://qz.com/byd-november-sales-two-year-high-overseas-120126"
+    },
+    {
+     "name": "Gumtree, ventas acumuladas de BYD",
+     "url": "https://www.gumtree.com/news/cars/byd-november-2026-sales-year-to-date-deficit"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/BYDDF/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cartera-GOOGL",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "stance": "mantener",
+   "changed": false,
+   "price": "289,92 $",
+   "summary": "No la tocaría. Su nuevo modelo es bueno y más barato, y la acción ha subido un 10 % en una semana. La duda es cuánto gasta en centros de datos, no si gana dinero."
+  },
+  {
+   "id": "2026-12-22-cartera-MSFT",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "stance": "mantener",
+   "changed": false,
+   "price": "458,91 $",
+   "summary": "Sin novedades de peso. Los tipos altos la frenan más que cualquier noticia propia."
+  },
+  {
+   "id": "2026-12-22-cartera-AMZN",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "stance": "mantener",
+   "changed": false,
+   "price": "272,83 $",
+   "summary": "La más fuerte de tus tres grandes tecnológicas, a un 4 % de su máximo del año. El 19 de enero empieza en California el juicio por fijación de precios."
+  },
+  {
+   "id": "2026-12-22-cartera-OXY",
+   "ticker": "OXY",
+   "name": "Occidental",
+   "stance": "mantener",
+   "changed": false,
+   "price": "52,38 $",
+   "summary": "+9,5 % en la semana, casi al paso del petróleo. Es la misma apuesta que YPF por otro camino: no añadiría en plena subida."
+  },
+  {
+   "id": "2026-12-22-cartera-KO",
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "stance": "mantener",
+   "changed": false,
+   "price": "93,29 $",
+   "summary": "Aburrida, que es su trabajo: +36 % en un año con dividendos. La dejaría quieta."
+  },
+  {
+   "id": "2026-12-22-cartera-DPZ",
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "stance": "mantener",
+   "changed": false,
+   "price": "365,12 $",
+   "summary": "Sin noticias. El 30 de diciembre paga dividendo: 1,99 $ por acción."
+  },
+  {
+   "id": "2026-12-22-cartera-IAG",
+   "ticker": "IAG",
+   "name": "IAG",
+   "stance": "mantener",
+   "changed": false,
+   "price": "5,44 €",
+   "summary": "A un 4 % de su máximo del año pese al petróleo caro. Es tu contrapeso a OXY e YPF: si el crudo baja, ella respira."
+  },
+  {
+   "id": "2026-12-22-cartera-OHLA",
+   "ticker": "OHLA",
+   "name": "OHLA",
+   "stance": "mantener",
+   "changed": false,
+   "price": "4,02 €",
+   "summary": "Hoy ha estrenado la agrupación de 10 en 1: tienes diez veces menos acciones, cada una vale diez veces más y no has ganado nada. Las nuevas se entregan el día 24; ignora las subidas de más del 1.000 % que salen en algunas webs."
+  },
+  {
+   "id": "2026-12-22-cartera-KSPI",
+   "ticker": "KSPI",
+   "name": "Kaspi.kz",
+   "stance": "mantener",
+   "changed": false,
+   "price": "88,14 $",
+   "summary": "Sin noticias esta semana. El 22 de enero decide tipos el banco central de Kazajistán, hoy en el 15,75 %."
+  },
+  {
+   "id": "2026-12-22-cartera-HHH",
+   "ticker": "HHH",
+   "name": "Howard Hughes",
+   "stance": "mantener",
+   "changed": false,
+   "price": "73,61 $",
+   "summary": "Sin novedades. Vive del suelo y del crédito, así que un bono al 5 % no le ayuda, pero no es motivo para moverla."
+  },
+  {
+   "id": "2026-12-22-cartera-SPCX",
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "stance": "mantener",
+   "changed": false,
+   "price": "150,35 $",
+   "summary": "Sin noticias esta semana. La gran ventana para que vendieran los de dentro ya pasó el 8 de diciembre; vienen más en 2027."
+  },
+  {
+   "id": "2026-12-22-cartera-MSCI-EM",
+   "ticker": "MSCI EM",
+   "name": "MSCI Emerging Markets (ETF)",
+   "stance": "mantener",
+   "changed": false,
+   "price": "56,70 $ (EEM)",
+   "summary": "El precio es el de EEM, un ETF parecido: no sé cuál tienes. Hoy ha bajado un 1,5 %. Lo próximo es la tregua comercial EE. UU.–China, que vence el 10 de enero."
+  },
+  {
+   "id": "2026-12-22-cartera-BTC",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "stance": "mantener",
+   "changed": false,
+   "price": "46.841 $",
+   "summary": "Rebota un 4 % hoy y sigue un 21 % por debajo de hace un mes. Un día no cambia nada: solo lo tendría en una cantidad que puedas ver caer a la mitad."
+  },
+  {
+   "id": "2026-12-22-cartera-ETH",
+   "ticker": "ETH",
+   "name": "Ethereum",
+   "stance": "mantener",
+   "changed": false,
+   "price": "1.520 $",
+   "summary": "Se mueve casi al compás de bitcoin. Súmalo con él cuando mires cuánto riesgo llevas."
+  },
+  {
+   "id": "2026-12-22-cartera-DOT",
+   "ticker": "DOT",
+   "name": "Polkadot",
+   "stance": "mantener",
+   "changed": false,
+   "price": "0,55 $",
+   "summary": "La más floja: −53 % en un año y con proyectos que se van. No la vendería con prisas, pero tampoco metería un euro más."
+  }
+ ],
+ "macro": [
+  {
+   "label": "Bono EE. UU. a 10 años",
+   "now": "5,01 %",
+   "means": "Es lo que ganas sin riesgo de empresa, en dólares. Exige más a tus tecnológicas y a lo que no paga nada, como bitcoin."
+  },
+  {
+   "label": "Tipos de la Fed",
+   "now": "4,00–4,25 %",
+   "means": "Prevé dos subidas más en 2027. Yo no contaría con que el dinero barato rescate a nadie de tu cartera."
+  },
+  {
+   "label": "Brent",
+   "now": "91,37 $",
+   "means": "+10 % en una semana. Bueno para OXY e YPF, malo para IAG y para la inflación."
+  },
+  {
+   "label": "Euro/dólar",
+   "now": "1,07",
+   "means": "Cerca del mínimo del año: tus acciones de EE. UU. valen más en euros, y eso puede darse la vuelta."
+  },
+  {
+   "label": "Prima de la deuda de empresas con peor nota",
+   "now": "3,57 puntos (21 dic)",
+   "means": "Era 3,89 el día 16. Los prestamistas están más tranquilos, no más asustados: no veo señal de crisis."
+  },
+  {
+   "label": "Nervios de la bolsa (VIX)",
+   "now": "17,4",
+   "means": "Un tercio menos que hace una semana. Con tan poco miedo, una mala sorpresa se nota más."
+  }
+ ],
+ "risks": [
+  "Que bitcoin vuelva a caer: te daría a la vez en cuatro posiciones.",
+  "Que Ormuz se complique y el petróleo se dispare: ganan OXY e YPF, pero pierden IAG y casi todo lo demás, con más inflación y tipos más altos.",
+  "Que el euro se recupere: restaría valor a todo lo que tienes en dólares."
+ ],
+ "calendar": [
+  {
+   "d": "2026-12-23",
+   "t": "Inflación PCE de noviembre en EE. UU., la que mira la Fed. Afecta a tus tecnológicas y a bitcoin."
+  },
+  {
+   "d": "2026-12-24",
+   "t": "OHLA: entrega de las acciones nuevas. Wall Street cierra antes, y el 25 no abre."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Domino's paga dividendo (1,99 $ por acción)."
+  },
+  {
+   "d": "2027-01-07",
+   "t": "Tubos Reunidos: se espera que el juez elija oferta para la planta de Trápaga."
+  },
+  {
+   "d": "2027-01-08",
+   "t": "YPF: el Supremo de EE. UU. estudia si admite el recurso. El mismo día sale el empleo de diciembre en EE. UU."
+  },
+  {
+   "d": "2027-01-10",
+   "t": "Vence la tregua comercial EE. UU.–China: ETF de emergentes y BYD."
+  },
+  {
+   "d": "2027-01-13",
+   "t": "Inflación (IPC) de diciembre en EE. UU."
+  }
+ ],
+ "answers": []
+}
