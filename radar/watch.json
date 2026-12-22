@@ -1,3 +1,56 @@
 {
- "trends": []
+ "trends": [
+  {
+   "id": "tubos-reunidos-sin-comprador",
+   "title": "Tubos Reunidos: Amurrio y Nanclares, sin comprador",
+   "stage": "subiendo",
+   "first_seen": "2026-12-22T21:06:05Z",
+   "log": [
+    {
+     "at": "2026-12-22T21:06:05Z",
+     "t": "Quedan dos ofertas, solo por Trapagaran. Mirar el 30 dic (sindicatos) y el 7 ene (propuesta al juzgado)."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "cripto-notas-cuanticas",
+   "title": "Cripto y ordenadores cuánticos: Zcash y bitcoin tras las notas de Anthropic",
+   "stage": "subiendo",
+   "first_seen": "2026-12-22T21:06:05Z",
+   "log": [
+    {
+     "at": "2026-12-22T21:06:05Z",
+     "t": "Zcash de 600 a 727 $; bitcoin de 45.385 a 47.010 $ media hora después. Relación sin demostrar. Cuaja si aguanta la subida o hay una propuesta formal."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "china-tierras-raras",
+   "title": "China responde a la ley de chips: apuesta por las tierras raras",
+   "stage": "subiendo",
+   "first_seen": "2026-12-22T21:06:05Z",
+   "log": [
+    {
+     "at": "2026-12-22T21:06:05Z",
+     "t": "Pekín promete contramedidas sin concretar. MP Materials +14 %. Mirar la firma de Trump y el fin de la tregua, el 10 ene (cierre del seguimiento: 5 ene)."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "ciberataques-bancos",
+   "title": "Ciberataques a bancos europeos",
+   "stage": "subiendo",
+   "first_seen": "2026-12-22T21:06:05Z",
+   "log": [
+    {
+     "at": "2026-12-22T21:06:05Z",
+     "t": "90 incidentes comunicados al BCE frente a 45. Caixa Geral sigue recuperando su web y su app. Mirar si cae un banco español."
+    }
+   ],
+   "verdict": null
+  }
+ ]
 }

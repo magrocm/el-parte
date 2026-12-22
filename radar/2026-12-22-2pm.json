@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-22-2pm",
+ "at": "2026-12-22T21:06:05Z",
+ "summary": "Nadie quiere la planta principal de Tubos Reunidos, que tienes en cartera; y bitcoin salta 1.600 $ en menos de una hora sin causa demostrada.",
+ "meta": {
+  "started_at": "2026-12-22T21:00:40Z",
+  "finished_at": "2026-12-22T21:06:05Z",
+  "sources": 30,
+  "notes": "Primer barrido, hecho a las 22:00 y no a las 18:37: recoge el cierre de Wall Street. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Bluesky, StockTwits, ApeWisdom, Yahoo, CoinGecko, Polymarket, Hacker News, Techmeme, Hugging Face y Menéame. Fallaron: GitHub trending (403), Product Hunt, Space.com, RR, Investing, The Defiant y Noticias de Álava. Kalshi y la CNMV no se consultaron. De X solo se han visto listas de tendencias, no mensajes. Avisos sobre tools/prices.js: BZ=F ya apunta al Brent de marzo y su +0,8 % compara dos contratos distintos (febrero: 93,92 $; marzo: 91,40 $); el +1.090 % mensual de OHLA es falso, por la agrupación de acciones; TRG.MC no da precio porque está suspendida, y TUB.MC es Tubacex, no sirve de sustituto. Fuera del barrido, para el editor: el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso (n.º 2 en X España) y a Pedro Rollán para el Senado; los cinco decretos salieron adelante en la Diputación Permanente (pensiones 63-6, recuentos solo de Infobae); el Constitucional suspende artículos de la ley valenciana de «prioridad nacional»; SpaceX recuperó por primera vez las dos partes de Starship en un mismo vuelo (CNBC, titular) y la acción bajó un 0,9 %; OHLA cerró a 4,02 € en su primer día tras la agrupación."
+ },
+ "signals": [
+  {
+   "id": "2026-12-22-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Tubos Reunidos: nadie quiere su planta principal, y tus acciones siguen bloqueadas",
+   "summary": "Quedan dos ofertas en el concurso, una de ellas de Tubacex, y las dos quieren solo la planta de Trapagaran. Amurrio, con la acería y entre 800 y 900 empleados, y Nanclares se quedan sin comprador y van camino del cierre. La acción está suspendida por la CNMV desde el 4 de mayo; su último precio fue 0,1438 €.",
+   "why": "La tienes en cartera. Vender solo una parte, con 150 M€ de deuda con la SEPI, deja menos margen para que el accionista, que cobra el último, recupere algo.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "De cuatro interesados a dos, y de cuatro fábricas en venta a ofertas por una sola. Por ahora lo sigue sobre todo la prensa vasca.",
+   "risk": "Aún podría aparecer otro comprador para Amurrio. No he visto ningún documento del concurso que diga qué recibiría el accionista.",
+   "body": "**Fechas que importan**\n\n- **30 de diciembre:** los sindicatos dicen qué oferta prefieren.\n- **7 de enero:** el administrador concursal propone ganador al juzgado (Gasteiz Hoy habla del día 8).\n- **9 de enero:** el elegido debe poner 15 M€ para que la empresa siga funcionando.\n- **Después:** 60 días para negociar las condiciones de la plantilla.\n\nOjo si buscas la cotización: TUB es Tubacex, no Tubos Reunidos.",
+   "tickers": [
+    "TRG"
+   ],
+   "sources": [
+    {
+     "name": "Gasteiz Hoy",
+     "url": "https://www.gasteizhoy.com/nadie-quiere-las-plantas-de-tubos-reunidos-en-amurrio-y-nanclares-las-fabricas-se-encaminan-al-cierre/"
+    },
+    {
+     "name": "Crónica Vasca",
+     "url": "https://cronicavasca.elespanol.com/empresas/20261222/tubos-reunidos-maderas-llodio-industrial-valle-ayala/1003742822518_0.html"
+    },
+    {
+     "name": "Radio Llodio",
+     "url": "https://radiollodio.com/2026/12/21/el-proceso-concursal-de-tubos-reunidos-ha-entrado-en-una-fase-clave/"
+    },
+    {
+     "name": "Vozpópuli (suspensión, 4 may)",
+     "url": "https://www.vozpopuli.com/economia/tubos-reunidos-solicita-el-concurso-voluntario-de-acreedores-y-la-cnmv-suspende-su-cotizacion-en-bolsa.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Bitcoin jumps $1,600 in under an hour, minutes after Zcash spikes on Anthropic's cryptography notes",
+   "summary": "Zcash rose from about $600 to $727 this evening after Anthropic published research notes on protecting cryptocurrencies from quantum computers. About half an hour after Zcash started moving, bitcoin went from $45,385 to $47,010. The notes change nothing in either network, and nobody has shown that they moved bitcoin. (Anthropic makes Claude, the AI that writes El Parte.)",
+   "why": "You own bitcoin, Ethereum and Strategy, which closed up 6.1% at $61.51.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "Zcash +21 % en 75 minutos; bitcoin +3,6 % entre las 21:00 y las 21:45, tras una tarde plana. Strategy pasó de 57,22 $ a 61,51 $ en la sesión.",
+   "risk": "Subida rápida en semana de Navidad y con causa sin demostrar: puede deshacerse igual de rápido. Bitcoin sigue un 21 % por debajo de hace un mes.",
+   "chart": {
+    "type": "line",
+    "title": "Bitcoin, martes 22 por la noche (hora de Madrid)",
+    "unit": " $",
+    "data": [
+     [
+      "20:00",
+      44976
+     ],
+     [
+      "20:30",
+      45242
+     ],
+     [
+      "21:00",
+      45385
+     ],
+     [
+      "21:15",
+      46537
+     ],
+     [
+      "21:30",
+      46698
+     ],
+     [
+      "21:45",
+      47010
+     ],
+     [
+      "22:00",
+      47038
+     ]
+    ],
+    "highlight": "21:15",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   },
+   "tickers": [
+    "BTC",
+    "ETH",
+    "MSTR"
+   ],
+   "sources": [
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/80725"
+    },
+    {
+     "name": "Global Eye 24",
+     "url": "https://globaleye24.com/news/anthropic-crypto-research-repo-praises-zcash-6606"
+    },
+    {
+     "name": "Anthropic (GitHub)",
+     "url": "https://github.com/anthropics/crypto-notes"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-radar-2pm-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "China vows to hit back at the US chip bill, and money runs to rare earths",
+   "summary": "China's commerce ministry said it will 'resolutely take countermeasures' if the chip export bill becomes law. It named no measure and did not mention rare earths, but investors are betting on them: MP Materials rose 14% while Nvidia lost 4.6%. The US–China trade truce expires on 10 January.",
+   "why": "New since this morning's story on the vote. The Nasdaq fell 1.1%, and a chip supply fight would reach Alphabet, Microsoft and Amazon through their data-centre costs.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "MP Materials: +14 % con 32,8 millones de acciones negociadas, 4,5 veces las del lunes. USA Rare Earth: +7,3 %.",
+   "opportunity": "Un sector para estudiar, no para perseguir hoy: minería y procesado de tierras raras fuera de China. Fechas clave: la firma de Trump y el 10 de enero.",
+   "risk": "La amenaza está confirmada; que toque las tierras raras es especulación. China exportó en noviembre a EE. UU. más imanes que en ningún mes desde enero de 2025.",
+   "tickers": [
+    "GOOGL",
+    "MSFT",
+    "AMZN"
+   ],
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/china-countermeasures-ai-chip-export-bill-congress-122226"
+    },
+    {
+     "name": "FinancialMarkets.com",
+     "url": "https://www.financialmarkets.com/article/rare-earth-stocks-surged-after-beijing-threatened-to-answer-the-chip-bill-china"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/MP/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-radar-2pm-4",
+   "kind": "news",
+   "lang": "en",
+   "title": "Oil near $94 as tanker attacks spread beyond Hormuz to Iraq's Basra",
+   "summary": "A Panama-flagged tanker was hit by an unidentified projectile at Basra port on Tuesday, according to Reuters. Another had been struck off the nearby Iraqi port of Al Faw on Monday, and one at Jazan, in Saudi Arabia, on Sunday. Kuwait's army also said it was countering missiles and drones.",
+   "why": "It moves three of your stocks: YPF rose 3.9% and Occidental 2.7%, while IAG, which pays for the fuel, slipped 0.9%.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Brent de febrero: 93,9 $, +3,7 % en el día. En la semana, YPF suma un 13 % y Occidental un 9,5 %.",
+   "risk": "Los daños que se atribuye Irán no están verificados, y una tregua haría bajar el precio con la misma rapidez.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-radar-2pm-5",
+   "kind": "news",
+   "lang": "en",
+   "title": "Cyberattacks reported by European banks double, and an ECB supervisor advises keeping some cash at home",
+   "summary": "Banks reported 90 cyber incidents to the ECB in 2026, up from 45 last year, supervisor Anneli Tuominen said. She recommends 'a limited amount of cash at home for an emergency' and expects more periods when bank services are down. Portugal's Caixa Geral is the live case: its website and app went down on Saturday, affecting 2.6 million customers, and are being restored gradually.",
+   "why": "It's practical: a second bank and a little cash cover you if your app goes down for days.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "De 45 a 90 incidentes en un año, con un repunte en el segundo semestre. Portugal activó hoy su gabinete de crisis en modo de alerta.",
+   "opportunity": "Para tu cuaderno de ideas: preparar a pymes para un ciberataque (copias, accesos de proveedores, simulacros). Cerca del 40 % de los incidentes operativos que comunican los bancos viene de proveedores.",
+   "risk": "No es una alarma: en Caixa Geral funcionan tarjetas, cajeros y transferencias, y el banco no ve indicios de datos ni cuentas comprometidos. Como negocio, hay mucha competencia y exige expertos de verdad.",
+   "sources": [
+    {
+     "name": "ECB Banking Supervision",
+     "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/21/caixa-geral-de-depositos-confirma-que-foi-vitima-de-ciberataque-site-e-aplicacao-estao-indisponiveis-ha-tres-dias/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/22/ataques-informaticos-ativado-gabinete-de-crise-perante-agravamento-significativo-da-situac"
+    }
+   ]
+  }
+ ]
+}
