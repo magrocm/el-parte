@@ -16,8 +16,15 @@ const read = p => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const pct = (a, b) => a != null && b ? +((a / b - 1) * 100).toFixed(1) : null;
 const day = s => new Date(s * 1000).toISOString().slice(0, 10);
 
-function chart(sym) {
-  const url = `${BASE}/v8/finance/chart/${encodeURIComponent(sym)}?range=2y&interval=1d`;
+async function chart(sym) {
+  const r = await ask(sym, "2y"); if (r.error || r.hole == null) return r;
+  // yesterday's close is missing: a one-day chart carries it as the previous close
+  const p = (await ask(sym, "1d")).meta?.chartPreviousClose, i = r.s.length - 1;
+  if (p > 0) r.s.splice(i, 0, { d: r.hole, c: p, a: p }); else r.gap = true;
+  return r;
+}
+function ask(sym, range) {
+  const url = `${BASE}/v8/finance/chart/${encodeURIComponent(sym)}?range=${range}&interval=1d`;
   return new Promise(res => execFile("curl", ["-sS", "-m", "20", "--retry", "2", "-A", "Mozilla/5.0", url], { maxBuffer: 1 << 26 }, (e, so) => {
     if (e) return res({ sym, error: e.message.split("\n").pop() || "curl failed" });
     try {
@@ -25,9 +32,12 @@ function chart(sym) {
       if (!d) return res({ sym, error: r.error?.description || "no data" });
       const q = d.indicators.quote[0].close || [], adj = d.indicators.adjclose?.[0]?.adjclose || q;
       const off = d.meta.gmtoffset || 0;
-      const s = (d.timestamp || []).map((t, i) => ({ d: day(t + off), c: q[i], a: adj[i] })).filter(x => x.c != null && x.a != null);
-      if (!s.length) return res({ sym, error: "no closes" });
-      res({ sym, meta: d.meta, s });
+      const all = (d.timestamp || []).map((t, i) => ({ d: day(t + off), c: q[i], a: adj[i] })), end = all[all.length - 1], m = d.meta;
+      // Yahoo often leaves the newest day empty and gives its price only as the market price
+      if (end && end.c == null && m.regularMarketPrice > 0 && day(m.regularMarketTime + off) === end.d) end.c = end.a = m.regularMarketPrice;
+      const s = all.filter(x => x.c != null && x.a != null), prev = all[all.length - 2];
+      if (!s.length && range !== "1d") return res({ sym, error: "no closes" });
+      res({ sym, meta: m, s, hole: end?.c != null && prev && prev.c == null ? prev.d : null });
     } catch { res({ sym, error: "unreadable answer" }); }
   }));
 }
@@ -40,17 +50,20 @@ function summary(r) {
   const s = r.s, last = s[s.length - 1], back = n => s[s.length - 1 - n]?.a;
   const y = s.slice(-252), hi = Math.max(...y.map(x => x.c)), lo = Math.min(...y.map(x => x.c));
   const ma = s.length >= 200 ? s.slice(-200).reduce((t, x) => t + x.c, 0) / 200 : null;
-  return { price: +last.c.toFixed(4), currency: r.meta.currency, asof: last.d, d1: pct(last.a, back(1)), w1: pct(last.a, back(5)), m1: pct(last.a, back(21)), m6: pct(last.a, back(126)), y1: pct(last.a, back(251)), from_52w_high: pct(last.c, hi), from_52w_low: pct(last.c, lo), vs_200d_avg: ma ? pct(last.c, ma) : null };
+  return { price: +last.c.toFixed(4), currency: r.meta.currency, asof: last.d, d1: r.gap ? null : pct(last.a, back(1)), w1: pct(last.a, back(5)), m1: pct(last.a, back(21)), m6: pct(last.a, back(126)), y1: pct(last.a, back(251)), from_52w_high: pct(last.c, hi), from_52w_low: pct(last.c, lo), vs_200d_avg: ma ? pct(last.c, ma) : null };
 }
 // a call is made in the morning, so it starts from the last close before that day
 const before = (r, date) => { const p = r.s.filter(x => x.d < date); return p[p.length - 1]; };
 
 /* ---------- --save: what the app draws ---------- */
-// Yahoo sometimes leaves a split out of old closes: {d, ratio} in holdings.json puts it back, only if the jump is there
+// Yahoo can leave a split out of old closes, or fix only the last weeks: {d, ratio} in holdings.json
+// says it happened, and the jump that is still in the series (if any) says from where to correct
 function unsplit(s, { d, ratio }) {
-  const i = s.findIndex(x => x.d >= d); if (i < 1) return;
-  const jump = s[i].c / s[i - 1].c; if (Math.abs(Math.log(jump / ratio)) > Math.log(1.6)) return;
-  for (const x of s.slice(0, i)) { x.c *= ratio; x.a *= ratio; }
+  for (let i = 1; i < s.length; i++) {
+    if (s[i].d < minus(d, 90) || Math.abs(Math.log(s[i].c / s[i - 1].c / ratio)) > Math.log(1.4)) continue;
+    for (const x of s.slice(0, i)) { x.c *= ratio; x.a *= ratio; }
+    return;
+  }
 }
 const benchOf = h => h.bench || (/\.MC$/.test(h.symbol) ? "^IBEX" : /-USD$/.test(h.symbol) && h.symbol !== "BTC-USD" ? "BTC-USD" : "^GSPC");
 const minus = (d, n) => day(new Date(d + "T12:00:00Z").getTime() / 1000 - n * 86400);
@@ -76,7 +89,7 @@ function market(H, R) {
   const line = x => {
     const s = R[x.symbol].s, e = s[s.length - 1], y = s.filter(p => p.d > minus(e.d, 365)).map(p => p.c); let j = -1;
     const v = dates.map((d, i) => { while (j + 1 < s.length && s[j + 1].d <= d) j++; const q = i === dates.length - 1 ? e : s[j]; return q && q.d >= minus(d, 10) ? +q.a.toPrecision(5) : null; });
-    return { symbol: x.symbol, name: x.name, cur: R[x.symbol].meta.currency, price: +e.c.toPrecision(7), asof: e.d, d1: s.length > 1 ? pct(e.a, s[s.length - 2].a) : null, hi: +Math.max(...y).toPrecision(6), lo: +Math.min(...y).toPrecision(6), sd: usual(s, last), s: v };
+    return { symbol: x.symbol, name: x.name, cur: R[x.symbol].meta.currency, price: +e.c.toPrecision(7), asof: e.d, d1: s.length > 1 && !R[x.symbol].gap ? pct(e.a, s[s.length - 2].a) : null, hi: +Math.max(...y).toPrecision(6), lo: +Math.min(...y).toPrecision(6), sd: usual(s, last), s: v };
   };
   return { at: new Date().toISOString(), dates, holdings: H.holdings.filter(x => good.includes(x)).map(x => ({ ticker: x.ticker, bench: benchOf(x), ...line(x) })), indices: H.macro.filter(x => good.includes(x)).map(line), failed };
 }

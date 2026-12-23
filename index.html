@@ -862,7 +862,10 @@ async function loadMarket() {
   }).catch(() => ({none:1}));
   return S.market.none ? null : S.market;
 }
-const asofES = M => { const d = M.dates[M.dates.length - 1]; return d === madrid(new Date(M.at)).date ? whenES2(M.at) : "cierre del " + dRel(d + "T12:00:00"); };
+const asofES = M => { // Madrid can be trading while New York hasn't opened
+  const today = madrid(new Date(M.at)).date, close = d => "cierre del " + dRel(d + "T12:00:00"), us = M.holdings.filter(x => x.bench === "^GSPC" && x.symbol !== "BTC-USD").map(x => x.asof).sort().pop(), last = M.dates[M.dates.length - 1];
+  return last !== today ? close(last) : whenES2(M.at) + (us && us < today ? ` (EE. UU., ${close(us)})` : "");
+};
 // where a period starts on the shared dates; a stock that listed later starts at its first close
 function span(M, x, per) {
   const n = M.dates.length - 1, k = per === "d1" ? "w1" : per, from = new Date(M.dates[n] + "T12:00:00Z").getTime() - PER_DAYS[k] * 864e5;
@@ -994,7 +997,7 @@ function marketHTML(per) { // everything that changes with the period
   if (M) {
     const ms = M.holdings.map(h => ({h, ...moves(M, h, per), o:odd(M, h, per)})).filter(m => m.v != null), up = ms.filter(m => m.v > 0).length, cmp = ms.filter(m => m.b != null), beat = cmp.filter(m => m.v > m.b).length, out = ms.filter(m => m.o?.is);
     top = `<p class="mk-big">Suben ${up} de ${ms.length}, y ${beat} ${beat === 1 ? "le gana" : "le ganan"} a su índice.</p>${colsSVG(M, per)}
-      ${out.length ? `<p class="say" style="font:15px/1.5 var(--sans);color:var(--ink2);margin-top:12px"><b>Fuera de lo normal ${PER_TXT[per]}:</b> ${out.sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 5).map(m => `${esc(m.h.name)} ${m.o.is > 0 ? "↑" : "↓"}`).join(", ")}. El resto se mueve como suele.</p>` : per !== "d1" ? `<p class="hint" style="margin-top:12px">Ninguna se sale de lo que suele moverse.</p>` : ""}
+      ${out.length ? `<p class="say" style="font:15px/1.5 var(--sans);color:var(--ink2);margin-top:12px"><b>Fuera de lo normal ${PER_TXT[per]}:</b> ${out.sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 5).map(m => `${esc(m.h.name)} ${m.o.is > 0 ? "↑" : "↓"}`).join(", ")}${out.length > 5 ? ` y ${out.length - 5} más` : ""}. El resto se mueve como suele.</p>` : per !== "d1" ? `<p class="hint" style="margin-top:12px">Ninguna se sale de lo que suele moverse.</p>` : ""}
       <div class="tiles" tabindex="0" role="group" aria-label="Índices y materias primas">${M.indices.map(x => tileHTML(M, x, per)).join("")}</div>`;
   }
   const key = M ? `<div class="key"><span><i></i>Tu acción</span><span><i class="ix"></i>Su índice</span></div>` : "";
