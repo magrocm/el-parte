@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F0E6">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13110E">
-<script>try{var t=JSON.parse(localStorage.getItem("ep.theme")||"null");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=JSON.parse(localStorage.getItem("ep.theme")||"null");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;var z=+localStorage.getItem("ep.size");if(z>1&&z<1.5)document.documentElement.style.setProperty("--zoom",z)}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -56,18 +56,18 @@ button{font:inherit;color:inherit}
 /* ---------- Masthead ---------- */
 .mast{text-align:center;padding:16px 0 12px;border-bottom:1px solid var(--ink);position:relative}
 .mast::after{content:'';position:absolute;left:0;right:0;bottom:-4px;border-bottom:1px solid var(--ink)}
-.mast-meta{display:flex;justify-content:space-between;font:600 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--rule)}
-.nameplate{font-weight:600;font-size:58px;line-height:1;letter-spacing:-.03em;margin:16px 0 10px;font-variation-settings:'opsz' 72;cursor:pointer;user-select:none;-webkit-user-select:none}
+.mast-meta{display:flex;justify-content:space-between;font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.nameplate{font-weight:600;font-size:48px;line-height:1;letter-spacing:-.03em;margin:12px 0 8px;font-variation-settings:'opsz' 72;cursor:pointer;user-select:none;-webkit-user-select:none}
 .dateline{font:500 12.5px/1.3 var(--sans);color:var(--ink2);letter-spacing:.02em}
 
-.kicker{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.kicker{font:700 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
 .rule{display:flex;align-items:center;gap:12px}
 .rule::after{content:'';flex:1;height:1px;background:var(--rule)}
 
 .banner{display:block;margin:18px 0 0;padding:10px 14px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font:600 13px/1.3 var(--sans);text-decoration:none;text-align:center}
 
 /* ---------- Lo esencial ---------- */
-.essential{margin:28px 0 6px}
+.essential{margin:20px 0 4px}
 .essential ol{list-style:none;counter-reset:e;margin-top:10px}
 .essential li{counter-increment:e;display:grid;grid-template-columns:24px 1fr;gap:4px;font-size:19.5px;line-height:1.38;padding:10px 0;border-top:1px solid var(--rule)}
 .essential li:first-child{border-top:0}
@@ -79,25 +79,25 @@ button{font:inherit;color:inherit}
 .pulse::-webkit-scrollbar{display:none}
 .pulse>div{flex:0 0 auto;padding:10px 16px 10px 0;margin-right:16px;border-right:1px solid var(--rule)}
 .pulse>div:last-child{border-right:0;margin-right:0}
-.pulse .l{font:600 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pulse .l{font:600 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .pulse .v{font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;margin-top:5px;white-space:nowrap}
 .pulse .c{font:600 12px var(--sans);margin-left:6px}
 .up{color:var(--up)} .down{color:var(--down)}
-.pulse-asof{font:11px/1.3 var(--sans);color:var(--muted);margin-top:6px}
+.pulse-asof{font:12px/1.3 var(--sans);color:var(--muted);margin-top:6px}
 
 /* ---------- Editor's note ---------- */
 .note{margin:24px 0 0;font-style:italic;color:var(--ink2);font-size:16.5px;line-height:1.5;padding-left:14px;border-left:2px solid var(--accent)}
-.note .sig{display:block;font:600 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px;font-style:normal}
+.note .sig{display:block;font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px;font-style:normal}
 
 /* ---------- Items ---------- */
 .sec{margin-top:36px}
 .item{padding:18px 0 6px;border-bottom:1px solid var(--rule)}
 .sec .item:last-child{border-bottom:0}
-.kind{font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.kind{font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .item h3{font-size:22.5px;line-height:1.22;font-weight:600;letter-spacing:-.012em;font-variation-settings:'opsz' 36}
 .sum{margin-top:8px}
 .why{margin-top:12px;font-size:16.5px;color:var(--ink2);line-height:1.45}
-.why b{display:block;font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.why b{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 details.more{margin-top:8px}
 details.more>summary{font:600 13px var(--sans);color:var(--accent);cursor:pointer;list-style:none;padding:8px 0;display:inline-block}
 details.more>summary::-webkit-details-marker{display:none}
@@ -120,7 +120,7 @@ details.more[open]>summary::after{content:' ↑'}
 .note-form[hidden]{display:none}
 .note-form input{flex:1;min-width:0}
 .my-note{font:italic 15px/1.4 var(--serif);color:var(--ink2);margin-top:8px}
-.my-note b{font:700 10px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-style:normal;margin-right:6px}
+.my-note b{font:700 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-style:normal;margin-right:6px}
 .idea{padding:18px 0;border-bottom:1px solid var(--rule)}
 .idea:last-child{border-bottom:0}
 .idea h3{font-size:21px;line-height:1.25;font-weight:600}
@@ -170,7 +170,7 @@ details.more[open]>summary::after{content:' ↑'}
 .md h2{font-size:28px;line-height:1.15;font-weight:600;letter-spacing:-.02em;margin-top:22px}
 .md h2:first-child{margin-top:16px}
 .md h3{font-size:21px;line-height:1.25;font-weight:600;margin-top:26px}
-.md h4{font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:24px}
+.md h4{font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:24px}
 .md ul,.md ol{padding-left:22px}
 .md li+li{margin-top:6px}
 .md a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
@@ -210,7 +210,7 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 /* ---------- Radar and Cartera ---------- */
 .lede{margin:22px 0 0;font-size:21px;line-height:1.36;font-weight:500}
 .stampline{font:500 12.5px/1.45 var(--sans);color:var(--muted);margin-top:10px}
-.tags{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-bottom:9px;font:700 11px/1 var(--sans)}
+.tags{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-bottom:9px;font:700 11.5px/1 var(--sans)}
 .tg{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;border:1px solid var(--rule);color:var(--ink2);background:var(--card)}
 .tg.hot{color:var(--paper);background:var(--accent);border-color:var(--accent)}
 .tg.good{color:var(--up);border-color:currentColor} .tg.bad{color:var(--down);border-color:currentColor} .tg.eye{color:var(--accent);border-color:currentColor} .tg.new{color:var(--more);border-color:currentColor}
@@ -225,12 +225,71 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 .rowlist .hd>span{font:600 13px/1.3 var(--sans);color:var(--ink2);text-align:right;font-variant-numeric:tabular-nums;flex:none;max-width:55%}
 .hold>summary{cursor:pointer;list-style:none} .hold>summary::-webkit-details-marker{display:none}
 .score{font:15px/1.5 var(--sans);color:var(--ink2);margin-top:10px}
-.fast{margin-top:20px;border-top:1px solid var(--rule)}
-.fast a{display:block;padding:11px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:16.5px;line-height:1.4}
-.fast b{display:block;font:700 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.fast{margin-top:18px;display:grid;gap:10px}
+.fast[hidden]{display:none}
+.fast a{display:block;padding:13px 14px;background:var(--card);border:1px solid var(--rule);border-radius:14px;text-decoration:none;font-size:16.5px;line-height:1.4}
+.fast .clip{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.fast a.warn{border-color:var(--accent);background:var(--accent-soft)}
+.fast .cols{margin:10px 0 0}
+.fast b{display:block;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 .crew{margin-top:4px}.crew .cr{padding:14px 0;border-bottom:1px solid var(--rule);font:14.5px/1.5 var(--sans);color:var(--ink2)}
 .crew .cr:last-child{border-bottom:0}.crew h3{font-family:var(--serif);font-size:20px;line-height:1.2;color:var(--ink)}
 .crew .m{font-size:12.5px;color:var(--muted);margin:3px 0 6px}.crew p+p{margin-top:6px}
+
+/* ---------- Cartera: the market, seen ---------- */
+.mk-big{font-size:23px;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin-top:14px}
+.per{position:sticky;top:env(safe-area-inset-top);z-index:6;margin:16px -20px 0;padding:8px 20px;background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.per .in{display:flex;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:2px;background:var(--card)}
+.per button{flex:1;white-space:nowrap;min-height:38px;font:600 13.5px/1 var(--sans);color:var(--ink2);background:none;border:0;border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.per button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.cols{display:block;width:100%;height:auto;overflow:visible;margin-top:12px}
+.cols text{font-family:var(--sans)}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font:500 12.5px/1.4 var(--sans);color:var(--muted);margin-top:10px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{width:16px;height:0;border-top:2px solid var(--mark)} .key i.ix{border-top:2px dashed var(--muted)} .key i.nm{height:10px;border:0;border-radius:2px;background:var(--rule)}
+.item.hrow{padding:0;touch-action:auto}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) 92px 82px;gap:12px;align-items:center;width:100%;min-height:60px;padding:9px 0;background:none;border:0;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hb b{display:block;font:600 16.5px/1.2 var(--serif);color:var(--ink);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.hb small{display:block;font:500 12.5px/1.35 var(--sans);color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
+.hb small em{font-style:normal;font-weight:700;color:var(--accent);white-space:nowrap} .hb small em.good{color:var(--up)} .hb small em.bad{color:var(--down)} .hb small em.new{color:var(--more)}
+.hb .hc{text-align:right} .hb .hc b{display:block;font:700 15.5px/1.2 var(--sans);font-variant-numeric:tabular-nums} .hb .hc b.up{color:var(--up)} .hb .hc b.down{color:var(--down)}
+.hb svg{display:block;width:92px;height:34px;overflow:visible}
+.hrow.open .hb b{font-size:19px}
+.hd-in{padding:2px 0 16px} .hd-in[hidden]{display:none}
+.hd-in h4{font-size:19px;line-height:1.28;font-weight:600;margin:14px 0 6px}
+.hd-in .say{font:15px/1.5 var(--sans);color:var(--ink2);margin-top:10px} .hd-in .say b{color:var(--ink)}
+.hd-in .react{position:static;width:auto;height:auto;clip-path:none;overflow:visible;margin:10px 0 0 -8px;flex-wrap:wrap}
+.hd-in .react button{min-height:40px}
+.vs{display:block;width:100%;height:auto;overflow:visible;margin-top:8px;touch-action:pan-y}
+.vs text,.rng text{font-family:var(--sans)}
+.rng{display:block;width:100%;height:auto;overflow:visible;margin-top:6px}
+.lbl{font:700 12.5px/1.3 var(--sans);color:var(--ink);margin-top:18px}
+.tiles{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:12px -20px 0;padding:0 20px;scroll-snap-type:x proximity;scroll-padding:20px}
+.tiles::-webkit-scrollbar{display:none}
+.tile{flex:0 0 132px;scroll-snap-align:start;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:11px 12px}
+.tile .l{font:600 12px/1.2 var(--sans);color:var(--muted)} .tile .v{font-size:19px;font-weight:600;line-height:1.2;margin-top:5px;font-variant-numeric:tabular-nums} .tile .c{font:700 12.5px/1.3 var(--sans);color:var(--ink2);margin-top:1px;font-variant-numeric:tabular-nums}
+.tile .c.up{color:var(--up)} .tile .c.down{color:var(--down)}
+.tile svg{display:block;width:100%;height:30px;margin-top:8px;overflow:visible}
+.cal{list-style:none;margin-top:6px} .cal li{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule);align-items:start} .cal li:last-child{border-bottom:0}
+.cal time{text-align:center;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:6px 0 7px;font:700 11px/1 var(--sans);text-transform:uppercase;color:var(--accent)} .cal time b{display:block;font:600 20px/1 var(--serif);color:var(--ink);margin-top:4px}
+.cal p{font-size:16.5px;line-height:1.38} .cal small{display:block;font:500 12.5px/1.3 var(--sans);color:var(--muted);margin-top:3px}
+/* folded blocks and the menu */
+.fold{border-bottom:1px solid var(--rule)}
+.fold>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 0;cursor:pointer;list-style:none;font-size:18px;font-weight:600;line-height:1.25}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:'';flex:none;width:8px;height:8px;margin-right:5px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.fold[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.fold>summary small{display:block;font:500 13px/1.35 var(--sans);color:var(--muted);margin-top:2px}
+.fold>div{padding:2px 0 18px}
+.menu{list-style:none;margin-top:4px} .menu a{display:grid;grid-template-columns:24px 1fr auto;gap:14px;align-items:center;min-height:60px;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.menu svg{width:23px;height:23px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.menu b{display:block;font-weight:600;font-size:18px;line-height:1.2} .menu small{display:block;font:500 13px/1.35 var(--sans);color:var(--muted);margin-top:2px} .menu a::after{content:'›';color:var(--muted);font-size:20px}
+.set{padding:14px 0 4px;font:600 14.5px/1.3 var(--sans)} .set .seg{display:flex;margin-top:9px} .set .seg button{flex:1;min-height:40px;padding:9px 8px}
+.quick{margin-top:36px;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--rule)} .quick textarea{min-height:76px;background:var(--paper);margin-top:12px}
+main{zoom:var(--zoom,1)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.rate button,.react button,.opts button{min-height:40px}
+.secnav button{min-height:36px}
 
 /* ---------- Charts ---------- */
 .chart{margin:16px 0 4px}
@@ -309,13 +368,13 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
   -webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);
   border-top:1px solid var(--rule);padding:5px 8px max(5px, calc(env(safe-area-inset-bottom) - 16px))}
 .tabbar .in{display:flex;width:100%;max-width:520px}
-.tabbar a{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font:600 10.5px/1 var(--sans);letter-spacing:-.01em;color:var(--muted);text-decoration:none;padding:3px 0 2px;-webkit-tap-highlight-color:transparent}
+.tabbar a{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font:600 11.5px/1 var(--sans);color:var(--muted);text-decoration:none;padding:5px 0 4px;-webkit-tap-highlight-color:transparent}
 .tabbar .bdg{position:absolute;top:-1px;left:calc(50% + 7px);min-width:17px;height:17px;padding:0 5px;border-radius:9px;background:var(--accent);color:var(--paper);font:700 10.5px/17px var(--sans);text-align:center;box-shadow:0 0 0 2px var(--paper)}
 .tabbar .bdg.ok{background:var(--up)}
 .tabbar .bdg.dot{min-width:9px;width:9px;height:9px;padding:0;top:1px}
 .tabbar svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .tabbar a.on{color:var(--accent)}
-@media (max-width:400px){.tabbar{padding-left:3px;padding-right:3px}.tabbar a{font-size:10px;letter-spacing:-.025em}}
+
 .toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));transform:translate(-50%,12px);opacity:0;pointer-events:none;
   background:var(--ink);color:var(--paper);font:500 13.5px/1.35 var(--sans);padding:10px 16px;border-radius:12px;max-width:calc(100% - 40px);transition:opacity .2s,transform .2s;z-index:20;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -364,15 +423,30 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
   .swhint:not([hidden]){display:flex}
   .swhint + .sec .item:first-of-type .sw-in{animation:nudge 1.8s ease 1s 2}
 }
+/* headlines first: a story opens where it is */
+.item .tog{position:absolute;right:-10px;top:6px;z-index:2;width:44px;height:44px;display:none;place-items:center;background:none;border:0;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.item .tog svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.item.brief .tog,.item.done .tog{display:grid}
+.item.open .tog svg{transform:rotate(180deg)}
+.item.brief h3,.item.done h3{padding-right:30px;cursor:pointer}
+.item.brief .kind,.item.brief .tags{padding-right:34px}
+.item.brief:not(.open):not(.done){padding:15px 0 13px;cursor:pointer}
+.item.brief:not(.open):not(.done) h3{font-size:19.5px;line-height:1.25}
+.item.brief:not(.open):not(.done) .sw-in>:not(.kind):not(.tags):not(h3):not(.sum):not(.tog):not(.bm){display:none}
+.item.brief:not(.open):not(.done) .sum{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;font-size:16px;line-height:1.42;color:var(--ink2)}
+.bm{display:none;align-items:center;gap:5px;margin-top:7px;font:600 12.5px/1 var(--sans);color:var(--muted)}
+.bm svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.item.brief:not(.open):not(.done) .bm{display:flex}
+.secmore{display:inline-block;font:600 13.5px/1.3 var(--sans);color:var(--accent);text-decoration:none;padding:12px 0}
 /* read = folded */
 .item.done:not(.open){padding:12px 0 10px;cursor:pointer}
-.item.done:not(.open) .sw-in > :not(h3):not(.foot){display:none}
+.item.done:not(.open) .sw-in > :not(h3):not(.foot):not(.tog){display:none}
 .item.done:not(.open) .foot{margin-top:6px}
 .item.done:not(.open) .foot > :not(.rstate){display:none}
 .item.done:not(.open) .rstate:not([hidden]){display:inline-flex;margin-left:0}
 .item.done:not(.open) h3{font-size:17px;font-weight:500;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .item.done:not(.open)::before{top:14px;bottom:12px}
-.item.done.open h3{cursor:pointer}
+
 .item.anim{overflow:hidden;transition:height .35s ease}
 .rule::after{order:1}
 .prog{order:2;font:600 11px/1 var(--sans);letter-spacing:.04em;text-transform:none;color:var(--muted)}
@@ -408,12 +482,10 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 
 <nav class="tabbar" aria-label="Secciones"><div class="in">
   <a href="#hoy" data-tab="hoy"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Hoy</a>
-  <a href="#radar" data-tab="radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r=".6"/></svg>Radar</a>
   <a href="#cartera" data-tab="cartera"><svg viewBox="0 0 24 24"><path d="M4 19.5h16"/><path d="M4.5 15l5-5 3.5 3.5 6.5-7"/><path d="M15 6.5h4.5V11"/></svg>Cartera</a>
   <a href="#ideas" data-tab="ideas"><svg viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 00-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0012 3z"/></svg>Ideas</a>
   <a href="#aula" data-tab="aula"><svg viewBox="0 0 24 24"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6v4.6c1.5 1.5 3.4 2.3 5.5 2.3s4-.8 5.5-2.3v-4.6M21.5 9.5v5"/></svg>Aula</a>
-  <a href="#redaccion" data-tab="redaccion"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.3"/><circle cx="5.2" cy="18.5" r="2.3"/><circle cx="18.8" cy="18.5" r="2.3"/><path d="M11 7l-4.8 9.3M13 7l4.8 9.3M7.6 18.5h8.8"/></svg>Redacción</a>
-  <a href="#buzon" data-tab="buzon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Buzón</a>
+  <a href="#buzon" data-tab="buzon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></svg>Buzón y más</a>
 </div></nav>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -555,7 +627,11 @@ const Dwell = {
   commit() {
     const now = performance.now();
     for (const id in this.start) { this.acc[id] = (this.acc[id] || 0) + now - this.start[id]; this.start[id] = now; }
-    for (const id in this.acc) { const ms = Math.round(this.acc[id]); if (ms >= 1500) { Sig.add("view", {id, ms}); markRead(id); } }
+    for (const id in this.acc) {
+      const ms = Math.round(this.acc[id]); if (ms < 1500) continue;
+      const el = $(`.view.on .item[data-id="${CSS.escape(id)}"]`), folded = !!el && !el.classList.contains("open") && (el.classList.contains("brief") || el.classList.contains("done"));
+      Sig.add("view", folded ? {id, ms, folded:1} : {id, ms}); if (!folded) markRead(id);
+    }
     this.acc = {};
   },
   pause() { this.commit(); this.start = {}; },
@@ -592,6 +668,8 @@ const ICO = {
   more:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   meh:'<svg viewBox="0 0 24 24"><path d="M9.5 9a2.5 2.5 0 015 0c0 1.7-2.5 2-2.5 4M12 17h.01"/></svg>',
   moon:'<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>',
+  chev:'<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>',
+  chart:'<svg viewBox="0 0 24 24"><path d="M5 19v-7M12 19V5M19 19v-10"/></svg>',
   sun:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.5 12h-2M21.5 12h-2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>',
 };
 
@@ -603,6 +681,7 @@ function mastHTML(ed, min) {
     <div class="dateline">${ed ? esc(dLong(ed.date)) + (min ? ` · ${min} min de lectura` : "") : esc(dLong(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Madrid"}).format(new Date())))}</div>
   </header>`;
 }
+const readFull = () => LS.get("read", "brief") === "full";
 function itemHTML(it) {
   const r = reactions[it.id] || "";
   const seen = {};
@@ -613,10 +692,12 @@ function itemHTML(it) {
   const en = it.lang === "en", K = en ? KIND_EN : KIND;
   const iv = it.kind === "idea" ? ratingOf(ideaOf(it)) : "", st = it.kind === "idea" ? RATE2R[iv] || "" : r;
   const pill = `<button class="rstate" data-r="${st}" ${st ? "" : "hidden"} aria-label="Quitar tu reacción">${pillIn(st, it.kind === "idea" ? (RATE.find(x => x[0] === iv) || [])[1] : RLBL[st])}</button>`;
-  return `<article class="item${st ? " done" : ""}" data-id="${esc(it.id)}"${it.lang ? ` lang="${en ? "en" : "es"}"` : ""}${st ? ` data-r="${st}"` : ""}><div class="sw-in">
+  return `<article class="item${st ? " done" : ""}${it._lead || readFull() ? "" : " brief"}" data-id="${esc(it.id)}"${it.lang ? ` lang="${en ? "en" : "es"}"` : ""}${st ? ` data-r="${st}"` : ""}><div class="sw-in">
     ${it._top || ""}${it.kind === "idea" ? `<div class="kind">${it.mode === "explore" ? (en ? "Idea · leap" : "Idea · salto") : "Idea"}${it.line ? " · " + esc(lineName(it.line)) : ""}</div>` : it.kind && K[it.kind] ? `<div class="kind">${K[it.kind]}</div>` : ""}
     <h3>${esc(it.title)}</h3>
+    <button class="tog" type="button" aria-expanded="false" aria-label="${en ? "Open or fold this story" : "Abrir o plegar"}">${ICO.chev}</button>
     <p class="sum">${inline(esc(it.summary))}</p>
+    ${it.chart ? `<div class="bm">${ICO.chart}${en ? "With a chart" : "Con gráfico"}</div>` : ""}
     ${it.why ? `<p class="why"><b>${en ? "Why it matters" : "Por qué te importa"}</b>${inline(esc(it.why))}</p>` : ""}
     ${it.chart ? chartHTML(it.chart) : ""}
     ${it._facts || ""}
@@ -632,6 +713,7 @@ function itemHTML(it) {
     </div>`}
   </div></article>`;
 }
+const secs0 = ed => (ed.sections || []).filter(s => s.items?.length);
 function editionHTML(ed, isLatest) {
   const items = (ed.sections || []).flatMap(s => s.items || []);
   const words = [...(ed.essential || []), ...items.map(i => [i.title, i.summary, i.why].join(" "))].join(" ").split(/\s+/).length;
@@ -649,12 +731,13 @@ function editionHTML(ed, isLatest) {
     }).join("")}</div>${asof ? `<div class="pulse-asof">${esc(asof)}</div>` : ""}</div>`;
   }
   if (ed.editor_note) h += `<p class="note">${inline(esc(ed.editor_note))}<span class="sig">— El editor</span></p>`;
-  if (isLatest && LS.get("gestures", 0) < 3 && !LS.get("hintOff")) h += `<div class="swhint" id="swhint"><svg viewBox="0 0 34 22"><path d="M3 11h28M25 5l6 6-6 6M9 5l-6 6 6 6"/></svg><span lang="en">Swipe a story <b>right</b> if you like it, <b>left</b> for less: either way it's marked as read and folds away. <b>Double-tap</b> for more of it (blue).</span><button data-hintoff aria-label="Hide tip">×</button></div>`;
+  const lead = secs0(ed)[0]?.items[0];
+  if (isLatest && LS.get("gestures", 0) < 3 && !LS.get("hintOff")) h += `<div class="swhint" id="swhint"><svg viewBox="0 0 34 22"><path d="M3 11h28M25 5l6 6-6 6M9 5l-6 6 6 6"/></svg><span lang="en"><b>Tap</b> a headline to read it. Swipe <b>right</b> if you like it, <b>left</b> for less: either way it's marked as read and folds away. <b>Double-tap</b> for more of it (blue).</span><button data-hintoff aria-label="Hide tip">×</button></div>`;
   const secs = (ed.sections || []).map((s, si) => ({s, si})).filter(x => x.s.items?.length);
-  if (secs.length > 1) h += `<nav class="secnav" aria-label="Secciones de la edición">${secs.map(({s, si}) => `<button data-go="${si}">${esc(s.title)} <b>${s.items.length}</b></button>`).join("")}</nav>`;
+  if (secs.length) h += `<nav class="secnav" aria-label="Secciones de la edición"><button data-readall>${readFull() ? "Solo titulares" : "Abrir todo"}</button>${secs.map(({s, si}) => `<button data-go="${si}">${esc(s.title)} <b>${s.items.length}</b></button>`).join("")}</nav>`;
   for (const [si, s] of (ed.sections || []).entries()) {
     if (!s.items?.length) continue;
-    h += `<section class="sec isec" data-sec="${si}"><h2 class="kicker rule sech"><span>${esc(s.title)}</span><span class="prog"></span></h2>${s.items.map(itemHTML).join("")}</section>`;
+    h += `<section class="sec isec" data-sec="${si}"><h2 class="kicker rule sech"><span>${esc(s.title)}</span><span class="prog"></span></h2>${s.items.map(it => itemHTML(it === lead ? {...it, _lead:1} : it)).join("")}</section>`;
   }
   if (ed.threads?.length) {
     h += `<section class="sec"><h2 class="kicker rule">Tus hilos</h2><ul class="tlist">${ed.threads.map(t =>
@@ -665,14 +748,19 @@ function editionHTML(ed, isLatest) {
     h += `<section class="ask" data-ask="${esc(ed.ask.id)}"><h2 class="kicker">Una pregunta del editor</h2><p>${inline(esc(ed.ask.q))}</p>
       <div class="opts">${(ed.ask.options || []).map(o => `<button data-opt="${esc(o)}" aria-pressed="${a === o}">${esc(o)}</button>`).join("")}</div></section>`;
   }
+  if (isLatest) h += `<section class="quick"><h2 class="kicker">¿Algo que decirle al editor?</h2>${mailForm()}</section>`;
   h += `<div class="end" id="end"><div class="ast">***</div><p>Fin de la edición</p><small>${isLatest ? (S.team?.agents?.some(a => a.id === "reporter" && a.paused) ? "Las ediciones están en pausa por ahora." : "La próxima, mañana antes de las 6:00.") : `<a href="#hoy">Ir a la edición de hoy</a>`} · <a href="#archivo">Archivo</a> · <a href="#redaccion">Cómo se hace</a></small></div>`;
   return {html:h, count:items.length};
 }
-async function showEdition(date) {
+async function showEdition(date, force) {
   const v = $("#v-hoy");
   try {
     const [idx] = await Promise.all([S.index || getJSON("editions/index.json"), loadLedger()]);
     S.index = idx;
+    // coming back to the tab: keep the page as he left it
+    const key = `${date || idx.editions?.[0]?.date}|${LS.get("read", "brief")}`;
+    if (!force && v.dataset.key === key && S.ed) { syncSecs(true); if (v.dataset.latest) { fastStrip(); radarInHoy(); } Dwell.observe($$(".item", v)); return; }
+    v.dataset.key = "";
     const params = new URLSearchParams(location.search);
     const src = params.get("src");
     const list = S.index.editions || [];
@@ -692,9 +780,9 @@ async function showEdition(date) {
     S.ed = ed;
     const {html, count} = editionHTML(ed, isLatest);
     v.innerHTML = html;
-    v.dataset.latest = isLatest ? "1" : "";
+    v.dataset.latest = isLatest ? "1" : ""; v.dataset.key = key;
     syncSecs(true);
-    if (isLatest) fastStrip();
+    if (isLatest) { fastStrip(); radarInHoy(); }
     Dwell.observe($$(".item", v));
     const end = $("#end", v);
     new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { if (!S.endSeen.has(ed.date)) { S.endSeen.add(ed.date); Sig.add("end", {ed:ed.date}); } o.disconnect(); } }).observe(end);
@@ -721,9 +809,24 @@ function signalHTML(g) {
     _top:`<div class="tags"><span class="tg${g.heat >= 3 ? " hot" : ""}">${esc(STAGE[g.stage] || "Subiendo")}</span><span class="tg ${ck[1]}">${ck[0]}</span>${(g.tickers || []).map(t => `<span class="tg eye">${esc(t)}</span>`).join("")}</div>`,
     _facts:factsHTML([["Cuánto se mueve", g.metrics], ["Oportunidad", g.opportunity], ["Ojo", g.risk]])});
 }
+// the scans that came after the edition are part of the day: they go into Hoy as one more section
+async function radarInHoy() {
+  const v = $("#v-hoy"), ed = S.ed, x = await latestScan().catch(() => null), made = new Date(ed?.meta?.finished_at || ed?.date).getTime();
+  if (!x || !ed || new Date(x.at) <= made || Date.now() - new Date(x.at) > 20 * 3600e3 || $(`[data-scan="${CSS.escape(x.id)}"]`, v)) return;
+  const d = await getJSON(`radar/${x.id}.json`).catch(() => null);
+  if (!d?.signals?.length || S.ed !== ed || v.dataset.latest !== "1" || $(`[data-scan="${CSS.escape(x.id)}"]`, v)) return;
+  $$("[data-scan]", v).forEach(e => e.remove());
+  const box = document.createElement("div"), first = $(".isec", v), ideas = $$(".isec", v).find(s => $(".rate-wrap", s));
+  box.innerHTML = `<section class="sec isec" data-sec="radar" data-scan="${esc(x.id)}"><h2 class="kicker rule sech"><span>Radar · ${esc(whenES2(d.at))}</span><span class="prog"></span></h2>${d.signals.map(signalHTML).join("")}<a class="secmore" href="#radar">Lo que sigue el radar ›</a></section>`;
+  const late = new Date(x.at) - made > 5 * 3600e3, at = late ? first : ideas; // the evening scan is the newest thing there is: it goes first
+  if (at) at.before(box.firstChild); else $$(".isec", v).pop()?.after(box.firstChild);
+  const nav = $(".secnav", v), chip = document.createElement("button");
+  if (nav) { chip.dataset.go = "radar"; chip.dataset.scan = x.id; chip.innerHTML = `Radar <b>${d.signals.length}</b>`; const c = at && $(`[data-go="${at.dataset.sec}"]`, nav); if (c) c.before(chip); else nav.append(chip); }
+  syncSecs(true); if (S.view === "hoy") Dwell.observe($$(".item", v));
+}
 async function showRadar(id) {
   const v = $("#v-radar");
-  const head = `<header class="page-h"><div class="kicker">El Parte</div><h1>Radar</h1><p>Lo que empieza a moverse y aún no está en todas partes. Dos barridos al día.</p></header>`;
+  const head = `<a class="back" href="#hoy">‹ Hoy</a><header class="page-h" style="padding-top:8px"><h1>Radar</h1><p>Lo que empieza a moverse y aún no está en todas partes. Lo último sale también en Hoy.</p></header>`;
   try {
     const test = qfile("radar"), last = await latestScan(), sid = id && S.radarIdx.some(x => x.id === id) ? id : last?.id;
     if (!sid && !test) { v.innerHTML = head + `<p class="empty">El primer barrido está en camino. Llegan a las 6:52 y a las 18:37.</p>`; return; }
@@ -737,7 +840,6 @@ async function showRadar(id) {
       (live.length ? `<section class="block"><h2 class="kicker rule">En seguimiento</h2><ul class="rowlist">${live.map(t => `<li><details class="hold"><summary><div class="hd"><div class="t">${esc(t.title)}</div><span>${esc(STAGE[t.stage] || "")}</span></div><div class="s">Desde el ${esc(dRel(t.first_seen))}${t.log?.length ? ". " + inline(esc(t.log[t.log.length - 1].t)) : ""}</div></summary>${t.log?.length > 1 ? `<ul class="hist">${[...t.log].reverse().slice(1).map(x => `<li><time>${esc(dRel(x.at))}</time>${inline(esc(x.t))}</li>`).join("")}</ul>` : ""}</details></li>`).join("")}</ul></section>` : "") +
       (done.length ? `<section class="block"><h2 class="kicker rule">¿Acierta el radar?</h2><p class="score">De ${done.length} ${done.length === 1 ? "tendencia seguida" : "tendencias seguidas"} hasta el final, ${hit} ${hit === 1 ? "cuajó" : "cuajaron"} y ${done.length - hit} ${done.length - hit === 1 ? "se apagó" : "se apagaron"}.</p></section>` : "") +
       (old.length ? `<section class="block"><h2 class="kicker rule">Barridos anteriores</h2><ul class="rowlist">${old.map(x => `<li><a href="#radar/${encodeURIComponent(x.id)}"><div class="t">${esc(x.summary || x.id)}</div><div class="s">${esc(whenES2(x.at))}</div></a></li>`).join("")}</ul></section>` : "");
-    if (last && sid === last.id) { LS.set("radarSeen", last.id); dots(); }
     Dwell.observe($$(".item", v));
   } catch (e) { console.warn(e); v.innerHTML = head + `<p class="empty">No se ha podido cargar el radar.</p>`; }
 }
@@ -748,42 +850,209 @@ const CONV = {1:"poca convicción", 2:"convicción media", 3:"mucha convicción"
 const pctES = n => typeof n === "number" ? `${n > 0 ? "+" : n < 0 ? "−" : ""}${NUM(Math.abs(n))} %` : "";
 const stanceTag = x => { const t = STANCE[x] || STANCE.mantener; return `<span class="tg ${t[1]}">${t[0]}</span>`; };
 const viewFacts = x => factsHTML([["A favor", x.bull], ["En contra", x.bear], ["Cambiaría de idea si", x.trigger], ["Plazo", x.horizon]]);
-function viewHTML(x) {
-  return itemHTML({id:x.id, lang:"es", title:x.title || x.name, summary:x.summary, sources:x.sources,
-    _top:`<div class="tags">${stanceTag(x.stance)}<span class="tg">${esc(x.ticker)}${x.price ? " · " + esc(x.price) : ""}</span>${CONV[x.conviction] ? `<span class="muted">${CONV[x.conviction]}</span>` : ""}</div>`,
-    _facts:viewFacts(x)});
+/* The market file (tools/prices.js --save): a year of closes per holding and gauge, on one shared list of dates */
+const PER = [["d1", "1 día"], ["w1", "1 sem"], ["m1", "1 mes"], ["m6", "6 m"], ["y1", "1 año"]];
+const PER_DAYS = {w1:7, m1:30, m6:182, y1:365}, PER_TXT = {d1:"en el último día", w1:"en una semana", m1:"en un mes", m6:"en seis meses", y1:"en un año"};
+const perNow = () => { const p = LS.get("per", "m1"); return PER.some(x => x[0] === p) ? p : "m1"; };
+const p1 = n => pctES(Math.round(n * 10) / 10 || 0), dirCls = n => n >= .05 ? "up" : n <= -.05 ? "down" : "";
+const money = (v, cur) => NUM(v) + ({USD:" $", EUR:" €"}[cur] || "");
+async function loadMarket() {
+  if (!S.market) S.market = await getJSON(qfile("market") || "cartera/market.json").then(m => {
+    m.by = {}; for (const x of [...m.indices, ...m.holdings]) m.by[x.symbol] = x; return m;
+  }).catch(() => ({none:1}));
+  return S.market.none ? null : S.market;
 }
+const asofES = M => { const d = M.dates[M.dates.length - 1]; return d === madrid(new Date(M.at)).date ? whenES2(M.at) : "cierre del " + dRel(d + "T12:00:00"); };
+// where a period starts on the shared dates; a stock that listed later starts at its first close
+function span(M, x, per) {
+  const n = M.dates.length - 1, k = per === "d1" ? "w1" : per, from = new Date(M.dates[n] + "T12:00:00Z").getTime() - PER_DAYS[k] * 864e5;
+  let i = 0; while (i < n && new Date(M.dates[i + 1] + "T12:00:00Z").getTime() <= from) i++;
+  const i0 = i; while (i < n && x.s[i] == null) i++;
+  return {i, n, short:i > i0};
+}
+const chg = (x, i, n) => x?.s[i] && x.s[n] ? (x.s[n] / x.s[i] - 1) * 100 : null;
+function moves(M, x, per) {
+  const b = M.by[x.bench], sp = span(M, x, per);
+  if (per === "d1") return {...sp, v:x.d1, b:b?.d1 ?? null, bench:b};
+  return {...sp, v:sp.i < sp.n ? chg(x, sp.i, sp.n) : null, b:chg(b, sp.i, sp.n), bench:b};
+}
+const benchName = b => ({"^GSPC":"S&P 500", "^IBEX":"IBEX 35", "BTC-USD":"bitcoin"}[b?.symbol] || b?.name || "su índice");
+function pathOf(x, i, n, X, Y) { let d = "", on = false; for (let k = i; k <= n; k++) { if (x.s[k] == null) { on = false; continue; } d += (on ? "L" : "M") + f1(X(k)) + "," + f1(Y(x.s[k])); on = true; } return d; }
+function sparkSVG(M, x, per, bench) {
+  const {i, n} = span(M, x, per), W = 92, H = 34; if (i >= n) return "";
+  const t = k => new Date(M.dates[k]).getTime(), X = k => 2 + (t(k) - t(i)) / (t(n) - t(i)) * (W - 7), rel = (s, k) => s.s[k] != null && s.s[i] ? s.s[k] / s.s[i] : null;
+  const vals = []; for (let k = i; k <= n; k++) { vals.push(rel(x, k)); if (bench) vals.push(rel(bench, k)); }
+  const ok = vals.filter(v => v != null), lo = Math.min(...ok), hi = Math.max(...ok), Y = v => H - 4 - (v - lo) / ((hi - lo) || 1) * (H - 8);
+  const line = s => pathOf({s:s.s.map((_, k) => rel(s, k))}, i, n, X, Y);
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${bench ? `<path d="${line(bench)}" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="2.5 2.5" opacity=".8"/>` : ""}<path d="${line(x)}" fill="none" stroke="var(--mark)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${f1(X(n))}" cy="${f1(Y(rel(x, n)))}" r="2.6" fill="var(--mark)"/></svg>`;
+}
+// every holding as a column, best to worst
+function colsSVG(M, per) {
+  const xs = M.holdings.map(x => ({x, v:moves(M, x, per).v})).filter(o => o.v != null).sort((a, b) => b.v - a.v); if (xs.length < 3) return "";
+  const W = 340, T = 18, B = 18, ph = 74, H = T + ph + B, hi = Math.max(0, xs[0].v), lo = Math.min(0, xs[xs.length - 1].v), Y = v => T + (hi - v) / ((hi - lo) || 1) * ph, band = W / xs.length, bw = Math.min(16, band - 3);
+  let s = `<line x1="0" x2="${W}" y1="${f1(Y(0))}" y2="${f1(Y(0))}" stroke="var(--muted)" stroke-opacity=".5"/>`; const pts = [];
+  xs.forEach(({x, v}, i) => {
+    const l = band * i + (band - bw) / 2;
+    s += `<path d="${vbar(l, bw, Y(0), Y(v))}" fill="var(--${v < 0 ? "down" : "up"})"/>`;
+    pts.push({x:l + bw / 2, y:Y(v), ty:Math.min(Y(v), Y(0)), t:p1(v), s:x.name});
+  });
+  const a = xs[0], z = xs[xs.length - 1], lab = (o, x, y, an) => `<text x="${x}" y="${f1(y)}" text-anchor="${an}" font-size="12" font-weight="600" fill="var(--ink2)">${esc(trunc(o.x.name, 18))} <tspan font-weight="700" fill="var(--ink)">${p1(o.v)}</tspan></text>`;
+  s += lab(a, 0, 11, "start") + lab(z, W, H - 3, "end");
+  return `<svg class="cols" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(xs.map(o => o.x.name + " " + p1(o.v)).join(", "))}" ${svgPts(pts)}>${s}</svg>`;
+}
+const dAx = (d, k) => new Date(d + "T12:00:00").toLocaleDateString("es-ES", k === "y1" || k === "m6" ? {month:"short", year:"numeric"} : {day:"numeric", month:"short"});
+const sdBand = (sd, up) => (Math.exp((up ? 1 : -1) * sd / 100) - 1) * 100;
+// % since the period began: the holding, its index and the range that would be normal for it
+function vsSVG(M, x, per) {
+  const k = per === "d1" ? "w1" : per, {i, n, v, b, bench, short} = {...moves(M, x, k)}, sd = short ? null : x.sd?.[k]; if (i >= n) return "";
+  const W = 340, H = 184, L = 38, Rr = 66, T = 12, B = 22, t = q => new Date(M.dates[q]).getTime(), X = q => L + (t(q) - t(i)) / (t(n) - t(i)) * (W - L - Rr);
+  const pc = (o, q) => o?.s[q] != null && o.s[i] ? (o.s[q] / o.s[i] - 1) * 100 : null, all = [0]; for (let q = i; q <= n; q++) all.push(pc(x, q), pc(bench, q));
+  const ok = all.filter(q => q != null), M0 = Math.max(...ok.map(Math.abs)) * 1.7 || 1;
+  let lo = Math.min(...ok), hi = Math.max(...ok); if (sd) { lo = Math.min(lo, Math.max(-M0, sdBand(sd, 0))); hi = Math.max(hi, Math.min(M0, sdBand(sd, 1))); }
+  const tk = ticks(lo, hi, 4), a = tk[0], z = tk[tk.length - 1], Y = q => T + (z - q) / ((z - a) || 1) * (H - T - B), id = "c" + x.symbol.replace(/\W/g, "") + k;
+  let s = `<clipPath id="${id}"><rect x="${L}" y="${T}" width="${W - L - Rr}" height="${H - T - B}"/></clipPath>`;
+  if (sd) { // widens with the square root of time
+    const st = [...Array(25)].map((_, q) => q / 24), px = f => L + f * (W - L - Rr), e = (f, up) => Y(sdBand(sd * Math.sqrt(f), up));
+    s += `<path clip-path="url(#${id})" d="M${st.map(f => f1(px(f)) + "," + f1(e(f, 1))).join("L")}L${[...st].reverse().map(f => f1(px(f)) + "," + f1(e(f, 0))).join("L")}Z" fill="var(--rule)" opacity=".65"/>`;
+  }
+  for (const q of tk) s += `<line x1="${L}" x2="${W - Rr}" y1="${f1(Y(q))}" y2="${f1(Y(q))}" stroke="${q === 0 ? "var(--muted)" : "var(--grid)"}"${q === 0 ? ' stroke-opacity=".6"' : ""}/><text x="${L - 6}" y="${f1(Y(q) + 4)}" text-anchor="end" font-size="11" fill="var(--muted)">${esc(NUM(q))}%</text>`;
+  const ln = o => { let d = "", on = 0; for (let q = i; q <= n; q++) { const w = pc(o, q); if (w == null) { on = 0; continue; } d += (on ? "L" : "M") + f1(X(q)) + "," + f1(Y(w)); on = 1; } return d; };
+  s += `<line class="xh" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="var(--muted)" stroke-dasharray="2 3" style="opacity:0"/>`;
+  if (b != null) s += `<path d="${ln(bench)}" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="4 3"/>`;
+  s += `<path d="${ln(x)}" fill="none" stroke="var(--mark)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${f1(X(n))}" cy="${f1(Y(v))}" r="4" fill="var(--mark)" stroke="var(--paper)" stroke-width="2"/>`;
+  let y1 = Y(v), y2 = b != null ? Y(b) : null; if (y2 != null && Math.abs(y1 - y2) < 28) { const m = (y1 + y2) / 2, up = y1 <= y2 ? -14 : 14; y1 = m + up; y2 = m - up; }
+  const lim = q => Math.max(T + 2, Math.min(H - B - 12, q)), tag = (y, nm, val, w) => `<text x="${W - Rr + 9}" y="${f1(lim(y))}" font-size="11" fill="var(--muted)">${esc(trunc(nm, 9))}</text><text x="${W - Rr + 9}" y="${f1(lim(y) + 13)}" font-size="12.5" font-weight="${w}" fill="var(--ink)">${p1(val)}</text>`;
+  if (y2 != null && Math.abs(lim(y1) - lim(y2)) < 27) { if (lim(y1) > H / 2) { if (y1 > y2) y2 = lim(y1) - 28; else y1 = lim(y2) - 28; } else { if (y1 > y2) y1 = lim(y2) + 28; else y2 = lim(y1) + 28; } }
+  s += tag(y1, x.name, v, 700) + (y2 != null ? tag(y2, benchName(bench), b, 600) : "");
+  s += `<text x="${L}" y="${H - 5}" font-size="11" fill="var(--muted)">${esc(dAx(M.dates[i], k))}</text><text x="${W - Rr}" y="${H - 5}" font-size="11" text-anchor="end" fill="var(--muted)">${esc(dAx(M.dates[n], k))}</text><circle class="fd" r="4.5" cx="0" cy="0" fill="var(--ink)" stroke="var(--paper)" stroke-width="2" style="opacity:0"/>`;
+  const pts = []; for (let q = i; q <= n; q++) { const w = pc(x, q), u = pc(bench, q); if (w != null) pts.push({x:X(q), y:Y(w), t:p1(w) + (u != null ? ` · ${benchName(bench)} ${p1(u)}` : ""), s:dRel(M.dates[q] + "T12:00:00")}); }
+  return `<svg class="vs" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${x.name} ${p1(v)}${b != null ? `, ${benchName(bench)} ${p1(b)}` : ""}, ${PER_TXT[k]}`)}" ${svgPts(pts)}>${s}</svg>
+    <div class="key"><span><i></i>${esc(x.name)}</span>${b != null ? `<span><i class="ix"></i>${esc(cap(benchName(bench)))}</span>` : ""}${sd ? `<span><i class="nm"></i>Lo normal en ella</span>` : ""}</div>`;
+}
+// was the move ordinary for this stock? "normal" = where it would land about 2 times out of 3, from how it moved the year before
+function odd(M, x, per) {
+  const m = moves(M, x, per), k = per === "d1" ? "w1" : per, sd = x.sd?.[k]; if (m.v == null || !sd || m.short || per === "d1") return null;
+  const lo = sdBand(sd, 0), hi = sdBand(sd, 1); return {lo, hi, is:m.v > hi ? 1 : m.v < lo ? -1 : 0};
+}
+function sayHTML(M, x, per) {
+  const m = moves(M, x, per); if (m.v == null) return "";
+  const o = odd(M, x, per), d = m.b != null ? m.v - m.b : null;
+  return `<p class="say"><b>${p1(m.v)}</b> ${m.short && per !== "d1" ? "desde el " + esc(dRel(M.dates[m.i] + "T12:00:00")) + ", su primer precio aquí" : PER_TXT[per]}${d == null ? "" : Math.abs(d) < .1 ? `, igual que ${esc(artB(m.bench))}` : `, <b>${NUM(Math.round(Math.abs(d) * 10) / 10)} ${Math.round(Math.abs(d) * 10) === 10 ? "punto" : "puntos"} ${d > 0 ? "mejor" : "peor"}</b> que ${esc(artB(m.bench))}`}.${o ? ` Lo normal en ella es acabar entre ${p1(o.lo)} y ${p1(o.hi)}: ${o.is ? `esto <b>se sale por ${o.is > 0 ? "arriba" : "abajo"}</b>` : "está dentro"}.` : ""}</p>`;
+}
+const artB = b => b?.symbol === "BTC-USD" ? "bitcoin" : "el " + benchName(b);
+// a range with today's price on it (52 weeks, or what analysts expect)
+function rangeSVG(lo, hi, now, cur, mid, label) {
+  const W = 340, a = Math.min(lo, now), z = Math.max(hi, now), X = v => 8 + (v - a) / ((z - a) || 1) * (W - 16), y = 26, x = X(now);
+  const an = q => q < 60 ? "start" : q > W - 60 ? "end" : "middle", px = q => q < 60 ? Math.max(0, q - 8) : q > W - 60 ? Math.min(W, q + 8) : q;
+  return `<svg class="rng" viewBox="0 0 ${W} 50" role="img" aria-label="${esc(`${label}: de ${money(lo, cur)} a ${money(hi, cur)}${mid ? `, media ${money(mid, cur)}` : ""}; ahora ${money(now, cur)}`)}">
+    <rect x="${f1(X(lo))}" y="${y - 3}" width="${f1(X(hi) - X(lo))}" height="6" rx="3" fill="var(--rule)"/>${mid ? `<rect x="${f1(X(mid) - 1.5)}" y="${y - 8}" width="3" height="16" rx="1.5" fill="var(--ink)"/>` : ""}
+    <circle cx="${f1(x)}" cy="${y}" r="6" fill="var(--mark)" stroke="var(--paper)" stroke-width="2"/>
+    <text x="${f1(px(x))}" y="12" font-size="12" font-weight="700" text-anchor="${an(x)}" fill="var(--ink)">Ahora ${esc(money(now, cur))}</text>
+    <text x="${f1(X(lo) - 8 < 0 ? 0 : X(lo) - 8)}" y="47" font-size="11.5" fill="var(--muted)">${esc(money(lo, cur))}</text><text x="${f1(Math.min(W, X(hi) + 8))}" y="47" font-size="11.5" text-anchor="end" fill="var(--muted)">${esc(money(hi, cur))}</text>
+    ${mid && X(mid) > 80 && X(mid) < W - 80 ? `<text x="${f1(X(mid))}" y="47" font-size="11.5" text-anchor="middle" fill="var(--ink2)">media ${esc(money(mid, cur))}</text>` : ""}</svg>`;
+}
+// results against what was expected: hollow = expected, solid = what it reported
+function resultsSVG(rs, unit) {
+  const W = 340, H = 112, T = 20, B = 36, v = rs.flatMap(r => [r.exp, r.real]), lo = Math.min(...v), hi = Math.max(...v), pad = (hi - lo) * .15 || Math.abs(hi) * .1 || 1, Y = q => T + (hi + pad - q) / (hi - lo + 2 * pad) * (H - T - B), band = W / rs.length;
+  return `<svg class="rng" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(rs.map(r => `${r.q}: esperado ${NUM(r.exp, unit)}, real ${NUM(r.real, unit)}`).join("; "))}">${rs.map((r, i) => {
+    const x = band * (i + .5), d = r.real - r.exp, c = d < 0 ? "down" : "up";
+    return `<line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(Y(r.exp))}" y2="${f1(Y(r.real))}" stroke="var(--${c})" stroke-width="2"/><circle cx="${f1(x)}" cy="${f1(Y(r.exp))}" r="5" fill="var(--paper)" stroke="var(--muted)" stroke-width="2"/><circle cx="${f1(x)}" cy="${f1(Y(r.real))}" r="5.5" fill="var(--${c})" stroke="var(--paper)" stroke-width="1.5"/>
+      <text x="${f1(x)}" y="${H - 19}" text-anchor="middle" font-size="11.5" fill="var(--muted)">${esc(r.q)}</text><text x="${f1(x)}" y="${H - 4}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">${d === 0 ? "clavado" : (d > 0 ? "+" : "−") + NUM(Math.abs(+d.toPrecision(3)), unit)}</text>`;
+  }).join("")}</svg><p class="hint">Hueco: lo que se esperaba. Lleno: lo que ganó por acción.</p>`;
+}
+function expectHTML(e, x) {
+  if (!e) return "";
+  const now = x?.price, up = e.target && now ? (e.target / now - 1) * 100 : null, src = e.source ? `<a href="${esc(safeUrl(e.source.url))}" target="_blank" rel="noopener" data-src>${esc(e.source.name)}</a>` : "";
+  return (up != null && e.low && e.high ? `<div class="lbl">Lo que esperan los analistas a un año</div>${rangeSVG(e.low, e.high, now, x.cur, e.target, "Analistas")}<p class="hint">Su media está un ${NUM(Math.round(Math.abs(up)))} % ${up >= 0 ? "por encima" : "por debajo"} del precio de hoy${e.n ? ` (${esc(e.n)} analistas)` : ""}. Fallan a menudo: es una referencia, no un destino. ${src}, ${esc(dRel(e.asof + "T12:00:00"))}.</p>` : "") +
+    (e.results?.length ? `<div class="lbl">Resultados frente a lo esperado</div>${resultsSVG(e.results, e.unit || "")}${e.results_source ? `<p class="hint">Fuente: <a href="${esc(safeUrl(e.results_source.url))}" target="_blank" rel="noopener" data-src>${esc(e.results_source.name)}</a>.</p>` : ""}` : "") +
+    (e.next?.d ? `<p class="say"><b>Próximos resultados:</b> ${esc(dRel(e.next.d + "T12:00:00"))}${e.next.exp ? ". " + inline(esc(e.next.exp)) : ""}</p>` : "");
+}
+function rowHTML(x, per) {
+  const {M} = S.cartera, h = M?.holdings.find(o => o.ticker === x.ticker), t = STANCE[x.stance] || STANCE.mantener, m = h && moves(M, h, per), open = S.openTk?.has(x.ticker);
+  return `<article class="item hrow${open ? " open" : ""}" data-id="${esc(x.id)}" data-tk="${esc(x.ticker)}">
+    <button class="hb" type="button" aria-expanded="${!!open}"><span><b>${esc(x.name)}</b><small>${x.stance !== "mantener" ? `<em class="${t[1]}">${t[0]}</em> · ` : ""}${esc(h ? money(h.price, h.cur) : x.price || "")}</small></span>
+      <span>${h ? sparkSVG(M, h, per, m.bench) : ""}</span>
+      <span class="hc">${m?.v != null ? `<b class="${dirCls(m.v)}">${p1(m.v)}</b>${m.b != null ? `<small>${esc({"^GSPC":"S&P", "^IBEX":"IBEX", "BTC-USD":"BTC"}[h.bench] || "índice")} ${p1(m.b)}</small>` : ""}` : `<small>${M ? "sin datos" : "ver"}</small>`}</span></button>
+    <div class="hd-in" ${open ? "" : "hidden"}>${open ? holdHTML(x, h, per) : ""}</div></article>`;
+}
+function holdHTML(x, h, per) {
+  const {M, E} = S.cartera, r = reactions[x.id] || "";
+  return (h ? vsSVG(M, h, per) + sayHTML(M, h, per) + `<div class="lbl">Entre su mínimo y su máximo de un año</div>${rangeSVG(h.lo, h.hi, h.price, h.cur, null, "52 semanas")}` : "") + expectHTML(E[x.ticker], h) +
+    `<h4>${esc(x.title || "Lo que pienso")}</h4>${CONV[x.conviction] ? `<div class="tags" style="margin:0 0 6px">${stanceTag(x.stance)}<span class="muted">${CONV[x.conviction]}</span></div>` : ""}<p style="font-size:17px">${inline(esc(x.summary || ""))}</p>${viewFacts(x)}
+    ${x.sources?.length ? `<div class="srcs">${x.sources.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-src>${esc(s.name || host(s.url))}</a>`).join("<span>·</span>")}</div>` : ""}
+    <div class="react" role="group" aria-label="¿Te sirve esta opinión?">${[["up", "Me sirve"], ["down", "No me convence"], ["more", "Más sobre esto"]].map(([k, l]) => `<button data-r="${k}" aria-pressed="${r === k}">${l}</button>`).join("")}</div>`;
+}
+const IDX_ES = {"^GSPC":"S&P 500", "^IXIC":"Nasdaq", "^IBEX":"IBEX 35", "^STOXX50E":"Euro Stoxx 50", "^VIX":"Miedo (VIX)", "^TNX":"Bono EE. UU. 10a", "DX-Y.NYB":"Dólar", "EURUSD=X":"Euro/dólar", "BZ=F":"Brent", "GC=F":"Oro", "HG=F":"Cobre"};
+function tileHTML(M, x, per) {
+  const {i, n} = span(M, x, per), rate = x.symbol === "^TNX", v = per === "d1" ? x.d1 : chg(x, i, n), diff = rate ? (per === "d1" ? x.s[n] - x.s[n] / (1 + x.d1 / 100) : x.s[n] - x.s[i]) : null, idx = /^\^(GSPC|IXIC|IBEX|STOXX)/.test(x.symbol);
+  return `<div class="tile"><div class="l">${esc(IDX_ES[x.symbol] || x.name)}</div><div class="v">${esc(x.symbol === "EURUSD=X" ? x.price.toLocaleString("es-ES", {minimumFractionDigits:3, maximumFractionDigits:3}) : NUM(x.price, rate ? " %" : /=F$/.test(x.symbol) ? " $" : ""))}</div><div class="c ${idx && v != null ? dirCls(v) : ""}">${rate ? `${diff >= 0 ? "+" : "−"}${NUM(Math.abs(Math.round(diff * 100) / 100))} puntos` : v == null ? "" : p1(v)}</div>${sparkSVG(M, x, per)}</div>`;
+}
+function marketHTML(per) { // everything that changes with the period
+  const {M, d} = S.cartera, views = d.views || [], val = x => { const h = M?.holdings.find(o => o.ticker === x.ticker), v = h && moves(M, h, per).v; return v ?? -1e9; };
+  const hot = views.filter(x => x.stance !== "mantener" || x.changed), calm = views.filter(x => !hot.includes(x)), sort = xs => M ? [...xs].sort((a, b) => val(b) - val(a)) : xs;
+  let top = "";
+  if (M) {
+    const ms = M.holdings.map(h => ({h, ...moves(M, h, per), o:odd(M, h, per)})).filter(m => m.v != null), up = ms.filter(m => m.v > 0).length, cmp = ms.filter(m => m.b != null), beat = cmp.filter(m => m.v > m.b).length, out = ms.filter(m => m.o?.is);
+    top = `<p class="mk-big">Suben ${up} de ${ms.length}, y ${beat} ${beat === 1 ? "le gana" : "le ganan"} a su índice.</p>${colsSVG(M, per)}
+      ${out.length ? `<p class="say" style="font:15px/1.5 var(--sans);color:var(--ink2);margin-top:12px"><b>Fuera de lo normal ${PER_TXT[per]}:</b> ${out.sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 5).map(m => `${esc(m.h.name)} ${m.o.is > 0 ? "↑" : "↓"}`).join(", ")}. El resto se mueve como suele.</p>` : per !== "d1" ? `<p class="hint" style="margin-top:12px">Ninguna se sale de lo que suele moverse.</p>` : ""}
+      <div class="tiles" tabindex="0" role="group" aria-label="Índices y materias primas">${M.indices.map(x => tileHTML(M, x, per)).join("")}</div>`;
+  }
+  const key = M ? `<div class="key"><span><i></i>Tu acción</span><span><i class="ix"></i>Su índice</span></div>` : "";
+  return top + (hot.length ? `<section class="sec"><h2 class="kicker rule">A vigilar</h2>${key}${sort(hot).map(x => rowHTML(x, per)).join("")}</section>` : "") +
+    (calm.length ? `<section class="sec"><h2 class="kicker rule">${hot.length ? "Sin cambios" : "Hoy no tocaría nada"}</h2>${hot.length ? "" : key}${sort(calm).map(x => rowHTML(x, per)).join("")}</section>` : "");
+}
+document.addEventListener("click", e => {
+  const pb = e.target.closest("[data-per]"), hb = e.target.closest(".hb");
+  if (pb) {
+    LS.set("per", pb.dataset.per); Sig.add("period", {v:pb.dataset.per});
+    $$("[data-per]").forEach(b => b.setAttribute("aria-pressed", String(b === pb)));
+    const x = $(".tiles")?.scrollLeft; $("#mkt").innerHTML = marketHTML(pb.dataset.per); if (x) $(".tiles").scrollLeft = x;
+    return;
+  }
+  if (!hb) return;
+  const it = hb.closest(".hrow"), tk = it.dataset.tk, x = S.cartera.d.views.find(v => v.ticker === tk), on = !it.classList.contains("open"), box = $(".hd-in", it);
+  S.openTk ||= new Set(); S.openTk[on ? "add" : "delete"](tk);
+  it.classList.toggle("open", on); hb.setAttribute("aria-expanded", String(on)); box.hidden = !on;
+  box.innerHTML = on ? holdHTML(x, S.cartera.M?.holdings.find(o => o.ticker === tk), perNow()) : "";
+  if (on) Sig.add("expand", {id:x.id, how:"card"});
+  Dwell.pause(); Dwell.observe($$("#v-cartera .item.open"));
+});
 async function showCartera(date) {
   const v = $("#v-cartera");
-  const head = `<header class="page-h"><div class="kicker">El Parte</div><h1>Cartera</h1><p>Lo que haría un amigo que sigue la macro cada día.</p></header>`;
+  const head = `<header class="page-h"><div class="kicker">El Parte</div><h1>Cartera</h1></header>`;
   const foot = `<p class="hint" style="margin:30px 0 8px">Es una opinión informada, no asesoramiento financiero: no sabe cuánto tienes de cada cosa, a qué precio compraste ni qué pagarías de impuestos. ¿Dudas con una acción? <a href="#buzon">Pregúntale en el Buzón</a> (es público: no pongas cantidades).</p>`;
   try {
     const test = qfile("cartera"), last = await latestNote(), d0 = date && S.notesIdx.some(x => x.date === date) ? date : last?.date;
     if (!d0 && !test) { v.innerHTML = head + `<p class="empty">La primera nota está en camino. Llega de lunes a viernes a las 5:52.</p>` + foot; return; }
-    const [d, L] = await Promise.all([getJSON(test || `cartera/${d0}.json`), getJSON(qfile("calls") || "cartera/calls.json").catch(() => ({calls:[]}))]);
-    const views = d.views || [], main = views.filter(x => x.stance !== "mantener" || x.changed), rest = views.filter(x => !main.includes(x));
+    const past = !!date && !!last && d0 !== last.date;
+    const [d, L, M0, E] = await Promise.all([getJSON(test || `cartera/${d0}.json`), getJSON(qfile("calls") || "cartera/calls.json").catch(() => ({calls:[]})), loadMarket(), getJSON(qfile("expect") || "cartera/expect.json").then(x => x.stocks || {}, () => ({}))]);
+    const M = past ? null : M0, per = perNow(); // an old note next to today's prices would mislead
+    S.cartera = {d, M, E:past ? {} : E};
     const calls = L.calls || [], closed = calls.filter(c => c.status === "cerrada" && c.result).sort((a, b) => b.result.date.localeCompare(a.result.date)), open = calls.filter(c => c.status === "abierta");
     const good = closed.filter(c => c.result.verdict === "acertó").length, bad = closed.filter(c => c.result.verdict === "falló").length;
     const callRow = (c, right, sub) => `<li><div class="hd"><div class="t">${esc(STANCE[c.stance]?.[0] || c.stance)} ${esc(c.name)}</div><span>${right}</span></div><div class="s">${sub}</div></li>`;
-    const old = S.notesIdx.filter(x => x.date !== d.date).slice(0, 7);
-    v.innerHTML = head + (date && last && date !== last.date ? `<a class="banner" href="#cartera">Nota anterior · Ver la última</a>` : "") +
-      `<p class="lede">${inline(esc(d.headline))}</p><p class="stampline">${esc(dShort(d.date))}${d.prices_asof ? " · precios: " + esc(d.prices_asof) : ""}</p>` +
-      (d.mood ? `<div class="md" style="margin-top:14px">${md(d.mood)}</div>` : "") +
+    const old = S.notesIdx.filter(x => x.date !== d.date).slice(0, 7), fold = (t, n, body) => `<details class="fold"><summary><span>${t}${n ? `<small>${n}</small>` : ""}</span></summary><div>${body}</div></details>`;
+    const today = madrid().date, cal = (d.calendar || []).filter(x => x.d >= (past ? d.date : today)).sort((a, b) => a.d.localeCompare(b.d)), inD = x => { const n = Math.round((new Date(x) - new Date(today)) / 864e5); return n === 0 ? "hoy" : n === 1 ? "mañana" : `en ${n} días`; };
+    v.innerHTML = head + (past ? `<a class="banner" href="#cartera">Nota anterior · Ver la última</a>` : "") +
+      `<p class="lede">${inline(esc(d.headline))}</p><p class="stampline">${esc(dShort(d.date))} · ${M ? "gráficos: " + esc(asofES(M)) : d.prices_asof ? "precios: " + esc(d.prices_asof) : ""}</p>` +
+      (d.mood ? `<details class="more"><summary>Leer la nota completa</summary><div class="md">${md(d.mood)}</div></details>` : "") +
       (d.answers?.length ? `<section class="block"><h2 class="kicker rule">Me preguntaste</h2><ul class="rowlist">${d.answers.map(x => `<li><div class="t">${esc(x.q)}</div><div class="s">${inline(esc(x.a))}</div></li>`).join("")}</ul></section>` : "") +
-      (main.length ? `<section class="sec"><h2 class="kicker rule">Qué haría yo</h2>${main.map(viewHTML).join("")}</section>` : `<section class="block"><h2 class="kicker rule">Qué haría yo</h2><p class="score">Hoy, nada. No tocar también es una decisión.</p></section>`) +
-      (rest.length ? `<section class="block"><h2 class="kicker rule">Sin cambios</h2><ul class="rowlist">${rest.map(x => `<li><details class="hold"><summary><div class="hd"><div class="t">${esc(x.name)}</div><span>${esc(x.price || "")}</span></div><div class="s">${inline(esc(x.summary || ""))}</div></summary>${viewFacts(x)}</details></li>`).join("")}</ul></section>` : "") +
-      (d.macro?.length ? `<section class="block"><h2 class="kicker rule">La macro, para ti</h2><ul class="rowlist">${d.macro.map(x => `<li><div class="hd"><div class="t">${esc(x.label)}</div><span>${esc(x.now)}</span></div><div class="s">${inline(esc(x.means))}</div></li>`).join("")}</ul></section>` : "") +
-      (d.risks?.length ? `<section class="block"><h2 class="kicker rule">Riesgos de tu cartera</h2><ul class="rowlist">${d.risks.map(x => `<li><div class="t">${inline(esc(x))}</div></li>`).join("")}</ul></section>` : "") +
-      (d.calendar?.length ? `<section class="block"><h2 class="kicker rule">Fechas que vienen</h2><ul class="rowlist">${d.calendar.map(x => `<li><div class="hd"><div class="t">${esc(x.t)}</div><span>${esc(dShort(x.d))}</span></div></li>`).join("")}</ul></section>` : "") +
-      (calls.length ? `<section class="block"><h2 class="kicker rule">¿Acierta?</h2><p class="score">${closed.length ? `De ${closed.length} ${closed.length === 1 ? "opinión cerrada" : "opiniones cerradas"}: ${good} ${good === 1 ? "acierto" : "aciertos"}, ${bad} ${bad === 1 ? "fallo" : "fallos"}${closed.length - good - bad ? ` y ${closed.length - good - bad} en tablas` : ""}.` : "Todavía no hay opiniones cerradas. Cada una se revisa en su fecha y se compara con su índice."}</p><ul class="rowlist">${closed.slice(0, 6).map(c => callRow(c, `${esc(cap(c.result.verdict))} · ${esc(pctES(c.result.pct))}`, `Índice: ${esc(pctES(c.result.bench_pct) || "sin dato")}. ${inline(esc(c.result.lesson || ""))}`)).join("")}${open.map(c => callRow(c, "Abierta", `Desde el ${esc(dShort(c.opened).toLowerCase())}, se revisa el ${esc(dShort(c.review).toLowerCase())}. ${inline(esc(c.thesis || ""))}`)).join("")}</ul></section>` : "") +
-      (old.length ? `<section class="block"><h2 class="kicker rule">Notas anteriores</h2><ul class="rowlist">${old.map(x => `<li><a href="#cartera/${esc(x.date)}"><div class="t">${esc(x.headline)}</div><div class="s">${esc(dShort(x.date))}</div></a></li>`).join("")}</ul></section>` : "") + foot;
+      (M ? `<div class="per"><div class="in" role="group" aria-label="Periodo">${PER.map(([k, l]) => `<button type="button" data-per="${k}" aria-pressed="${k === per}">${l}</button>`).join("")}</div></div>` : "") +
+      `<div id="mkt">${marketHTML(per)}</div>` +
+      (cal.length ? `<section class="block"><h2 class="kicker rule">Fechas que vienen</h2><ul class="cal">${cal.map(x => { const q = new Date(x.d + "T12:00:00"); return `<li><time datetime="${esc(x.d)}">${esc(q.toLocaleDateString("es-ES", {month:"short"}).replace(".", ""))}<b>${q.getDate()}</b></time><div><p>${esc(x.t)}</p>${past ? "" : `<small>${inD(x.d)}</small>`}</div></li>`; }).join("")}</ul></section>` : "") +
+      `<section class="block"><h2 class="kicker rule">Para entenderlo mejor</h2>` +
+      (d.macro?.length ? fold("La macro, para ti", "", `<ul class="rowlist">${d.macro.map(x => `<li><div class="hd"><div class="t">${esc(x.label)}</div><span>${esc(x.now)}</span></div><div class="s">${inline(esc(x.means))}</div></li>`).join("")}</ul>`) : "") +
+      (d.risks?.length ? fold("Riesgos de tu cartera", "", `<ul class="rowlist">${d.risks.map(x => `<li><div class="t">${inline(esc(x))}</div></li>`).join("")}</ul>`) : "") +
+      fold("¿Acierta el asesor?", closed.length ? `${good} ${good === 1 ? "acierto" : "aciertos"}, ${bad} ${bad === 1 ? "fallo" : "fallos"} de ${closed.length}` : open.length ? `${open.length} ${open.length === 1 ? "opinión abierta" : "opiniones abiertas"}` : "Aún no ha dicho de comprar ni vender nada", `<p class="score" style="margin-top:0">${closed.length ? `De ${closed.length} ${closed.length === 1 ? "opinión cerrada" : "opiniones cerradas"}: ${good} ${good === 1 ? "acierto" : "aciertos"}, ${bad} ${bad === 1 ? "fallo" : "fallos"}${closed.length - good - bad ? ` y ${closed.length - good - bad} en tablas` : ""}.` : "Cada vez que diga de comprar o vender, se revisa en su fecha y se compara con su índice."}</p><ul class="rowlist">${closed.slice(0, 6).map(c => callRow(c, `${esc(cap(c.result.verdict))} · ${esc(pctES(c.result.pct))}`, `Índice: ${esc(pctES(c.result.bench_pct) || "sin dato")}. ${inline(esc(c.result.lesson || ""))}`)).join("")}${open.map(c => callRow(c, "Abierta", `Desde el ${esc(dShort(c.opened).toLowerCase())}, se revisa el ${esc(dShort(c.review).toLowerCase())}. ${inline(esc(c.thesis || ""))}`)).join("")}</ul>`) +
+      (old.length ? fold("Notas anteriores", "", `<ul class="rowlist">${old.map(x => `<li><a href="#cartera/${esc(x.date)}"><div class="t">${esc(x.headline)}</div><div class="s">${esc(dShort(x.date))}</div></a></li>`).join("")}</ul>`) : "") + `</section>` + foot;
     if (last && d0 === last.date) { LS.set("carteraSeen", last.date); dots(); }
-    Dwell.observe($$(".item", v));
+    Dwell.observe($$(".item.open", v));
   } catch (e) { console.warn(e); v.innerHTML = head + `<p class="empty">No se ha podido cargar la nota.</p>` + foot; }
 }
+
 // a dot on the tab when there's a scan or a note he hasn't opened
 async function dots() {
-  for (const [tab, get, key, seen] of [["radar", latestScan, "id", "radarSeen"], ["cartera", latestNote, "date", "carteraSeen"], ["aula", latestAula, "updated", "aulaSeen"]]) {
+  for (const [tab, get, key, seen] of [["cartera", latestNote, "date", "carteraSeen"], ["aula", latestAula, "updated", "aulaSeen"]]) {
     const x = await get().catch(() => null), a = $(`.tabbar a[data-tab="${tab}"]`);
     let b = $(".bdg", a);
     const on = !!x && LS.get(seen, "") !== x[key];
@@ -791,12 +1060,12 @@ async function dots() {
     if (b) b.hidden = !on;
   }
 }
-// on the front page: one line each from the latest scan and the latest note, only while they're fresh
+// on the front page: what the other tabs have for him today, only while it's fresh
 async function fastStrip() {
-  const [g, n, au] = await Promise.all([latestScan().catch(() => null), latestNote().catch(() => null), latestAula().catch(() => null)]), el = $("#fast"); if (!el) return;
-  const rows = [];
-  if (g && Date.now() - new Date(g.at) < 14 * 3600e3) rows.push(`<a href="#radar"><b>Radar · ${esc(whenES2(g.at))}</b>${inline(esc(g.summary))}</a>`);
-  if (n && n.date === madrid().date) rows.push(`<a href="#cartera"><b>Cartera</b>${inline(esc(n.headline))}</a>`);
+  const [n, au, M] = await Promise.all([latestNote().catch(() => null), latestAula().catch(() => null), loadMarket()]), el = $("#fast"); if (!el) return;
+  const rows = [], fresh = n && n.date === madrid().date;
+  if (!GHT.token() && Sig.q.length > 5) rows.push(`<a class="warn" href="#buzon/conectar" lang="en"><b>Not connected</b>The editor isn't receiving your reactions. They're safe on this phone; reconnecting takes a minute ›</a>`);
+  if (fresh || M) rows.push(`<a href="#cartera"><b>Cartera${M ? " · " + esc(asofES(M)) : ""}</b>${fresh ? `<span class="clip">${inline(esc(n.headline))}</span>` : ""}${M ? colsSVG(M, "d1") : ""}</a>`);
   if (au) { // questions due today, or else a lesson written in the last day
     const st = LS.get("aula", {}), due = Object.values(st.cards || {}).filter(c => c.due <= madrid().date).length;
     const nl = (au.nodes || []).filter(x => x.lesson && !st.done?.[x.id] && Date.now() - new Date(x.updated) < 26 * 3600e3)[0];
@@ -829,7 +1098,7 @@ async function showIdeas() {
   const n = ideas.length, grow = ideas.filter(i => group(i) === "grow").length;
   v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Ideas</h1><p>${n ? `${n} ${n === 1 ? "idea" : "ideas"}${grow ? ` · ${grow} creciendo` : ""}. ` : ""}Lo que te gusta se desarrolla al día siguiente; lo que no, se aparca.</p></header>` +
     (S.threads?.length ? `<section class="block"><h2 class="kicker rule">Tus hilos</h2><ul class="rowlist">${S.threads.map(t => `<li><a href="#hilos/${encodeURIComponent(t.id)}"><div class="t">${esc(t.title)} ›</div></a></li>`).join("")}</ul></section>` : "") +
-    (n ? G.map(([k, t]) => { const xs = ideas.filter(i => group(i) === k); return xs.length ? `<section class="sec"><h2 class="kicker rule">${t}</h2>${xs.map(card).join("")}</section>` : ""; }).join("")
+    (n ? G.map(([k, t]) => { const xs = ideas.filter(i => group(i) === k); if (!xs.length) return ""; return k === "rest" ? `<details class="fold" style="margin-top:28px"><summary><span>${t} (${xs.length})</span></summary><div>${xs.map(card).join("")}</div></details>` : `<section class="sec"><h2 class="kicker rule">${t}</h2>${xs.map(card).join("")}</section>`; }).join("")
        : `<p class="empty">Aún no hay ideas. La mesa de ideas propone las primeras esta noche; aparecerán aquí y en la edición, y podrás puntuarlas.</p>`);
 }
 
@@ -876,35 +1145,45 @@ async function showArchive() {
   try {
     if (!S.index) S.index = await getJSON("editions/index.json");
     const list = S.index.editions || [];
-    v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Archivo</h1><p>${list.length ? list.length + (list.length === 1 ? " edición" : " ediciones") : "Aún no hay ediciones"}.</p></header>` +
+    v.innerHTML = `<a class="back" href="#buzon">‹ Buzón y más</a><header class="page-h" style="padding-top:8px"><h1>Archivo</h1><p>${list.length ? list.length + (list.length === 1 ? " edición" : " ediciones") : "Aún no hay ediciones"}.</p></header>` +
       `<ul class="tlist">${list.map((e, i) => `<li><a href="${i === 0 ? "#hoy" : "#ed/" + e.date}"><h3>${esc(dShort(e.date))} · nº ${esc(e.number)}</h3>${e.lead ? `<p>${inline(esc(e.lead))}</p>` : ""}<small>${esc(e.items ?? "")} piezas${i === 0 ? " · la de hoy" : ""}</small></a></li>`).join("")}</ul>`;
   } catch (e) { v.innerHTML = `<p class="empty">No se ha podido cargar el archivo.</p>`; }
 }
 
 /* ---------- Buzón ---------- */
-function showMailbox() {
+const mailForm = () => `<form class="mail"><textarea placeholder="Una idea, un tema nuevo, «menos de esto», una pregunta…" aria-label="Mensaje al editor"></textarea>
+    <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${GHT.token() ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div></form>`;
+function showMailbox(arg) {
   const v = $("#v-buzon");
-  const t = GHT.token();
+  const seg = (attr, label, cur, xs) => `<div class="seg" role="group" aria-label="${label}">${xs.map(([k, l]) => `<button data-${attr}="${k}" aria-pressed="${String(cur) === String(k)}">${l}</button>`).join("")}</div>`;
   v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Buzón</h1><p>Escribe al editor. Lo lee cada noche y te contesta.</p></header>
-  <form class="block" id="mail" style="margin-top:22px">
-    <textarea id="mailtext" placeholder="Una idea, un tema nuevo, «menos de esto», una pregunta…" aria-label="Mensaje al editor"></textarea>
-    <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${t ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div>
-  </form>
+  <div style="margin-top:18px">${mailForm()}</div>
   <section class="block"><h2 class="kicker rule">Tus mensajes</h2><ul class="msgs" id="msgs"><li class="hint">Cargando…</li></ul><details class="oldmsgs" id="oldmsgs" hidden><summary></summary><ul class="msgs"></ul></details></section>
   <section class="block" id="props-wrap" hidden><h2 class="kicker rule">Propuestas para ti</h2><ul class="msgs" id="props"></ul></section>
-  <section class="block"><h2 class="kicker rule">Novedades</h2><div class="md" id="news"><p class="hint">Cargando…</p></div></section>
-  <section class="block"><h2 class="kicker rule">Lo que el editor sabe de ti</h2><div class="md" id="reader"><p class="hint">Cargando…</p></div></section>
-  <section class="block"><h2 class="kicker rule">Appearance</h2><div class="seg" id="themeseg" role="group" aria-label="Appearance">${[["auto", "Auto"], ["light", "Light"], ["dark", "Dark"]].map(([k, l]) => `<button data-theme-set="${k}" aria-pressed="${(LS.get("theme", "") || "auto") === k}">${l}</button>`).join("")}</div><p class="hint" style="margin-top:8px">Auto follows your phone. The moon/sun next to “Madrid” on the front page switches too.</p></section>
-  <section class="block"><h2 class="kicker rule">Connect GitHub</h2><div id="conn"></div></section>
-  <section class="block"><h2 class="kicker rule">How it works</h2><div class="md">
+  <section class="block"><h2 class="kicker rule">Más de El Parte</h2><ul class="menu">
+    <li><a href="#archivo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="4.5" rx="1"/><path d="M5 9v10.5h14V9M10 13h4"/></svg><span><b>Archivo</b><small>Las ediciones anteriores</small></span></a></li>
+    <li><a href="#radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg><span><b>Radar</b><small>Lo que sigue, y si acierta</small></span></a></li>
+    <li><a href="#redaccion"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.3"/><circle cx="5.2" cy="18.5" r="2.3"/><circle cx="18.8" cy="18.5" r="2.3"/><path d="M11 7l-4.8 9.3M13 7l4.8 9.3M7.6 18.5h8.8"/></svg><span><b>Redacción</b><small>Who makes your paper, when and how</small></span></a></li>
+  </ul></section>
+  <section class="block" lang="en"><h2 class="kicker rule">Settings</h2>
+    <div class="set">Text size${seg("size", "Text size", LS.get("size", 1), [[1, "Normal"], [1.12, "Large"], [1.25, "Larger"]])}</div>
+    <div class="set">Stories in Hoy${seg("read", "Stories in Hoy", LS.get("read", "brief"), [["brief", "Headlines first"], ["full", "All open"]])}</div>
+    <div class="set">Appearance${seg("theme-set", "Appearance", LS.get("theme", "") || "auto", [["auto", "Auto"], ["light", "Light"], ["dark", "Dark"]])}</div>
+  </section>
+  <section class="block" id="conectar" lang="en"><h2 class="kicker rule">Connect GitHub</h2><div id="conn" style="margin-top:10px"></div></section>
+  <section class="block"><h2 class="kicker rule">Sobre El Parte</h2>
+    <details class="fold"><summary><span>Lo que el editor sabe de ti</span></summary><div class="md" id="reader"><p class="hint">Cargando…</p></div></details>
+    <details class="fold"><summary><span>Novedades</span></summary><div class="md" id="news"><p class="hint">Cargando…</p></div></details>
+    <details class="fold" lang="en"><summary><span>How it works</span></summary><div class="md">
     <p>Every night around 2:15, <strong>the reporter</strong> splits the reading among several helpers, one per beat, runs the ideas desk and leaves the candidates on the desk. Around 4:45 <strong>the editor</strong> judges them: drops repeats, weak stories and anything that doesn't add to your day, and publishes the edition. Each story stays in the language of its source; nothing is translated for the sake of it.</p>
-    <p>The editor learns from how you use El Parte: what you read and for how long, what you open, which stories you <strong>swipe right</strong> (like) or <strong>left</strong> (less of this), which ones you <strong>double-tap</strong> (more of this, dig deeper, in blue), how you rate ideas and what you write here. Any of those marks the story as read: it folds into one line, and when a whole section is read it folds too. The chips at the top show what's left in each section, and the number on <em>Hoy</em> what's left in the edition. It uses all that to coach the reporter and the ideas desk.</p>
-    <p>Twice a day, <strong>the radar</strong> looks for what's starting to move in X's trend lists, forums and the press, and follows it to see whether it was really something. On weekdays <strong>the adviser</strong> turns the macro picture and the news into an opinion on your holdings, has a sceptic attack it, and keeps score of its own calls. It's a friend's view, not financial advice.</p>
+    <p>The editor learns from how you use El Parte: what you read and for how long, what you open, which stories you <strong>swipe right</strong> (like) or <strong>left</strong> (less of this), which ones you <strong>double-tap</strong> (more of this, dig deeper, in blue), how you rate ideas and what you write here. Any of those marks the story as read: it folds into one line, and when a whole section is read it folds too. Stories arrive as headlines: tap one to read it. The chips show what's left in each section, and the number on <em>Hoy</em> what's left today. It uses all that to coach the reporter and the ideas desk.</p>
+    <p>Twice a day, <strong>the radar</strong> looks for what's starting to move in X's trend lists, forums and the press, and follows it to see whether it was really something; what it finds after the edition lands in <em>Hoy</em>. On weekdays <strong>the adviser</strong> turns the macro picture and the news into an opinion on your holdings, has a sceptic attack it, and keeps score of its own calls. It's a friend's view, not financial advice.</p>
     <p>In <a href="#aula">Aula</a>, <strong>the teacher</strong> turns advanced maths, cryptography, neural networks and physics into short visual lessons. Every night it reads what you got right and wrong, reworks what didn't land and writes what you need next. Questions come back over days and weeks so they stick.</p>
     <p>On Friday afternoons, before your weekly usage resets, <strong>the architect</strong> looks at the whole week and improves the app and how the team works. No agent edits its own instructions; every change shows up under <em>Novedades</em>.</p>
     <p>See it all, visually, in <a href="#redaccion">Redacción</a>.</p>
     <p>Everything lives on GitHub: <a href="https://github.com/${OWNER}/${REPO}">${OWNER}/${REPO}</a>. Your interests are in <a href="https://github.com/${OWNER}/${REPO}/blob/main/ME.md">ME.md</a>: edit it whenever you like.</p>
-  </div></section>`;
+  </div></details></section>`;
+  if (arg === "conectar") $("#conectar").scrollIntoView();
   renderConn();
   getText("memory/reader.md").then(t => $("#reader").innerHTML = md(t.replace(/^\s*#\s[^\n]*\n/, ""))).catch(() => $("#reader").innerHTML = `<p class="hint">No disponible.</p>`);
   getText("CHANGELOG.md").then(t => {
@@ -918,7 +1197,6 @@ function showMailbox() {
     $("#props").innerHTML = list.map(i => `<li><a href="${esc(i.html_url)}" target="_blank" rel="noopener"><div class="t">${esc(i.title)}</div><div class="s">Del arquitecto · ${esc(dRel(i.created_at))} · respóndele en GitHub</div></a></li>`).join("");
     $("#props-wrap").hidden = false;
   }).catch(() => {});
-  $("#mail").addEventListener("submit", sendMail);
 }
 function renderConn() {
   const c = $("#conn"); if (!c) return;
@@ -971,15 +1249,16 @@ async function loadMsgs() {
     $("ul", old).innerHTML = past.map(row).join("");
   } catch { ul.innerHTML = `<li class="hint">No se han podido cargar.</li>`; }
 }
+document.addEventListener("submit", e => { if (e.target.matches?.(".mail")) sendMail(e); });
 async function sendMail(ev) {
   ev.preventDefault();
-  const text = $("#mailtext").value.trim(); if (!text) return;
+  const ta = $("textarea", ev.target), text = ta.value.trim(); if (!text) return;
   const title = text.split("\n")[0].slice(0, 80) + (text.split("\n")[0].length > 80 ? "…" : "");
   const body = text + "\n\n_Enviado desde El Parte._";
   if (GHT.token()) {
     try {
       await GHT.api("/issues", {method:"POST", body:JSON.stringify({title, body, labels:["buzon"]})});
-      $("#mailtext").value = ""; toast("Enviado. El editor lo leerá esta noche."); loadMsgs();
+      ta.value = ""; toast("Enviado. El editor lo leerá esta noche."); loadMsgs();
     } catch { toast("No se ha podido enviar. Inténtalo de nuevo."); }
   } else {
     const u = `https://github.com/${OWNER}/${REPO}/issues/new?labels=buzon&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
@@ -1514,7 +1793,7 @@ async function showTeam() {
   const st = await liveStatus(team, list, now).catch(() => ({live:null}));
   const edToday = list[0]?.date === now.date;
   S.selNode ||= st.live || "reporter";
-  v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Redacción</h1><p>Who makes your paper, when, and how. Tap any part of the diagram.</p></header>
+  v.innerHTML = `<a class="back" href="#buzon">‹ Buzón y más</a><header class="page-h" style="padding-top:8px"><h1>Redacción</h1><p>Who makes your paper, when, and how. Tap any part of the diagram.</p></header>
     <section class="night">
       <div class="kicker">The night shift</div>
       <h2>How El Parte gets made</h2>
@@ -1549,6 +1828,24 @@ function pickNode(el) {
 }
 document.addEventListener("click", e => { const n = e.target.closest?.(".flow .nd"); if (n) pickNode(n); });
 document.addEventListener("keydown", e => { const n = e.target.closest?.(".flow .nd"); if (n && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pickNode(n); } });
+
+/* ---------- Reading comfort ---------- */
+function setRead(m) {
+  LS.set("read", m); Sig.add("reading", {v:m});
+  $$(".item:not(.hrow)").forEach((it, i) => { it.classList.toggle("brief", m !== "full" && it !== $("#v-hoy .isec .item")); if (!it.classList.contains("done")) it.classList.remove("open"); });
+  $$("[data-readall]").forEach(b => b.textContent = m === "full" ? "Solo titulares" : "Abrir todo");
+  const v = $("#v-hoy"); if (v.dataset.key) v.dataset.key = v.dataset.key.split("|")[0] + "|" + m;
+  $$("[data-read]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.read === m)));
+}
+function setSize(z) {
+  LS.set("size", +z); document.documentElement.style.setProperty("--zoom", z); Sig.add("size", {v:+z});
+  $$("[data-size]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.size === +z)));
+}
+document.addEventListener("click", e => {
+  const z = e.target.closest("[data-size]"), r = e.target.closest("[data-read]"), t = e.target.closest(".tabbar a.on");
+  if (z) setSize(z.dataset.size); else if (r) setRead(r.dataset.read);
+  else if (t && t.hash === (location.hash || "#hoy")) { e.preventDefault(); scrollTo({top:0, behavior:reduceMotion() ? "auto" : "smooth"}); }
+});
 
 /* ---------- Theme ---------- */
 const effTheme = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -1595,10 +1892,11 @@ function syncItem(it, anim) {
   const st = $(".rstate", it);
   if (st) { st.dataset.r = r; st.hidden = !r; st.innerHTML = pillIn(r, w ? (RATE.find(x => x[0] === ratingOf(w.dataset.idea)) || [])[1] : RLBL[r]); }
   const fold = () => {
+    if (it.classList.contains("hrow")) return; // holdings stay put
     const d = !!stateOf(it);
     if (d === it.classList.contains("done") && !it.classList.contains("open")) return;
     const h0 = it.offsetHeight;
-    it.classList.toggle("done", d); it.classList.remove("open");
+    it.classList.toggle("done", d); it.classList.remove("open"); $(".tog", it)?.setAttribute("aria-expanded", "false");
     if (anim && !reduceMotion()) {
       const h1 = it.offsetHeight; it.style.height = h0 + "px"; it.classList.add("anim"); void it.offsetHeight; it.style.height = h1 + "px";
       setTimeout(() => { it.style.height = ""; it.classList.remove("anim"); }, 380);
@@ -1639,7 +1937,7 @@ let SW = null, lastTap = null, lastTouch = 0;
 document.addEventListener("pointerdown", e => {
   if (e.pointerType === "mouse" || !e.isPrimary) return;
   lastTouch = Date.now();
-  const it = e.target.closest?.(".item[data-id]");
+  const it = e.target.closest?.(".item[data-id]:not(.hrow)");
   SW = it && !e.target.closest(NOSW) ? {it, x:e.clientX, y:e.clientY, t:Date.now(), dx:0, lock:null, pid:e.pointerId} : null;
 }, {passive:true});
 document.addEventListener("pointermove", e => {
@@ -1680,7 +1978,7 @@ document.addEventListener("pointerup", e => {
   const s = SW;
   if (endSwipe(true)) { lastTap = null; return; }
   // a tap: two quick taps on the same story = "more of this"
-  if (Date.now() - s.t > 350 || (s.it.classList.contains("done") && !s.it.classList.contains("open"))) { lastTap = null; return; }
+  if (Date.now() - s.t > 350 || (s.it.classList.contains("done") && !s.it.classList.contains("open") && lastTap?.it !== s.it)) { lastTap = null; return; }
   if (lastTap && lastTap.it === s.it && Date.now() - lastTap.t < 330 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 40) {
     lastTap = null; window.getSelection?.().removeAllRanges?.();
     setReaction(s.it, "more", "doubletap", e.clientY); gestureDone();
@@ -1689,13 +1987,15 @@ document.addEventListener("pointerup", e => {
 document.addEventListener("pointercancel", () => endSwipe(false), {passive:true});
 document.addEventListener("click", e => {
   const go = e.target.closest(".secnav [data-go]");
+  if (e.target.closest(".secnav [data-readall]")) { setRead(readFull() ? "brief" : "full"); return; }
   if (go) { const sec = $(`#v-hoy .isec[data-sec="${go.dataset.go}"]`); if (sec) { if (sec.classList.contains("alldone")) sec.classList.add("open"); sec.scrollIntoView({behavior:reduceMotion() ? "auto" : "smooth"}); } return; }
   const sh = e.target.closest(".isec.alldone .sech");
   if (sh) { sh.parentElement.classList.toggle("open"); return; }
-  const it = e.target.closest(".item.done");
-  if (!it || e.target.closest("a,button,input,textarea,summary,.rate-wrap,.cdata,svg.chart")) return;
-  if (!it.classList.contains("open")) { it.classList.add("open"); Sig.add("unfold", {id:it.dataset.id}); }
-  else if (e.target.closest("h3")) it.classList.remove("open");
+  const it = e.target.closest(".item.done, .item.brief"), tog = e.target.closest(".tog");
+  if (!it || (!tog && e.target.closest("a,button,input,textarea,summary,.rate-wrap,.cdata,svg[data-pts]"))) return;
+  if (!it.classList.contains("open")) { it.classList.add("open"); Sig.add(it.classList.contains("done") ? "unfold" : "expand", it.classList.contains("done") ? {id:it.dataset.id} : {id:it.dataset.id, how:"card"}); }
+  else if (tog || e.target.closest("h3")) { it.classList.remove("open"); if (it.getBoundingClientRect().top < 0) it.scrollIntoView({block:"start"}); }
+  $(".tog", it)?.setAttribute("aria-expanded", String(it.classList.contains("open")));
 });
 document.addEventListener("dblclick", e => {
   if (Date.now() - lastTouch < 800) return;
@@ -1741,7 +2041,7 @@ document.addEventListener("click", e => {
     Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
     return;
   }
-  if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; freshAula(); route(true); dots(); }
+  if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.market = null; freshAula(); route(true); dots(); }
 });
 document.addEventListener("submit", e => {
   const f = e.target.closest(".note-form"); if (!f) return;
@@ -1759,26 +2059,27 @@ document.addEventListener("toggle", e => {
 }, true);
 
 /* ---------- Router ---------- */
-function route(force) {
+const ROOTS = ["hoy", "cartera", "ideas", "aula", "buzon"];
+history.scrollRestoration = "manual";
+async function route(force) {
   const h = decodeURIComponent(location.hash.slice(1)) || "hoy";
   const [v, arg] = h.split("/");
+  if (S.at) (S.scroll ||= {})[S.at] = scrollY; // each tab remembers where he was
   document.body.classList.remove("inlesson");
   const view = {hoy:"hoy", ed:"hoy", radar:"radar", cartera:"cartera", ideas:"ideas", aula:"aula", hilos:"hilos", redaccion:"redaccion", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
-  const tab = v === "ed" || view === "archivo" ? "hoy" : view === "hilos" ? "ideas" : view;
+  const tab = v === "ed" || view === "radar" ? "hoy" : view === "hilos" ? "ideas" : view === "archivo" || view === "redaccion" ? "buzon" : view;
   Dwell.pause();
   $$(".view").forEach(x => x.classList.toggle("on", x.id === "v-" + view));
-  $$(".tabbar a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
-  if (S.view !== h) Sig.add("tab", {v:h});
-  S.view = view;
-  if (view === "hoy") { if (force !== false) scrollTo(0, 0); return showEdition(v === "ed" ? arg : null); }
-  if (view === "radar") { scrollTo(0, 0); return showRadar(arg); }
-  if (view === "cartera") { scrollTo(0, 0); return showCartera(arg); }
-  if (view === "aula") { scrollTo(0, 0); return showAula(arg); }
-  if (view === "ideas") return showIdeas();
-  if (view === "hilos") return showThreads(arg);
-  if (view === "archivo") return showArchive();
-  if (view === "redaccion") { scrollTo(0, 0); return showTeam(); }
-  return showMailbox();
+  $$(".tabbar a").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  if (S.at !== h) Sig.add("tab", {v:h});
+  const y = force === false ? scrollY : force ? 0 : ROOTS.includes(h) ? S.scroll?.[h] || 0 : 0;
+  S.view = view; S.at = h;
+  scrollTo(0, y);
+  await ({
+    hoy: () => showEdition(v === "ed" ? arg : null, force !== undefined), radar: () => showRadar(arg), cartera: () => showCartera(arg), aula: () => showAula(arg),
+    ideas: showIdeas, hilos: () => showThreads(arg), archivo: showArchive, redaccion: showTeam, buzon: () => showMailbox(arg),
+  })[view]();
+  if (y && S.at === h) scrollTo(0, y); // the page is as tall as it was only now
 }
 addEventListener("hashchange", () => route());
 
@@ -1787,8 +2088,8 @@ function onHide() { Dwell.pause(); Sig.flush(true); }
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") onHide();
   else {
-    if (Date.now() - S.loadedAt > 30 * 60 * 1000 && !document.body.classList.contains("inlesson")) { freshAula(); S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.loadedAt = Date.now(); route(false); dots(); Sig.add("open", {ed:S.ed?.date}); markOpen(); }
-    else if (["hoy", "radar", "cartera"].includes(S.view)) Dwell.observe($$(`#v-${S.view} .item`));
+    if (Date.now() - S.loadedAt > 30 * 60 * 1000 && !document.body.classList.contains("inlesson")) { freshAula(); S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.market = null; S.loadedAt = Date.now(); route(false); dots(); Sig.add("open", {ed:S.ed?.date}); markOpen(); }
+    else if (["hoy", "radar", "cartera"].includes(S.view)) Dwell.observe($$(`#v-${S.view} .item${S.view === "cartera" ? ".open" : ""}`));
   }
 });
 addEventListener("pagehide", onHide);

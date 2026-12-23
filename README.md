@@ -17,7 +17,7 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
   17:00): mira la semana entera y mejora la app y la forma de trabajar del equipo.
   Cuenta los cambios en `CHANGELOG.md`.
 
-La pestaña **Redacción** de la app lo dibuja todo: quién trabaja, cuándo y qué hizo anoche.
+La página **Redacción** de la app (en *Buzón y más*) lo dibuja todo: quién trabaja, cuándo y qué hizo anoche.
 
 Léelo en el iPhone: https://magrocm.github.io/el-parte/ (Compartir → Añadir a pantalla de inicio).
 

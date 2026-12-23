@@ -1,0 +1,6 @@
+{"updated": "2026-12-23", "stocks": {
+ "GOOGL": {"asof": "2026-12-20", "target": 52, "low": 38, "high": 61, "n": 40, "source": {"name": "DATOS DE PRUEBA", "url": "https://example.com/"},
+  "unit": " $", "results": [{"q": "T4 25", "exp": 2.1, "real": 2.3}, {"q": "T1 26", "exp": 2.2, "real": 2.15}, {"q": "T2 26", "exp": 2.3, "real": 2.6}, {"q": "T3 26", "exp": 2.5, "real": 2.5}],
+  "results_source": {"name": "DATOS DE PRUEBA", "url": "https://example.com/"}, "next": {"d": "2027-02-03", "exp": "Dato de prueba."}},
+ "MSTR": {"asof": "2026-12-20", "target": 180, "low": 90, "high": 400, "n": 12, "source": {"name": "DATOS DE PRUEBA", "url": "https://example.com/"}}
+}}

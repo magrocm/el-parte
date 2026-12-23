@@ -55,14 +55,16 @@ and what you learned or changed.
 
 Brief: `agents/radar.md`. Two scans a day: if it's before 14:00 in Madrid, this is the morning
 scan (`-1am`); otherwise the evening one (`-2pm`). Write the scan, `radar/index.json` and
-`radar/watch.json`.
+`radar/watch.json`. Then run `node tools/prices.js --save`, so Carlos's portfolio charts are fresh too; if it
+fails, leave `cartera/market.json` as it was and go on.
 End with 2 lines for Carlos, in Spanish: the signal worth his minute, and any source that
 didn't work.
 
 ## Adviser
 
 Brief: `agents/adviser.md`. If today's edition isn't published yet, work from tonight's desk and
-say so. Write the note, `cartera/index.json` and `cartera/calls.json`.
+say so. Write the note, `cartera/index.json`, `cartera/calls.json` and `cartera/expect.json`, and run
+`node tools/prices.js --save` for the charts.
 End with 2 lines for Carlos, in Spanish: the headline, and what you'd change today (or that
 you wouldn't touch anything).
 

@@ -5,9 +5,10 @@
  *   node tools/check.js --shot out.png  also save a full-page screenshot there
  *   node tools/check.js --src tools/fixture.json   render a specific edition file
  *   node tools/check.js --src tools/fixture.json --ledger tools/fixture-ledger.json --desk tools/fixture-desk.json
- *   node tools/check.js --shot-team t.png  screenshot the Redacción tab too
+ *   node tools/check.js --shot-team t.png  screenshot the Redacción page too
  *   add --radar tools/fixture-radar.json --watch tools/fixture-watch.json --shot-radar r.png
  *   and --cartera tools/fixture-cartera.json --calls tools/fixture-calls.json --shot-cartera c.png
+ *   and --market tools/fixture-market.json --expect tools/fixture-expect.json (invented prices, to see the charts)
  *   node tools/check.js --lesson crypto-dh --shot-lesson dir   open every step of one Aula lesson and
  *     save screenshots there (--dark for dark mode). Without --lesson, the 3 newest are opened;
  *     --all-lessons opens all. --shot-aula a.png saves the Aula's front page.
@@ -211,6 +212,32 @@ for (const f of fs.readdirSync(path.join(root, "cartera"))) if (/^\d{4}/.test(f)
 checkCalls("cartera/calls.json");
 const holdings = readJSON("cartera/holdings.json");
 if (holdings && (!Array.isArray(holdings.holdings) || holdings.holdings.some(h => !h.ticker || !h.symbol || !h.name))) errors.push(`cartera/holdings.json: every holding needs ticker, symbol and name`);
+const tickers = new Set((holdings?.holdings || []).map(h => h.ticker));
+function checkMarket(p) { // written by tools/prices.js --save; absent until its first run
+  if (!fs.existsSync(path.join(root, p))) return warns.push(`${p} doesn't exist yet: Cartera shows no charts (node tools/prices.js --save)`);
+  const m = readJSON(p); if (!m) return;
+  if (!isTime(m.at) || !Array.isArray(m.dates) || m.dates.length < 2 || m.dates.some(d => !isDate(d)) || m.dates.join() !== [...m.dates].sort().join()) return errors.push(`${p}: needs "at" and "dates" in order. Write it with tools/prices.js --save, never by hand`);
+  const all = [...(m.holdings || []), ...(m.indices || [])], syms = new Set(all.map(x => x.symbol));
+  for (const x of all) {
+    if (!x.symbol || !x.name || !(x.price > 0) || !Array.isArray(x.s) || x.s.length !== m.dates.length || x.s.some(v => v !== null && !(v > 0))) errors.push(`${p}: ${x.symbol} needs name, price and one close (or null) per date`);
+    if (x.ticker && !tickers.has(x.ticker)) warns.push(`${p}: ${x.ticker} isn't in cartera/holdings.json any more`);
+    if (x.bench && !syms.has(x.bench)) warns.push(`${p}: ${x.symbol} is compared with ${x.bench}, which has no prices`);
+  }
+}
+function checkExpect(p) { // what analysts expect, kept by the adviser
+  if (!fs.existsSync(path.join(root, p))) return;
+  const e = readJSON(p); if (!e) return;
+  if (!e.stocks || typeof e.stocks !== "object") return errors.push(`${p}: needs "stocks": {TICKER: {…}}`);
+  for (const [t, x] of Object.entries(e.stocks)) {
+    const w = `${p} ${t}`, num = v => typeof v === "number" && isFinite(v);
+    if (!tickers.has(t)) errors.push(`${w}: isn't a ticker in cartera/holdings.json`);
+    if (x.target != null && (![x.target, x.low, x.high].every(num) || x.low > x.target || x.target > x.high || !isDate(x.asof) || !isUrl(x.source?.url))) errors.push(`${w}: a target needs low ≤ target ≤ high, asof and a real source`);
+    if (x.results && (!Array.isArray(x.results) || x.results.length > 4 || x.results.some(r => !r.q || !num(r.exp) || !num(r.real)) || !isUrl(x.results_source?.url))) errors.push(`${w}: results needs 1–4 of {q, exp, real} and results_source`);
+    if (x.next && !isDate(x.next.d)) errors.push(`${w}: next needs d (date)`);
+  }
+}
+checkMarket(opt("--market") || "cartera/market.json");
+checkExpect(opt("--expect") || "cartera/expect.json");
 if (opt("--radar")) checkScan(opt("--radar"));
 if (opt("--watch")) checkWatch(opt("--watch"));
 if (opt("--cartera")) checkNote(opt("--cartera"));
@@ -329,13 +356,13 @@ async function render() {
   const local = u => !u || u.startsWith(base);
   page.on("pageerror", e => errors.push(`app: ${e.message}`));
   page.on("console", m => { if (m.type() === "error" && local(m.location().url) && !/Failed to load resource/.test(m.text())) errors.push(`app console: ${m.text()}`); });
-  page.on("response", r => { if (local(r.url()) && r.status() >= 400) errors.push(`app: ${r.status()} for ${r.url().replace(base, "")}`); });
+  page.on("response", r => { if (local(r.url()) && r.status() >= 400 && !/cartera\/market\.json/.test(r.url())) errors.push(`app: ${r.status()} for ${r.url().replace(base, "")}`); });
   try {
     const q = new URLSearchParams();
     if (src) q.set("src", src);
     if (opt("--ledger")) q.set("ledger", opt("--ledger"));
     if (opt("--desk")) q.set("desk", opt("--desk"));
-    for (const k of ["radar", "watch", "cartera", "calls"]) if (opt("--" + k)) q.set(k, opt("--" + k));
+    for (const k of ["radar", "watch", "cartera", "calls", "market", "expect"]) if (opt("--" + k)) q.set(k, opt("--" + k));
     await page.goto(base + (q.toString() ? "?" + q : ""), { waitUntil: "domcontentloaded" });
     await page.waitForSelector("body[data-ready]", { timeout: 15000 });
     const shown = Number(await page.getAttribute("body", "data-items"));
@@ -344,11 +371,25 @@ async function render() {
     await page.waitForTimeout(400);
     const shot = opt("--shot");
     if (shot) await page.screenshot({ path: shot, fullPage: true });
-    for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); }
+    const over = async w => { const n = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (n > 1) errors.push(`app: ${w} is ${n}px wider than the screen`); };
+    await over("Hoy");
+    if ((await page.$$(".tabbar a")).length > 5) errors.push("app: more than 5 tabs at the bottom");
+    const brief = await page.$("#v-hoy .item.brief:not(.done)"); // a folded story opens and closes
+    if (brief) { await brief.$eval(".tog", b => b.click()); if (!(await brief.evaluate(e => e.classList.contains("open")))) errors.push("app: a folded story doesn't open"); await brief.$eval(".tog", b => b.click()); }
+    for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); await over(h); const sh = opt("--shot-" + h.slice(1)); if (sh) await page.screenshot({ path: sh, fullPage: true }); }
     for (const [k, idx, key] of [["radar", "radar/index.json", "scans"], ["cartera", "cartera/index.json", "notes"]]) {
       await page.evaluate(x => location.hash = x, "#" + k);
       await page.waitForFunction(x => document.querySelector(`#v-${x} .lede, #v-${x} .empty`), k, { timeout: 15000 });
       if ((opt("--" + k) || readJSON(idx)?.[key]?.length) && !(await page.$(`#v-${k} .lede`))) errors.push(`app: ${k} didn't render`);
+      if (k === "cartera") {
+        const rows = await page.$$("#v-cartera .hb"); if (!rows.length) errors.push("app: Cartera shows no holdings");
+        for (const b of rows) await b.evaluate(x => x.click()); // every holding opens
+        await over("cartera, all open");
+        if (await page.evaluate(() => [...document.querySelectorAll("#v-cartera svg")].some(e => /NaN|undefined|Infinity/.test(e.outerHTML)))) errors.push("app: a Cartera chart has broken numbers");
+        for (const p of await page.$$("#v-cartera [data-per]")) { await p.evaluate(x => x.click()); if (await page.evaluate(() => /NaN|undefined|Infinity/.test(document.querySelector("#mkt").innerHTML))) errors.push("app: Cartera has broken numbers for " + (await p.textContent())); }
+        await page.evaluate(() => { document.querySelector('#v-cartera [data-per="m1"]')?.click(); [...document.querySelectorAll("#v-cartera .hb")].slice(2).forEach(x => x.click()); });
+      }
+      await over(k);
       const sh = opt("--shot-" + k); if (sh) { await page.waitForTimeout(300); await page.screenshot({ path: sh, fullPage: true }); }
     }
     await page.evaluate(() => location.hash = "#redaccion");

@@ -4,6 +4,8 @@
  *   node tools/prices.js            every holding and macro gauge in cartera/holdings.json
  *   node tools/prices.js --calls    how each call in cartera/calls.json has done against its benchmark
  *   node tools/prices.js NVDA ^VIX  any symbols
+ *   node tools/prices.js --save     write cartera/market.json: a year of closes per holding and gauge,
+ *                                   which the app's Cartera charts draw. Run it after the prices.
  * Changes use split- and dividend-adjusted closes. A symbol that fails is listed under "failed":
  * never fill the gap with a guess.
  */
@@ -43,8 +45,53 @@ function summary(r) {
 // a call is made in the morning, so it starts from the last close before that day
 const before = (r, date) => { const p = r.s.filter(x => x.d < date); return p[p.length - 1]; };
 
+/* ---------- --save: what the app draws ---------- */
+// Yahoo sometimes leaves a split out of old closes: {d, ratio} in holdings.json puts it back, only if the jump is there
+function unsplit(s, { d, ratio }) {
+  const i = s.findIndex(x => x.d >= d); if (i < 1) return;
+  const jump = s[i].c / s[i - 1].c; if (Math.abs(Math.log(jump / ratio)) > Math.log(1.6)) return;
+  for (const x of s.slice(0, i)) { x.c *= ratio; x.a *= ratio; }
+}
+const benchOf = h => h.bench || (/\.MC$/.test(h.symbol) ? "^IBEX" : /-USD$/.test(h.symbol) && h.symbol !== "BTC-USD" ? "BTC-USD" : "^GSPC");
+const minus = (d, n) => day(new Date(d + "T12:00:00Z").getTime() / 1000 - n * 86400);
+const SPAN = { w1: 7, m1: 30, m6: 182, y1: 365 };
+// one typical move (1 sd, about 2 times out of 3) for each period, in log %, from the year BEFORE it starts
+function usual(s, last) {
+  const out = {};
+  for (const [k, n] of Object.entries(SPAN)) {
+    const from = minus(last, n), past = s.filter(x => x.d <= from).slice(-253), inside = s.filter(x => x.d > from).length;
+    if (past.length < 61) continue;
+    const r = past.slice(1).map((x, i) => Math.log(x.a / past[i].a)), m = r.reduce((a, b) => a + b, 0) / r.length;
+    out[k] = +(Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / (r.length - 1) * inside) * 100).toFixed(1);
+  }
+  return out;
+}
+function market(H, R) {
+  const good = [...H.holdings, ...H.macro].filter(x => !R[x.symbol].error), failed = {};
+  for (const x of [...H.holdings, ...H.macro]) if (R[x.symbol].error) failed[x.symbol] = R[x.symbol].error;
+  const lastOf = x => R[x.symbol].s[R[x.symbol].s.length - 1].d, stocks = good.filter(x => !/-USD$|=X$|=F$/.test(x.symbol));
+  const last = (stocks.length ? stocks : good).map(lastOf).sort().pop() || day(Date.now() / 1000), dates = [];
+  // every weekday for the last 100 days, Fridays before that
+  for (let n = 372; n >= 0; n--) { const d = minus(last, n), wd = new Date(d + "T12:00:00Z").getUTCDay(); if (n === 0 || (n > 100 ? wd === 5 : wd % 6)) dates.push(d); }
+  const line = x => {
+    const s = R[x.symbol].s, e = s[s.length - 1], y = s.filter(p => p.d > minus(e.d, 365)).map(p => p.c); let j = -1;
+    const v = dates.map((d, i) => { while (j + 1 < s.length && s[j + 1].d <= d) j++; const q = i === dates.length - 1 ? e : s[j]; return q && q.d >= minus(d, 10) ? +q.a.toPrecision(5) : null; });
+    return { symbol: x.symbol, name: x.name, cur: R[x.symbol].meta.currency, price: +e.c.toPrecision(7), asof: e.d, d1: s.length > 1 ? pct(e.a, s[s.length - 2].a) : null, hi: +Math.max(...y).toPrecision(6), lo: +Math.min(...y).toPrecision(6), sd: usual(s, last), s: v };
+  };
+  return { at: new Date().toISOString(), dates, holdings: H.holdings.filter(x => good.includes(x)).map(x => ({ ticker: x.ticker, bench: benchOf(x), ...line(x) })), indices: H.macro.filter(x => good.includes(x)).map(line), failed };
+}
+
 (async () => {
   const args = process.argv.slice(2), failed = {};
+  if (args[0] === "--save") {
+    const H = read("cartera/holdings.json"), R = await all([...H.holdings, ...H.macro].map(x => x.symbol));
+    for (const h of H.holdings) if (h.split && !R[h.symbol].error) unsplit(R[h.symbol].s, h.split);
+    const out = market(H, R);
+    if (!out.holdings.length) { console.error("No prices at all: cartera/market.json left as it was."); process.exitCode = 1; return; }
+    fs.writeFileSync(path.join(root, "cartera/market.json"), JSON.stringify(out).replace(/\{"(ticker|symbol)"/g, "\n$&") + "\n");
+    console.log(`cartera/market.json: ${out.holdings.length} holdings, ${out.indices.length} gauges. Failed: ${Object.entries(out.failed).map(x => x.join(" ")).join(", ") || "none"}`);
+    return;
+  }
   if (args[0] === "--calls") {
     const { calls } = read("cartera/calls.json"), open = calls.filter(c => c.status === "abierta");
     const R = await all(open.flatMap(c => [c.symbol, c.benchmark]));

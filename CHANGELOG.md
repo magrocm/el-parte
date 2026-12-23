@@ -1,5 +1,14 @@
 # Novedades de El Parte
 
+## 23 Dec 2026 · Fewer tabs, and a Cartera you can see
+
+- **Five tabs instead of seven:** Hoy, Cartera, Ideas, Aula, and Buzón y más. You mostly read Hoy, so the rest now comes to you there. Nothing was removed: Archivo, Radar and Redacción are inside *Buzón y más*.
+- **Radar arrives in Hoy** as one more section when it's newer than the edition. In the evening it goes first.
+- **Headlines first.** Stories come folded: tap to read, tap the title to fold. Swiping works as before. *Abrir todo* opens everything.
+- **Cartera in charts.** Pick a period and see every holding against its index, whether the move is normal for that stock, where it sits in its year, what analysts expect, and results against what was expected. The adviser's opinion is inside each one.
+- **More comfortable:** three text sizes, bigger buttons and labels, and each tab remembers where you were. You can write to the editor from the end of Hoy.
+- **If the phone isn't connected to GitHub, Hoy tells you.** The editor has had no reactions since 15 December.
+
 ## 22 Dec 2026 · Aula
 
 - **New tab: Aula.** Advanced maths, cryptography, neural networks, physics and thinking with AI, in lessons of about five minutes. You move things, try to solve a small challenge, and then the formula arrives.

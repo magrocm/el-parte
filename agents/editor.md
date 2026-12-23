@@ -35,7 +35,7 @@ Read his signals and mailbox since you last looked (`SYSTEM.md`):
 Absence is a signal too: sections he never reads should shrink or change format;
 things he digs into should grow.
 
-**The radar and the adviser** have their own tabs. Read the last two scans in `radar/` before
+**The radar and the adviser** have their own pages, and the latest scan also shows in Hoy, so don't repeat it there. Read the last two scans in `radar/` before
 you judge the desk: a signal that grew into a real, verified story belongs in the edition, and
 one that only repeats what he saw in the radar doesn't. Leave opinions about his holdings to
 the adviser (it runs after you and reads your edition), and leave mailbox questions about

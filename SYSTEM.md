@@ -44,7 +44,7 @@ sees every change.
 | `desk/` | Reporter |
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
 | `radar/` | Radar |
-| `cartera/` | Adviser |
+| `cartera/` | Adviser. `cartera/market.json` also the radar, only by running `tools/prices.js --save` |
 | `aula/lessons/`, `aula/visuals/`, `aula/map.json`, `aula/learner.json` | Teacher |
 | `aula/aula.js`, `aula/aula.css`, `aula/kit.js` | Architect, Carlos |
 | `reviews/`, `CHANGELOG.md` | Architect |
@@ -69,6 +69,8 @@ cartera/index.json       list of the adviser's notes, newest first
 cartera/YYYY-MM-DD.json  the adviser's note
 cartera/calls.json       every call the adviser has made and how it turned out
 cartera/holdings.json    symbols for tools/prices.js (ME.md decides what Carlos owns)
+cartera/market.json      a year of closes per holding and gauge, drawn in Cartera and Hoy (tools/prices.js --save)
+cartera/expect.json      what analysts expect of each company, and results against it
 aula/map.json            the ideas of each path, what each builds on, which have a lesson
 aula/lessons/<id>.json   one lesson
 aula/visuals/<name>.js   interactive visuals, each run in a sandbox with aula/kit.js
@@ -81,10 +83,21 @@ memory/state.json        bookkeeping (e.g. up to when signals were processed)
 LOG.md                   editor's nightly log, newest first
 reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
-team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción tab)
+team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción page)
 tools/check.js           validator + headless render test. Run before every push.
-tools/prices.js          prices and changes for the holdings, and how open calls are doing
+tools/prices.js          prices and changes for the holdings, how open calls are doing, and the app's chart data
 ```
+
+## The app's tabs
+
+Five at most, and Carlos mostly reads **Hoy**, so what matters reaches him there:
+
+- **Hoy**: the edition, plus the latest radar scan if it's newer than the edition, and one card from Cartera and Aula.
+  Stories arrive folded (headline and two lines), except the first. So the title and the first sentence must work alone.
+- **Cartera**: the adviser's note over live charts. **Ideas**: the notebook and the threads. **Aula**.
+- **Buzón y más**: writing to the editor, the Archivo, Radar and Redacción pages, settings, connection, how it works.
+
+New features go inside one of these, not in a new tab.
 
 ## Formats
 
@@ -252,6 +265,21 @@ The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is delet
   "result": {"date", "pct": 4.2, "bench_pct": 1.1, "verdict": "acertó", "lesson"}}]}`. `status`: `abierta` | `cerrada`
   (only closed calls have `result`). `verdict`: `acertó` | `falló` | `tablas`.
 
+### Market data for the charts: `cartera/market.json` and `cartera/expect.json`
+
+**`market.json`** is written only by `node tools/prices.js --save`, never by hand: `at`, `dates` (weekdays for 100 days,
+Fridays before that, a year in all), `holdings` and `indices` (`symbol`, `name`, `cur`, `price`, `asof`, `d1`, `hi`/`lo` of
+52 weeks, `sd`, `s`: one adjusted close per date or `null`) and `failed`. Holdings also carry `ticker` and `bench`, the index they are
+compared with (IBEX for `.MC`, bitcoin for other crypto, S&P 500 for the rest; override with `bench` in `holdings.json`).
+`sd` is one typical move for each period, from the year before it: the app shades it as "lo normal". A split
+Yahoo hasn't applied goes in `holdings.json` as `"split": {"d": "date", "ratio": 10}`. Two agents write this file: if a rebase
+conflicts on it, run `--save` again.
+
+**`expect.json`**: `{"updated": "date", "stocks": {"GOOGL": {"target", "low", "high", "n", "asof", "source": {name, url},
+"unit": " $", "results": [{"q": "T3 26", "exp": 2.1, "real": 2.3}], "results_source": {name, url}, "next": {"d": "date", "exp": "one line"}}}}`.
+`target`/`low`/`high`: analysts' 12-month price targets, in the currency of the holding's price. `results`: up to 4 quarters, oldest first,
+earnings per share expected and reported. Every part is optional; leave out what you couldn't read on a page.
+
 ### Aula: `aula/`
 
 **`map.json`**: `{"updated": "ISO", "tracks": [{id, name, short}], "nodes": [...]}`. Node: `id`, `track`,
@@ -297,8 +325,8 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `e` | Meaning | Fields |
 |---|---|---|
 | `open` | opened the app | `ed` (edition date shown) |
-| `view` | an item was on screen | `id`, `ms` (milliseconds visible) |
-| `expand` | opened an item's "Leer más" | `id` |
+| `view` | an item was on screen. `folded: 1` means he only saw the headline and two lines, not that he read it | `id`, `ms` (milliseconds visible), `folded` |
+| `expand` | opened a story or a holding (`how: "card"`), or its "Leer más" (no `how`). Stories arrive folded, so opening one is the clearest sign of interest | `id`, `how` |
 | `src` | tapped a source link | `id`, `url` |
 | `up` / `down` / `more` | On a news item: swipe right = like (`up`), swipe left = less of this (`down`), double-tap = more of this, dig deeper (`more`). Desktop shows buttons | `id`, `how` (`swipe` / `doubletap` / `button`) |
 | `clear` | undid a reaction or rating | `id` |
@@ -318,6 +346,8 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `level` | Aula: his own view of his maths: `rusty`, `school`, `uni` | `v` |
 | `tab` | switched tab | `v` |
 | `team` | opened a node in the Redacción diagram | `id` |
+| `period` | Cartera: chose a period (`d1`, `w1`, `m1`, `m6`, `y1`) | `v` |
+| `reading` / `size` | headlines first (`brief`) or all open (`full`) / text size | `v` |
 | `theme` | switched light/dark mode | `v` (`light` / `dark` / `auto`) |
 | `unfold` | reopened a story he had already swiped (folded as read) | `id` |
 

@@ -65,7 +65,11 @@
    "ticker": "OHLA",
    "symbol": "OHLA.MC",
    "name": "OHLA",
-   "note": "1-for-10 reverse split on 22 Dec 2026. Yahoo's history isn't adjusted: ignore changes that span it until it is."
+   "split": {
+    "d": "2026-12-22",
+    "ratio": 10
+   },
+   "note": "1-for-10 reverse split on 22 Dec 2026. Yahoo's history isn't adjusted: ignore changes that span it until it is. The app's charts correct it with \"split\"."
   },
   {
    "ticker": "TRG",

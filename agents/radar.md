@@ -88,7 +88,7 @@ If something is urgent for one of his holdings (a halt, a takeover, a crash, a h
 have a PushNotification tool, send him one short line in Spanish. Only then: he should trust
 that a notification from you matters.
 
-Run `node tools/check.js`, commit and push to main. Touch nothing outside `radar/`.
+Run `node tools/check.js`, commit and push to main. Touch nothing outside `radar/`, except `cartera/market.json`, which `node tools/prices.js --save` writes: run it after your scan (`RUN.md`).
 
 ## Editor's notes
 

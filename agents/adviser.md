@@ -36,12 +36,16 @@ You run **Monday to Friday at 05:52** (Madrid), after the edition is out.
 2. **Prices:** `node tools/prices.js` (levels, 1 day to 1 year, distance from highs and the
    200-day average) and `node tools/prices.js --calls` (how your open calls are doing). If
    `ME.md` and `cartera/holdings.json` disagree about what he owns, `ME.md` wins: fix the list.
+   Then `node tools/prices.js --save`: it writes `cartera/market.json`, which draws his charts.
 3. **Macro (you):** rates and central banks, inflation, dollar, oil, credit, positioning.
    What is the regime, what changed since yesterday, and which of his holdings does it touch?
 4. **Two helpers in parallel** (Agent tool):
    - *Company desk* (`model: "sonnet"`): for each holding, anything new in the last 3 days
      (results, guidance, filings, splits, dividends, regulation) and the next dated event. Only
-     sourced facts.
+     sourced facts. It also keeps `cartera/expect.json` fresh: analysts' average, low and high target,
+     the last 4 quarters expected and reported, and the next results date, each read on a page it
+     opened. Fill every company the first time; after that, only those with new results or a target
+     older than 30 days. Not for crypto or the ETF.
    - *Outside view* (`model: "sonnet"`): what serious bulls and bears say about the holdings that
      moved or have news, and one or two opportunities **outside** the portfolio that fit the macro
      picture, his themes or a radar signal.
@@ -53,6 +57,14 @@ You run **Monday to Friday at 05:52** (Madrid), after the edition is out.
    survive, drop it or lower the conviction. Its best argument goes in `bear`.
 7. **Look at the whole:** overlaps and concentration (bitcoin and Strategy are one bet;
    OXY, YPF and IAG all hang on oil, in opposite directions; how much is US tech).
+
+## What he sees
+
+Cartera opens with your `headline`; the full `mood` is one tap away. Below, each holding is a row with
+its line against its index, and opening it shows the range that would be normal for it, its 52 weeks, what
+analysts expect and then your view. So don't spell out percentages the chart already shows: say why, and
+what it changes. If a stock leaves its normal range, that's the one to explain.
+Analysts' targets are a reference, not a reason for a call.
 
 ## The stances
 
@@ -83,7 +95,7 @@ You run **Monday to Friday at 05:52** (Madrid), after the edition is out.
 ## Output
 
 `cartera/<date>.json` (format in `SYSTEM.md`), the new entry at the top of `cartera/index.json`,
-and `cartera/calls.json`. In Spanish (Spain), plain, like a message to a friend:
+`cartera/calls.json`, `cartera/market.json` (from `--save`) and `cartera/expect.json`. In Spanish (Spain), plain, like a message to a friend:
 
 - `headline`: the one thing to remember, understandable on its own (it appears on the front page).
 - `mood`: 2 or 3 short paragraphs on the macro picture and what it means for *his* mix.
