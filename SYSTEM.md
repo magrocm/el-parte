@@ -278,7 +278,10 @@ conflicts on it, run `--save` again.
 **`expect.json`**: `{"updated": "date", "stocks": {"GOOGL": {"target", "low", "high", "n", "asof", "source": {name, url},
 "unit": " $", "results": [{"q": "T3 26", "exp": 2.1, "real": 2.3}], "results_source": {name, url}, "next": {"d": "date", "exp": "one line"}}}}`.
 `target`/`low`/`high`: analysts' 12-month price targets, in the currency of the holding's price. `results`: up to 4 quarters, oldest first,
-earnings per share expected and reported. Every part is optional; leave out what you couldn't read on a page.
+earnings per share expected and reported. Every part is optional. `target`, `low`, `high`
+and `n` come from one source, never mixed; without a dated range, give only `target`. Most of these sites refuse automated reading
+(StockAnalysis, MarketBeat, MarketScreener, Benzinga: don't retry them). A dated figure in search results will do for targets, with
+`, vía buscador` after the source's name; otherwise leave it out.
 
 ### Aula: `aula/`
 

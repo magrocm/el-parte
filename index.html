@@ -966,7 +966,7 @@ function resultsSVG(rs, unit) {
 function expectHTML(e, x) {
   if (!e) return "";
   const now = x?.price, up = e.target && now ? (e.target / now - 1) * 100 : null, src = e.source ? `<a href="${esc(safeUrl(e.source.url))}" target="_blank" rel="noopener" data-src>${esc(e.source.name)}</a>` : "";
-  return (up != null && e.low && e.high ? `<div class="lbl">Lo que esperan los analistas a un año</div>${rangeSVG(e.low, e.high, now, x.cur, e.target, "Analistas")}<p class="hint">Su media está un ${NUM(Math.round(Math.abs(up)))} % ${up >= 0 ? "por encima" : "por debajo"} del precio de hoy${e.n ? ` (${esc(e.n)} analistas)` : ""}. Fallan a menudo: es una referencia, no un destino. ${src}, ${esc(dRel(e.asof + "T12:00:00"))}.</p>` : "") +
+  return (up != null ? `<div class="lbl">Lo que esperan los analistas a un año</div>${e.low && e.high ? rangeSVG(e.low, e.high, now, x.cur, e.target, "Analistas") : ""}<p class="hint">Su media${e.low && e.high ? "" : `, ${esc(money(e.target, x.cur))},`} está un ${NUM(Math.round(Math.abs(up)))} % ${up >= 0 ? "por encima" : "por debajo"} del precio de hoy${e.n ? ` (${esc(e.n)} analistas)` : ""}. Fallan a menudo: es una referencia, no un destino. ${src}, ${esc(dRel(e.asof + "T12:00:00"))}.</p>` : "") +
     (e.results?.length ? `<div class="lbl">Resultados frente a lo esperado</div>${resultsSVG(e.results, e.unit || "")}${e.results_source ? `<p class="hint">Fuente: <a href="${esc(safeUrl(e.results_source.url))}" target="_blank" rel="noopener" data-src>${esc(e.results_source.name)}</a>.</p>` : ""}` : "") +
     (e.next?.d ? `<p class="say"><b>Próximos resultados:</b> ${esc(dRel(e.next.d + "T12:00:00"))}${e.next.exp ? ". " + inline(esc(e.next.exp)) : ""}</p>` : "");
 }
