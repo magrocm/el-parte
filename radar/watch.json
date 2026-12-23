@@ -13,6 +13,10 @@
     {
      "at": "2026-12-23T05:58:14Z",
      "t": "Corrección: la acción no está suspendida, la CNMV la excluyó de bolsa el 6 de noviembre. Sin novedades esta noche en el concurso. Siguen las fechas del 30 dic y el 7 ene."
+    },
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Sin novedades hoy. Siguen las fechas del 30 dic y el 7 ene (cierre del seguimiento: 5 ene)."
     }
    ],
    "verdict": null
@@ -30,6 +34,10 @@
     {
      "at": "2026-12-23T05:58:14Z",
      "t": "Bitcoin aguanta en 47.050 $ tras tocar unos 49.000; Zcash baja de unos 835 a 710 $. Las notas revisan un diseño del 7 dic; ya hay dos propuestas posteriores, Waystone y Hashstone, sin acuerdo. Mirar los borradores de finales de enero (cierre del seguimiento: 5 ene)."
+    },
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Se enfría: Zcash cae un 10 % en el día, a 702 $, y bitcoin está en 46.900 $, casi donde lo dejé. Sin propuesta formal nueva. Si Zcash vuelve a los 600 $ sin noticias, la cierro como apagada."
     }
    ],
    "verdict": null
@@ -47,6 +55,10 @@
     {
      "at": "2026-12-23T05:58:14Z",
      "t": "Se contagia a Australia (Lynas +5,7 %), pero MP pierde un 2 % tras el cierre. Pekín sigue sin concretar medidas y Trump sin firmar."
+    },
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Se concreta: Reuters dice, con dos fuentes, que Pekín estudia limitar o prohibir la exportación si la ley sale adelante. MP Materials, +10 % tras el +14 % de ayer. Nada decidido y Trump sin firmar."
     }
    ],
    "verdict": null
@@ -64,9 +76,13 @@
     {
      "at": "2026-12-23T05:58:14Z",
      "t": "Salta a España: Kutxabank y Cajamar comunican accesos a datos personales, no bancarios. Se supo antes de mi barrido de anoche y no lo recogí. Mirar si algún banco español pierde la web o la app, y si Caixa Geral recupera la suya."
+    },
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Cierro: es un problema asentado y ya no solo de bancos (Mapfre, Occident, DGT). Caixa Geral ha recuperado web y tarjetas, y el resto vuelve poco a poco. No he encontrado ningún banco español con la web o la app caídas hoy."
     }
    ],
-   "verdict": null
+   "verdict": "cuajó"
   },
   {
    "id": "taiwan-ley-chips",
@@ -77,6 +93,36 @@
     {
      "at": "2026-12-23T05:58:14Z",
      "t": "Taiex −3,6 % hoy y −5,7 % en dos sesiones; TSMC −5,9 %. Cuaja si sigue cayendo tras la decisión de Trump; se apaga si recupera los 39.500 puntos. Cierre del seguimiento: 5 ene."
+    },
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Taipéi ya había cerrado cuando hice este barrido. En Nueva York, TSMC pierde un 0,7 % y el ETF de emergentes que uso de referencia, un 0,3 %: sin contagio por ahora."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "dgt-ciberataque",
+   "title": "DGT: miDGT y trámites limitados por un ciberataque",
+   "stage": "masivo",
+   "first_seen": "2026-12-23T17:43:31Z",
+   "log": [
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Limitada desde el lunes 21 y sin fecha de vuelta. Mirar si amplía el plazo del descuento de multas, si confirma el robo de datos y qué pasa con las bajas de coches antes del 1 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "spacex-chips-nvidia",
+   "title": "SpaceX: 250.000 M$ en chips de Nvidia para 2027",
+   "stage": "subiendo",
+   "first_seen": "2026-12-23T17:43:31Z",
+   "log": [
+    {
+     "at": "2026-12-23T17:43:31Z",
+     "t": "Una sola fuente anónima, en el NYT. La acción sube un 4,5 %, también por Starship. Cuaja si lo confirma alguna de las dos empresas o hay nueva financiación; se apaga si lo desmienten. Cierre del seguimiento: 6 ene."
     }
    ],
    "verdict": null

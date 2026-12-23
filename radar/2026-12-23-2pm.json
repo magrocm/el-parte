@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-23-2pm",
+ "at": "2026-12-23T17:43:31Z",
+ "summary": "La DGT sigue sin app ni trámites normales tras el ciberataque: si conduces estos días, lleva el carné físico. Y SpaceX, que tienes en cartera, sube un 4,5 % con un supuesto pedido de 250.000 M$ en chips de Nvidia.",
+ "meta": {
+  "started_at": "2026-12-23T17:38:29Z",
+  "finished_at": "2026-12-23T17:43:31Z",
+  "sources": 45,
+  "notes": "Llegué tarde a la DGT: el ciberataque se comunicó el lunes 21 por la tarde y no lo recogí en los dos barridos anteriores. Precios de hacia las 18:40, con Wall Street abierto. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Bluesky, Menéame, StockTwits, CoinGecko, Yahoo, Polymarket, Hacker News, Techmeme, Hugging Face y GitHub trending. Bloqueados: Reuters, NYT, Bloomberg, CNBC, Axios, FT, Invezz y la web de Caixa Geral; lo de Reuters y el NYT está leído en medios que los citan. La sede de la DGT no respondió desde aquí, lo que no prueba que esté caída. De X solo se han visto listas de tendencias, no mensajes. Mirado y fuera: petróleo (Brent de febrero en 91,06 $, −3 % en el día, tras decir Trump que no hay plan inmediato contra Irán; YPF −2,3 %, Occidental −0,5 %), aunque Irán afirma que tres petroleros chocaron con minas en Ormuz, sin confirmar por EE. UU. ni el Reino Unido; Zcash, −10 % en el día; Tubos Reunidos, sin novedades; Caixa Geral, web y tarjetas recuperadas y el resto volviendo poco a poco, según Demócrata. Ojo con Yahoo: BZ=F ya es el Brent de marzo (88,66 $), no se puede comparar con el de febrero de esta mañana. Para el editor: Álvarez de Toledo, elegida presidenta del Congreso con 186 votos frente a 157 de Armengol, y Rollán, del Senado con 156; esa misma tarde la Mesa cesó al letrado mayor, Fernando Galindo, y nombró a Sara Sieira; PP y Vox proponen recortar a la mitad el dinero de los grupos, con protesta del PSOE; el PP quiere la investidura el 11 y 12 de enero, y Vox no ha dicho si entrará en el Gobierno. La Fiscalía Europea pide al Supremo que supervise una investigación sobre un diputado de Vox por asistentes en el Parlamento Europeo (solo titulares: comprobar el nombre). McKinsey raciona el gasto en IA de sus empleados (FT, sin abrir)."
+ },
+ "signals": [
+  {
+   "id": "2026-12-23-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "La DGT, a medio gas por un ciberataque: carné físico en el coche, y ojo con las multas y las bajas antes de fin de año",
+   "summary": "Tráfico comunicó el lunes un ciberataque que limita la app miDGT y su sede electrónica, y no da fecha para la vuelta a la normalidad. Lo nuevo de hoy: la red de desguaces RO-DES dice que sus centros no pueden registrar bajas definitivas desde el lunes. Según fuentes de la investigación citadas por EFE, los atacantes entraron el 6 de diciembre y se llevaron más de 100 archivos de la base de denuncias. La DGT no lo ha confirmado.",
+   "why": "Si conduces, tienes una multa reciente o piensas deshacerte de un coche, te afecta esta misma semana. También saltan los seguros: Mapfre y Occident han avisado a clientes de datos expuestos.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "Tres días con los servicios limitados, en plena operación de Navidad: Tráfico prevé 23,9 millones de viajes largos entre el 18 de diciembre y el 6 de enero.",
+   "risk": "El riesgo más probable es el fraude: un SMS con una «multa de la DGT» o un «recibo de Mapfre» que cite datos reales. No pulses el enlace; entra tú en la web o llama a tu mediador.",
+   "body": "**Qué haría yo**\n\n- **Si vas a conducir:** lleva el carné en tarjeta y los papeles del coche. La app puede no mostrarlos.\n- **Si tienes una multa reciente:** el descuento del 50 % dura 20 días naturales desde la notificación, y no he visto que la DGT haya ampliado el plazo. Mira en la propia notificación qué otras formas de pago hay y guarda capturas, con fecha y hora, de cada intento fallido.\n- **Si ibas a dar de baja un coche:** el impuesto de circulación se devenga el 1 de enero. RO-DES aconseja entregarlo igualmente y guardar el certificado de destrucción o un justificante con fecha. No está claro si contará el día de la entrega o el del registro.\n\n**Los seguros**\n\n- **Mapfre:** alguien entró en el portal de mediadores con claves de varias corredurías. Vio nombre, DNI y pólizas y, según el cliente, también recibos con la cuenta bancaria. No dice cuántos afectados hay.\n- **Occident:** nombre, apellidos y tipo de póliza. Dice que no hay datos bancarios expuestos.\n\nNo he encontrado pruebas de que estos ataques estén relacionados entre sí.",
+   "sources": [
+    {
+     "name": "Escudo Digital (DGT)",
+     "url": "https://www.escudodigital.com/ciberseguridad/la-dgt-sufre-ciberataque-puede-afectar-servicios-durante-proximos-dias.html"
+    },
+    {
+     "name": "Roams (recoge a EFE)",
+     "url": "https://roams.es/actualidad/alarmas-seguridad/dgt-sufre-ciberataque-extraido-100-archivos-base-denuncias/"
+    },
+    {
+     "name": "Galiciapress (bajas de coches)",
+     "url": "https://www.galiciapress.es/articulo/movimientos/2026-12-23/6144091-ciberataque-dgt-deja-fuera-juego-quieran-dar-baja-coche-pagar-impuesto-ciruclacion"
+    },
+    {
+     "name": "DxTAdaptado (multas y carné)",
+     "url": "https://dxtadaptado.com/ciberataque-dgt-midgt-sede-electronica-pronto-pago-navidad/"
+    },
+    {
+     "name": "Escudo Digital (Mapfre y Occident)",
+     "url": "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html"
+    },
+    {
+     "name": "brechas.es (Mapfre)",
+     "url": "https://brechas.es/brecha/mapfre-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "SpaceX rises about 4.5% on a reported $250 billion Nvidia order, a day after recovering a whole Starship",
+   "summary": "The New York Times reports, citing one unnamed source, that SpaceX is set to spend about $250 billion on Nvidia chips in 2027, around a third of Nvidia's projected sales. No company filing confirms it. The shares traded near $157 at 18:40 Madrid, against $150.35 at Tuesday's close. Tuesday's Starship recovery is also helping, so the gain can't be pinned on the chips alone.",
+   "why": "You own SpaceX. If the figure is right, your rocket company is also one of the biggest bets anywhere on AI data centres.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "250.000 M$ son más de cuatro veces lo que SpaceX ingresa en un año al ritmo del tercer trimestre (14.600 M$ en tres meses; cálculo mío).",
+   "risk": "Falta saber cómo se pagaría. SpaceX ya ha firmado con entidades ligadas a Apollo, entre otras cosas, un alquiler de hasta 51.300 M$. Si la demanda de IA afloja, se quedaría con chips que pierden valor deprisa.",
+   "body": "**What else the report says:** in some recent quarters, SpaceX's rebates from Nvidia were larger than those of all its other customers combined. Nvidia disputed a different point, saying it never voiced worries about Musk looking for alternative chips.\n\n**What to watch:** AI revenue in SpaceX's next results, and any new debt or share sale to fund the purchases.\n\n*Anthropic, which makes the AI that writes El Parte, rents data-centre capacity from SpaceX.*",
+   "tickers": [
+    "SPCX"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html"
+    },
+    {
+     "name": "Unusual Whales (summary of the NYT report)",
+     "url": "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
+    },
+    {
+     "name": "Proactive",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
+    },
+    {
+     "name": "The Inference (revenue and financing)",
+     "url": "https://theinference.org/article/spacex-reportedly-ordered-250-billion-of-nvidia-chips-for-2027-about-a-third-of-nvidia-s-sales"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-radar-2pm-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "China's threat gets a shape: Reuters says it is weighing a rare earth export ban if the US chip bill becomes law",
+   "summary": "Reuters, citing two people familiar with the matter, reports that Beijing is considering broad new limits on rare earth exports, possibly an outright ban, and controls on foreign chipmaking machines that contain Chinese rare earths. It has not decided. Trump still hasn't said whether he will sign the bill, which he has said could cause a large-scale trade war.",
+   "why": "I flagged this trend last night. It could reach you through your emerging markets ETF, where Taiwan's chipmakers weigh heavily, and through BYD and your big tech shares.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "MP Materials, la minera estadounidense de tierras raras, sube otro 10 % hoy tras el +14 % de ayer, con unas cuatro veces su volumen habitual. China refinó en 2024 el 91 % de las tierras raras para imanes.",
+   "risk": "Llegar tarde: MP acumula un 25 % en dos días por una medida que aún no existe. Si Trump no firma o se prorroga la tregua, la subida puede deshacerse igual de rápido.",
+   "body": "**The date to watch is 10 January.** That is when China's suspension of its broadest rare earth rules, part of the truce with Washington, runs out. Trump said on 10 December that the truce would be extended.\n\n**Can he stop the bill?** The House passed it 331–0, so a veto could face an override attempt.",
+   "chart": {
+    "type": "line",
+    "title": "MP Materials en diciembre (cierres; el 23, a las 18:40)",
+    "unit": " $",
+    "data": [
+     [
+      "15",
+      33.18
+     ],
+     [
+      "16",
+      32.52
+     ],
+     [
+      "17",
+      33.2
+     ],
+     [
+      "18",
+      35.11
+     ],
+     [
+      "21",
+      35.83
+     ],
+     [
+      "22",
+      40.83
+     ],
+     [
+      "23",
+      44.97
+     ]
+    ],
+    "highlight": "23",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/MP/"
+    }
+   },
+   "tickers": [
+    "MSCI EM",
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "Investing.com, via Yahoo",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-jump-053521652.html"
+    },
+    {
+     "name": "Stocktwits News (details of the Reuters report)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mp-usar-crml-rise-as-china-reportedly-weighs-broader-rare-earth-curbs-over-us-chip-bill-including-possible-outright-ban/cNdKlqERaeQ"
+    },
+    {
+     "name": "The Company Chronicle (dates and vote)",
+     "url": "https://thecompanychronicle.com/story/china-rare-earth-export-ban-chip-bill-december-23-2026"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-prospects-of-us-china-trade-tension-flare-up-143202666.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-radar-2pm-4",
+   "kind": "news",
+   "lang": "en",
+   "title": "The inflation figure you were waiting for: core at 3.4%, the highest in three years, and a January Fed hike looks likely",
+   "summary": "US PCE inflation was 3.8% in November, a tenth above forecasts but down from 3.9% in October. Without food and energy it rose to 3.4%, the highest since November 2023. Markets put the odds of another rate rise on 26–27 January at about 85%. Shares barely moved: at midday in New York the S&P 500 was up slightly.",
+   "why": "This morning's edition told you to watch it. Higher US rates tend to weigh most on bitcoin, Strategy and your tech shares.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 1,
+   "metrics": "Bitcoin bajó de unos 47.250 $ a unos 46.300 $ en las dos horas siguientes al dato, y a las 18:40 estaba en 46.900 $.",
+   "risk": "Que hoy apenas se mueva la bolsa no significa que la subida de tipos dé igual: mañana Wall Street cierra a las 19:00 de Madrid y el viernes no abre, y con pocos operadores los movimientos pueden exagerarse.",
+   "tickers": [
+    "BTC",
+    "MSTR"
+   ],
+   "sources": [
+    {
+     "name": "Reuters, via AOL",
+     "url": "https://www.aol.com/articles/monthly-us-inflation-slows-expected-134312000.html"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    },
+    {
+     "name": "Yahoo Finance (bitcoin)",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  }
+ ]
+}
