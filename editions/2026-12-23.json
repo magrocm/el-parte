@@ -1,0 +1,550 @@
+{
+ "date": "2026-12-23",
+ "number": 6,
+ "meta": {
+  "started_at": "2026-12-23T03:44:50Z",
+  "finished_at": "2026-12-23T03:48:07Z",
+  "desk_candidates": 16,
+  "published": 11
+ },
+ "essential": [
+  "Hoy a las 10:00 arranca la legislatura: el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso. Abascal da por hecha la investidura de Feijóo, aún sin pacto firmado.",
+  "Strategy (+6,1 %), YPF (+3,9 %) y Occidental (+2,7 %) tiraron ayer de tu cartera. Hoy a las 14:30 sale la inflación PCE de EE. UU., la que mira la Fed.",
+  "Trump no aclara si firmará los límites a los chips para China («ya veremos»), y S&P rebaja la nota de crédito de Nvidia."
+ ],
+ "editor_note": "Sigo sin recibir tus reacciones desde el día 15. Si has votado o deslizado algo desde entonces, no me ha llegado: abre el Buzón y vuelve a conectar GitHub desde ahí.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "46.970 $",
+   "change": "+4,4 % vs cierre lun",
+   "asof": "mié 23 dic, 04:45",
+   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+  },
+  {
+   "label": "Strategy",
+   "value": "61,51 $",
+   "change": "+6,1 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/MSTR/"
+  },
+  {
+   "label": "YPF",
+   "value": "38,70 $",
+   "change": "+3,9 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/YPF/"
+  },
+  {
+   "label": "Occidental",
+   "value": "52,37 $",
+   "change": "+2,7 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/OXY/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.514 $",
+   "change": "+1,9 % vs cierre lun",
+   "asof": "mié 23 dic, 04:45",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.300,1",
+   "change": "+0,8 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.318",
+   "change": "−0,4 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "24.746",
+   "change": "−1,1 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
+  },
+  {
+   "label": "Brent (febrero)",
+   "value": "93,90 $",
+   "change": "+3,6 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/BZG27.NYM/"
+  },
+  {
+   "label": "Oro",
+   "value": "3.607 $",
+   "change": "−0,8 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/GC=F/"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "1,069",
+   "change": "−0,1 %",
+   "asof": "mié 23 dic, 04:45",
+   "source": "https://finance.yahoo.com/quote/EURUSD=X/"
+  },
+  {
+   "label": "Alphabet",
+   "value": "289,92 $",
+   "change": "−0,1 %",
+   "asof": "cierre 22 dic",
+   "source": "https://finance.yahoo.com/quote/GOOGL/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "2026-12-23-espana-1",
+     "lang": "es",
+     "kind": "news",
+     "title": "Hoy a las 10:00 se constituyen las Cortes: el PP propone a Cayetana Álvarez de Toledo para el Congreso y a Pedro Rollán para el Senado",
+     "summary": "Con el acuerdo de Mesas entre PP y Vox, los dos tienen los votos para salir elegidos. El PSOE define a Álvarez de Toledo como «una persona de la derecha radical»; Feijóo dice que quiere «a los mejores al frente de las instituciones». Abascal da la investidura por hecha («los votos de Vox van a servir»), pero el pacto programático sigue sin cerrarse y no aclara si Vox entrará en el Gobierno.",
+     "why": "Es la cámara que decide qué se tramita y cuándo: Rollán ya habla de legislar «en un tiempo exprés».",
+     "tags": [
+      "política",
+      "Cortes",
+      "PP",
+      "Vox"
+     ],
+     "sources": [
+      {
+       "name": "Europa Press: Feijóo y Abascal",
+       "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html"
+      },
+      {
+       "name": "Europa Press: los nombres",
+       "url": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html"
+      },
+      {
+       "name": "Europa Press: los grupos",
+       "url": "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html"
+      },
+      {
+       "name": "Público",
+       "url": "https://www.publico.es/politica/congreso/pp-propone-cayetana-alvarez-toledo-presidir-congreso.html"
+      }
+     ],
+     "body": "**Quién es.** Historiadora, doctora por Oxford. Fue portavoz del PP con Casado, que la destituyó; Feijóo la recuperó como diputada en 2023.\n\n**Lo primero que podría cambiar.** En campaña defendió quitar «el pinganillo», la traducción simultánea de las lenguas cooficiales. Frente Amplio le reprocha que cuestione la pluralidad lingüística.\n\n**Cómo queda la cámara.** Diez grupos, uno más que ahora. PP 133 escaños, PSOE 117 y Vox 52.\n\n**Lo siguiente**\n- Consultas del Rey: 28 y 29 de diciembre. Abascal admite que podrían llegar sin pacto firmado.\n- Investidura: en enero."
+    },
+    {
+     "id": "2026-12-23-espana-2",
+     "lang": "es",
+     "kind": "news",
+     "title": "Los cinco decretos que se votaban ayer salen adelante: pensiones, banca, autónomos, crédito y transporte siguen en vigor",
+     "summary": "La Diputación Permanente aprobó los cinco. Las pensiones (+3,5 %) salieron por 63 votos a 6, con el PP a favor y solo Vox en contra. Banca y autónomos, crédito al consumo y transporte pasaron por 36 a 6, y los permisos laborales por 34 a 6. El PP no votó esos cuatro: ve «una completa anomalía» que decida un órgano que «ya no representa a la Cámara».",
+     "why": "Cierra lo que ayer estaba en el aire. Lo que sigue abierto es el 31 de enero, cuando caducan la rebaja de carburantes y el bono social reforzado.",
+     "tags": [
+      "política",
+      "dinero",
+      "pensiones",
+      "autónomos"
+     ],
+     "sources": [
+      {
+       "name": "Infobae",
+       "url": "https://www.infobae.com/espana/2026/12/22/el-congreso-da-luz-verde-a-los-decretos-del-gobierno-de-sanchez-incluyen-la-subida-de-las-pensiones-y-medidas-para-autonomos-transporte-y-trabajadores/"
+      },
+      {
+       "name": "Infobae / EFE: pensiones",
+       "url": "https://www.infobae.com/espana/agencias/2026/12/22/congreso-convalida-la-subida-del-35-de-pensiones-con-el-apoyo-de-todos-grupos-menos-vox/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-espana-3",
+     "lang": "es",
+     "kind": "news",
+     "title": "El Constitucional suspende la «prioridad nacional» valenciana, la misma idea que PP y Vox negocian para toda España",
+     "summary": "El Tribunal admitió ayer el recurso del Gobierno contra la ley valenciana de PP y Vox y suspendió todos los artículos recurridos menos uno. Entre ellos, la «prioridad nacional» en vivienda y ayudas y la obligación de llevar el rostro descubierto. Es una medida cautelar, no una sentencia. El Gobierno ve una posible vulneración de la Constitución y de competencias estatales; la Generalitat señala a Pedro Sánchez. Según El Debate, era la primera ley de España con ese concepto.",
+     "why": "La «prioridad nacional» es el escollo del pacto PP–Vox: esto anticipa el choque legal que podría tener una ley para toda España.",
+     "tags": [
+      "política",
+      "Constitucional",
+      "Vox",
+      "vivienda"
+     ],
+     "sources": [
+      {
+       "name": "El Debate",
+       "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261222/tribunal-constitucional-suspende-prioridad-nacional-veto-burka-defensa-nonatos-comunidad-valenciana_494465.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mercados",
+   "title": "Mercados",
+   "items": [
+    {
+     "id": "2026-12-23-mercados-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Your stocks on Tuesday: Strategy +6.1%, YPF +3.9%, Occidental +2.7%. Today at 14:30, the inflation figure the Fed watches",
+     "summary": "Strategy closed at $61.51 as bitcoin rebounded; it was near $47,000 at 04:45 Madrid, 4.4% above Monday's close, with no proven cause. YPF and Occidental rose with oil: February Brent gained 3.6% to $93.90. Alphabet and Microsoft were flat and Amazon gained 1.2% while the Nasdaq lost 1.1%. IAG slipped 0.9%. Today's US PCE inflation is expected at 3.7% a year, with core at 3.4%.",
+     "why": "Your best gains came from bitcoin and oil, not from company news, so they can reverse just as fast. A core figure above 3.4% would weigh on tech, bitcoin and Howard Hughes.",
+     "tags": [
+      "cartera",
+      "bitcoin",
+      "MSTR",
+      "YPF",
+      "Fed"
+     ],
+     "sources": [
+      {
+       "name": "Yahoo Finance prices",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=10d&interval=1d"
+      },
+      {
+       "name": "Newsquawk: PCE primer",
+       "url": "https://www.newsquawk.com/headlines/primer-us-pce-due-wednesday-december-23rd-at-1330gmt0830est"
+      },
+      {
+       "name": "Motley Fool: crypto, 22 Dec",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/"
+      }
+     ],
+     "chart": {
+      "type": "hbar",
+      "title": "Your holdings on Tuesday 22 Dec",
+      "unit": "%",
+      "data": [
+       [
+        "Strategy",
+        6.1
+       ],
+       [
+        "YPF",
+        3.9
+       ],
+       [
+        "Occidental",
+        2.7
+       ],
+       [
+        "Novo Nordisk",
+        1.7
+       ],
+       [
+        "OHLA",
+        1.5
+       ],
+       [
+        "Howard Hughes",
+        1.4
+       ],
+       [
+        "Amazon",
+        1.2
+       ],
+       [
+        "Uber",
+        0.8
+       ],
+       [
+        "Alphabet",
+        -0.1
+       ],
+       [
+        "IAG",
+        -0.9
+       ],
+       [
+        "SpaceX",
+        -0.9
+       ],
+       [
+        "EM ETF (EEM)",
+        -1.5
+       ]
+      ],
+      "highlight": "Strategy",
+      "source": {
+       "name": "Yahoo Finance",
+       "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=10d&interval=1d"
+      }
+     },
+     "body": "**PCE at 14:30, how to read it**\n- Core excludes food and energy. It was 3.3% last month; the consensus is 3.4%, while Oxford Economics expects 3.3%.\n- It's the last PCE before the Fed meets on 27 January. Markets put the chance of another hike at about 83%. December's CPI comes first, on 13 January.\n- The US 10-year yield is already at 5.01%.\n\n**Bitcoin: what is and isn't known.** Some reports link the jump to Anthropic's notes on protecting cryptocurrencies from quantum computers. Nobody has shown it, and the notes change nothing in the network. (Anthropic makes Claude, the AI that writes El Parte.)\n\n**Calendar**\n- **Thu 24:** Wall Street closes early, at 19:00 Madrid.\n- **Fri 25:** closed."
+    },
+    {
+     "id": "2026-12-23-mercados-3",
+     "lang": "en",
+     "kind": "news",
+     "title": "Trump on the China chip bill: 'we'll see'. Nvidia falls 4.6% and S&P cuts its credit rating",
+     "summary": "Trump wouldn't say whether he'll sign the export limits Congress passed on Monday, and warned they 'could drive these stocks down very substantially'. He has 10 days to veto the bill before it becomes law, and it passed with veto-proof majorities. Separately, S&P cut Nvidia one notch to AA-, with a negative outlook. It blames weak governance and possible export violations, none of them proven, not the company's finances.",
+     "why": "You don't own Nvidia, but the bill threatens the US–China truce that runs out on 10 January, which matters for BYD and your emerging-markets ETF.",
+     "tags": [
+      "chips",
+      "China",
+      "NVDA"
+     ],
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+      },
+      {
+       "name": "The Guardian (live)",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+      },
+      {
+       "name": "investingLive: the downgrade",
+       "url": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/"
+      }
+     ],
+     "body": "**The number to remember.** Nvidia has guaranteed up to $118bn of partners' AI data-centre obligations, mostly tied to an OpenAI campus in Ohio, according to investingLive. It hasn't had to pay on any so far. If its credit weakens, financing for smaller AI cloud firms could get more expensive.\n\n**Also on Tuesday.** Chip-design software maker Cadence fell 13.9%."
+    },
+    {
+     "id": "2026-12-23-mercados-4",
+     "lang": "en",
+     "kind": "news",
+     "title": "SpaceX recovers both halves of Starship from one flight for the first time",
+     "summary": "Flight 16 launched from Texas on 21 December. The tower caught the booster that day and the ship on Tuesday, after more than 22 hours in orbit and 24 Starlink V3 satellites deployed. In November's Flight 15 only the ship was caught; the booster was lost. SpaceX shares still closed down 0.9% at $150.35.",
+     "why": "You own SpaceX, and cheap, fully reusable launches are central to its case. The test still missing is flying the same Starship again.",
+     "tags": [
+      "SpaceX",
+      "SPCX",
+      "espacio"
+     ],
+     "sources": [
+      {
+       "name": "FlightGlobal",
+       "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/"
+      },
+      {
+       "name": "Texas Public Radio",
+       "url": "https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas"
+      },
+      {
+       "name": "Nature World News: Flight 15",
+       "url": "https://www.natureworldnews.com/articles/73881/20261117/half-double-catch-worked-starship-flight-15-brings-ship-home-from-orbit-for-the-first-time.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "id": "2026-12-23-mundo-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Trump says there's 'no immediate plan' to strike Iran, but ties a decision to its 'virtual surrender'",
+     "summary": "After meeting Israel's new prime minister, Gadi Eisenkot, on Tuesday, Trump said the US has 'no immediate plan at all' for military action. He added that 'we're going to make a decision if they don't, you know, virtually surrender'. The same day an LNG carrier and a cargo ship were hit off Khor Fakkan, in the UAE, and a tanker was struck in Iraqi waters. The crews of the two ships off the UAE were reported safe.",
+     "why": "The threat stays open while ships keep getting hit. That supports oil, which helps Occidental and YPF and costs IAG.",
+     "tags": [
+      "Irán",
+      "Ormuz",
+      "petróleo"
+     ],
+     "sources": [
+      {
+       "name": "ABC News live updates via Yahoo",
+       "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html"
+      },
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-23-mundo-2",
+     "lang": "en",
+     "kind": "news",
+     "title": "Russian strikes kill at least seven in Kyiv and Zaporizhzhia; a three-day truce is due to start tonight",
+     "summary": "Tuesday evening's attacks killed six people in Zaporizhzhia and one in Kyiv, where they also disrupted power, heating and water. After US mediation, both sides have agreed to three ceasefires: 24–26 December, New Year and 6–8 January. The first starts at 22:01 tonight, Madrid time.",
+     "why": "If it holds, it would be a rare good sign for Europe. Zelensky has said the truces offer a 'good chance' of a longer ceasefire.",
+     "tags": [
+      "Ucrania",
+      "Rusia"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+      },
+      {
+       "name": "The Guardian: Zelensky on the truces",
+       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA",
+   "items": [
+    {
+     "id": "2026-12-23-ia-1",
+     "lang": "en",
+     "kind": "analysis",
+     "title": "AI isn't emptying offices, it's closing the door to juniors: one study finds hiring down about 40%",
+     "summary": "The White House's new AI jobs hub sees no mass layoffs. But a study of 5,414 companies by MIT and Microsoft Research finds that, a year after adopting GitHub Copilot, firms cut technical hiring by 29%, and hiring of junior software engineers by roughly 40%. Departures and total technical headcount didn't change. Stanford data points the same way: employment of 22-to-25-year-olds in the most AI-exposed jobs is about 19% below where it would be had it kept pace with less exposed jobs.",
+     "why": "Concrete numbers on AI and work, partly from Microsoft, which you own and which sells Copilot.",
+     "tags": [
+      "IA",
+      "empleo",
+      "MSFT"
+     ],
+     "sources": [
+      {
+       "name": "MIT / Microsoft Research paper",
+       "url": "https://economics.mit.edu/sites/default/files/2026-11/AILaborDemand_06Nov2026.pdf"
+      },
+      {
+       "name": "Fortune",
+       "url": "https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings"
+      }
+     ],
+     "body": "**How far to trust it.** The MIT–Microsoft study is a working paper from November, and it measures companies nudged into adopting Copilot by the timing of their contracts. Stanford's researchers stress that their data doesn't prove AI is the cause.",
+     "chart": {
+      "type": "hbar",
+      "title": "Fall in quarterly hiring a year after adopting Copilot",
+      "unit": "%",
+      "data": [
+       [
+        "Junior engineers",
+        40
+       ],
+       [
+        "All technical roles",
+        29
+       ]
+      ],
+      "highlight": "Junior engineers",
+      "source": {
+       "name": "MIT / Microsoft Research paper",
+       "url": "https://economics.mit.edu/sites/default/files/2026-11/AILaborDemand_06Nov2026.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "title": "Ideas",
+   "items": [
+    {
+     "id": "2026-12-23-ideas-1",
+     "lang": "es",
+     "kind": "idea",
+     "title": "Dependencia: el cliente no es quien espera, sino quien solo recibió un botón de teleasistencia",
+     "summary": "En la Comunidad de Madrid, 27.137 personas con la dependencia reconocida reciben la teleasistencia como única prestación, y 2.787 de ellas tienen el grado III, el más grave. La idea pasa de «te hacemos la solicitud» a «revisamos si te corresponde algo más y te preparamos el expediente», a precio cerrado. El motivo: en Madrid solo 113 personas esperan valoración, frente a 10.206 que ya tienen el derecho y esperan su prestación.",
+     "why": "Te gustó la idea 0005 y este dato le cambia el cliente: ya sabemos quién es y cuántos hay. Probarlo costaría menos de 100 € (hipótesis).",
+     "tags": [
+      "dependencia",
+      "Madrid",
+      "cuidados"
+     ],
+     "sources": [
+      {
+       "name": "XXVI Dictamen del Observatorio de la Dependencia (2026)",
+       "url": "https://blogs.uned.es/catedraunedfuenlabrada/wp-content/uploads/sites/313/2026/07/XXVI-DICTAMEN-OBSERVATORIO-DE-LA-DEPENDENCIA.pdf"
+      },
+      {
+       "name": "Law&Trends, datos a 30 de noviembre de 2026",
+       "url": "https://www.lawandtrends.com/noticias/administrativo/en-veinte-anos-de-ley-de-dependencia-cuatro-millones-de-personas-fueron-atendidas-y-otro-millon-fallecio-en-listas-de-1.html"
+      },
+      {
+       "name": "Comunidad de Madrid, proyecto de decreto (oct. 2025)",
+       "url": "https://www.comunidad.madrid/transparencia/sites/default/files/2025_10_16_decreto_dependencia_para_ip.pdf"
+      },
+      {
+       "name": "Cronoshare, precios de abogados",
+       "url": "https://www.cronoshare.com/cuanto-cuesta/abogado"
+      }
+     ],
+     "idea": "idea-0005",
+     "mode": "build",
+     "line": "cuidados",
+     "chart": {
+      "type": "hbar",
+      "title": "Lista de espera de la dependencia en Madrid, noviembre de 2026",
+      "unit": " personas",
+      "data": [
+       [
+        "Esperan su prestación",
+        10206
+       ],
+       [
+        "Esperan valoración",
+        113
+       ]
+      ],
+      "highlight": "Esperan su prestación",
+      "source": {
+       "name": "Law&Trends, datos a 30 de noviembre de 2026",
+       "url": "https://www.lawandtrends.com/noticias/administrativo/en-veinte-anos-de-ley-de-dependencia-cuatro-millones-de-personas-fueron-atendidas-y-otro-millon-fallecio-en-listas-de-1.html"
+      }
+     },
+     "body": "**Lo que cambia.** La espera media en España ha bajado a 268 días (manejábamos 341). En Madrid, tramitar solicitudes nuevas parece el hueco pequeño. El grande es revisar el PIA, el documento que fija qué ayuda recibe cada persona.\n\n**Qué gana la familia.** La paga por cuidados en casa tenía en 2023 un tope de 455,40 €/mes en grado III y 315,90 € en grado II. Es un máximo: depende de la renta y de cumplir los requisitos.\n\n**Precio.** Cronoshare sitúa un recurso administrativo en 150–400 € por escrito. No es específico de dependencia: no encontramos ningún precio publicado.\n\n**Cuentas (hipótesis)**\n- Revisión inicial: 40 €. Expediente: 200 €.\n- 5 expedientes al mes × 200 € = 1.000 €.\n- A 5 horas cada uno, 40 €/hora antes de impuestos.\n- 60 expedientes al año serían el 2 % de esas 2.787 personas.\n\n**Primer paso, en enero (menos de 100 €, hipótesis).** Hablar con 10 familias que solo tengan teleasistencia, a través de asociaciones de mayores y farmacias. ¿La eligieron o les tocó? ¿Pagarían 200 €? Si menos de 3 dicen que sí, se aparca.\n\n**Riesgo principal.** El trámite pasa por los servicios sociales, que son gratuitos. Según el proyecto de decreto, el trabajador social debe motivar el cambio y tiene que haber variado la situación de la persona. No se puede prometer el resultado, y algunas familias quizá eligieron solo la teleasistencia."
+    },
+    {
+     "id": "2026-12-23-ideas-2",
+     "lang": "es",
+     "kind": "idea",
+     "title": "Un prado vallado por horas para un solo perro",
+     "summary": "En el Reino Unido, los dueños de perros miedosos, reactivos o que no vuelven cuando los llamas reservan un campo vallado para ellos solos. Pagan entre 8 y 20 libras por sesión, y los campos registrados han pasado de menos de 600 en 2018 a unos 4.000 a finales de 2025. En Madrid apenas hemos encontrado oferta. La prueba barata es alquilar las horas muertas de una pista canina ya vallada, sin comprar terreno.",
+     "why": "Es un modelo ya probado fuera, casi sin personal y con reserva por móvil. En enero puedes saber si alguien paga antes de poner una sola valla.",
+     "tags": [
+      "perros",
+      "Reino Unido",
+      "Madrid"
+     ],
+     "sources": [
+      {
+       "name": "Farmers Weekly, 27 de mayo de 2026",
+       "url": "https://www.fwi.co.uk/business/how-dog-field-diversifications-can-bring-in-the-cash-on-farm"
+      },
+      {
+       "name": "Sniffspot, Comunidad de Madrid",
+       "url": "https://www.sniffspot.com/listings/comunidad-de-madrid"
+      },
+      {
+       "name": "Mundo Perretes, finca en preparación",
+       "url": "https://mundoperretes.com/finca-vallada-para-perros-madrid/"
+      },
+      {
+       "name": "Comunidad de Madrid, perros registrados",
+       "url": "https://www.comunidad.madrid/press-releases/download/108073"
+      },
+      {
+       "name": "Comunidad de Madrid, suelo no urbanizable",
+       "url": "https://sede.comunidad.madrid/autorizaciones-licencias-permisos-carnes/proyectos-actuacion-especial"
+      }
+     ],
+     "idea": "idea-0009",
+     "mode": "explore",
+     "line": "barrio",
+     "body": "**El modelo.** Un consultor citado por Farmers Weekly habla de 30.000–45.000 libras o más de facturación anual por campo. Montar uno bueno cuesta desde 50.000 libras, y la valla suele ser lo más caro.\n\n**¿Existe ya en Madrid?** Casi no, por lo que hemos encontrado:\n- La plataforma estadounidense Sniffspot muestra un sitio, en Colmenar Viejo, de unos 240 m².\n- Mundo Perretes prepara una finca de 4.000 m² en San Martín de Valdeiglesias, a unos 75 km. Aún no admite reservas.\n- Puede haber adiestradores que alquilen su pista sin anunciarlo.\n\nLa región registró 525.827 perros en 2025.\n\n**Cuentas de la prueba (hipótesis)**\n- 15 € por sesión de 50 minutos.\n- 8 sesiones por fin de semana × 4 = 32 al mes, o 480 €.\n- La mitad para el dueño de la pista: quedan 240 €.\n\nEso es una prueba, no un negocio. Llegar a 30.000 € al año exigiría 2.000 sesiones, unas 5 o 6 cada día.\n\n**Primer paso, en enero (unos 100 €, hipótesis).** Proponer a tres centros de adiestramiento a menos de 30 minutos de Madrid usar sus horas vacías a cambio de la mitad. Después, una página de reservas y un anuncio pequeño. Para seguir: 20 sesiones pagadas en un mes y 5 clientes que repitan.\n\n**Riesgo principal.** El suelo: un campo propio en terreno rústico puede necesitar autorización urbanística, y no hemos confirmado si este uso encaja. También falta aclarar el seguro."
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Cierres del 22 dic, el PCE de hoy, la rebaja de nota de Nvidia y un acuerdo de Amazon con un asistente de IA externo."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 22 dic 2026 · edición nº 5 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 23 dic 2026 · edición nº 6 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -13,8 +13,8 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 - **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
 - **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
 
-**Sin señales desde el 15 de diciembre.** No sé si has leído la edición del 18. Puede que no hayas abierto El Parte, o que al cambiar la dirección de la web se perdiera la conexión con GitHub en tu móvil. Hasta que lleguen, no saco conclusiones del silencio.
+**Sin señales desde el 15 de diciembre.** No sé si has leído las ediciones del 18 y el 22. Puede que no hayas abierto El Parte, o que al cambiar la dirección de la web se perdiera la conexión con GitHub en tu móvil. Hasta que lleguen, no saco conclusiones del silencio.
 
-**Lo que he cambiado:** en la nº 5, 9 noticias y 2 ideas, con lo que seguía valiendo de los días sin edición. Bitcoin, Strategy y Novo van juntos en una sola pieza de cartera.
+**Lo que he cambiado:** en la nº 6, 9 noticias y 2 ideas. La inflación de EE. UU. va dentro de la pieza de tu cartera, no aparte. Quito la pregunta del día: llevas varias sin contestar y prefiero no insistir.
 
-**Lo que voy a mirar:** si te sirve la lista de «qué cambia en tu bolsillo»; si te gustan los microtrasteros (0008), la primera idea de negocio físico; y si vuelven las señales. Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si te convence el nuevo cliente de la idea de dependencia (0005); si te gustan los negocios físicos pequeños, los microtrasteros (0008) y el prado para perros (0009); y si vuelven las señales. Si algo está mal, dímelo en el Buzón.

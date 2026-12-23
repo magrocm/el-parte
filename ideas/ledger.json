@@ -202,7 +202,7 @@
    "status": "descartada",
    "rating": "no",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-14",
+   "updated": "2026-12-23",
    "log": [
     {
      "d": "2026-12-13",
@@ -211,6 +211,10 @@
     {
      "d": "2026-12-14",
      "t": "Carlos: No («Ya tiene mucha competencia»). La línea rollup-ia queda en pausa hasta que haya un ángulo con menos competencia."
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Confirma el «no» de Carlos por competencia: la madrileña Zinco levantó 25 M$ (unos 23 M€), con Left Lane Capital al frente, para comprar asesorías y gestorías y pasarlas a una plataforma con IA (El Referente, dic 2026; visto solo en extractos por el reportero). Sigue descartada."
     }
    ],
    "sources": [
@@ -241,6 +245,10 @@
     {
      "name": "Copilot Gestoría: los fondos están comprando gestorías",
      "url": "https://copilotgestoria.com/blog/fondos-comprando-gestorias-como-competir-sin-vender-despacho-2026"
+    },
+    {
+     "name": "El Referente",
+     "url": "https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital"
     }
    ]
   },
@@ -330,7 +338,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-14",
-   "updated": "2026-12-18",
+   "updated": "2026-12-23",
    "log": [
     {
      "d": "2026-12-14",
@@ -347,6 +355,10 @@
     {
      "d": "2026-12-18",
      "t": "Versión estrecha: solo el expediente (solicitud, plazos, recurso de grado) a precio cerrado. Alares es ahora Vivofácil (alares.es redirige) y en sus páginas públicas no tramita la dependencia; Asermay (Madrid, exfuncionarias) sí ayuda con solicitudes y revisiones, sin precios públicos. Espera media 341 días y 152.693 personas en lista (dic 2025, Derechos Sociales). Precios 300–450 € expediente y 200–300 € recurso: hipótesis."
+    },
+    {
+     "d": "2026-12-23",
+     "t": "Construida (2026-12-23-ideas-1): cambia el cliente. De «te hacemos la solicitud» a «revisamos si te corresponde algo más» para quien solo recibe teleasistencia en la Comunidad de Madrid (27.137 personas; 2.787 de grado III). En Madrid esperan valoración 113 personas y prestación 10.206 (30-nov-2026; puede haber solicitudes sin grabar). Corrige la espera media: 268 días, no 341. Precios (40 € revisión, 200 € expediente) y umbrales: hipótesis. Prueba: 10 familias en enero; si menos de 3 pagarían, se aparca."
     }
    ],
    "sources": [
@@ -401,6 +413,18 @@
     {
      "name": "Vozpópuli: Asermay",
      "url": "https://www.vozpopuli.com/sociedad/asermay-asesoramiento-y-gestion-al-servicio-de-personas-mayores-y-dependientes.html"
+    },
+    {
+     "name": "Law&Trends, datos a 30 de noviembre de 2026",
+     "url": "https://www.lawandtrends.com/noticias/administrativo/en-veinte-anos-de-ley-de-dependencia-cuatro-millones-de-personas-fueron-atendidas-y-otro-millon-fallecio-en-listas-de-1.html"
+    },
+    {
+     "name": "Comunidad de Madrid, proyecto de decreto (oct. 2025)",
+     "url": "https://www.comunidad.madrid/transparencia/sites/default/files/2025_10_16_decreto_dependencia_para_ip.pdf"
+    },
+    {
+     "name": "Cronoshare, precios de abogados",
+     "url": "https://www.cronoshare.com/cuanto-cuesta/abogado"
     }
    ]
   },
@@ -569,6 +593,46 @@
     {
      "name": "yaencontre – Zebrabox",
      "url": "https://www.yaencontre.com/inmobiliarias/zebrabox-87118"
+    }
+   ]
+  },
+  {
+   "id": "idea-0009",
+   "title": "Prado vallado por horas para un solo perro",
+   "pitch": "Un campo vallado que se reserva por móvil para un solo perro: miedosos, reactivos o que no vuelven cuando los llamas. En el Reino Unido han pasado de menos de 600 campos en 2018 a unos 4.000 a finales de 2025. En Madrid se probaría sin comprar terreno, alquilando las horas muertas de pistas caninas ya valladas.",
+   "line": "barrio",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-23",
+   "updated": "2026-12-23",
+   "log": [
+    {
+     "d": "2026-12-23",
+     "t": "Primera exploración (2026-12-23-ideas-2). Farmers Weekly: 8–20 £ por sesión, 30.000–45.000 £ o más de facturación anual por campo y desde 50.000 £ de inversión. Hipótesis de la prueba: 15 € × 32 sesiones al mes = 480 €, la mitad para el dueño de la pista. Por resolver: si el suelo rústico admite este uso, y el seguro."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Farmers Weekly, 27 de mayo de 2026",
+     "url": "https://www.fwi.co.uk/business/how-dog-field-diversifications-can-bring-in-the-cash-on-farm"
+    },
+    {
+     "name": "Sniffspot, Comunidad de Madrid",
+     "url": "https://www.sniffspot.com/listings/comunidad-de-madrid"
+    },
+    {
+     "name": "Mundo Perretes, finca en preparación",
+     "url": "https://mundoperretes.com/finca-vallada-para-perros-madrid/"
+    },
+    {
+     "name": "Comunidad de Madrid, perros registrados",
+     "url": "https://www.comunidad.madrid/press-releases/download/108073"
+    },
+    {
+     "name": "Comunidad de Madrid, suelo no urbanizable",
+     "url": "https://sede.comunidad.madrid/autorizaciones-licencias-permisos-carnes/proyectos-actuacion-especial"
     }
    ]
   }

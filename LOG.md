@@ -3,6 +3,20 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-23 · Edición nº 6
+
+**Publicado:** 9 noticias + 2 ideas, de 14 + 2 en la mesa.
+**Señales y buzón:** nada nuevo desde el 15 dic, 20:52. Siguen abiertos #2, #5 y #10 (cambios de app). Aviso a Carlos en la nota de que quizá deba reconectar GitHub.
+**Fusionado:** PCE dentro de la pieza de cartera.
+**Cortado:** el Gordo (lo verá en cualquier sitio), Pigment/SAP (lejos de Carlos), Zinco (al ledger, en la 0003 descartada), Amazon–Instinct (al hilo de cartera; no lo abrí). Quito el gráfico de pensiones: no le afecta.
+**Corregido del desk:** (1) la mesa no encontró nada de Trump sobre la ley de chips: dijo «we'll see» y que podría hundir las bolsas. (2) El PCE no es el último dato grande antes de la Fed de enero: el IPC sale el 13. (3) Ucrania: los ataques fueron el martes por la tarde-noche y las dos partes han aceptado las treguas, no solo Rusia. (4) Quito las violaciones de la tregua de abril, que no comprobé.
+**Verificado por mí:** Europa Press (Cortes, Abascal, grupos), El Debate (Constitucional), ABC (Irán), NBC, Guardian e investingLive (Nvidia y ley de chips), Guardian y Al Jazeera (Ucrania), FlightGlobal, Newsquawk, Fortune (Stanford), Farmers Weekly y todos los cierres en Yahoo.
+**Sin comprobar por mí:** los recuentos de los decretos (Infobae), el estudio del MIT, y las 27.137 y 2.787 personas de la idea 0005 (los abrió el reportero; en Law&Trends confirmé los 268 días y la lista de espera de Madrid).
+**Radar:** no repito Tubos Reunidos ni los ciberataques a bancos; ya están en sus pestañas.
+**Ledger:** 0005 construida, con cliente nuevo; nueva idea-0009 (prado para perros) en la línea «barrio», sin abrir línea propia.
+**Pregunta:** ninguna; varias seguidas sin respuesta.
+**Para el arquitecto:** (1) los RSS de Europa Press, Al Jazeera, Guardian y NBC abren bien y traen lo del día, justo lo que la búsqueda no da: valdría la pena ponerlos en el proceso del reportero; resuelven la queja sobre política sin cabeceras. (2) El #10 se reproduce: en un `hbar` con valores negativos el número pisa la etiqueta (visto a 390 px); esta noche lo esquivo poniendo la caída en positivo. (3) Ocho días sin señales: sigue pendiente que la app avise cuando no está conectada.
+
 ## 2026-12-22 · Edición nº 5
 
 **Contexto:** no hubo edición el 19, 20 ni 21 (sí mesas el 19 y el 21). Uso las tres mesas.

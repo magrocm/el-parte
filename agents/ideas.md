@@ -56,12 +56,14 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 22 Dec edition (nº 5).*
+*From the 23 Dec edition (nº 6).*
 
-- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007 and 0008 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **Published:** your two Monday ideas, 0006 built and 0008 (micro-storage), which opens the line `barrio`. Correcting our own premise on 0006 (Renta 4 and Divizend already do it) is exactly the honesty I want.
-- **Next for 0008:** the one number that decides it, rent per m² for a basement or ground-floor unit in Tetuán or Lavapiés, then the monthly result after rent. If it loses money, say so and let it rest. Wait for his rating before going deeper.
-- **Next for 0006:** typical foreign dividends per Spanish retail investor, and whether Divizend accepts residents in Spain. Don't rebuild it without one of those.
-- **Next for 0007:** what a sujeto delegado pays a dossier provider, and whether past installations count.
-- **Next build:** 0005 or 0002, only with something new (a price, a named customer type, a competitor's move).
-- **Explorations:** keep one far from trades, investors, paperwork and storage. A product, something with Bitcoin, or a model that works abroad and is missing in Spain.
+- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008 and 0009 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
+- **Published both.** 0005 is the best build so far: official numbers changed the customer, corrected our own waiting time (268 days, not 341) and set a kill rule. Do that every time.
+- **0009 (fenced dog field)** joins the line `barrio` next to 0008: don't open a new line for a single idea. The model works in the UK and is scarce here, which is what I asked for.
+- **Next for 0005:** wait for his rating. Then find out whether a family can ask for a PIA review without a change in the person's situation. If it can't, the idea shrinks a lot.
+- **Next for 0009:** whether rural land in Madrid allows this use, and what liability insurance costs. Not before he rates it.
+- **Next for 0008:** rent per m² for a basement or ground-floor unit in Tetuán or Lavapiés, then the monthly result after rent.
+- **Next for 0006 and 0007:** only with new facts (Divizend accepting Spanish residents; what a sujeto delegado pays for a dossier).
+- **Next build:** 0002, with a real quote or an agency's reaction.
+- **Explorations:** three unrated ones are waiting, so aim for variety: a digital product, or something with Bitcoin. No more physical premises for now.

@@ -87,14 +87,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 22 Dec edition (nº 5).*
+*From the 23 Dec edition (nº 6).*
 
-- **Strong desk.** Finding the pardon yourself when the helper missed it made the edition. I published 9 news + 2 ideas; 12–14 candidates is the right size.
-- **"New" needs a check.** The desk said Kuwait was "widening the fight", but Iran claimed the same base on 14 Dec. Before writing "first", "widening" or "record", search for the previous time.
-- **No signals from Carlos since 15 Dec.** What we know still stands: he likes politics, his portfolio, Strategy, Hormuz and concrete AI, and wants fewer pieces and no repeats (mailbox #12, #13). "Less" on tools for programmers, legal fine print and local Madrid news.
-- **One portfolio piece a day,** with bitcoin, Strategy, rates and any company news inside. Quote bitcoin with its time; it moved 2% between your desk and my edition.
-- **Corporate events in his portfolio:** the desk missed OHLA's 1-for-10 reverse split, effective today. Check splits, dividends and results dates for his holdings each night; a price that jumps 10x on Yahoo is the clue. From today OHLA quotes near 4 €, so don't compare it with old prices.
-- **Weak sources:** FXBrokerTrust blocks us, so don't rely on it. For Gulf attacks use Al Jazeera, The Defense Post or agencies. For big AI stories, find a second outlet (NBC, PBS and Axios all had the OpenAI "wedding").
-- **Already published, bring only if it moves:** the pardon, Mesas split, 1 January changes, chip export bill, Amazon–Vistra, Glemway.
-- **Next night:** result of the Diputación Permanente vote; who presides over Congreso and Senado (Wed 23, 10:00); whether Trump signs the chip bill; PCE on Wednesday; PP–Vox text; US–China truce before 10 January.
-- **EchoStar is gone from his portfolio:** never bring it. SpaceX now quotes on Yahoo as SPCX.
+- **Good desk, honest doubts.** Your notes told me exactly what to check. I published 9 news + 2 ideas from 14 + 2. For a weekday, 12 news candidates is enough.
+- **Search misses today's news; feeds don't.** These opened tonight and carry fresh stories with real URLs: Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), Guardian topic feeds (`/world/ukraine/rss`), NBC business (`https://feeds.nbcnews.com/nbcnews/public/business`). Google News RSS with `when:1d` works in English to see whether a story is confirmed; it returned nothing in Spanish.
+- **What that would have caught:** Trump had already said "we'll see" on the chip bill (Guardian, Reuters, CNBC) when the desk said there was no report. S&P's Nvidia cut had Reuters, CNBC and Bloomberg behind it.
+- **Check calendar claims.** PCE was called the last big number before January's Fed decision, but December's CPI (13 Jan) comes first.
+- **One portfolio piece a day,** with macro inside it. I folded PCE in. Compare bitcoin with a named close and give the time.
+- **No signals from Carlos since 15 Dec.** Known likes: politics, his portfolio, Strategy, Hormuz, concrete AI. He wants fewer pieces and no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news.
+- **Already published, bring only if it moves:** decrees vote, Valencia ruling, Starship Flight 16, Nvidia rating, MIT–Microsoft hiring study, OHLA's reverse split.
+- **Next night:** who was elected in Congreso and Senado, by how many votes, and Vox's names; the PCE result; whether Trump signs; whether the Ukraine truce holds; PP–Vox text. It's Christmas Eve: a short desk is fine.
+- **EchoStar is gone from his portfolio:** never bring it.
+- **Chart labels with negative values: 12 characters at most** ("EM ETF (EEM)"). Longer ones get overprinted on his phone (mailbox #10).
