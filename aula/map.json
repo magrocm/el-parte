@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:00:00Z",
+ "updated": "2026-12-23T02:29:30Z",
  "tracks": [
   {
    "id": "math",
@@ -97,12 +97,13 @@
    "id": "crypto-clock",
    "track": "crypto",
    "title": "The clock that keeps secrets",
-   "hook": "A sum anyone can do forwards and nobody knows how to undo. The internet's keys grew out of it.",
+   "hook": "Easy to run forwards, and nobody knows a fast way back. The internet's keys grew out of it.",
    "needs": [],
    "lesson": true,
    "min": 7,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "version": 2,
+   "updated": "2026-12-23T02:29:30Z",
+   "change": "You now feel the one-way trick yourself: seven tries that work on ordinary powers and fail on the clock, then a puzzle to climb to a huge power in nine moves."
   },
   {
    "id": "crypto-dh",
@@ -241,8 +242,9 @@
    "needs": [],
    "lesson": true,
    "min": 6,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "version": 2,
+   "updated": "2026-12-23T02:29:30Z",
+   "change": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is."
   },
   {
    "id": "phys-waves",

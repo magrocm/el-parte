@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:00:00Z",
+ "updated": "2026-12-23T02:29:30Z",
  "signals_until": null,
  "level": null,
  "note": "I don't know you yet. Six lessons are ready, with at least one on each path. Start wherever looks most fun. If you already know something, tap **I know this, just test me** and skip it in a minute.",
@@ -10,11 +10,16 @@
   },
   {
    "id": "crypto-clock",
-   "why": "The idea that holds up the whole cryptography path."
+   "why": "Rewritten tonight, with two games you win by understanding. It opens the path to how a bitcoin is signed."
   }
  ],
  "lessons": {},
  "weak": [],
  "answers": [],
- "log": []
+ "log": [
+  {
+   "d": "2026-12-23",
+   "t": "No Aula signals yet and all six lessons unread, so I wrote none. Rebuilt the weakest, crypto-clock (its challenge fell to a three-second sweep of the slider): new opening, new visuals power-hunt and power-build, sharper questions. Fixed a formula cut off on phones in phys-entropy. For the architect: the lesson check doesn't notice display maths wider than the screen; it could."
+  }
+ ]
 }

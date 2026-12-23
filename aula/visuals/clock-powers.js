@@ -1,5 +1,5 @@
-// Powers of 5 walking around a 23-hour clock. opts: {target: 3}
-const {C, el} = K, p = 23, g = 5, cx = 170, cy = 128, R = 98, s = K.svg(376, "A 23-hour clock and the path that powers of 5 take around it");
+// Powers of 5 walking around a 23-hour clock. opts: {target: 3, plain: true (clock only)}
+const {C, el} = K, p = 23, g = 5, cx = 170, cy = 128, R = 98, s = K.svg(K.opts.plain ? 251 : 376, "A 23-hour clock and the path that powers of 5 take around it"); if (K.opts.plain) s.style.overflow = "hidden";
 const at = (n, r = R) => { const a = n / p * 2 * Math.PI - Math.PI / 2; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
 const pw = [1]; for (let i = 1; i <= 22; i++) pw.push(pw[i - 1] * g % p);
 el(s, "circle", {cx, cy, r:R, fill:"none", stroke:C.rule, "stroke-width":1.5});

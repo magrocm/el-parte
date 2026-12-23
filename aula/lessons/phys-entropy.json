@@ -4,8 +4,8 @@
  "title": "Why time only runs one way",
  "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
  "minutes": 6,
- "version": 1,
- "updated": "2026-12-22T22:00:00Z",
+ "version": 2,
+ "updated": "2026-12-23T02:29:30Z",
  "steps": [
   {
    "t": "say",
@@ -78,7 +78,7 @@
   {
    "t": "say",
    "h": "The smallest possible price of forgetting",
-   "md": "In 1961 Rolf Landauer joined entropy to computing. Erasing one bit merges two possibilities into one, so the lost entropy must go somewhere, as heat:\n\n$$E \\ge kT\\ln 2 \\approx 3\\times10^{-21}\\ \\text{joules at room temperature}$$\n\nToday's chips use far more than that for each operation. The gap says that physics leaves a lot of room for cheaper computing, and with data centres competing for electricity, that room matters."
+   "md": "In 1961 Rolf Landauer joined entropy to computing. Erasing one bit merges two possibilities into one, so the lost entropy must go somewhere, as heat:\n\n$$E \\ge kT\\ln 2$$\n\n$T$ is the temperature. At room temperature that is about $3\\times10^{-21}$ joules.\n\nToday's chips use far more than that for each operation. The gap says that this limit leaves a lot of room for cheaper computing, and with data centres competing for electricity, that room matters."
   }
  ],
  "recap": [
@@ -95,6 +95,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-23",
+   "t": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is."
+  },
   {
    "d": "2026-12-22",
    "t": "First version"
