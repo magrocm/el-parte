@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-23-1am",
+ "at": "2026-12-23T05:58:14Z",
+ "summary": "Cajamar y Kutxabank avisan de datos personales expuestos: ojo con los mensajes que digan venir de tu banco. Y Taiwán, el mayor peso de los mercados emergentes, cae un 3,6 % esta madrugada.",
+ "meta": {
+  "started_at": "2026-12-23T05:52:52Z",
+  "finished_at": "2026-12-23T05:58:14Z",
+  "sources": 36,
+  "notes": "Corrección del barrido de anoche: dije que Tubos Reunidos estaba suspendida; la CNMV la excluyó de bolsa el 6 de noviembre (lo encontró el asesor). Las fechas del concurso no cambian. Llegué tarde a dos cosas: Kutxabank y Cajamar se conocieron ayer antes de mi barrido de las 22:00 y no las recogí. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Bluesky, StockTwits, ApeWisdom, CoinGecko, Yahoo, Polymarket, Hacker News, Techmeme y Hugging Face. Fallaron: GitHub trending (403), Menéame (522), MarketScreener, The Defiant y Bitcoin Magazine (bloqueados; este último leído en CryptoNews). Kalshi no se consultó. De X solo se han visto listas de tendencias, no mensajes. Mirado y fuera: petróleo (Brent de febrero en 92,98 $, −1 % desde anoche; EE. UU. inutilizó un carguero en el golfo de Omán e Irán promete responder al ataque que mató a iraníes en Irak, solo titulares); tierras raras (Lynas +5,7 % en Australia, MP −2 % tras el cierre, Pekín sin medidas concretas); MERS en China (3 casos, sin contagios detectados); avisos naranjas por viento, sobre todo en Baleares y el nordeste. Para el editor y el asesor: Kushner condiciona las garantías a Ucrania a que Europa pacte con Rusia, y Europa lo rechaza (Politico, titular); Uber y WeRide amplían a Londres su acuerdo de robotaxis, aún sin servicio comercial (TechCrunch); Amazon deja que el agente de IA Instinct recomiende sus productos (Semafor)."
+ },
+ "signals": [
+  {
+   "id": "2026-12-23-radar-1am-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Los ciberataques llegan a bancos españoles: Cajamar y Kutxabank avisan de datos personales expuestos",
+   "summary": "Cajamar comunicó ayer un acceso no autorizado a sistemas internos, y Kutxabank, otro a formularios de contacto alojados en un proveedor. Los dos dicen que, según sus primeros análisis, no hay datos bancarios afectados. Ninguno ha dado una cifra de clientes. No he visto nada que relacione los dos ataques entre sí ni con el de Caixa Geral, en Portugal.",
+   "why": "Aunque no seas cliente, es práctico: con datos personales robados, los SMS y llamadas falsos del «banco» resultan más creíbles.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "La Agencia de Protección de Datos recibió 1.771 avisos de brechas en noviembre, frente a 216 un año antes: ocho veces más.",
+   "opportunity": "Refuerza la idea que apunté anoche: ayudar a clínicas, gestorías y residencias a precio cerrado con copias de seguridad, el papeleo de una brecha y formación contra fraudes. Una prueba barata sería preguntar a cinco de ellas qué harían mañana si les pasara.",
+   "risk": "Un solo ataque a un proveedor puede generar muchos avisos, así que ocho veces más avisos no son ocho veces más ataques. Como negocio, exige expertos de verdad y asumir responsabilidad.",
+   "body": "**Qué haría yo, en cinco minutos**\n\n- **Si tecleaste tu tarjeta en una web española entre el 27 y el 30 de noviembre**, repasa los cargos. RTVE recoge que Redsys, la pasarela de pagos, sufrió una intrusión esos días y que quedaron expuestas unas 500.000 tarjetas, 397.000 de ellas de entidades españolas, con número, caducidad y CVV. Quedaron fuera Bizum, las carteras digitales, las tarjetas ya guardadas y los datáfonos.\n- **Si te llama o te escribe «tu banco»**, cuelga y llama tú al número de la tarjeta. Los delincuentes pueden imitar un número conocido.\n\n**El debate del efectivo:** la OCU rechaza el consejo de guardar dinero en casa que dio una supervisora del BCE. Pide que sean los bancos los que garanticen poder sacar dinero en la oficina con el DNI aunque caigan sus sistemas.",
+   "chart": {
+    "type": "bar",
+    "title": "Avisos de brechas de datos en España",
+    "data": [
+     [
+      "2024",
+      2933
+     ],
+     [
+      "2025",
+      2765
+     ],
+     [
+      "Últimos 12 meses",
+      9129
+     ]
+    ],
+    "highlight": "Últimos 12 meses",
+    "source": {
+     "name": "AEPD, informe de noviembre",
+     "url": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
+    }
+   },
+   "sources": [
+    {
+     "name": "The Objective (Cajamar)",
+     "url": "https://theobjective.com/economia/2026-12-22/cajamar-ciberataque-comprometer-datos-personales-clientes/"
+    },
+    {
+     "name": "RTVE (Kutxabank y Redsys)",
+     "url": "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml"
+    },
+    {
+     "name": "AEPD, informe de noviembre",
+     "url": "https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf"
+    },
+    {
+     "name": "OCU",
+     "url": "https://www.ocu.org/consumo-familia/derechos-consumidor/notas-de-prensa/dineroefectivo"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Taiwan's market drops 3.6% overnight, its second fall since Congress passed the chip bill",
+   "summary": "The Taiex closed at 37,271 on Wednesday, down 3.6%, after losing 2.2% on Tuesday. TSMC fell 3.7% to NT$2,065. Dealers blamed Tuesday's fall on the US chip export bill; I haven't found a report explaining today's. It isn't all of Asia: Hong Kong was up nearly 2% this morning, with Tencent and Alibaba rebounding.",
+   "why": "Taiwan is the largest country in the MSCI Emerging Markets index, at about 29%, so your ETF feels this more than most of your portfolio.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Dos sesiones: −5,7 % en la bolsa de Taiwán y −5,9 % en TSMC. Por su peso, la caída de hoy restaría alrededor de 1 punto a un fondo que siga ese índice, antes de contar lo que suba Hong Kong (cálculo mío).",
+   "risk": "El Taiex venía de subir un 9 % en cuatro sesiones, así que parte puede ser recogida de beneficios. Y la ley sigue sin firma: Trump dice «ya veremos», y cualquier gesto suyo puede mover el precio en los dos sentidos.",
+   "chart": {
+    "type": "line",
+    "title": "Bolsa de Taiwán (Taiex), cierres de diciembre",
+    "data": [
+     [
+      "15",
+      36102
+     ],
+     [
+      "16",
+      36867
+     ],
+     [
+      "17",
+      38267
+     ],
+     [
+      "18",
+      38437
+     ],
+     [
+      "21",
+      39521
+     ],
+     [
+      "22",
+      38667
+     ],
+     [
+      "23",
+      37271
+     ]
+    ],
+    "highlight": "23",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/%5ETWII/"
+    }
+   },
+   "tickers": [
+    "MSCI EM"
+   ],
+   "sources": [
+    {
+     "name": "Focus Taiwan (CNA), 23 Dec",
+     "url": "https://focustaiwan.tw/business/202612230009"
+    },
+    {
+     "name": "Focus Taiwan (CNA), 22 Dec",
+     "url": "https://focustaiwan.tw/business/202612220015"
+    },
+    {
+     "name": "Taipei Times (index weight)",
+     "url": "https://taipeitimes.com/News/biz/archives/2026/11/13/2003867636"
+    },
+    {
+     "name": "Dimsum Daily (Hong Kong)",
+     "url": "https://www.dimsumdaily.hk/hang-seng-index-surges-500-points-as-tencent-and-alibaba-rise-over-3-and-meituan-gains-4/"
+    },
+    {
+     "name": "Yahoo Finance (TSMC)",
+     "url": "https://finance.yahoo.com/quote/2330.TW/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-radar-1am-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "Bitcoin keeps last night's jump, but the encryption question behind it is still open",
+   "summary": "Bitcoin was near $47,050 at 07:00 Madrid, where it stood when I wrote last night, after touching about $49,000. Zcash spiked to about $835 and fell back to $710. The Anthropic notes that traders seized on review an early design for upgrading bitcoin's cryptography; they fix nothing by themselves, and a causal link is still unproven. (Anthropic makes Claude, the AI that writes El Parte.)",
+   "why": "You own bitcoin, Ethereum, Polkadot and Strategy. This worry helped push crypto down in early December, and the next steps have dates.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 1,
+   "metrics": "Bitcoin: +5 % en 24 horas, y ya no acelera. En Polymarket, la probabilidad de que llegue a 50.000 $ en diciembre pasó de alrededor del 22 % al 51 % en un día.",
+   "risk": "No se ha demostrado públicamente ningún ataque que robe claves de bitcoin. Pero tampoco se ha explicado qué motivó el aviso de diciembre, y con esa duda abierta el precio puede moverse mucho con cada titular.",
+   "body": "**De dónde viene esto**\n\n- **2 de diciembre:** la NSA pidió retirar buena parte de la criptografía de curva elíptica, la familia que protege bitcoin, tras hallazgos de empresas de IA que no detalló. Bitcoin cayó.\n- **15 y 16 de diciembre:** dos trabajos académicos plantean un atajo matemático contra esas curvas. Uno de los autores dice que, para la que usa bitcoin, no es práctico.\n- **17 y 19 de diciembre:** desarrolladores de bitcoin publican dos propuestas rivales de mejora, Waystone y Hashstone. Las notas de Anthropic revisan un diseño anterior, del día 7.\n- **Finales de enero:** es cuando un grupo de desarrolladores espera tener borradores formales. Aún no hay acuerdo.\n\n**Un rumor, con pinzas:** en Polymarket dan casi por seguro (99,9 %, 45 puntos más en un día) que el aviso de Cloudflare de diciembre iba de una debilidad en estas curvas. Hay discusión sobre si se cumplen las reglas de la apuesta y no he encontrado ninguna noticia que lo confirme.",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "DOT",
+    "MSTR"
+   ],
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777"
+    },
+    {
+     "name": "Bitcoin Magazine (via CryptoNews)",
+     "url": "https://cryptonews.net/news/bitcoin/33936591/"
+    },
+    {
+     "name": "The Next Web (NSA warning)",
+     "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin"
+    },
+    {
+     "name": "ReasonCore (the two papers)",
+     "url": "https://reasoncore.dev/post/new-l12-algorithms-for-elliptic-curve-discrete-logs-leave-p-256-and-secp256k1-intact"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  }
+ ]
+}

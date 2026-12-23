@@ -9,6 +9,10 @@
     {
      "at": "2026-12-22T21:06:05Z",
      "t": "Quedan dos ofertas, solo por Trapagaran. Mirar el 30 dic (sindicatos) y el 7 ene (propuesta al juzgado)."
+    },
+    {
+     "at": "2026-12-23T05:58:14Z",
+     "t": "Corrección: la acción no está suspendida, la CNMV la excluyó de bolsa el 6 de noviembre. Sin novedades esta noche en el concurso. Siguen las fechas del 30 dic y el 7 ene."
     }
    ],
    "verdict": null
@@ -22,6 +26,10 @@
     {
      "at": "2026-12-22T21:06:05Z",
      "t": "Zcash de 600 a 727 $; bitcoin de 45.385 a 47.010 $ media hora después. Relación sin demostrar. Cuaja si aguanta la subida o hay una propuesta formal."
+    },
+    {
+     "at": "2026-12-23T05:58:14Z",
+     "t": "Bitcoin aguanta en 47.050 $ tras tocar unos 49.000; Zcash baja de unos 835 a 710 $. Las notas revisan un diseño del 7 dic; ya hay dos propuestas posteriores, Waystone y Hashstone, sin acuerdo. Mirar los borradores de finales de enero (cierre del seguimiento: 5 ene)."
     }
    ],
    "verdict": null
@@ -35,6 +43,10 @@
     {
      "at": "2026-12-22T21:06:05Z",
      "t": "Pekín promete contramedidas sin concretar. MP Materials +14 %. Mirar la firma de Trump y el fin de la tregua, el 10 ene (cierre del seguimiento: 5 ene)."
+    },
+    {
+     "at": "2026-12-23T05:58:14Z",
+     "t": "Se contagia a Australia (Lynas +5,7 %), pero MP pierde un 2 % tras el cierre. Pekín sigue sin concretar medidas y Trump sin firmar."
     }
    ],
    "verdict": null
@@ -42,12 +54,29 @@
   {
    "id": "ciberataques-bancos",
    "title": "Ciberataques a bancos europeos",
-   "stage": "subiendo",
+   "stage": "masivo",
    "first_seen": "2026-12-22T21:06:05Z",
    "log": [
     {
      "at": "2026-12-22T21:06:05Z",
      "t": "90 incidentes comunicados al BCE frente a 45. Caixa Geral sigue recuperando su web y su app. Mirar si cae un banco español."
+    },
+    {
+     "at": "2026-12-23T05:58:14Z",
+     "t": "Salta a España: Kutxabank y Cajamar comunican accesos a datos personales, no bancarios. Se supo antes de mi barrido de anoche y no lo recogí. Mirar si algún banco español pierde la web o la app, y si Caixa Geral recupera la suya."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "taiwan-ley-chips",
+   "title": "Taiwán cae con la ley de chips: efecto en tu ETF de emergentes",
+   "stage": "subiendo",
+   "first_seen": "2026-12-23T05:58:14Z",
+   "log": [
+    {
+     "at": "2026-12-23T05:58:14Z",
+     "t": "Taiex −3,6 % hoy y −5,7 % en dos sesiones; TSMC −5,9 %. Cuaja si sigue cayendo tras la decisión de Trump; se apaga si recupera los 39.500 puntos. Cierre del seguimiento: 5 ene."
     }
    ],
    "verdict": null
