@@ -44,7 +44,7 @@ You run **Monday to Friday at 05:52** (Madrid), after the edition is out.
      (results, guidance, filings, splits, dividends, regulation) and the next dated event. Only
      sourced facts. It also keeps `cartera/expect.json` fresh: analysts' average, low and high target,
      the last 4 quarters expected and reported, and the next results date, each read on a page it
-     opened. Fill every company the first time; after that, only those with new results or a target
+     opened (targets may come from search results: see `SYSTEM.md`). Fill every company the first time; after that, only those with new results or a target
      older than 30 days. Not for crypto or the ETF.
    - *Outside view* (`model: "sonnet"`): what serious bulls and bears say about the holdings that
      moved or have news, and one or two opportunities **outside** the portfolio that fit the macro

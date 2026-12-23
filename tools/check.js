@@ -233,7 +233,7 @@ function checkExpect(p) { // what analysts expect, kept by the adviser
   for (const [t, x] of Object.entries(e.stocks)) {
     const w = `${p} ${t}`, num = v => typeof v === "number" && isFinite(v);
     if (!tickers.has(t)) errors.push(`${w}: isn't a ticker in cartera/holdings.json`);
-    if (x.target != null && (![x.target, x.low, x.high].every(num) || x.low > x.target || x.target > x.high || !isDate(x.asof) || !isUrl(x.source?.url))) errors.push(`${w}: a target needs low ≤ target ≤ high, asof and a real source`);
+    if (x.target != null && (!num(x.target) || ((x.low != null || x.high != null) && (!num(x.low) || !num(x.high) || x.low > x.target || x.target > x.high)) || !isDate(x.asof) || !isUrl(x.source?.url))) errors.push(`${w}: a target needs asof and a real source, and low ≤ target ≤ high if there's a range`);
     if (x.results && (!Array.isArray(x.results) || x.results.length > 4 || x.results.some(r => !r.q || !num(r.exp) || !num(r.real)) || !isUrl(x.results_source?.url))) errors.push(`${w}: results needs 1–4 of {q, exp, real} and results_source`);
     if (x.next && !isDate(x.next.d)) errors.push(`${w}: next needs d (date)`);
   }

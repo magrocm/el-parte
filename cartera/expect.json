@@ -1,1 +1,17 @@
-{"updated": "2026-12-23", "stocks": {}}
+{"updated": "2026-12-23", "stocks": {
+ "GOOGL": {"asof":"2026-12-21","target":391.43,"low":300,"high":500,"n":61,"source":{"name":"Aktiencheck, vía buscador","url":"https://aktiencheck.de/en/artikel/alphabet-aktie-prognose-konsens-kursziel-391-dollar-spanne-300-bis-500-21-12"}},
+ "MSFT": {"asof":"2026-12-22","target":634.14,"low":440,"high":870,"n":58,"source":{"name":"MarketScreener, vía buscador","url":"https://www.marketscreener.com/quote/stock/MICROSOFT-CORPORATION-4835/consensus/"}},
+ "AMZN": {"asof":"2026-12-14","target":332.42,"low":250,"high":400,"n":31,"source":{"name":"Benzinga, vía buscador","url":"https://www.benzinga.com/quote/AMZN/analyst-ratings"}},
+ "UBER": {"asof":"2026-12-11","target":96.65,"low":46,"high":150,"n":51,"source":{"name":"MarketScreener, vía buscador","url":"https://www.marketscreener.com/quote/stock/UBER-TECHNOLOGIES-INC-57860975/consensus/"}},
+ "OXY": {"asof":"2026-12-03","target":71.33,"low":60,"high":90,"n":27,"source":{"name":"Investing.com, vía buscador","url":"https://www.investing.com/equities/occidental-petro-consensus-estimates"}},
+ "YPF": {"asof":"2026-12-22","target":60.83,"n":6,"source":{"name":"MarketBeat, vía buscador","url":"https://www.marketbeat.com/instant-alerts/price-ypf-sociedad-annima-nyse-ypf-shares-climb-37-heres-what-happened-2026-12-22/"}},
+ "BYDDF": {"asof":"2026-12-18","target":12.84,"low":7.6,"high":17.09,"n":25,"source":{"name":"Longbridge (convertido de dólares de Hong Kong), vía buscador","url":"https://longbridge.com/en/news/309251103"}},
+ "NVO": {"asof":"2026-12-22","target":44.86,"low":38.34,"high":62.31,"n":14,"source":{"name":"StockAnalysis, vía buscador","url":"https://stockanalysis.com/stocks/nvo/forecast/"}},
+ "KO": {"asof":"2026-12-22","target":98.64,"n":25,"source":{"name":"MarketBeat, vía buscador","url":"https://www.thecerbatgem.com/2026/12/22/coca-cola-nyseko-stock-price-target-lowered-at-ubs-group.html"}},
+ "DPZ": {"asof":"2026-12-21","target":375.4,"source":{"name":"MarketBeat, vía buscador","url":"https://www.thelincolnianonline.com/2026/12/21/dominos-pizza-nasdaqdpz-price-target-raised-to-350-00.html"}},
+ "MSTR": {"asof":"2026-12-13","target":224.27,"low":160,"high":435,"n":15,"source":{"name":"Bullstory, vía buscador","url":"https://bullstory.io/en/stocks/mstr/forecast/analyst-rating"}},
+ "IAG": {"asof":"2026-12-23","target":6.3,"source":{"name":"El Español, vía buscador","url":"https://www.elespanol.com/invertia/mercados/20261223/iag-plantea-doble-estrategia-tecnica-buscar-nuevo-maximos-historicos/1003744505006_0.html"}},
+ "KSPI": {"asof":"2026-12-04","target":108.73,"low":90.89,"high":130.29,"n":7,"source":{"name":"TradingView, vía buscador","url":"https://www.tradingview.com/news/tradingview:7fb743adb708a:0-kspi-stock-12-month-price-target-raised-to-108-73-implies-20-upside/"}},
+ "HHH": {"asof":"2026-12-23","target":81,"source":{"name":"MarketBeat, vía buscador","url":"https://www.marketbeat.com/instant-alerts/analyst-howard-hughes-nyse-hhh-stock-moved-down-to-strong-sell-by-zacks-research-2026-12-23/"}},
+ "SPCX": {"asof":"2026-12-23","target":245.88,"low":100,"high":800,"n":43,"source":{"name":"MarketBeat, vía buscador","url":"https://www.marketbeat.com/stocks/NASDAQ/SPCX/forecast/"}}
+}}
