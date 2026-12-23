@@ -44,6 +44,7 @@
   {
    "t": "say",
    "h": "Counting is destiny",
+   "talk": true,
    "md": "Each particle can be left or right. With $N$ particles there are $2^N$ arrangements, and only **one** has all of them on the left.\n\nLudwig Boltzmann saw that this *is* entropy: the number of ways, $W$, that the small parts can be arranged while the whole looks the same.\n\n$$S = k \\ln W$$\n\n\"Entropy increases\" says little more than this: things drift towards what can happen in more ways.",
    "deep": "Why the logarithm? Put two boxes side by side. The number of arrangements *multiplies*, $W_1W_2$, but we want entropy to *add*, the way volume does. The logarithm is the function that turns products into sums: $\\ln(W_1W_2)=\\ln W_1+\\ln W_2$. The constant $k$ (Boltzmann's) only sets the units."
   },

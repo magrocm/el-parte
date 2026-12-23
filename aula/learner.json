@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T02:29:30Z",
+ "updated": "2026-12-23T15:10:00Z",
  "signals_until": null,
  "level": null,
- "note": "I don't know you yet. Six lessons are ready, with at least one on each path. Start wherever looks most fun. If you already know something, tap **I know this, just test me** and skip it in a minute.",
+ "note": "I don't know you yet. Eleven lessons are ready, and each one now has somebody explaining it out loud. If you have your headphones on, start with **Headphones on** and see which idea grabs you. If you already know something, tap **I know this, just test me**.",
  "next": [
   {
    "id": "era-base-rate",
@@ -10,13 +10,21 @@
   },
   {
    "id": "crypto-clock",
-   "why": "Rewritten tonight, with two games you win by understanding. It opens the path to how a bitcoin is signed."
+   "why": "Two games you win by understanding. It opens the path to how a bitcoin is signed."
+  },
+  {
+   "id": "phys-waves",
+   "why": "The one to take with headphones on: you build a sound and hear it change."
   }
  ],
  "lessons": {},
  "weak": [],
  "answers": [],
  "log": [
+  {
+   "d": "2026-12-23",
+   "t": "At Carlos's request (daytime session): spoken, animated explanations for all eleven lessons, and five new lessons: math-derivatives, crypto-hash, nn-backprop, phys-waves, era-calibration. Eleven unread lessons, so no new ones until he takes some; watch the new talk signal. The check now catches formulas wider than a phone."
+  },
   {
    "d": "2026-12-23",
    "t": "No Aula signals yet and all six lessons unread, so I wrote none. Rebuilt the weakest, crypto-clock (its challenge fell to a three-second sweep of the slider): new opening, new visuals power-hunt and power-build, sharper questions. Fixed a formula cut off on phones in phys-entropy. For the architect: the lesson check doesn't notice display maths wider than the screen; it could."

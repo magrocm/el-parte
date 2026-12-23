@@ -1,0 +1,101 @@
+{
+ "id": "era-calibration",
+ "poster": "below",
+ "lines": [
+  {
+   "k": "open",
+   "text": "Someone tells you they're ninety percent sure. Then they turn out to be wrong. Did they make a mistake?",
+   "gap": 0.6,
+   "at": [
+    0.35,
+    5.71
+   ]
+  },
+  {
+   "k": "one",
+   "text": "From one answer, you can't know. Ninety percent sure means wrong one time in ten. This may have been that one.",
+   "at": [
+    6.31,
+    12.6
+   ]
+  },
+  {
+   "k": "many",
+   "text": "So collect a hundred answers given at ninety percent, and count. If about ninety came true, that person is well calibrated. Their numbers mean what they say.",
+   "gap": 0.6,
+   "at": [
+    12.94,
+    22.42
+   ]
+  },
+  {
+   "k": "chart",
+   "text": "Draw it. Along the bottom, how sure they were. Up the side, how often they were right. If the numbers are honest, the points fall on the diagonal.",
+   "at": [
+    23.02,
+    31.49
+   ]
+  },
+  {
+   "k": "below",
+   "text": "On hard questions, most of us fall below that line. We say ninety, and we might be right seventy times out of a hundred.",
+   "at": [
+    31.83,
+    38.89
+   ]
+  },
+  {
+   "k": "rain",
+   "text": "But this can be learned. Weather forecasters get an answer every day. When good ones say seventy percent chance of rain, it rains on about seventy percent of those days.",
+   "gap": 0.6,
+   "at": [
+    39.23,
+    49.19
+   ]
+  },
+  {
+   "k": "ai",
+   "text": "An AI has the same problem. It can sound just as sure when it's making something up. Sounding fluent isn't the same as being confident, and being confident isn't the same as being right.",
+   "at": [
+    49.79,
+    61.45
+   ]
+  },
+  {
+   "k": "test",
+   "text": "So treat its certainty like anyone else's. Don't ask how sure it sounds. Ask how often it's right, when it sounds that sure.",
+   "gap": 0.6,
+   "at": [
+    61.79,
+    68.87
+   ]
+  },
+  {
+   "k": "habit",
+   "text": "For yourself, the training is simple. Write down a prediction, a number and a date. When the date arrives, score it.",
+   "at": [
+    69.47,
+    75.94
+   ]
+  },
+  {
+   "k": "score",
+   "text": "There's a score for that. Take the distance between your number and what happened, and square it. A little off costs little. Certain and wrong costs the most.",
+   "gap": 0.6,
+   "at": [
+    76.28,
+    84.84
+   ]
+  },
+  {
+   "k": "end",
+   "text": "You'll still be wrong. You'll just know how often.",
+   "at": [
+    85.44,
+    87.8
+   ]
+  }
+ ],
+ "seconds": 88.7,
+ "sha": "975b3f2948aa"
+}

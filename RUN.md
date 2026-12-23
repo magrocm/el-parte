@@ -71,7 +71,7 @@ you wouldn't touch anything).
 ## Teacher
 
 Brief: `agents/teacher.md`. Read `aula/learner.json`, `aula/map.json` and the Aula signals since
-`signals_until` (`gh api`, REST only). Improve what didn't land, write what he needs next, and update
+`signals_until` (`gh api`, REST only). Improve what didn't land, write what he needs next, each with its spoken explanation (`tools/talk.py`), and update
 `aula/learner.json` and `aula/map.json`.
 End with 2 lines for Carlos, in English: what you improved or wrote, and why.
 
@@ -82,7 +82,7 @@ End with 2 lines for Carlos, in English: what you improved or wrote, and why.
 Carlos asked for a section that takes him quickly and enjoyably through advanced maths, cryptography, neural
 networks and physics, taught by AI and improved daily. You coach `agents/teacher.md`. In your
 reviews look at: whether he comes back, where he quits, whether questions he missed go right in later reviews,
-whether rewrites raised the scores, and whether the visuals are getting better. Take a lesson yourself.
+whether he listens to the spoken explanations to the end, whether rewrites raised the scores, and whether the visuals are getting better. Take a lesson yourself.
 
 ### Since 22 Dec 2026: two new agents
 

@@ -1,0 +1,123 @@
+{
+ "id": "nn-backprop",
+ "track": "neural",
+ "title": "Blame, sent backwards",
+ "hook": "One sweep tells a billion weights how much each of them was at fault.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-23T15:10:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "A billion suspects",
+   "md": "A network says *dog*. It was a cat. Somewhere among its billion **weights**, the numbers it can adjust, lies the blame, spread out in tiny shares.\n\nTo learn, it needs the slope for **every one** of them: if I nudge this weight, what happens to the error?\n\nIt sounds like a billion experiments. It takes about the work of a few runs."
+  },
+  {
+   "t": "num",
+   "id": "brute",
+   "q": "Suppose one run of a network, one photo in and one answer out, takes 0.1 seconds. You test 1 billion weights by nudging them one at a time, with one run each. How many **years** does that take?",
+   "answer": 3.17,
+   "why": "$10^9\\times0.1=10^8$ seconds, and a year has about $3.15\\times10^7$. That's over three years for *one* learning step, and training takes a great many.",
+   "tol": 0.27,
+   "unit": "years",
+   "show": "3.2",
+   "hint": "A year has about 31.5 million seconds.",
+   "review": false
+  },
+  {
+   "t": "play",
+   "h": "Find the guilty one",
+   "md": "Numbers flow from left to right, multiplied by each weight on the way. The answer came out wrong. A weight's *slope* is how much the error changes if you nudge it. Tap one and you'll see all four. The error is the distance *squared*, so its own slope is twice the distance.",
+   "viz": "blame-hunt",
+   "goal": "Find the weight with the biggest slope, ignoring its sign, twice in a row.",
+   "hint": "For each weight, multiply two things: the number that goes into it, and everything its result is multiplied by afterwards."
+  },
+  {
+   "t": "say",
+   "h": "Two sweeps",
+   "talk": true,
+   "deep": "For a weight $w$ from neuron $i$ to neuron $j$, write $a_i$ for the signal that leaves $i$, and $\\delta_j$ for the blame at $j$, that is $\\frac{dL}{dz_j}$, where $z_j$ is the sum arriving at $j$. Then\n\n$$\\frac{dL}{dw}=a_i\\,\\delta_j$$\n\n$$\\delta_i=f'(z_i)\\sum_j w_{ij}\\,\\delta_j$$\n\n$f$ is the neuron's activation, the bend that each neuron applies to its sum. In the puzzle there was none, so $f'=1$.",
+   "md": "What you worked out is the whole method:\n\n$$\\text{slope}=\\text{signal in}\\times\\text{blame back}$$\n\nThe signal comes from the sweep forwards. The **blame** is how much the error changes if you nudge that spot. It starts at the error and travels backwards, multiplied by each weight it crosses. Where paths meet, it adds up.\n\nIt's the chain rule, organised so that nothing is worked out twice. It's called **backpropagation**."
+  },
+  {
+   "t": "num",
+   "id": "hand",
+   "q": "Input $x=2$ goes through $w=3$, then $v=-1$. The right answer is 0, and the loss is the output squared. What is the slope of the loss for $w$?",
+   "answer": 24,
+   "why": "Forwards: $2\\times3=6$, then $6\\times(-1)=-6$. The loss is $36$. Backwards: the slope at the output is $2\\times(-6)=-12$. Crossing $v=-1$ makes it $12$. Times the signal in, $2$: $24$. It's positive, so lower $w$.",
+   "hint": "The blame at the output is $2\\times$ output. Take it back through $v$, then multiply by $x$."
+  },
+  {
+   "t": "ask",
+   "id": "silent",
+   "q": "For one example, a neuron's output is exactly 0. What slope do the weights that **leave** it get?",
+   "options": [
+    {
+     "t": "The largest, since it failed to speak up",
+     "why": "Blame isn't a judgement about what it should have done. It measures what a nudge would change, and here a nudge changes nothing."
+    },
+    {
+     "t": "Zero, since they had nothing to multiply",
+     "ok": true,
+     "why": "Slope is signal in × blame back, and the signal is 0. Nudge the weight and the result is still 0. So a weight only learns from examples where something flows through it."
+    },
+    {
+     "t": "It depends on the weights before them",
+     "why": "Those weights decide whether the neuron is silent. Once it is, the ones leaving it get 0, whatever came before."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "why-back",
+   "q": "Why start from the error and go **backwards**, when the chain rule also works forwards?",
+   "options": [
+    {
+     "t": "There's a single error, but many weights",
+     "ok": true,
+     "why": "Each sweep starts from one place. From the error, one sweep reaches every weight. Forwards, you'd need a sweep for every weight. With one input and a billion outputs, forwards would win."
+    },
+    {
+     "t": "The mistake happened at the last layer",
+     "why": "The mistake belongs to the whole chain. We start at the end because that's where the single number we care about is."
+    },
+    {
+     "t": "Going forwards would give wrong slopes",
+     "why": "Both directions give exactly the same slopes. Only the amount of work differs."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Forty layers",
+   "md": "Every layer the blame crosses multiplies it. Here, by the same number each time. The scale is in steps of ten.",
+   "viz": "blame-depth",
+   "goal": "Choose a number that brings the first layer between half and double the blame.",
+   "hint": "It has to survive 40 multiplications. How far from 1 can it be?"
+  },
+  {
+   "t": "say",
+   "h": "How deep networks were saved",
+   "md": "The margin you found is tiny: too little and the early layers stop learning, too much and they go wild.\n\nOne fix, from 2015, is almost rude: let the signal skip. Each block **adds** its result, $f(x)$, to what came in: $x+f(x)$. The slope is then $1+f'(x)$. Thanks to that 1, the blame also passes straight through at full strength.\n\nThe language models you use are built with that shortcut in every layer."
+  }
+ ],
+ "recap": [
+  "Slope of a weight = signal in × blame back.",
+  "One sweep forwards and one back give every slope, for about the work of a few runs.",
+  "Backwards wins because there's one error and a great many weights.",
+  "Through many layers, blame fades or explodes. Shortcuts, $x+f(x)$, keep the road open."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: Backpropagation, intuitively",
+   "url": "https://www.3blue1brown.com/lessons/backpropagation",
+   "what": "The same journey through a network that reads digits"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-23",
+   "t": "First version, with a spoken explanation"
+  }
+ ]
+}

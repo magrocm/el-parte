@@ -1,0 +1,125 @@
+{
+ "id": "phys-entropy",
+ "poster": "one",
+ "lines": [
+  {
+   "k": "film",
+   "text": "Film two billiard balls colliding, and play it backwards. Nobody can tell.",
+   "at": [
+    0.35,
+    4.59
+   ]
+  },
+  {
+   "k": "egg",
+   "text": "Film an egg breaking, and everyone can tell. Yet the egg is made of particles that obey those same reversible laws.",
+   "gap": 0.6,
+   "at": [
+    4.93,
+    12.39
+   ]
+  },
+  {
+   "k": "count",
+   "text": "The answer isn't in the laws. It's in the counting.",
+   "at": [
+    12.99,
+    15.79
+   ]
+  },
+  {
+   "k": "box",
+   "text": "Take a box with two halves, and put in four particles. Each one can be on the left or on the right.",
+   "at": [
+    16.13,
+    21.96
+   ]
+  },
+  {
+   "k": "sixteen",
+   "text": "Two choices, times two, times two, times two. Sixteen arrangements in all.",
+   "at": [
+    22.3,
+    26.96
+   ]
+  },
+  {
+   "k": "one",
+   "text": "Only one of those sixteen has everybody on the left. Six of them have two on each side.",
+   "at": [
+    27.3,
+    32.29
+   ]
+  },
+  {
+   "k": "move",
+   "text": "The particles wander blindly from one arrangement to another. So you usually find them mixed, simply because most arrangements are mixed.",
+   "gap": 0.6,
+   "at": [
+    32.63,
+    40.45
+   ]
+  },
+  {
+   "k": "twenty",
+   "text": "With twenty particles, finding everybody on the left is one chance in about a million.",
+   "at": [
+    41.05,
+    46.05
+   ]
+  },
+  {
+   "k": "hundred",
+   "text": "With a hundred, it's one chance in a number with 31 digits.",
+   "at": [
+    46.39,
+    49.96
+   ]
+  },
+  {
+   "k": "air",
+   "text": "The air in your room has far more particles than that. Nothing forbids all of it from gathering in one half. You'd just have to wait unimaginably longer than the age of the universe.",
+   "gap": 0.6,
+   "at": [
+    50.3,
+    60.74
+   ]
+  },
+  {
+   "k": "s",
+   "text": "The number of arrangements that look the same from outside is what entropy measures. The formula carries Boltzmann's name: S equals k times the logarithm of W.",
+   "say": "The number of arrangements that look the same from outside is what entropy measures. The formula carries Boltzmann's name: S equals K times the logarithm of W.",
+   "at": [
+    61.34,
+    71.58
+   ]
+  },
+  {
+   "k": "arrow",
+   "text": "So the arrow of time isn't a force. Things drift from what can happen in few ways, to what can happen in many.",
+   "at": [
+    71.92,
+    78.13
+   ]
+  },
+  {
+   "k": "ways",
+   "text": "There are some ways to be a whole egg, and incomparably more ways to be a broken one.",
+   "gap": 0.6,
+   "at": [
+    78.47,
+    82.91
+   ]
+  },
+  {
+   "k": "end",
+   "text": "One puzzle is left. Why did the universe start out so orderly in the first place? Nobody knows yet.",
+   "at": [
+    83.51,
+    89.53
+   ]
+  }
+ ],
+ "seconds": 90.4,
+ "sha": "151981169bc4"
+}

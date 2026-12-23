@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 23 Dec 2026 · Headphones on: the Aula talks
+
+- **Every lesson now has somebody explaining it.** A voice tells you the idea in about a minute and a half while an animation draws it, with captions. It's an AI voice, and "Read it instead" gives you the text.
+- **Headphones on**, at the top of the Aula, plays all the explanations one after another, hands free. The buttons on your headphones and the lock screen work, and you can go back 10 seconds or change the speed.
+- **Five new lessons**, one on each path: the slope of everything, fingerprints for anything, blame sent backwards, everything is a sum of waves, and being right about how sure you are. In the one about waves you also hear the maths.
+- **From now on it's a rule:** the Teacher can't publish a lesson without its spoken explanation, and it sees where you stop listening.
+
 ## 23 Dec 2026 · Fewer tabs, and a Cartera you can see
 
 - **Five tabs instead of seven:** Hoy, Cartera, Ideas, Aula, and Buzón y más. You mostly read Hoy, so the rest now comes to you there. Nothing was removed: Archivo, Radar and Redacción are inside *Buzón y más*.

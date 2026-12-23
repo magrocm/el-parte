@@ -1,0 +1,108 @@
+{
+ "id": "era-base-rate",
+ "poster": "pile",
+ "lines": [
+  {
+   "k": "open",
+   "text": "A detector catches 99 percent of cheats. It has just flagged an essay. How sure can you be?",
+   "gap": 0.6,
+   "at": [
+    0.35,
+    6.1
+   ]
+  },
+  {
+   "k": "crowd",
+   "text": "Don't think about the essay. Think about the crowd it came from. Here are a thousand essays.",
+   "at": [
+    6.7,
+    11.44
+   ]
+  },
+  {
+   "k": "ten",
+   "text": "Ten of them are cheats. That's one in a hundred.",
+   "at": [
+    11.78,
+    14.21
+   ]
+  },
+  {
+   "k": "catch",
+   "text": "The detector catches practically all ten. Impressive.",
+   "at": [
+    14.55,
+    17.7
+   ]
+  },
+  {
+   "k": "others",
+   "text": "But it also looks at the other 990, the honest ones. And it's wrong about five in every hundred of them.",
+   "at": [
+    18.04,
+    24.75
+   ]
+  },
+  {
+   "k": "fifty",
+   "text": "Five percent sounds small. Of 990, it's about fifty people.",
+   "gap": 0.6,
+   "at": [
+    25.09,
+    29.59
+   ]
+  },
+  {
+   "k": "pile",
+   "text": "Now look at the pile of flagged essays. Ten cheats. Fifty honest students.",
+   "at": [
+    30.19,
+    34.68
+   ]
+  },
+  {
+   "k": "answer",
+   "text": "So when the alarm rings, it's right about one time in six.",
+   "gap": 0.7,
+   "at": [
+    35.02,
+    38.39
+   ]
+  },
+  {
+   "k": "why",
+   "text": "The detector didn't break. Cheating is rare, and a small slice of a huge group can be bigger than nearly all of a tiny one.",
+   "at": [
+    39.09,
+    45.92
+   ]
+  },
+  {
+   "k": "same",
+   "text": "It's the same for fraud alerts, medical screening, or a camera looking for one face in a stadium.",
+   "at": [
+    46.26,
+    51.99
+   ]
+  },
+  {
+   "k": "ask",
+   "text": "So when someone quotes you an accuracy, ask three things. How common is it? How many real cases does it catch? And how many innocent ones does it flag?",
+   "gap": 0.6,
+   "at": [
+    52.33,
+    61.41
+   ]
+  },
+  {
+   "k": "end",
+   "text": "A weak alarm can still be useful. This one turned a thousand essays into sixty, and one in a hundred into one in six. Treat it as a reason to look, never as a verdict.",
+   "at": [
+    62.01,
+    72.93
+   ]
+  }
+ ],
+ "seconds": 73.8,
+ "sha": "56916e4c6097"
+}

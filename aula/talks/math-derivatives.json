@@ -1,0 +1,119 @@
+{
+ "id": "math-derivatives",
+ "poster": "zoom",
+ "lines": [
+  {
+   "k": "speed",
+   "text": "Your speedometer says ninety. But in a single instant, a car doesn't move at all. Zero distance, in zero time. So what is that number?",
+   "gap": 0.6,
+   "at": [
+    0.35,
+    8.79
+   ]
+  },
+  {
+   "k": "try",
+   "text": "Try to measure it. Take the next minute, and divide distance by time. That's an average, not the speed right now.",
+   "at": [
+    9.39,
+    15.87
+   ]
+  },
+  {
+   "k": "short",
+   "text": "Take a second. Better. Take a hundredth of a second. Better still. The stretch shrinks to nothing, but the answer doesn't: it settles on one number.",
+   "gap": 0.6,
+   "at": [
+    16.21,
+    24.58
+   ]
+  },
+  {
+   "k": "curve",
+   "text": "On a graph, you can see why. Here is a curve. Zoom in on one point.",
+   "at": [
+    25.18,
+    29.11
+   ]
+  },
+  {
+   "k": "zoom",
+   "text": "And again. And again. The closer you look, the straighter it gets, until it might as well be a line.",
+   "at": [
+    29.45,
+    34.85
+   ]
+  },
+  {
+   "k": "slope",
+   "text": "That line has a slope, and the slope is the derivative: how much the output moves, for each little bit you nudge the input.",
+   "gap": 0.6,
+   "at": [
+    35.19,
+    42.12
+   ]
+  },
+  {
+   "k": "square",
+   "text": "Take a square, with sides of length x. Make each side a little longer. What you add is a thin strip along the right, a thin strip along the top, and a tiny corner.",
+   "say": "Take a square, with sides of length X. Make each side a little longer. What you add is a thin strip along the right, a thin strip along the top, and a tiny corner.",
+   "at": [
+    42.72,
+    52.4
+   ]
+  },
+  {
+   "k": "two",
+   "text": "Each strip is as long as the side. So the area grows by x plus x: two x, for each bit you add to the side. The corner is so small that it stops mattering.",
+   "say": "Each strip is as long as the side. So the area grows by X, plus X: two X, for each bit you add to the side. The corner is so small that it stops mattering.",
+   "at": [
+    52.74,
+    62.99
+   ]
+  },
+  {
+   "k": "num",
+   "text": "With a side of three, that's six. Go from 3 to 3.01, and the area grows by about 0.06.",
+   "gap": 0.6,
+   "at": [
+    63.33,
+    71.09
+   ]
+  },
+  {
+   "k": "chain",
+   "text": "Now connect two machines. The first one triples your nudge. The second doubles whatever it receives. Together: six times.",
+   "at": [
+    71.69,
+    79.1
+   ]
+  },
+  {
+   "k": "links",
+   "text": "That's the chain rule. However long the chain is, you multiply the links.",
+   "at": [
+    79.44,
+    83.33
+   ]
+  },
+  {
+   "k": "use",
+   "text": "A neural network is a very long chain, and this is how it finds out what each of its knobs does to the result.",
+   "gap": 0.6,
+   "at": [
+    83.67,
+    90.1
+   ]
+  },
+  {
+   "k": "end",
+   "text": "Speed, inflation, risk, learning. Behind each of them is the same question. If I push here, how much does that move?",
+   "at": [
+    90.7,
+    98.32
+   ]
+  }
+ ],
+ "seconds": 99.2,
+ "sha": "94797247d023"
+}

@@ -73,6 +73,7 @@
   {
    "t": "say",
    "h": "Why it's so cheap",
+   "talk": true,
    "md": "Squaring doubles the exponent because\n\n$$(5^x)^2 = 5^x\\cdot 5^x = 5^{2x}$$\n\nTaking the remainder after every move keeps the numbers small. So a longer exponent costs little: one more binary digit doubles the exponents someone would have to search, and costs you two more moves at most.",
    "deep": "The hint's route to 90 is its binary form. $90 = 64+16+8+2$, or 1011010 in binary. Read it from the left: every new digit is a squaring, and every 1 after the first adds a multiplication by 5. That's 6 squarings and 3 multiplications, 9 moves.\n\nAn exponent with $k$ binary digits needs at most $2(k-1)$ moves. For 2,048 binary digits that's 4,094 at most.\n\nThe way back isn't a blind search either. Cleverer methods exist, and a paper in 2020 reported undoing one on a clock with a 240-digit prime. At 617 digits those methods are still far out of reach."
   },

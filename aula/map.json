@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:29:30Z",
+ "updated": "2026-12-23T15:10:00Z",
  "tracks": [
   {
    "id": "math",
@@ -37,7 +37,8 @@
    "lesson": true,
    "min": 6,
    "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "updated": "2026-12-22T22:00:00Z",
+   "talk": 89
   },
   {
    "id": "math-matrices",
@@ -55,7 +56,12 @@
    "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
    "needs": [
     "math-vectors"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-23T15:10:00Z",
+   "talk": 99
   },
   {
    "id": "math-probability",
@@ -103,7 +109,8 @@
    "min": 7,
    "version": 2,
    "updated": "2026-12-23T02:29:30Z",
-   "change": "You now feel the one-way trick yourself: seven tries that work on ordinary powers and fail on the clock, then a puzzle to climb to a huge power in nine moves."
+   "change": "You now feel the one-way trick yourself: seven tries that work on ordinary powers and fail on the clock, then a puzzle to climb to a huge power in nine moves.",
+   "talk": 94
   },
   {
    "id": "crypto-dh",
@@ -116,7 +123,8 @@
    "lesson": true,
    "min": 7,
    "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "updated": "2026-12-22T22:00:00Z",
+   "talk": 93
   },
   {
    "id": "crypto-hash",
@@ -125,7 +133,12 @@
    "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
    "needs": [
     "crypto-clock"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-23T15:10:00Z",
+   "talk": 103
   },
   {
    "id": "crypto-curves",
@@ -174,7 +187,8 @@
    "lesson": true,
    "min": 6,
    "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "updated": "2026-12-22T22:00:00Z",
+   "talk": 82
   },
   {
    "id": "nn-backprop",
@@ -184,7 +198,12 @@
    "needs": [
     "nn-descent",
     "math-derivatives"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-23T15:10:00Z",
+   "talk": 92
   },
   {
    "id": "nn-layers",
@@ -244,7 +263,8 @@
    "min": 6,
    "version": 2,
    "updated": "2026-12-23T02:29:30Z",
-   "change": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is."
+   "change": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is.",
+   "talk": 90
   },
   {
    "id": "phys-waves",
@@ -253,7 +273,12 @@
    "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
    "needs": [
     "phys-entropy"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-23T15:10:00Z",
+   "talk": 96
   },
   {
    "id": "phys-light",
@@ -311,7 +336,8 @@
    "lesson": true,
    "min": 5,
    "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "updated": "2026-12-22T22:00:00Z",
+   "talk": 74
   },
   {
    "id": "era-calibration",
@@ -320,7 +346,12 @@
    "hook": "A skill you can measure and train. Good forecasters have it, and most people and models don't.",
    "needs": [
     "era-base-rate"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-23T15:10:00Z",
+   "talk": 89
   },
   {
    "id": "era-causality",

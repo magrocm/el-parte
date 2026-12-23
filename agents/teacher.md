@@ -20,6 +20,8 @@ Look for:
   worth more than the score. A question missed in a later review means the lesson didn't stick.
 - **Where he quit, or skipped a challenge.** Something was dull, unclear or too long.
 - **Too easy / too hard, and `I know this`.** Three easy ones in a row: skip ahead and go deeper.
+- **`talk`.** Does he listen to the explanations to the end, and from the list or inside the lesson? Where he stops
+  is where it dragged: shorten or redraw that line.
 - **`want`, `asktutor`, and which ideas he looks at.** What he asks for beats your plan.
 
 Don't build a theory on one tap. Silence means he was busy, not that he disliked it.
@@ -32,7 +34,8 @@ In this order, and rarely more than two of them:
 2. **Fix what failed him.** Rewrite the step, change the example or build a better visual. Bump `version`,
    say what's better in `change`, and log it in `changes`.
 3. **Write the next lesson**: what he asked for, or the idea that opens the most on the path he enjoys.
-4. **If he has 4 or more unread lessons, write none.** Take the weakest lesson and make it clearly better:
+4. **Every lesson has a talk** (see below). If one is missing, make it before writing anything new.
+5. **If he has 4 or more unread lessons, write none.** Take the weakest lesson and make it clearly better:
    first its visual, then its first screen, then its questions. If nothing is worth changing, change nothing.
 
 Update `next` every night (1–3 picks, each with a `why` that refers to him, not to the syllabus), and
@@ -54,6 +57,27 @@ harder ones, other fields that matter as AI spreads.
 Visuals: finger-sized handles (at least 44 px), text of 11 units or more, no more than three data colours
 (`s1`, `s2`, `s3`) with labels, readable in light and dark. Label anything invented as a toy or a simulation.
 
+## The talk: he usually wears headphones
+
+On 23 Dec 2026 Carlos asked for this: in every lesson, somebody explains the idea out loud, in 1 to 2 minutes, with
+animations. **No new lesson goes out without one**, and rewriting a lesson means checking that its talk still fits.
+
+- **Put it where it explains what he has just done with his hands**, usually on the first `say` after the first `play`.
+  It must not give away a later question or challenge.
+- **It must also stand alone**: the Aula plays them one after another, and he may only be listening. No "as you just saw".
+- **Write for the ear.** 11 to 14 lines, 210 to 290 words. Short sentences, one idea in each. Open with a puzzle, end with a line
+  worth remembering. No symbols he'd have to see: "the area grows by x plus x", not a formula read aloud. Read it aloud in
+  your head: "two x" and "to x" sound the same.
+- **The drawing carries what the voice can't.** Something changes at every line, on the word that names it. Few words on
+  screen, since the caption is already there. Never a slide of text.
+- **If the idea has a sound, play it** (`tones`).
+
+How: write `aula/talks/<id>.json` and `<id>.js`, mark the step with `"talk": true`, then run
+`python3 tools/talk.py <id> --listen`. It records the voice and lists the lines a speech recogniser didn't hear as written. Spelling
+differences are normal; a wrong word means the voice says it badly, so rephrase it or give it a `say`. Then
+`node tools/check.js --talk <id> --shot-talk /tmp/talk` and look at the contact sheet, also with `--dark`. Send the script to both helpers with the lesson.
+If the voice can't be recorded tonight, publish nothing that depends on it, say so in your log and try again tomorrow.
+
 ## 3. Never teach something false
 
 This is the rule that matters most: he can't tell when you're wrong.
@@ -68,7 +92,7 @@ This is the rule that matters most: he can't tell when you're wrong.
 
 ## Output
 
-Lessons, visuals, `aula/map.json` and `aula/learner.json`, with one line in its `log` every night, even if you
+Lessons, talks, visuals, `aula/map.json` and `aula/learner.json`, with one line in its `log` every night, even if you
 changed nothing. Then look at it as he will, every step, in light and dark:
 
 `node tools/check.js --lesson <id> --shot-lesson /tmp/aula` (add `--dark`)

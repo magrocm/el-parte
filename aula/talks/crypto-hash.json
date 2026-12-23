@@ -1,0 +1,110 @@
+{
+ "id": "crypto-hash",
+ "poster": "comma",
+ "lines": [
+  {
+   "k": "open",
+   "text": "Take any file. A word, a photograph, a whole library. There's a machine that turns it into a fingerprint of 256 bits. Always the same length.",
+   "say": "Take any file. A word, a photograph, a whole library. There's a machine that turns it into a fingerprint of two hundred and fifty-six bits. Always the same length.",
+   "at": [
+    0.35,
+    10.34
+   ]
+  },
+  {
+   "k": "same",
+   "text": "Same file, same fingerprint, on any computer in the world.",
+   "at": [
+    10.68,
+    14.14
+   ]
+  },
+  {
+   "k": "comma",
+   "text": "Now change one comma. You might expect a small change. Instead, about half of the bits flip, with no pattern anyone can see.",
+   "gap": 0.6,
+   "at": [
+    14.48,
+    22.1
+   ]
+  },
+  {
+   "k": "stir",
+   "text": "The machine is called a hash function. It cuts the file into blocks and stirs them in, round after round, until every bit of the fingerprint depends on all of the file.",
+   "at": [
+    22.7,
+    32.57
+   ]
+  },
+  {
+   "k": "back",
+   "text": "There's no secret in it. The recipe is public. But nobody knows how to run it backwards, from the fingerprint to the file.",
+   "gap": 0.6,
+   "at": [
+    32.91,
+    39.65
+   ]
+  },
+  {
+   "k": "clash",
+   "text": "And here's something that sounds wrong. There are endless files, and a limited number of fingerprints, so some files must share one. With this function, called SHA-256, nobody has ever found two that do.",
+   "say": "And here's something that sounds wrong. There are endless files, and a limited number of fingerprints, so some files must share one. With this function, called shah two fifty-six, nobody has ever found two that do.",
+   "at": [
+    40.25,
+    52.74
+   ]
+  },
+  {
+   "k": "many",
+   "text": "The number of possible fingerprints has 78 digits. Every computer on Earth could search for the whole life of the universe without stumbling on a pair.",
+   "gap": 0.6,
+   "at": [
+    53.08,
+    61.97
+   ]
+  },
+  {
+   "k": "check",
+   "text": "That makes a fingerprint a cheap guarantee. Download a huge file, compute its fingerprint, and compare it with the published one. If they match, you have the right file, down to the last bit.",
+   "at": [
+    62.57,
+    73.34
+   ]
+  },
+  {
+   "k": "mine",
+   "text": "Bitcoin turns it into a lottery. Write a number into a block of payments, so that its fingerprint starts with enough zeros.",
+   "at": [
+    73.68,
+    80.44
+   ]
+  },
+  {
+   "k": "luck",
+   "text": "You can't aim. You can only try, again and again. But anyone can check the winner with a single try.",
+   "at": [
+    80.78,
+    86.47
+   ]
+  },
+  {
+   "k": "chain",
+   "text": "And every block carries the fingerprint of the one before it. Alter an old payment, and the next link stops matching. Mend that one, and the one after it breaks.",
+   "gap": 0.6,
+   "at": [
+    86.81,
+    96.2
+   ]
+  },
+  {
+   "k": "end",
+   "text": "No guard, and no vault. Just a machine nobody can predict, and everybody can check.",
+   "at": [
+    96.8,
+    101.79
+   ]
+  }
+ ],
+ "seconds": 102.7,
+ "sha": "a159a2c59395"
+}

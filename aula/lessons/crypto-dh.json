@@ -27,6 +27,7 @@
   {
    "t": "say",
    "h": "Why they always match",
+   "talk": true,
    "md": "Alice computes $B^a$ and Bob computes $A^b$. Unfold both:\n\n$$B^a=(g^b)^a=g^{ab}=(g^a)^b=A^b$$\n\nThe order of the exponents doesn't matter, so they meet at the same place. They never sent $a$, $b$ or the shared secret."
   },
   {

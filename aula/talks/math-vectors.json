@@ -1,0 +1,107 @@
+{
+ "id": "math-vectors",
+ "poster": "space",
+ "lines": [
+  {
+   "k": "open",
+   "text": "How can a machine know that a puppy is closer to a dog than to a bank?",
+   "gap": 0.6,
+   "at": [
+    0.35,
+    4.14
+   ]
+  },
+  {
+   "k": "list",
+   "text": "First, it turns every word into a list of numbers. Numbers are the only thing a neural network can read.",
+   "at": [
+    4.74,
+    11.0
+   ]
+  },
+  {
+   "k": "arrow",
+   "text": "With two numbers, you can draw it: so far to the right, so far up. The list becomes an arrow.",
+   "at": [
+    11.34,
+    16.62
+   ]
+  },
+  {
+   "k": "space",
+   "text": "Put many words in the same space, and words used in similar ways end up pointing in similar directions.",
+   "at": [
+    16.96,
+    23.04
+   ]
+  },
+  {
+   "k": "learned",
+   "text": "Nobody places them by hand. The positions are learned from huge amounts of text.",
+   "gap": 0.6,
+   "at": [
+    23.38,
+    28.31
+   ]
+  },
+  {
+   "k": "measure",
+   "text": "So a question about meaning becomes a question about angles. And there's a very cheap way to measure an angle.",
+   "at": [
+    28.91,
+    34.95
+   ]
+  },
+  {
+   "k": "dot",
+   "text": "Take two arrows. Multiply their first numbers together. Multiply their second numbers together. Then add. That's the dot product.",
+   "at": [
+    35.29,
+    43.24
+   ]
+  },
+  {
+   "k": "ex",
+   "text": "Three, one, and two, two. Three times two is six. One times two is two. Together: eight.",
+   "gap": 0.6,
+   "at": [
+    43.58,
+    48.93
+   ]
+  },
+  {
+   "k": "sign",
+   "text": "If the arrows point roughly the same way, the answer is positive. If they point apart, it's negative. And if it's exactly zero, they meet at a right angle.",
+   "at": [
+    49.53,
+    58.89
+   ]
+  },
+  {
+   "k": "cos",
+   "text": "Longer arrows give bigger answers, so divide by both lengths. What's left is the cosine: one for the same direction, zero for a right angle.",
+   "at": [
+    59.23,
+    68.22
+   ]
+  },
+  {
+   "k": "dims",
+   "text": "Real models use hundreds or thousands of numbers per word instead of two. You can't picture that, but the sum is the same: multiply, multiply, multiply, add.",
+   "at": [
+    68.56,
+    79.16
+   ]
+  },
+  {
+   "k": "end",
+   "text": "Search that understands what you meant, recommendations, the inside of every chatbot: underneath, it's arrows, and the angles between them.",
+   "at": [
+    79.5,
+    87.77
+   ]
+  }
+ ],
+ "seconds": 88.7,
+ "sha": "9f12866eea22"
+}

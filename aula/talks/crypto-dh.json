@@ -1,0 +1,126 @@
+{
+ "id": "crypto-dh",
+ "poster": "swap",
+ "lines": [
+  {
+   "k": "open",
+   "text": "Two strangers want to share a secret. The trouble is that everyone is listening.",
+   "at": [
+    0.35,
+    4.85
+   ]
+  },
+  {
+   "k": "courier",
+   "text": "For centuries you needed a courier: someone to carry the key, before you could lock anything.",
+   "at": [
+    5.19,
+    10.25
+   ]
+  },
+  {
+   "k": "idea",
+   "text": "In 1976, two researchers at Stanford, Whitfield Diffie and Martin Hellman, published another way. Agree on the key out loud.",
+   "gap": 0.6,
+   "at": [
+    10.59,
+    19.29
+   ]
+  },
+  {
+   "k": "paint",
+   "text": "Think of paint. Mixing two colours is easy. Separating them again is not.",
+   "at": [
+    19.89,
+    24.2
+   ]
+  },
+  {
+   "k": "common",
+   "text": "Alice and Bob start with the same yellow. Everyone can see it.",
+   "at": [
+    24.54,
+    27.92
+   ]
+  },
+  {
+   "k": "private",
+   "text": "Alice stirs in a secret colour of her own. Bob stirs in his.",
+   "at": [
+    28.26,
+    32.01
+   ]
+  },
+  {
+   "k": "swap",
+   "text": "Then they swap pots, in full view.",
+   "at": [
+    32.35,
+    34.11
+   ]
+  },
+  {
+   "k": "finish",
+   "text": "Now Alice adds her secret colour to Bob's pot, and Bob adds his to hers. Both pots hold the same three colours, so they match. And that final colour never crossed the room.",
+   "gap": 0.7,
+   "at": [
+    34.45,
+    45.3
+   ]
+  },
+  {
+   "k": "real",
+   "text": "The real version replaces paint with powers on a clock. The shared yellow is a number, g.",
+   "say": "The real version replaces paint with powers on a clock. The shared yellow is a number, G.",
+   "at": [
+    46.0,
+    51.28
+   ]
+  },
+  {
+   "k": "raise",
+   "text": "Alice raises g to her secret, a, and shouts the result. Bob raises it to his secret, b, and shouts his.",
+   "say": "Alice raises G to her secret, A, and shouts the result. Bob raises it to his secret, B, and shouts his.",
+   "at": [
+    51.62,
+    58.7
+   ]
+  },
+  {
+   "k": "meet",
+   "text": "Then each raises the other's number to their own secret. Both of them reach g to the a times b.",
+   "say": "Then each raises the other's number to their own secret. Both of them reach G to the A times B.",
+   "at": [
+    59.04,
+    64.83
+   ]
+  },
+  {
+   "k": "eve",
+   "text": "Someone listening has both shouted numbers. But to use them, they'd have to undo a power on the clock, and nobody knows a fast way to do that on today's computers.",
+   "gap": 0.6,
+   "at": [
+    65.17,
+    75.13
+   ]
+  },
+  {
+   "k": "flaw",
+   "text": "There is one hole. This tells you that you share a secret. It doesn't tell you who with. That's why, on the web, it travels with digital signatures.",
+   "at": [
+    75.73,
+    84.15
+   ]
+  },
+  {
+   "k": "end",
+   "text": "When your browser opens a secure page, something like this happens: a secret, agreed in public, in a fraction of a second.",
+   "at": [
+    84.49,
+    91.82
+   ]
+  }
+ ],
+ "seconds": 92.7,
+ "sha": "126986d4149e"
+}

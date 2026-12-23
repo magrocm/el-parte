@@ -1,0 +1,127 @@
+{
+ "id": "math-derivatives",
+ "track": "math",
+ "title": "The slope of everything",
+ "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-23T15:10:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "The number that can't exist",
+   "md": "Your car's dial says 90 km/h. But freeze time and the car isn't moving at all: 0 kilometres, in 0 hours.\n\nSpeed is distance divided by time, and $0/0$ means nothing. Yet the dial is clearly telling you something true.\n\nThe way out of this took mathematics about two thousand years. You'll do it in a minute, with a zoom."
+  },
+  {
+   "t": "play",
+   "h": "Zoom until it's straight",
+   "md": "This is $y=x^2$. A small **nudge** to the right changes the height. *Change ÷ nudge* is the **slope**: how much it climbs for each step to the right. On a bend that's only an average, so zoom in.",
+   "viz": "zoom-slope",
+   "goal": "Find the place where the slope is 5, and write it down.",
+   "hint": "Measure at $x=1$, $x=2$ and $x=3$ first, zoomed in 100 times or more. Look at your notes: what do you do to $x$ to get the slope?"
+  },
+  {
+   "t": "say",
+   "h": "The slope of everything",
+   "talk": true,
+   "deep": "Multiply it out: $(x+h)^2-x^2=2xh+h^2$. Divide by $h$ and you get $2x+h$. We never divide by zero: we ask which number the answer approaches as $h$ gets as small as you like. That's a **limit**, written\n\n$$\\frac{dy}{dx}=\\lim_{h\\to0}\\frac{y(x+h)-y(x)}{h}$$\n\nThe same steps give $3x^2$ for $x^3$ and, in general, $n\\,x^{n-1}$ for $x^n$.",
+   "md": "At $x=1$ the slope was 2, at $x=2.5$ it was 5: the slope of $x^2$ is $2x$. Here is why. Nudge $x$ by a small $h$:\n\n$$\\frac{(x+h)^2-x^2}{h}=2x+h$$\n\nAs $h$ shrinks, $2x+h$ settles on $2x$. That is the **derivative**, written $\\frac{dy}{dx}$ and read “dee y by dee x”: how much $y$ moves for each bit you move $x$."
+  },
+  {
+   "t": "num",
+   "id": "sq7",
+   "q": "What is the slope of $y=x^2$ at $x=7$?",
+   "answer": 14,
+   "why": "The slope is $2x=14$. So if $x$ goes from 7 to 7.01, $y$ grows by about $14\\times0.01=0.14$. Exactly, it's 0.1401.",
+   "hint": "The derivative of $x^2$ is $2x$."
+  },
+  {
+   "t": "ask",
+   "id": "inflation",
+   "q": "Inflation, the yearly rise in prices, goes from 5% to 3%. What are prices doing?",
+   "options": [
+    {
+     "t": "Falling, by about 2%",
+     "why": "Inflation is the *slope* of prices, not their level. A smaller slope that is still positive means they keep going up."
+    },
+    {
+     "t": "Still rising, but more slowly",
+     "ok": true,
+     "why": "Inflation is how fast prices climb. At 3% they still climb. They only fall when inflation goes below zero. Mixing up a level and its slope is one of the commonest mistakes in economic news."
+    },
+    {
+     "t": "Standing still for now",
+     "why": "That would be 0% inflation, a flat slope. At 3% prices still go up."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Nudges travel down a chain",
+   "md": "Three machines in a row. Each one multiplies the nudge it receives and passes it on. The last one is stuck at ×0.5.",
+   "viz": "nudge-chain",
+   "goal": "Set the first two so that a nudge of 1 comes out as −10.",
+   "opts": {
+    "target": -10
+   },
+   "hint": "The first two have to give −20 between them. Then try setting one to 0 and see what happens after it."
+  },
+  {
+   "t": "say",
+   "h": "The chain rule",
+   "md": "If $u$ depends on $x$, and $y$ depends on $u$, the slopes multiply:\n\n$$\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}$$\n\nTake $y=(3x+1)^2$. The first machine is $u=3x+1$, with slope 3. The second is $y=u^2$, with slope $2u$. Together: $2u\\times3$.\n\nA neural network is a chain like this with many links. The chain rule is how it learns."
+  },
+  {
+   "t": "num",
+   "id": "chain1",
+   "q": "What is the slope of $y=(3x+1)^2$ at $x=1$?",
+   "answer": 24,
+   "why": "At $x=1$, $u=3\\cdot1+1=4$. The slope of $u^2$ is $2u=8$, and the slope of $3x+1$ is 3. Multiply: $8\\times3=24$.",
+   "hint": "First find $u=3x+1$. Then multiply $2u$ by 3."
+  },
+  {
+   "t": "ask",
+   "id": "long",
+   "q": "A chain has 100 links, and each multiplies the nudge by 0.9. How much of it reaches the end?",
+   "options": [
+    {
+     "t": "About a tenth of it",
+     "why": "One link takes off a tenth. A hundred links take off a tenth of what's left, again and again: $0.9^{100}$."
+    },
+    {
+     "t": "Practically nothing",
+     "ok": true,
+     "why": "$0.9^{100}\\approx0.00003$. Small losses multiply. For years this is what made very deep neural networks so hard to train."
+    },
+    {
+     "t": "About 90% of it",
+     "why": "That's what one link leaves. The other 99 also take their share."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "The derivative is how much the output moves for each small nudge of the input.",
+  "Zoom in far enough and a smooth curve is a straight line. Its slope is the derivative. For $x^2$ it's $2x$.",
+  "A level and its slope are different things: inflation can fall while prices keep rising.",
+  "Chain rule: along a chain, slopes multiply."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: The paradox of the derivative",
+   "url": "https://www.3blue1brown.com/lessons/derivatives",
+   "what": "The same puzzle, with a moving car"
+  },
+  {
+   "name": "3Blue1Brown: Visualizing the chain rule and product rule",
+   "url": "https://www.3blue1brown.com/lessons/chain-rule-and-product-rule",
+   "what": "The growing square and the chain, animated"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-23",
+   "t": "First version, with a spoken explanation"
+  }
+ ]
+}

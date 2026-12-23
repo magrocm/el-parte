@@ -46,6 +46,7 @@
   {
    "t": "say",
    "h": "Three numbers, not one",
+   "talk": true,
    "md": "What a flag is worth depends on:\n\n- the **base rate**: how common the thing is\n- the **hit rate**: how many real cases it catches\n- the **false alarm rate**: how many innocent ones it flags\n\n$$P(\\text{cheat}\\mid\\text{flag})=\\frac{\\text{true flags}}{\\text{true flags}+\\text{false flags}}$$\n\nThis is **Bayes' rule**. When something is rare, the false alarm rate decides almost everything. \"99% accurate\" leaves out the two numbers you need.",
    "deep": "There's a version you can do in your head, using odds:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere the old odds are 1 to 99, and the detector multiplies them by $0.99/0.05\\approx20$. That gives 20 to 99, or about 1 in 6. A second *independent* test would multiply by 20 again, to 400 to 99, about 80%. That's why doctors repeat tests."
   },

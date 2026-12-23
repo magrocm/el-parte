@@ -79,3 +79,28 @@ body.inlesson{padding-bottom:0;overflow-x:clip} .pl-body .katex{position:relativ
 .pl-body .block{margin-top:28px}
 @media (min-width:640px){.vz{margin-left:0;margin-right:0}}
 @media (prefers-reduced-motion:reduce){.amap .glow{animation:none;opacity:.7}.pl-bar i{transition:none}}
+
+/* ---------- talks ---------- */
+.talk{margin:16px -8px 18px;border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:var(--card)}
+.talk .vz{margin:0;border:0;border-radius:0} .talk .vz iframe{height:270px;pointer-events:none}
+.tl-st{position:relative;min-height:270px}
+.tl-big{position:absolute;inset:0;width:100%;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:600 15px/1.2 var(--sans);color:var(--ink);background:color-mix(in srgb,var(--card) 72%,transparent)}
+.tl-big svg{width:68px;height:68px;padding:17px 14px 17px 20px;border-radius:50%;background:var(--accent);fill:var(--paper)}
+.talk.on .tl-big{display:none}
+.tl-cap{min-height:88px;padding:4px 16px 0;font:500 16px/1.4 var(--sans);color:var(--ink);text-align:center;text-wrap:balance;display:none}
+.talk.on .tl-cap{display:block}
+.tl-sk{--p:0%;-webkit-appearance:none;appearance:none;display:block;width:calc(100% - 32px);height:32px;margin:0 16px;padding:0;border:0;background:linear-gradient(90deg,var(--accent) var(--p),var(--rule) var(--p)) center/100% 5px no-repeat;touch-action:pan-y}
+.tl-sk::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--accent);border:3px solid var(--card)}
+.tl-sk::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--accent);border:3px solid var(--card)}
+.tl-c{display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px 12px;position:relative}
+.tl-c button{width:48px;height:48px;border:0;background:none;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.tl-c svg{width:25px;height:25px;fill:currentColor} .tl-c svg.ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tl-c .p{background:var(--ink);color:var(--paper);width:54px;height:54px} .tl-c .p svg{width:28px;height:28px}
+.tl-t{position:absolute;left:18px;font:600 13px/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-c .tl-r{position:absolute;right:10px;font:600 14px/1 var(--sans);color:var(--ink2)}
+.talk .deep{margin:0 16px;border-top:1px solid var(--rule)} .talk .deep .md{margin-bottom:14px} .talk .deep .md p+p{margin-top:8px}
+.a-lis i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--accent);display:grid;place-items:center} .a-lis svg{width:24px;height:24px;fill:var(--paper);margin-left:3px}
+.a-rev.a-lis b{display:block;font:600 17px/1.3 var(--sans);color:var(--ink);margin-bottom:2px}
+.a-list em{display:inline-block;vertical-align:-3px;margin-right:4px} .a-list em svg{width:15px;height:15px;fill:var(--accent)}
+.tl-row{display:block;width:100%;padding:14px 0;border:0;background:none;text-align:left;color:var(--ink);cursor:pointer;font:inherit} .tl-row.now .t{color:var(--accent);font-weight:600}
+.a-lf{display:inline-flex;align-items:center;gap:7px} .a-lf svg{width:17px;height:17px;fill:currentColor}

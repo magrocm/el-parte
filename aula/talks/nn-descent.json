@@ -1,0 +1,107 @@
+{
+ "id": "nn-descent",
+ "poster": "land",
+ "lines": [
+  {
+   "k": "open",
+   "text": "A neural network starts out knowing nothing. Its first answers are random noise.",
+   "at": [
+    0.35,
+    5.07
+   ]
+  },
+  {
+   "k": "knobs",
+   "text": "Inside, there are only numbers. Think of them as knobs: billions of them, in a large model. Learning means turning them until the answers get good.",
+   "at": [
+    5.41,
+    14.31
+   ]
+  },
+  {
+   "k": "loss",
+   "text": "For that, you need one number that says how wrong the machine is. It's called the loss.",
+   "gap": 0.6,
+   "at": [
+    14.65,
+    19.1
+   ]
+  },
+  {
+   "k": "land",
+   "text": "Picture the loss as a landscape. Where you stand is how the knobs are set. How high you are is how wrong you are. You want to go down.",
+   "at": [
+    19.7,
+    27.54
+   ]
+  },
+  {
+   "k": "fog",
+   "text": "The catch is the fog. You can't see the valley. You can only feel the ground under your feet.",
+   "at": [
+    27.88,
+    32.65
+   ]
+  },
+  {
+   "k": "slope",
+   "text": "But that's enough. If the ground rises to your right, step left. If it falls to your right, step right.",
+   "at": [
+    32.99,
+    38.65
+   ]
+  },
+  {
+   "k": "rule",
+   "text": "That's gradient descent. Feel the slope, take a small step downhill, and repeat.",
+   "at": [
+    38.99,
+    43.62
+   ]
+  },
+  {
+   "k": "brake",
+   "text": "On steep ground, the steps are big. Near the bottom the ground flattens, and the steps shrink by themselves.",
+   "gap": 0.6,
+   "at": [
+    43.96,
+    50.03
+   ]
+  },
+  {
+   "k": "size",
+   "text": "You choose one thing: how big a step to take for a given slope. Too small, and you crawl. Too big, and you leap over the valley and land higher than you started.",
+   "gap": 0.6,
+   "at": [
+    50.63,
+    59.73
+   ]
+  },
+  {
+   "k": "dims",
+   "text": "With a billion knobs there are a billion directions, not just left and right. The rule doesn't change. Each knob gets its own slope, and they all move a little at once.",
+   "at": [
+    60.33,
+    70.08
+   ]
+  },
+  {
+   "k": "scale",
+   "text": "Repeat that over an enormous amount of text, and out comes something that can translate, write code, and argue with you.",
+   "at": [
+    70.42,
+    77.26
+   ]
+  },
+  {
+   "k": "end",
+   "text": "Nobody wrote those skills in. They were waiting further down the hill.",
+   "at": [
+    77.6,
+    81.07
+   ]
+  }
+ ],
+ "seconds": 82.0,
+ "sha": "09ea584183bc"
+}

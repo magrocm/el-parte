@@ -45,7 +45,7 @@ sees every change.
 | `editions/`, `ideas/`, `threads/`, `memory/`, `LOG.md` | Editor |
 | `radar/` | Radar |
 | `cartera/` | Adviser. `cartera/market.json` also the radar, only by running `tools/prices.js --save` |
-| `aula/lessons/`, `aula/visuals/`, `aula/map.json`, `aula/learner.json` | Teacher |
+| `aula/lessons/`, `aula/talks/`, `aula/visuals/`, `aula/map.json`, `aula/learner.json` | Teacher |
 | `aula/aula.js`, `aula/aula.css`, `aula/kit.js` | Architect, Carlos |
 | `reviews/`, `CHANGELOG.md` | Architect |
 
@@ -74,6 +74,7 @@ cartera/expect.json      what analysts expect of each company, and results again
 aula/map.json            the ideas of each path, what each builds on, which have a lesson
 aula/lessons/<id>.json   one lesson
 aula/visuals/<name>.js   interactive visuals, each run in a sandbox with aula/kit.js
+aula/talks/<id>.*        the spoken explanation of a lesson: words (.json), drawing (.js), voice (.mp3)
 aula/learner.json        the teacher's model of Carlos as a learner, its picks and its log
 aula/aula.js, aula.css   the lesson player (katex/ draws the maths)
 threads/index.json       list of threads (long-running research on one topic)
@@ -85,6 +86,7 @@ reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
 team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción page)
 tools/check.js           validator + headless render test. Run before every push.
+tools/talk.py            records the voice of the Aula's talks with an open model (nothing is sent out)
 tools/prices.js          prices and changes for the holdings, how open calls are doing, and the app's chart data
 ```
 
@@ -285,7 +287,7 @@ earnings per share expected and reported. Every part is optional; leave out what
 **`map.json`**: `{"updated": "ISO", "tracks": [{id, name, short}], "nodes": [...]}`. Node: `id`, `track`,
 `title`, `hook` (one line), `needs` (ids it builds on, no loops). Once its lesson exists, also `"lesson": true`,
 `min`, `version`, `updated` (ISO) and, after a rewrite, `change` (one line for Carlos: what's better).
-Those match the lesson file. Bump the map's `updated` on every change: it lights the dot on the tab.
+Those match the lesson file. `talk` is the length of its spoken explanation in seconds (`tools/talk.py` writes it). Bump the map's `updated` on every change: it lights the dot on the tab.
 Ids are forever. At most 9 nodes per track, 5 tracks.
 
 **`lessons/<id>.json`**: `id, track, title, hook, minutes, version, updated, steps, recap (2–5 lines),
@@ -294,7 +296,7 @@ sources [{name, url, what}], changes [{d, t}]`. Text is Markdown with `$inline$`
 
 | `t` | Fields |
 |---|---|
-| `say` | `h`, `md`, optional `viz`, `opts`, `after`, `deep` ("Go deeper", folded) |
+| `say` | `h`, `md`, optional `talk` (true on exactly one `say` without `viz`: the player goes above the text), `viz`, `opts`, `after`, `deep` ("Go deeper", folded) |
 | `play` | same, plus `viz` and `goal` (what to achieve; the visual calls `K.solved()`), optional `hint` |
 | `ask` | `id`, `q`, `options` (2–4: `{t, why}`, exactly one with `"ok": true`; `why` explains each) |
 | `num` | `id`, `q`, `answer`, `why`, optional `tol`, `unit`, `hint`, `show` (how to print the answer) |
@@ -305,8 +307,18 @@ tests something else, give it a new one.
 
 **`visuals/<name>.js`**: plain JavaScript in a sandboxed iframe: no network, storage, imports or HTML files.
 It gets `K` (`aula/kit.js`): `K.svg(h)`, `K.canvas(h)` (340 units wide), `K.el`, `K.set`, `K.drag`, `K.slider`,
-`K.button`, `K.read`, `K.legend`, `K.caption`, `K.loop`, `K.opts` (the step's `opts`), `K.solved()`, `K.still`
+`K.button`, `K.read`, `K.legend`, `K.caption`, `K.loop`, `K.opts` (the step's `opts`), `K.solved()`, `K.sha256(text)`, `K.still`
 (reduced motion) and the theme colours `K.C` (`s1`, `s2`, `s3` for data, `ink`, `ink2`, `muted`, `grid`, `dim`…).
+
+**`talks/<id>.json`**: `{"id", "poster", "lines": [{"k", "text", "say"?, "gap"?, "tones"?}]}`. `k` is a short key, `text` the caption,
+`say` what the voice reads when it must differ, `gap` the pause after the line in seconds, `tones` (`[[hertz, size], ...]`) a sound
+that fills that pause, `poster` the line whose last moment is the still picture. `tools/talk.py` adds `at` (start and end of each line),
+`seconds` and `sha`, and writes the `.mp3`. If the words change, record again: the check compares them.
+
+**`talks/<id>.js`**: `K.talk(g => { ... })`, in the same sandbox. It redraws everything for the second `g.t`, so it keeps no state between
+frames. Times are given as cues: a key, or `[key, 0.5]` for halfway through that line. `g.part(from, to, fn)` draws a scene between two cues with a
+soft change, `g.p(key, fraction, seconds)` goes 0→1 from a cue, `g.lin(cueA, cueB)` goes 0→1 between two. Drawing (340 × 250):
+`g.text` (`x^{2}`, `a_{1}`), `g.line`, `g.arrow`, `g.curve`, `g.dot`, `g.box`, `g.fade`, `g.mix`, `g.rand(i)`; `p` in their options draws them on, `a` is opacity.
 
 **`learner.json`**: `updated`, `signals_until` (ISO), `level`, `note` (Markdown, to Carlos), `next`
 (`[{id, why}]`, best first), `lessons` (`{id: {done, score, v, at}}`, from his signals: this restores his progress on
@@ -340,6 +352,7 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `lesson` | Aula: a lesson moved. `act`: `start`, `done`, `quit` (at `step`), `failtest`; `mode`: `lesson`, `test`, `review` | `id`, `v`, `act`, `mode`, `score`, `ms`, `step` |
 | `quiz` | Aula: first answer to a question. `c`: option index or what he typed; `how`: `lesson`, `test`, `review` | `id` (lesson), `q`, `ok`, `c`, `how`, `ms` |
 | `play` | Aula: solved (`ok` 1) or skipped (0) a challenge | `id`, `viz`, `ok`, `ms` |
+| `talk` | Aula: a spoken explanation. `act`: `done` or `stop`; `at`: furthest second he reached, `of` its length; `how`: `lesson` or `list` | `id`, `act`, `at`, `of`, `how` |
 | `feel` | Aula: how a lesson was: `easy`, `right`, `hard` | `id`, `v` |
 | `want` / `node` | Aula: asked for an unwritten idea / looked at one on the map | `id` |
 | `asktutor` | Aula: a question or wish for the teacher | `text`, `id` (lesson, optional) |

@@ -26,6 +26,7 @@
   {
    "t": "say",
    "h": "What you just found",
+   "talk": true,
    "md": "Zero means a right angle: neither arrow says anything about the other's direction. The full rule ties the arithmetic to the geometry:\n\n$$a\\cdot b = a_1b_1+a_2b_2 = |a|\\,|b|\\cos\\theta$$\n\n$|a|$ is the arrow's length and $\\theta$ is the angle between them. The left side is cheap for a computer. The right side is what we care about.",
    "deep": "Why are the two sides equal? Apply the law of cosines to the triangle made by $a$, $b$ and $a-b$:\n\n$$|a-b|^2=|a|^2+|b|^2-2|a||b|\\cos\\theta$$\n\nNow expand the left side by coordinates: $|a-b|^2=|a|^2+|b|^2-2(a_1b_1+a_2b_2)$. Compare the two lines and the rule drops out. The same argument works in any number of dimensions."
   },

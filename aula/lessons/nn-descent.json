@@ -23,6 +23,7 @@
   {
    "t": "say",
    "h": "Which way is down?",
+   "talk": true,
    "md": "With two knobs you could feel your way. With billions you need a rule. At any point, the **slope** of the loss tells you what happens if you nudge a weight up. So go the other way:\n\n$$w \\leftarrow w - \\eta\\,\\frac{dL}{dw}$$\n\n$\\eta$ (eta) is the step size, or *learning rate*. Steep slope, big step. Flat ground, stop. This is **gradient descent**.",
    "deep": "With many weights, the slopes form a vector, the **gradient** $\\nabla L$. It points in the direction of steepest climb. Why? The change in loss for a small move $d$ is the dot product $\\nabla L\\cdot d$, and a dot product is largest when the two arrows line up. So the steepest way down is exactly $-\\nabla L$."
   },

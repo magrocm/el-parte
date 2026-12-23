@@ -12,6 +12,8 @@
  *   node tools/check.js --lesson crypto-dh --shot-lesson dir   open every step of one Aula lesson and
  *     save screenshots there (--dark for dark mode). Without --lesson, the 3 newest are opened;
  *     --all-lessons opens all. --shot-aula a.png saves the Aula's front page.
+ *   node tools/check.js --talk crypto-dh --shot-talk dir   look at one spoken explanation: a contact sheet with two moments of
+ *     every line, and warnings for text that is cut off or overlaps. --all-talks does them all (add --dark).
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -272,6 +274,22 @@ if (amap) {
     if (l.signals_until && !isTime(l.signals_until)) errors.push('aula/learner.json: "signals_until" must be an ISO time');
   }
 }
+/* talks: the voice must match the words, and be attached to one screen of its lesson */
+function checkTalk(n, L) {
+  const p = `aula/talks/${n.id}`, on = L.steps.filter(s => s.talk);
+  if (!fs.existsSync(path.join(root, p + ".json"))) { if (n.talk || on.length) errors.push(`${p}.json doesn't exist, but the map or the lesson mentions a talk`); else warns.push(`aula/lessons/${n.id}: has no spoken explanation (aula/talks)`); return; }
+  const d = readJSON(p + ".json"); if (!d) return;
+  if (on.length !== 1 || on[0].t !== "say" || on[0].viz) errors.push(`aula/lessons/${n.id}.json: exactly one "say" step without viz needs "talk": true`);
+  for (const x of [".js", ".mp3"]) if (!fs.existsSync(path.join(root, p + x))) errors.push(`${p}${x} is missing${x === ".mp3" ? ": run python3 tools/talk.py " + n.id : ""}`);
+  const l = d.lines || [], keys = new Set(l.map(x => x.k));
+  if (d.id !== n.id || l.length < 6 || keys.size !== l.length || l.some(x => !x.k || !x.text)) return errors.push(`${p}.json: needs its id and 6 or more lines, each with its own k and text`);
+  if (d.poster && !keys.has(d.poster)) errors.push(`${p}.json: "poster" must be the key of a line`);
+  const said = require("crypto").createHash("sha1").update(["af_heart", ...l.map(x => `${x.say || x.text}|${Math.round((x.gap ?? .34) * 1000)}|${(x.tones || []).flat().join(",")}`)].join("\n")).digest("hex").slice(0, 12);
+  if (d.sha !== said || l.some(x => !Array.isArray(x.at))) return errors.push(`${p}: the words changed since the voice was recorded. Run python3 tools/talk.py ${n.id}`);
+  if (n.talk !== Math.round(d.seconds)) errors.push(`aula/map.json ${n.id}: "talk" must be ${Math.round(d.seconds)} (seconds)`);
+  if (d.seconds < 45 || d.seconds > 150) warns.push(`${p}: ${Math.round(d.seconds)} s long (aim for 60 to 120)`);
+  for (const x of l) if (x.text.length > 215) warns.push(`${p} ${x.k}: a long caption (${x.text.length} characters)`);
+}
 function checkTex(txt, w) {
   let katex; try { katex = require(path.join(root, "aula/katex/katex.min.js")); } catch { return errors.push("aula/katex/katex.min.js doesn't load"); }
   const t = String(txt || "").replace(/\\\$/g, ""), m = [...t.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)];
@@ -304,6 +322,7 @@ function checkLesson(n) {
       }
     } else errors.push(`${w}: "t" must be say, play, ask or num`);
   });
+  checkTalk(n, L);
   if (!ids.size) errors.push(`${p}: needs questions`);
   if (!L.steps.some(s => s.viz)) errors.push(`${p}: needs at least one visual`);
   if (asks > 2 && longest === asks) warns.push(`${p}: the right option is always the longest, which gives it away`);
@@ -340,12 +359,14 @@ async function render() {
   let chromium;
   try { ({ chromium } = require("playwright")); }
   catch { warns.push("playwright not available: skipped the render test"); return; }
-  const types = { ".html": "text/html", ".json": "application/json", ".md": "text/markdown; charset=utf-8", ".png": "image/png", ".js": "text/javascript", ".css": "text/css", ".woff2": "font/woff2" };
+  const types = { ".html": "text/html", ".json": "application/json", ".md": "text/markdown; charset=utf-8", ".png": "image/png", ".js": "text/javascript", ".css": "text/css", ".woff2": "font/woff2", ".mp3": "audio/mpeg" };
   const server = http.createServer((req, res) => {
     let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
     if (p.endsWith("/")) p += "index.html";
     const f = path.join(root, p);
     if (!f.startsWith(root) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end(); }
+    const rg = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || ""); // like GitHub Pages, so audio can seek
+    if (rg) { const size = fs.statSync(f).size, a = +rg[1], b = rg[2] ? Math.min(+rg[2], size - 1) : size - 1; res.writeHead(206, { "Content-Type": types[path.extname(f)] || "application/octet-stream", "Content-Range": `bytes ${a}-${b}/${size}`, "Accept-Ranges": "bytes", "Content-Length": b - a + 1 }); return fs.createReadStream(f, { start: a, end: b }).pipe(res); }
     res.writeHead(200, { "Content-Type": types[path.extname(f)] || "application/octet-stream" });
     fs.createReadStream(f).pipe(res);
   });
@@ -413,6 +434,8 @@ async function aula(page, base) {
   if (await wide() > 1) errors.push("app: the Aula is wider than the screen");
   if (opt("--shot-aula")) { await page.waitForTimeout(400); await page.screenshot({ path: opt("--shot-aula"), fullPage: true }); }
   const all = Object.keys(lessons).filter(k => lessons[k]).sort((a, b) => String(lessons[b].updated).localeCompare(String(lessons[a].updated)));
+  await talks(page, all);
+  if (opt("--talk") || args.includes("--all-talks")) return;
   const one = opt("--lesson"), ids = one ? [one] : args.includes("--all-lessons") ? all : all.slice(0, 3), dir = opt("--shot-lesson");
   if (dir) fs.mkdirSync(dir, { recursive: true });
   for (const id of ids) {
@@ -426,12 +449,39 @@ async function aula(page, base) {
       if (s.viz) await page.waitForSelector(".vz iframe[data-ready]", { timeout: 8000 }).then(() => page.waitForTimeout(250), () => errors.push(`${w}: the visual ${s.viz} didn't start`));
       if (s.t === "ask" || s.t === "num") { await page.evaluate(ok => Aula.test.answer(ok), i % 2 === 0); if (!(await page.$(".fb"))) errors.push(`${w}: no feedback`); }
       if (await page.$(".katex-error")) errors.push(`${w}: maths didn't render`);
+      if (await page.evaluate(() => [...document.querySelectorAll("#v-aula .katex-display")].some(e => e.clientWidth && e.scrollWidth > e.clientWidth + 1))) errors.push(`${w}: a formula is cut off on a phone`);
       if (await wide() > 1) errors.push(`${w}: wider than the screen`);
       if (dir) await page.screenshot({ path: path.join(dir, `${id}-${String(i + 1).padStart(2, "0")}.png`), fullPage: true });
     }
     await page.evaluate(() => Aula.test.finish());
     if (!(await page.$("#v-aula .big"))) errors.push(`aula ${id}: the last screen didn't render`);
     if (dir) await page.screenshot({ path: path.join(dir, `${id}-99.png`), fullPage: true });
+    await page.evaluate(() => location.hash = "#aula"); await page.waitForSelector("#v-aula .amap", { timeout: 15000 });
+  }
+}
+
+async function talks(page, all) { // every line of a talk: it draws, and nothing is cut off or overlaps
+  const have = all.filter(k => amap.nodes.find(n => n.id === k).talk), one = opt("--talk"), dir = opt("--shot-talk"); if (dir) fs.mkdirSync(dir, { recursive: true });
+  const ids = one ? [one] : args.includes("--all-talks") || args.includes("--all-lessons") ? have : opt("--lesson") ? have.filter(k => k === opt("--lesson")) : have.slice(0, 3);
+  if (have.length) { await page.evaluate(() => location.hash = "#aula/listen"); await page.waitForSelector("#v-aula .tl-row", { timeout: 15000 }); if (await page.evaluate(() => document.documentElement.scrollWidth - innerWidth) > 1) errors.push("app: the listening list is wider than the screen"); if ((await page.$$("#v-aula .tl-row")).length !== have.length) errors.push("app: the listening list is incomplete"); if (opt("--shot-aula")) { await page.waitForTimeout(500); await page.screenshot({ path: opt("--shot-aula").replace(/\.png$/, "-listen.png"), fullPage: true }); } }
+  for (const id of ids) {
+    if (!lessons[id]) { errors.push(`no lesson called ${id}`); continue; }
+    const d = readJSON(`aula/talks/${id}.json`), step = lessons[id].steps.findIndex(s => s.talk); if (!d || step < 0 || d.lines.some(l => !l.at)) continue;
+    await page.evaluate(x => location.hash = "#aula/" + x, id); await page.waitForSelector("#v-aula .a-in", { timeout: 15000 });
+    await page.evaluate(n => Aula.test.step(n), step);
+    if (!(await page.waitForSelector(".talk iframe[data-ready]", { timeout: 8000 }).catch(() => null))) { errors.push(`aula/talks/${id}.js didn't start`); continue; }
+    await page.waitForTimeout(150); if (dir) await page.screenshot({ path: path.join(dir, id + "-page.png"), fullPage: true });
+    const seen = new Set(), last = d.lines.length - 1; let k = 0;
+    for (let i = 0; i <= last; i++) for (const f of [.5, .97]) {
+      const t = d.lines[i].at[0] + (d.lines[i].at[1] - d.lines[i].at[0]) * f;
+      await page.evaluate(([t, k]) => Aula.test.talk(t, k), [t, "c" + k]);
+      const warn = await page.waitForFunction(k => Aula.test.checked(k), "c" + k, { timeout: 4000 }).then(h => h.jsonValue(), () => null);
+      if (!warn) { errors.push(`aula/talks/${id}.js breaks in line "${d.lines[i].k}"`); break; }
+      for (const w of warn) if (!seen.has(w)) { seen.add(w); warns.push(`aula/talks/${id} ${d.lines[i].k}: ${w}`); }
+      if (dir) await (await page.$(".tl-st")).screenshot({ path: path.join(dir, `${id}-${String(k).padStart(2, "0")}.png`) });
+      k++;
+    }
+    if (dir) { require("child_process").spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", path.join(dir, id + "-%02d.png"), "-vf", `scale=300:-1,tile=4x${Math.ceil(k / 4)}:padding=6:color=gray`, "-frames:v", "1", path.join(dir, id + "-sheet.png")]); for (let i = 0; i < k; i++) fs.unlinkSync(path.join(dir, `${id}-${String(i).padStart(2, "0")}.png`)); }
     await page.evaluate(() => location.hash = "#aula"); await page.waitForSelector("#v-aula .amap", { timeout: 15000 });
   }
 }

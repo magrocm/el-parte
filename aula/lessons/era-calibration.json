@@ -1,0 +1,122 @@
+{
+ "id": "era-calibration",
+ "track": "era",
+ "title": "Being right about how sure you are",
+ "hook": "A skill you can measure and train. Good forecasters have it, and most people and models don't.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-23T15:10:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Wrong, and still a good forecast",
+   "md": "Someone says there's a 90% chance, and it doesn't happen. Were they wrong?\n\nNot necessarily. Things with a 90% chance should fail one time in ten. If they never did, the honest number would have been 100%.\n\nSo one result can't tell you whether to trust a person's numbers, or a machine's. But there is a test that can. Take it yourself first."
+  },
+  {
+   "t": "play",
+   "h": "Ten claims",
+   "md": "Say how sure you are, then choose. Don't look anything up. 50% means you're tossing a coin.",
+   "viz": "sure-quiz",
+   "goal": "Answer all ten and compare how sure you were with how often you were right."
+  },
+  {
+   "t": "say",
+   "h": "Do the numbers mean what they say?",
+   "talk": true,
+   "deep": "Why square it? Because then honesty pays. Suppose you truly believe the chance is $q$, but you announce $p$. The score you expect is\n\n$$q(1-p)^2+(1-q)p^2$$\n\nIts slope in $p$ is $2(p-q)$, which is zero exactly at $p=q$. You do best by saying what you really think.\n\nWith plain distance instead of the square, the best strategy would be to shout 0% or 100% every time.",
+   "md": "You're **calibrated** if the things you call 70% come true about 70% of the time, and the same for every other number.\n\nTo score single forecasts, square the distance between your number $p$ and what happened, which is 1 for yes and 0 for no:\n\n$$\\text{score}=(p-\\text{what happened})^2$$\n\nThis is the **Brier score**, from 1950, invented to grade weather forecasts. Say 70% and it happens: $0.3^2=0.09$. Lower is better."
+  },
+  {
+   "t": "num",
+   "id": "brier",
+   "q": "You say there's an 80% chance of rain. It rains. What is your Brier score?",
+   "answer": 0.04,
+   "why": "$(0.8-1)^2=(-0.2)^2=0.04$. If it had stayed dry: $0.8^2=0.64$, sixteen times worse.",
+   "tol": 0.0005,
+   "hint": "$(0.8-1)^2$"
+  },
+  {
+   "t": "ask",
+   "id": "two",
+   "q": "It rains on 30% of days in a town. Ana says 30% every day. Eva says 90% on some days and 5% on the others, and each of her numbers comes true that often. Whose forecast is better?",
+   "options": [
+    {
+     "t": "Ana's, which is perfectly calibrated",
+     "why": "She is, but so is Eva. Ana's number never helps you decide about today."
+    },
+    {
+     "t": "Eva's, which changes with the day",
+     "ok": true,
+     "why": "Both are calibrated. Eva also separates wet days from dry ones, so you know when to take an umbrella. A good forecast is honest *and* says something."
+    },
+    {
+     "t": "Neither, since both average about 30%",
+     "why": "The averages match, but you decide day by day. That's where Eva's forecast is worth more."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Teach an AI some modesty",
+   "md": "This simulated AI is too sure of itself: every point is below the green line. One dial softens all its percentages at once.",
+   "viz": "sure-fix",
+   "goal": "Bring the average gap below 1.5 points.",
+   "hint": "Turn it up until the points sit on the green line. If they go past it, the AI has become too modest.",
+   "after": "This is a real technique, called *temperature scaling*. It doesn't make the AI right more often. It makes its numbers honest."
+  },
+  {
+   "t": "ask",
+   "id": "chat",
+   "q": "A chatbot tells you: “I'm 95% sure.” What is that number worth?",
+   "options": [
+    {
+     "t": "A lot: it has worked it out internally",
+     "why": "It's text it generated, like the rest of the answer. It may follow something real inside the model, but you can't tell from the sentence."
+    },
+    {
+     "t": "It depends on its past hit rate",
+     "ok": true,
+     "why": "Collect the times it said 95% and count how often it was right. Without that record, it's a figure of speech. The same goes for people."
+    },
+    {
+     "t": "Nothing: a machine can't know how sure it is",
+     "why": "Too strong. Studies have found that models can carry useful signals about when they're likely to be right. The question is whether *this* number follows them."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "urn",
+   "q": "You say you're 90% sure of a fact. Bet A pays if you're right. Bet B pays the same if you draw a red ball from a bag with 9 red out of 10. You care only about winning, and you'd rather draw. What does that reveal?",
+   "options": [
+    {
+     "t": "You're really less than 90% sure",
+     "ok": true,
+     "why": "The bag wins exactly 90% of the time. If you prefer it, your real confidence is lower. Shrink the number of red balls until you don't mind which one you take: that's your true percentage. In real life, some people also just prefer known odds."
+    },
+    {
+     "t": "Nothing: 90% and 9 out of 10 are the same bet",
+     "why": "If your 90% were real, they would be the same bet and you wouldn't mind which. Preferring the bag shows that, to you, they aren't."
+    },
+    {
+     "t": "You're really more than 90% sure",
+     "why": "Then you'd bet on your fact: it would win more often than the bag."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Calibrated means that what you call 70% comes true about 70% of the time.",
+  "You can't judge a percentage from one result. You need a record.",
+  "The Brier score, $(p-\\text{what happened})^2$, rewards saying what you really think.",
+  "A stated confidence, from a person or an AI, is worth what its record shows.",
+  "To train: write down a prediction, a number and a date. Then score it."
+ ],
+ "sources": [],
+ "changes": [
+  {
+   "d": "2026-12-23",
+   "t": "First version, with a spoken explanation"
+  }
+ ]
+}

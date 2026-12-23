@@ -1,0 +1,132 @@
+{
+ "id": "crypto-hash",
+ "track": "crypto",
+ "title": "Fingerprints for anything",
+ "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-23T15:10:00Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Two files that must exist",
+   "md": "There's a public recipe, SHA-256, that turns any file into a fingerprint of 256 bits, that is, 256 zeros or ones. A word or a library, always the same length.\n\nThere are endless files, but a limited number of fingerprints. So some different files must share one, just as among 13 people two must share a birth month.\n\nNobody has ever found a pair. Much of today's security, Bitcoin included, counts on nobody finding one."
+  },
+  {
+   "t": "say",
+   "h": "Change one euro",
+   "md": "These are the 256 bits of a real fingerprint. Change the amount or the name, and see how many bits change.",
+   "viz": "hash-flip",
+   "after": "Try a few. Does a bigger change in the text flip more bits?"
+  },
+  {
+   "t": "ask",
+   "id": "half",
+   "q": "You change one letter in a thousand-page book. What happens to its SHA-256 fingerprint?",
+   "options": [
+    {
+     "t": "A few of the 256 bits change",
+     "why": "Then similar files would have similar fingerprints, and you could work your way towards one step by step. That's what the design prevents."
+    },
+    {
+     "t": "About half of the bits change",
+     "ok": true,
+     "why": "Each bit behaves like a coin toss: half the time it comes out the same as before. The new fingerprint tells you nothing about how small the change was."
+    },
+    {
+     "t": "All of the 256 bits change",
+     "why": "If every bit always flipped, the new fingerprint would be the old one's exact opposite, and easy to predict. Half is what leaves no trace."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Three promises",
+   "talk": true,
+   "deep": "How hard is it to find two that match? You don't need to hit a *given* fingerprint, only any pair. With $n$ possible fingerprints, it takes about $\\sqrt{n}$ tries. It's the reason 23 people are enough for a shared birthday to be more likely than not.\n\nFor SHA-256, $\\sqrt{2^{256}}=2^{128}\\approx3\\times10^{38}$. A billion computers, each trying a billion files per second, would need about 10 trillion years.\n\nOlder functions did break. For MD5 and SHA-1, people have built such pairs, so they're no longer trusted for security.",
+   "md": "A good hash function promises that:\n\n- the same file always gives the **same** fingerprint\n- nobody can go **back** from a fingerprint to a file, except by guessing\n- nobody can find **two** files with the same one\n\nNobody has proved the last two. They rest on many years of failed attacks."
+  },
+  {
+   "t": "play",
+   "h": "Win a block",
+   "md": "In Bitcoin, whoever adds the next block must find a number that makes the block's fingerprint start with enough zeros. Every two weeks or so, the network resets how many it asks for, so that a block takes about ten minutes. This toy uses the same function.",
+   "viz": "hash-mine",
+   "goal": "Win with 3 zeros at the start. Then change the payment, and see what your winning number is worth.",
+   "hint": "Set the slider to 3 and press Mine. When you've won, press Change the payment."
+  },
+  {
+   "t": "num",
+   "id": "zeros",
+   "q": "Each bit of a fingerprint is like a coin toss: 0 or 1. It must start with 20 zero **bits**. On average, about how many tries does it take?",
+   "answer": 1048576,
+   "why": "Each bit is zero half the time, so one fingerprint in $2^{20}=1{,}048{,}576$ will do. Every extra zero bit doubles the work, while checking the winner still takes one try.",
+   "show": "1,048,576 (about a million)",
+   "tol": 60000,
+   "hint": "One zero bit: one try in 2. Two: one in 4. Twenty: one in $2^{20}$."
+  },
+  {
+   "t": "ask",
+   "id": "faster",
+   "q": "Every Bitcoin miner switches to machines twice as fast. What has happened a few weeks later?",
+   "options": [
+    {
+     "t": "Bitcoins are created twice as fast",
+     "why": "Only for a short while. Every 2,016 blocks the network measures how long they took and adjusts."
+    },
+    {
+     "t": "Winning is twice as hard, at the same pace",
+     "ok": true,
+     "why": "Every 2,016 blocks, about two weeks, the target adjusts so that a block takes ten minutes on average. The extra speed creates no extra bitcoins."
+    },
+    {
+     "t": "The fingerprints start to repeat",
+     "why": "There are about $10^{77}$ fingerprints. Twice the speed makes no visible dent in that."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "pass",
+   "q": "A website stores only the hash of your password. Thieves copy its list. Is your password safe?",
+   "options": [
+    {
+     "t": "Yes, because a hash can't be reversed",
+     "why": "They don't need to reverse it. They hash millions of common passwords and look for matches."
+    },
+    {
+     "t": "It depends on the password you chose",
+     "ok": true,
+     "why": "Only if it's hard to guess. Thieves likely passwords and compare. A long random one survives. Good sites also mix in random text, called a **salt**, and use a deliberately slow hash, so each guess costs more."
+    },
+    {
+     "t": "No, because a hash is a kind of encryption",
+     "why": "Encryption has a key that opens it. A hash has no key and no way back. Guessing is the danger."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Trust, link by link",
+   "md": "Every Bitcoin block contains the fingerprint of the block before it. Change one old payment and its block's fingerprint changes, so the next block no longer matches. Repair that one and its own fingerprint changes too, so the one after breaks. And so on, up to today.\n\nTo rewrite the past, a cheat would have to win all those lotteries again, faster than everyone else keeps winning new ones. Nobody guards the record. It's just expensive to forge and cheap to check."
+  }
+ ],
+ "recap": [
+  "A hash turns any file into a fingerprint of fixed length. The smallest change flips about half the bits.",
+  "Nobody knows how to go back, or how to find two files that share a SHA-256 fingerprint.",
+  "Asking for $n$ zero bits takes about $2^n$ tries, and one to check. That's Bitcoin's lottery.",
+  "A hash protects a password only if the password is hard to guess."
+ ],
+ "sources": [
+  {
+   "name": "NIST FIPS 180-4: Secure Hash Standard",
+   "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+   "what": "The public recipe for SHA-256"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-23",
+   "t": "First version, with a spoken explanation"
+  }
+ ]
+}

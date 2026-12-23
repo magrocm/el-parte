@@ -1,0 +1,15 @@
+// A toy of Bitcoin mining: find a number that makes the fingerprint start with enough zeros. Then change the payment.
+const {C, el} = K, s = K.svg(150, "A block, a number and its fingerprint"), T = (x, y, z, w, c, a = "middle") => el(s, "text", {x, y, "font-size":z, "font-weight":w, fill:c, "text-anchor":a});
+el(s, "rect", {x:14, y:6, width:312, height:72, rx:12, fill:"none", stroke:C.dim, "stroke-width":2}); const pay = T(170, 32, 14, 600, C.ink2), num = T(170, 62, 22, 700, C.ink); T(170, 98, 12, 500, C.muted).textContent = "starts of the fingerprint";
+const ch = [...Array(12)].map((_, i) => T(38 + i * 24, 132, 23, 700, C.ink)), r = K.read(); let amt = 10, n = 0, tries = 0, won = false, winner = null, wonAmt = 0;
+const hash = k => K.sha256(`Ana pays Eva ${amt}|${k}`), exp = () => 16 ** z.value;
+function show(h) { pay.textContent = `Ana pays Eva ${amt} euros`; num.textContent = "number " + n.toLocaleString("en"); let lead = 0; while (h[lead] === "0") lead++; ch.forEach((e, i) => { e.textContent = h[i]; K.set(e, {fill:i < lead ? C.s3 : i < z.value ? C.s2 : C.dim}); }); return lead >= z.value; }
+function say(t) { r.innerHTML = t; }
+function attempt() { n++; tries++; const h = hash(n), ok = h.startsWith("0".repeat(z.value)); if (ok) { won = true; winner = n; wonAmt = amt; } return ok; }
+function win() { run.stop(); show(hash(n)); mine.textContent = "Mine again"; say(`<b>Won after ${tries.toLocaleString("en")} ${tries === 1 ? "try" : "tries"}.</b> On average it takes ${exp().toLocaleString("en")}. Checking it takes one.`); if (z.value >= 3) mark = true; }
+let mark = false; const run = K.loop(() => { for (let i = 0; i < 300; i++) if (attempt()) { win(); return false; } show(hash(n)); say(`${tries.toLocaleString("en")} tries…`); });
+const reset = () => { run.stop(); tries = 0; won = false; mine.textContent = "Mine"; };
+const z = K.slider({label:"Zeros needed", min:1, max:4, value:2, on:() => { reset(); mark = false; show(hash(n)); say(`One fingerprint in ${exp().toLocaleString("en")} starts with ${z.value} zero${z.value > 1 ? "s" : ""}.`); }, color:C.s3});
+K.button("One try", () => { if (won) reset(); run.stop(); if (attempt()) win(); else { show(hash(n)); say(`No. ${tries.toLocaleString("en")} ${tries === 1 ? "try" : "tries"} so far.`); } }); const mine = K.button("Mine", () => { if (run.on) return; if (won) reset(); run.start(); }, true);
+K.button("Change the payment", () => { run.stop(); amt = amt === 10 ? 1000 : 10; if (winner != null) n = winner; const ok = show(hash(n)); say(winner == null ? "A different payment, a different fingerprint. Win a block first." : amt === wonAmt ? "Back to the original payment, so the old number works again." : ok ? "Pure luck: the old number happens to work here too." : `<b>Your winning number is worthless now.</b> With ${amt} euros the same number gives this. You'd have to mine again.`); if (winner != null && mark && amt !== wonAmt) K.solved(); won = false; tries = 0; mine.textContent = "Mine"; });
+show(hash(n)); say("The number can be anything. The fingerprint must start with the zeros you ask for.");

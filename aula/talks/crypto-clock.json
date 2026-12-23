@@ -1,0 +1,117 @@
+{
+ "id": "crypto-clock",
+ "poster": "jump",
+ "lines": [
+  {
+   "k": "secret",
+   "text": "Here is a strange kind of secret. I can tell you everything about it, and you still can't find it.",
+   "gap": 0.6,
+   "at": [
+    0.35,
+    5.77
+   ]
+  },
+  {
+   "k": "clock",
+   "text": "Start with a clock that has 23 hours, from zero to 22. When you pass the top, you start again at zero.",
+   "at": [
+    6.37,
+    13.29
+   ]
+  },
+  {
+   "k": "five",
+   "text": "Stand on one, and multiply by five. You're on five. Again: 25 is past the top, so you land on two.",
+   "at": [
+    13.63,
+    20.8
+   ]
+  },
+  {
+   "k": "jump",
+   "text": "Keep going. Ten. Four. Twenty. Eight. Every jump is simple, but together they look like chaos.",
+   "gap": 0.6,
+   "at": [
+    21.14,
+    27.21
+   ]
+  },
+  {
+   "k": "ask",
+   "text": "Now suppose I've landed on hour eight, and I ask you: how many times did I multiply by five?",
+   "at": [
+    27.81,
+    33.56
+   ]
+  },
+  {
+   "k": "grow",
+   "text": "With ordinary numbers this would be easy. Powers of five only grow. Guess too high, and you know to go lower.",
+   "at": [
+    33.9,
+    40.43
+   ]
+  },
+  {
+   "k": "lost",
+   "text": "On the clock, there is no too high. If your guess lands on nineteen, you've learned that it's wrong, and nothing else. So you try another. And another.",
+   "gap": 0.6,
+   "at": [
+    40.77,
+    49.21
+   ]
+  },
+  {
+   "k": "short",
+   "text": "But the person who made the secret never walked step by step. They have a shortcut: squaring.",
+   "at": [
+    49.81,
+    55.02
+   ]
+  },
+  {
+   "k": "sq",
+   "text": "Five to the two. Square it: five to the four. Then eight, sixteen, thirty-two. Ten squarings take you past a thousand.",
+   "at": [
+    55.36,
+    62.94
+   ]
+  },
+  {
+   "k": "gap",
+   "text": "So going forwards takes a few thousand moves, even when the secret number is hundreds of digits long.",
+   "at": [
+    63.28,
+    68.91
+   ]
+  },
+  {
+   "k": "size",
+   "text": "Going back is another matter. Real systems have used clocks with a 617-digit number of hours. There, no known method on an ordinary computer would finish in any useful time.",
+   "say": "Going back is another matter. Real systems have used clocks where the number of hours is six hundred and seventeen digits long. There, no known method on an ordinary computer would finish in any useful time.",
+   "at": [
+    69.25,
+    82.02
+   ]
+  },
+  {
+   "k": "honest",
+   "text": "Nobody has proved that it must be hard. It has simply resisted everyone who tried, for about fifty years.",
+   "gap": 0.6,
+   "at": [
+    82.36,
+    88.7
+   ]
+  },
+  {
+   "k": "end",
+   "text": "Easy to do. Hard to undo. Out of that gap, you can build a lock.",
+   "at": [
+    89.3,
+    93.19
+   ]
+  }
+ ],
+ "seconds": 94.1,
+ "sha": "3f60948d024c"
+}
