@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-24-2pm",
+ "at": "2026-12-24T17:45:18Z",
+ "summary": "Antes de cenar: si usas pimienta rosa, mezcla de cinco pimientas o paté a la pimienta, mira el lote, porque hay más de 80 productos retirados por semillas muy tóxicas. Y Trump dice que firmará la ley de chips, a la que China promete responder.",
+ "meta": {
+  "started_at": "2026-12-24T17:37:57Z",
+  "finished_at": "2026-12-24T17:45:18Z",
+  "sources": 75,
+  "notes": "Precios de hacia las 18:44 de Madrid, con Wall Street aún abierto (cerraba a las 19:00). Fuentes: cuenta aproximada, sumando las de los tres ayudantes. Llegué tarde a la pimienta: la alerta empezó el 14 de diciembre y no la recogí en los barridos anteriores. La cifra de 14 productos del martes es de un titular (Estrella Digital), no abrí el artículo. Los patés, el pollo y el aceite están en el índice de AESAN; sus marcas las tomo de Libertad Digital. Funcionaron: Yahoo, Polymarket, Ornn, CoinGecko, Stocktwits, ApeWisdom, Hacker News, Techmeme, Hugging Face, Google News y Bing News (RSS), getdaytrends, trends24, Google Trends, Menéame (RSS), BOE y AESAN. Bluesky, sin nada útil. Fallaron: Reuters, CNBC, Politico, Benzinga, The Hill, Investing.com, TrendForce, Taipei Times, SEC EDGAR y la sede de la DGT. GitHub trending, sin mirar. De X solo se han visto listas de tendencias, no mensajes. Seguimiento: Endesa sigue sin dar el número de afectados y no constan estafas; H100, sin dato nuevo de Ornn (2,58 $); SpaceX–Nvidia, ni confirmado ni desmentido; BYD, sin declaración de la empresa que yo haya encontrado; tregua en Ucrania, se mantiene en lo grueso, con acusaciones de los dos lados, y acaba mañana a las 22:01. Para el editor: (1) un tribunal de Ámsterdam prohíbe vender las gafas con cámara de Meta en Países Bajos y usar grabaciones de residentes para entrenar IA; multa de 100.000 € al día desde el 18 de enero, con tope de 10 M€; es provisional y Meta dice que recurrirá (rechtspraak.nl, 24 dic; más de 800 comentarios en Hacker News). (2) Huelga estatal de repartidores de Glovo, Just Eat y Uber Eats desde esta medianoche hasta las 9:00 del 26 (CCOO). (3) Novo Nordisk pidió el 18 de diciembre a la comisión de comercio de EE. UU. bloquear las importaciones de semaglutida de 32 empresas; suele decidir en 30 días si abre el caso. (4) Un tribunal de Pekín anula el despido de una probadora de software sustituida por IA; solo leído en fuentes secundarias. (5) El BOE de hoy publica la convalidación de los cinco decretos del 22 de diciembre. (6) Discurso del Rey, hoy a las 21:00: sin avance del contenido."
+ },
+ "signals": [
+  {
+   "id": "2026-12-24-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Mira el lote antes de cenar: semillas muy tóxicas en pimienta rosa, mezclas de cinco pimientas y algunos patés",
+   "summary": "La agencia de seguridad alimentaria (AESAN) ha retirado más de 80 productos que pueden llevar semillas de Abrus precatorius, tóxicas en dosis mínimas. Hay lotes de El Corte Inglés, Club del Gourmet, Carrefour, Dani y Onena, entre otras marcas. Hasta ayer no constaba ningún intoxicado y la agencia pide tranquilidad.",
+   "why": "Es una especia de cenas de Navidad: salmón, foie, patés, gin-tonics. Se comprueba en un minuto.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "De 14 productos el martes a más de 80 ayer por la tarde, según la prensa. La alerta empezó el 14 de diciembre en Cataluña y se ha ampliado varias veces esta semana.",
+   "risk": "Las listas de los medios están incompletas y cuentan distinto: manda la de AESAN, lote a lote. Si no encuentras el lote, yo no la usaría esta noche.",
+   "body": "**Qué mirar en la cocina**\n- Pimienta rosa, multicolor o «cinco pimientas», en bote, bolsa o molinillo.\n- Patés y fondant de foie de Mitjans, Casa Forner, Ametller Origen y Establiments Andreu.\n- El pollo a las cinco pimientas de Carrefour y el aceite picante Cap d'Urdet.\n- Los estuches de botánicos para gin-tonic de Regional Co.\n\n**Cómo se distingue.** La semilla mala es dura, lisa y muy brillante, rojo escarlata con una mancha negra, de 5 a 7 mm. La pimienta rosa buena tiene la piel fina y quebradiza. En un molinillo ya no se distingue, y molerla es lo que libera la toxina. Cocinarla poco tampoco la elimina, según la agencia SINC.\n\n**Si ya la has comido.** Los síntomas (dolor de barriga, vómitos, diarrea) pueden empezar a las seis horas, aunque suelen tardar de uno a tres días. Si aparecen, ve a un centro de salud y lleva el envase.",
+   "sources": [
+    {
+     "name": "AESAN: todos los productos y alertas",
+     "url": "https://www.aesan.gob.es/en/actualidad/actualidad-noticias/marcas-por-presencia-de-semillas-de-Abrus-precatorius"
+    },
+    {
+     "name": "AESAN: El Corte Inglés, Club del Gourmet, Onena y otras",
+     "url": "https://www.aesan.gob.es/alertas/2026_94_amp2"
+    },
+    {
+     "name": "AESAN: Carrefour, Dani y otras",
+     "url": "https://www.aesan.gob.es/alertas/2026_95"
+    },
+    {
+     "name": "Europa Press / Infosalus",
+     "url": "https://www.infosalus.com/nutricion/noticia-aesan-pide-tranquilidad-alerta-activa-posible-presencia-semillas-altamente-toxicas-pimienta-rosa-20261223201357.html"
+    },
+    {
+     "name": "Libertad Digital: patés, pollo y aceite",
+     "url": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-24/aesan-amplia-la-alerta-por-semillas-toxicas-en-alimentos-estos-son-los-productos-afectados-y-sintomas-de-intoxicacion-7509519/"
+    },
+    {
+     "name": "Agencia SINC: cómo distinguirla",
+     "url": "https://www.agenciasinc.es/Noticias/retiran-alimentos-por-presencia-de-semillas-toxicas-de-abrus-precatorius-que-debemos-saber"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Trump says he will sign the AI chip bill. China had promised 'resolute countermeasures' hours earlier",
+   "summary": "\"I'm not going to do a veto,\" he told NBC News by phone, in a story published at about 18:38 Madrid time. He'll sign \"soon, as it gets sent to me\", though he still thinks the bill \"can cause lots of problems\". It tightens limits on selling advanced AI chips to China.",
+   "why": "The trade truce was extended yesterday, but this fight sits outside it. It touches your emerging markets ETF, BYD and the big AI spenders you own.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "En Polymarket, la probabilidad de veto cayó de cerca del 70 % al 23 % en unos 40 minutos, con poco dinero en juego (unos 57.000 $ en total). La bolsa apenas se movió: MP Materials, de tierras raras, sube un 2 % en el día y Nvidia un 0,5 %.",
+   "risk": "La respuesta de Pekín. Reuters contó ayer que estudia limitar más, o prohibir, la exportación de tierras raras si Trump firma. Wall Street cierra hoy a las 19:00 y mañana no abre, así que la reacción completa puede verse el lunes.",
+   "body": "**What's confirmed and what isn't.** The quote is Trump's own, to NBC. He hasn't signed yet, and I haven't seen China react to it.\n\n**What to watch**\n- The signature: he has until about 1 January.\n- Whether Beijing names a concrete measure.\n- 10 January: the pause on another US rule, which extends curbs to companies half-owned by blacklisted ones, runs out. The truce announcement didn't say whether it will be renewed.\n\n**It won't all bite at once.** US officials would get 150 days to seek agreement with allies on chipmaking machines, according to Bloomberg, cited by The Next Web.",
+   "tickers": [
+    "MSCI EM",
+    "BYDDF",
+    "GOOGL",
+    "MSFT",
+    "AMZN"
+   ],
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+     "name": "The Next Web: the truce and the bill",
+     "url": "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+    },
+    {
+     "name": "Polymarket",
+     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-2pm-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "La DGT para el reloj: no pierdes el descuento de las multas ni te caduca el carné mientras siga caída",
+   "summary": "Tráfico ha ampliado hoy todos sus plazos de multas, conductores y vehículos, con efecto desde el 22 de diciembre y hasta que sus servicios vuelvan. No hay fecha. Las matriculaciones y los cambios de titular siguen parados, según el sector.",
+   "why": "Es lo que faltaba por saber desde ayer. Si tienes una multa o el carné a punto de caducar, no corre prisa.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "De no haber solución esta mañana a una resolución oficial recogida hoy por RTVE, EFE y Europa Press. Fenadismer cuenta cientos de camiones y furgonetas sin poder matricularse.",
+   "risk": "El impuesto de circulación es del ayuntamiento y se devenga el 1 de enero: la ampliación no lo cubre. Si has llevado un coche al desguace, guarda el certificado de destrucción y pregunta en tu ayuntamiento. Desconfía de cualquier SMS con un enlace para pagar una multa.",
+   "body": "**Lo que no está claro**\n- Qué pasa con los plazos que vencieron antes del 22 de diciembre.\n- Si han robado datos. Fuentes citadas por EFE hablan de más de cien archivos de la base de denuncias; la DGT no lo ha confirmado.\n\n**Lo que no cambia.** La ITV y las multas de aparcamiento o de zonas de bajas emisiones no dependen de la DGT, así que sus plazos siguen corriendo. Y miDGT sigue sin funcionar con normalidad: lleva el carné físico.",
+   "sources": [
+    {
+     "name": "RTVE",
+     "url": "https://www.rtve.es/noticias/20261224/dgt-amplia-plazos-tramites-telematicos-tras-ciberataque/17373605.shtml"
+    },
+    {
+     "name": "Diario de León (Europa Press)",
+     "url": "https://www.diariodeleon.es/nacional/261224/2107140/oficial-dgt-amplia-plazos-todos-tramites-ciberataque-lunes.html"
+    },
+    {
+     "name": "Carwow: qué cubre y qué no",
+     "url": "https://www.carwow.es/noticias/8977/dgt-ciberataque-matriculaciones-multas-carne-que-pasa"
+    },
+    {
+     "name": "El Periódico de la Energía",
+     "url": "https://elperiodicodelaenergia.com/ciberataque-dgt-paraliza-matriculaciones/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-2pm-4",
+   "kind": "news",
+   "lang": "en",
+   "title": "Bitcoin is back near $50,000 and Strategy is up 7.5%, the night before a $9.3 billion options expiry",
+   "summary": "Bitcoin has gained about 4% since this morning's scan, to $49,830, and Strategy trades at $66.07. I found no single trigger for today's move. The options expire at 09:00 Madrid time tomorrow, when holiday trading is thin, so the price can jump either way.",
+   "why": "You own both, and Strategy exaggerates whatever bitcoin does.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Strategy, +14 % desde el cierre del lunes; bitcoin, +11 % desde el lunes. El miércoles ya tocó 49.588 $ y volvió por debajo de 47.000 $.",
+   "risk": "Que se repita lo del miércoles. Los fondos cotizados de bitcoin en EE. UU. perdieron 274 M$ netos entre el lunes y el miércoles, así que esta subida no viene de ahí. Desconfía de los titulares que prometen 60.000 $.",
+   "body": "**What would convince me:** bitcoin holding above $50,000 after tomorrow's expiry and once US funds trade again on Monday.\n\n**About the 'quantum' explanation.** Some outlets link this week's rebound to research on quantum computers published on Tuesday by Anthropic, which makes the AI that writes El Parte. That is Tuesday's news, not today's, and the link is unproven.",
+   "chart": {
+    "type": "line",
+    "title": "Bitcoin, $ (daily close, UTC)",
+    "unit": " $",
+    "data": [
+     [
+      "20 Dec",
+      46406
+     ],
+     [
+      "21 Dec",
+      44984
+     ],
+     [
+      "22 Dec",
+      47984
+     ],
+     [
+      "23 Dec",
+      46999
+     ],
+     [
+      "24 Dec, 18:44",
+      49832
+     ]
+    ],
+    "highlight": "24 Dec, 18:44",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   },
+   "tickers": [
+    "BTC",
+    "MSTR"
+   ],
+   "sources": [
+    {
+     "name": "24/7 Wall St.: Strategy",
+     "url": "https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/"
+    },
+    {
+     "name": "crypto.news: expiry and fund flows",
+     "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+    },
+    {
+     "name": "Altcoin Buzz: size of the expiry",
+     "url": "https://www.altcoinbuzz.io/deribit-s-9-3b-bitcoin-options-expire-with-max-pain-at-60k"
+    },
+    {
+     "name": "Yahoo Finance: MSTR",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-2pm-5",
+   "kind": "news",
+   "lang": "en",
+   "title": "Update on Hormuz: the attacks off Oman are real, the mines are still only Iran's word",
+   "summary": "The British navy's shipping desk (UKMTO) says a projectile hit a tanker anchored north of Sohar, with several casualties. India says two of its sailors are missing and three are hurt. A tug beside another tanker was also hit. Nobody independent has confirmed the mine strikes Iran claims.",
+   "why": "Occidental, YPF and IAG all move with oil, and for now oil is calm.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "El Brent de febrero está en 90,73 $: un 1 % más que esta mañana y casi igual que ayer al cierre. Occidental sube un 1,1 %, YPF un 0,7 % e IAG cerró plana.",
+   "risk": "Mañana casi no hay mercado: si hay un ataque mayor en Navidad, el precio lo recogerá de golpe al reabrir.",
+   "body": "**What changed since this morning:** there is now an independent report of a hit with casualties. It was a projectile, not a mine, and it happened off Oman, outside the strait itself.\n\n**What I'm still waiting for on the mines:** a ship's name, or a warning from UKMTO.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "gCaptain (Reuters)",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  }
+ ]
+}
