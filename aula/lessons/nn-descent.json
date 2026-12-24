@@ -2,23 +2,28 @@
  "id": "nn-descent",
  "track": "neural",
  "title": "Learning is rolling downhill",
- "hook": "The one rule behind every model you've used: find which way is down, take a small step, repeat.",
+ "hook": "Lost at night on a hill, in fog, feeling the ground. That's how modern AI gets made.",
  "minutes": 7,
- "version": 2,
- "updated": "2026-12-24T13:53:43Z",
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "play",
    "h": "Find the bottom in the fog",
-   "md": "You're on a hillside in thick fog and want the lowest point. You can't see the valley. You can only feel the ground under your feet: how high you are, and which way it slopes.\n\nThat's the position every AI model is in while it learns.",
+   "md": "You're lost on a hillside, at night, in thick fog. Your phone is dead. The village is at the lowest point. You can only feel the ground under your feet: how steep it is, and which way.\n\nNearly every modern AI was made by something in exactly this position, taking hundreds of thousands of steps in the dark.",
    "viz": "fog-walk",
    "goal": "Reach the bottom in seven looks.",
    "hint": "Go against the slope. Take big steps while it's steep and small ones as it flattens."
   },
   {
+   "t": "say",
+   "h": "The hill is made of mistakes",
+   "md": "At Loop, your feed has a few knobs: how much a *like* counts, how much *finishing the video* counts. For any setting you can measure how wrong its guesses are. That number is the **loss**.\n\nNow imagine a landscape. Every place is a setting of the knobs. The height is the loss. Good settings are valleys.\n\nWith two knobs you could draw the map. A big model has *hundreds of billions* of knobs. Nobody will ever see that landscape. We walk down it blind."
+  },
+  {
    "t": "play",
-   "h": "Fit a line by hand",
-   "md": "Now with a real model, the smallest possible: a line with two adjustable numbers, called **weights**. One sets its tilt, the other its height. Large models have hundreds of billions.\n\nThe orange bars are its misses. Their average square is the **loss**, one number that says how wrong the model is. Height on the hill was the loss.",
+   "h": "Two knobs, by hand",
+   "md": "The smallest model there is: a line, with a knob for its tilt and one for its height. The orange bars are its mistakes. Try to do it by hand, and then let the blind walker do it.",
    "viz": "fit-line",
    "goal": "Bring the average squared miss below 0.30. If you lose patience, press **Let it learn**.",
    "hint": "Set the height so that the line starts near the leftmost point, then tilt."
@@ -26,22 +31,13 @@
   {
    "t": "say",
    "h": "Which way is down?",
-   "md": "With two knobs you could feel your way. With billions you need a rule. In the fog you had one: go against the **slope**, and take smaller steps as it flattens.\n\n$$w \\leftarrow w - \\eta\\,\\frac{dL}{dw}$$\n\n$w$ is a weight, $\\frac{dL}{dw}$ is the slope of the loss, and $\\eta$ (eta) is the step size, or *learning rate*. This is **gradient descent**.",
+   "md": "Your rule in the fog was: go against the slope, with smaller steps as it flattens. That *is* the algorithm that trains ChatGPT:\n\n$$w \\leftarrow w - \\eta\\,\\frac{dL}{dw}$$\n\n$w$ is a knob, $\\frac{dL}{dw}$ the slope of the loss under your feet, and $\\eta$ how boldly you step. It's called **gradient descent**.\n\nOne line. The rest of the industry is about doing it on ten thousand chips at once.",
    "deep": "With many weights, the slopes form a vector, the **gradient** $\\nabla L$. It points in the direction of steepest climb. Why? The change in loss for a small move $d$ is the dot product $\\nabla L\\cdot d$, and a dot product is largest when the two arrows line up. So the steepest way down is exactly $-\\nabla L$."
   },
   {
-   "t": "num",
-   "id": "step1",
-   "q": "The loss is $L=w^2$, so its slope is $2w$. You're at $w=3$ with step size $0.1$. Where are you after one step?",
-   "answer": 2.4,
-   "why": "The slope is $2\\times3=6$. The step is $0.1\\times6=0.6$. So $3-0.6=2.4$. Next time the slope is smaller, and so is the step: it slows down by itself as it reaches the bottom.",
-   "tol": 0.001,
-   "hint": "New $w$ = old $w$ − step size × slope."
-  },
-  {
    "t": "play",
-   "h": "Two valleys",
-   "md": "Real loss landscapes have more than one valley. Press **Roll** and see where the ball settles. Then change the step size, or drag the ball to a new start.",
+   "h": "The wrong valley",
+   "md": "The obvious objection: what if you end up in the wrong valley, a small hollow halfway up? Try to make the ball reach the deep one.",
    "viz": "descent",
    "goal": "Get the ball to settle in the **deep** valley on the left.",
    "opts": {
@@ -52,7 +48,7 @@
   {
    "t": "ask",
    "id": "toobig",
-   "q": "During training the loss bounces up and down and won't settle. What would you try first?",
+   "q": "A company is training a model for millions of euros. The error, which was falling, starts to bounce up and down. What would you try first?",
    "options": [
     {
      "t": "A larger step size, to get there faster",
@@ -64,37 +60,42 @@
      "why": "Bouncing is the sign of steps too long for the curve of the valley. In practice models often start with larger steps and shrink them as training goes on."
     },
     {
-     "t": "Reversing the sign of the slope",
-     "why": "That would climb the hill as fast as possible."
+     "t": "A bigger model, with room for more knobs",
+     "why": "More knobs don't cure steps that are too long. It would bounce just the same, and cost more."
     }
    ]
   },
   {
    "t": "ask",
-   "id": "cheap",
-   "q": "A model has a billion weights. One way to get the slopes is to nudge each weight and rerun the model. How much cheaper is the method actually used, **backpropagation**?",
+   "id": "stuck",
+   "q": "Training walks downhill on the error of a model. With two weights it often gets stuck in a poor low point. With billions of weights, that hardly ever happens. What changes?",
    "options": [
     {
-     "t": "About twice as cheap, since it does half the work",
-     "why": "Nudging takes a billion runs. Half a billion would still be hopeless."
+     "t": "The computers are fast enough to try every single valley",
+     "why": "There are more settings than atoms in the universe. Nobody tries them all."
     },
     {
-     "t": "All the slopes at once, for the cost of a few runs",
-     "ok": true,
-     "why": "It works backwards from the error and reuses every intermediate result, so all the slopes arrive in one sweep. Without that, large models couldn't be trained. See *Blame, sent backwards*."
+     "t": "To be trapped, the ground must rise in every direction at once",
+     "why": "With two directions, that's common. With billions, there's nearly always *some* way that still goes down. More dimensions make the walk easier, which nobody expected. The full reason is still being studied.",
+     "ok": true
     },
     {
-     "t": "No cheaper, but the slopes come out more exact",
-     "why": "The saving is the point: a few runs in place of a billion."
+     "t": "Big models have smoother data, so the hollows disappear",
+     "why": "The data is as messy as ever. It's the *number of directions* that makes the difference."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Dawn",
+   "md": "The fog lifts. You're in a valley, among houses. You never saw the landscape, you never had a map, and you didn't check a millionth of the places you could have been. You only felt the ground, again and again, and trusted it.\n\nThat's the unsettling part of modern AI. Nobody *designed* what's inside these models. Somebody built a hill, let a blind walker loose, and moved into the village where it stopped.\n\nHow does the walker feel the slope under a billion knobs at once? That's *Blame, sent backwards*."
   }
  ],
  "recap": [
-  "The loss measures how wrong the model is. Learning means lowering it.",
+  "The loss says how wrong a model is. Learning is walking downhill on it, blind.",
   "Gradient descent: $w \\leftarrow w-\\eta\\,\\frac{dL}{dw}$.",
   "Steps too small are slow, too big and they never settle.",
-  "Where you start can decide which valley you end in."
+  "With billions of directions, there's nearly always one that still goes down."
  ],
  "sources": [
   {
@@ -104,6 +105,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Set at a startup, with the surprise at the end: why more knobs make the search easier, not harder."
+  },
   {
    "d": "2026-12-24",
    "t": "It now opens in the fog: you find the bottom of a hidden valley by feeling the slope, before any formula. The hints no longer give the answers away."

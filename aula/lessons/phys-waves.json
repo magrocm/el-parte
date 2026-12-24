@@ -2,69 +2,42 @@
  "id": "phys-waves",
  "track": "physics",
  "title": "Everything is a sum of waves",
- "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "Your phone names a song in a noisy bar. It never heard the melody.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "What the ear can do",
-   "md": "Someone plays three piano keys at once. What reaches your ear is *one* wobble of the air, a single messy line. Yet you hear three notes.\n\nSomewhere between your ear and your brain, the mess gets taken apart into pure tones. This lesson is about how that can be done, and about a claim that sounds false: *any* shape can be built from pure tones, even one with sharp corners."
+   "h": "Four seconds in a noisy bar",
+   "md": "A song is playing. People are shouting, glasses are clinking. You hold up your phone, and seconds later it knows the song, the singer and the *exact second* you're at.\n\nIt compared a bad recording with millions of songs. And it didn't listen to the music as you do. It never heard a melody.\n\nIt used an idea that's two hundred years old, from a man who was thinking about how heat spreads: *everything is a sum of waves*."
   },
   {
    "t": "play",
-   "h": "Adding waves is just adding",
-   "md": "A pure tone is a **sine wave**, an even swell. We write $\\sin x$ for a wave that goes up and down once, and $\\sin3x$ for one that does it three times in the same stretch.\n\nTo add two waves, go along the line and add their *heights* at each point. Watch what a small, fast wave does to a big one.",
-   "viz": "wave-sum",
-   "goal": "Stop where the small wave flattens the top of the big one.",
-   "hint": "Go to the highest point of the big wave."
-  },
-  {
-   "t": "num",
-   "id": "heights",
-   "q": "At a certain point, one wave has height 1.0, a second has height −0.3 and a third has height 0.2. How high is their sum there?",
-   "answer": 0.9,
-   "why": "$1.0-0.3+0.2=0.9$. Do this at every point and you've added the waves.",
-   "tol": 0.001,
-   "hint": "Just add the three numbers."
-  },
-  {
-   "t": "play",
-   "h": "Build a cliff",
-   "md": "The dashed line jumps straight up and down. Each slider sets how much of one wave goes in: $\\sin x$ swings once per repeat, $\\sin 2x$ twice, and so on. The blue line is their sum.",
+   "h": "It sounds false",
+   "md": "Joseph Fourier's claim: *any* shape can be made by adding up smooth waves. Even one with sheer cliffs and sharp corners.\n\nTry it. Each slider sets how much of one wave goes in. $\\sin x$ swings once per repeat, $\\sin2x$ twice, and so on.",
    "viz": "wave-mixer",
    "goal": "Reach a 92% match with the square shape.",
    "hint": "Two of the five waves only get in the way. Set the first to 1.00, then find out which ones help."
   },
   {
    "t": "say",
-   "h": "The recipe you found",
-   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\cdots$$\n\nWith these three waves you still have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
+   "h": "A shape is a recipe",
+   "md": "You found that only the odd waves help, each weaker than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\cdots$$\n\nThat list of amounts, $1,0,\\tfrac13,0,\\tfrac15…$, is the **spectrum**. It says everything the drawing says, in another language.\n\nIt's like going from a cake to its recipe. And from the recipe you can see things that you'd never notice in the cake.",
    "deep": "Does it ever become perfect? Almost. At any point away from the jump, the sum gets as close as you like. But right beside the jump there's always a small overshoot, about 9% of the jump's height. Adding waves makes it *narrower*, but it never drops below that 9%. It's called the **Gibbs phenomenon**.\n\nAlso, \"any shape\" has small print: mathematicians needed over a century to settle exactly which shapes work, and in what sense. Anything you could draw or record is fine."
   },
   {
-   "t": "num",
-   "id": "seventh",
-   "q": "A square wave is $\\sin x+\\frac13\\sin3x+\\frac15\\sin5x+\\cdots$. How much of the 9th wave, $\\sin9x$, does it need? Answer as a decimal.",
-   "answer": 0.111,
-   "why": "The pattern is one over the wave's number, for odd numbers: $1/9\\approx0.111$. The 8th and 10th waves would get 0.",
-   "tol": 0.002,
-   "show": "1/9, about 0.111",
-   "hint": "1, 1/3, 1/5, 1/7…"
-  },
-  {
    "t": "play",
-   "h": "Now run it backwards",
-   "md": "Now do what your ear does. This signal has three pure tones hidden in it. How do you get them out?\n\nLay a **probe** wave over it and multiply the two, point by point. If the tone is inside, the two rise and fall together and the result leans *upwards*. If not, it cancels out.",
+   "h": "Unbake the cake",
+   "md": "Here's a wobble with three pure tones hidden inside. How do you get the recipe back?\n\nAsk it, tone by tone: *are you in there?* Lay a probe wave over it and multiply. If the tone is inside, the two swing together and the result leans up. If not, it cancels.",
    "viz": "wave-probe",
    "goal": "Find and mark the three hidden tones.",
    "hint": "Try every probe from 1 to 12. Most cancel to exactly zero. Three don't."
   },
   {
    "t": "say",
-   "h": "Why the probe works",
-   "md": "Take four moments of a wave: up, down, up, down. In numbers: $1,-1,1,-1$.\n\n**The same wave as probe.** Multiply each number by itself: $1,1,1,1$. The average is 1. It leans up.\n\n**A slower probe**, $1,1,-1,-1$. Multiply in pairs: $1,-1,-1,1$. The average is **0**. It cancels.\n\nThat's the whole trick. A tone always agrees with itself, and two different ones agree exactly as often as they disagree. So each probe hears its own tone and is deaf to the rest.",
+   "h": "The same trick as TikTok",
+   "md": "Multiply matching values and add them up. You've seen that: it's the *dot product*, the sum that tells TikTok whether you'd like a video. Here it tells you whether a sound contains a note.\n\nTwo different waves agree at some moments and disagree at others, in exactly equal parts, so they cancel to zero. Each probe hears its own tone and is deaf to all the others. That's how your ear hears three piano keys in one wobble of air.\n\nThe method is the **Fourier transform**. It's in your Wi-Fi, in MRI scanners, in every photo and every call.",
    "deep": "With real sine waves of height 1, a tone times itself averages $\\frac12$, so you double it to get the amount:\n\n$$a_n = 2\\times\\text{average of }\\big(s(x)\\,\\sin nx\\big)$$\n\nHere $s(x)$ is the signal and $a_n$ is how much of wave $n$ it holds. This is the dot product from *Meaning is a direction*, with waves in place of arrows.\n\nWhy exactly zero for different tones? A product of two sines is a difference of two cosines:\n\n$$2\\sin ax\\,\\sin bx=\\cos(a-b)x-\\cos(a+b)x$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$, which appears only when $a=b$. Real signals also need cosines, because a tone may start at any point of its swing."
   },
   {
@@ -106,12 +79,30 @@
      "why": "More waves fit the past better, and you already had a perfect fit. The future isn't in there."
     }
    ]
+  },
+  {
+   "t": "play",
+   "h": "Now catch the song",
+   "md": "Take the recipe of every moment of a song and keep only its *loudest* points. You get a map of stars. The bar's noise hides some stars and adds false ones, but enough survive.\n\nHere are the stars from your four seconds. Which song are they from, and where?",
+   "viz": "song-match",
+   "goal": "Find the song and the moment.",
+   "hint": "Pick a song and slide the clip slowly along it. In two of the songs nothing much happens. In one, suddenly everything clicks."
+  },
+  {
+   "t": "say",
+   "h": "Why the noise doesn't matter",
+   "md": "That's the trick behind apps like Shazam. They don't compare *sound*. They compare constellations. Shouting, clinking and a bad speaker hide many of the stars and add false ones, but enough survive, *all shifted by the same amount*.\n\nA wrong song may match four or five points by luck. Fourteen, at one single shift, is no accident.\n\nA real app doesn't slide through every song, either. It keeps an index of star patterns, like the one at the back of a book."
+  },
+  {
+   "t": "say",
+   "h": "Last orders",
+   "md": "You put your phone away. It was four seconds of noise, and it became a recipe, the recipe became a map of stars, and the stars had only one place to go.\n\nFourier wanted to know how heat travels through metal. He got the tool that now runs music, medicine, Wi-Fi and photographs.\n\nIt happens again and again in this subject: somebody follows a question that seems useless, and two centuries later it's in everybody's pocket. The song, by the way, was terrible."
   }
  ],
  "recap": [
   "Almost any shape is a sum of pure waves. The list of amounts is its spectrum.",
-  "A square wave is $\\sin x+\\frac13\\sin3x+\\frac15\\sin5x+\\cdots$",
-  "To find how much of a wave is inside: multiply by it and average.",
+  "To find out whether a tone is inside: multiply by it and average. It's a dot product again.",
+  "Song-finding apps match constellations of loud points. Noise hides some of them, but the rest all shift together.",
   "A perfect fit to the past is guaranteed, so it proves nothing about the future."
  ],
  "sources": [
@@ -132,6 +123,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Rebuilt around one question: how does your phone name a song in a noisy bar? You catch the song yourself."
+  },
   {
    "d": "2026-12-24",
    "t": "Begins with a piano chord, and with adding waves point by point using easy numbers, before you build a cliff out of them."

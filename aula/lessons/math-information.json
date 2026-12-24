@@ -2,61 +2,43 @@
  "id": "math-information",
  "track": "math",
  "title": "Surprise, measured",
- "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "How a 4K film fits through your Wi-Fi, and why the answer explains ChatGPT.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "One of these doors",
-   "md": "There's a prize behind one of 16 doors. You may ask me anything, but I'll answer only *yes* or *no*.\n\nYou could ask \"Is it door 1?\", \"Is it door 2?\" and so on. That might take 15 questions. How few can you manage, even with bad luck?"
+   "h": "A film through a straw",
+   "md": "A 4K film shows 24 pictures a second, each with 8 million dots of 24 bits. That's close to 5,000 megabits *every second*. Netflix asks for a connection of 15.\n\nWhere did the other 99.7% go?\n\nSome fine detail is thrown away, but most of it was never needed. The next frame is nearly the same as this one. If you can *guess* it, you don't have to send it.\n\nIn 1948 a man called Claude Shannon found the exact price of what can't be guessed."
   },
   {
    "t": "play",
-   "h": "Ask well",
-   "md": "Choose a group of doors and ask whether the prize is behind one of them.",
+   "h": "Sixteen doors",
+   "md": "There's a prize behind one of 16 doors. I only answer yes or no. How few questions do you need, even with bad luck?",
    "viz": "door-halving",
    "goal": "Find the prize with four questions or fewer.",
    "hint": "A good question is one where *yes* and *no* are equally likely. Ask about half of the doors that are left."
   },
   {
    "t": "say",
-   "h": "A bit is one good question",
-   "md": "Each question that splits the doors in half gives you one **bit** of information. 16 doors take 4 of them: 16, 8, 4, 2, 1.\n\nThat's the logarithm again: $\\log_2 16=4$, the number of halvings.\n\nSo information can be *measured*. Claude Shannon saw this in 1948, and all of digital life is built on it."
-  },
-  {
-   "t": "num",
-   "id": "bits",
-   "q": "One of 8 equally likely doors hides a prize, and someone tells you which. How many bits of information is that?",
-   "answer": 3,
-   "why": "The chance was $\\frac18$, and $2^3=8$, so 3 bits. It's also the number of yes-or-no questions you'd need if you halved the doors each time.",
-   "hint": "Halve the doors again and again: 8, 4…"
-  },
-  {
-   "t": "say",
-   "h": "Surprise, in bits",
-   "md": "Now turn it round. A friend tells you, \"It's door 7.\" She has just saved you 4 questions, so her news is worth 4 bits.\n\nThe less likely the news, the more it's worth:\n\n- 1 chance in 2: **1** bit\n- 1 chance in 4: **2** bits\n- 1 chance in 16: **4** bits\n\nAt every step, half the chance and one more bit. This is the **surprise**. \"The sun rose today\" was certain, so it's worth 0.",
+   "h": "News has a price",
+   "md": "Four good questions, four **bits**. Now turn it round: if someone simply tells you \"door 7\", they've saved you four questions. Their message was *worth* 4 bits.\n\nSo information is **surprise**. Something with 1 chance in 2 is worth one bit. 1 in 16, four bits. \"The sun rose today\": zero.\n\nMeaning doesn't matter at all. Only how unexpected it was.",
    "viz": "surprise-curve",
-   "after": "For a chance $p$, the surprise is $\\log_2\\frac1p$: how many halvings it takes to get there."
-  },
-  {
-   "t": "say",
-   "h": "Short names for common things",
-   "md": "Ana texts the weather to her brother every day, using only zeros and ones. In her town it's sunny half of the time.\n\nShe could give each kind of weather a code of 2 digits: 00, 01, 10, 11. That's 2 bits a day. But why spend as much on *sun*, which hardly surprises anyone, as on *snow*?\n\nA common thing should get a short name. We do it with words too: *yes*, *no*, *the*."
+   "after": "Each time the chance halves, the news is worth one bit more."
   },
   {
    "t": "play",
-   "h": "Pack the weather",
-   "md": "Choose the length of each code. There's a catch. Suppose Sun is simply **0**. Then no other code may *start* with 0, or her brother couldn't tell where one ends. Of 00, 01, 10 and 11, the first two are gone.\n\nSo a code of length 1 uses up *half* of the room, one of length 2 a quarter, and one of length 3 an eighth.",
+   "h": "Beat the obvious code",
+   "md": "Your weather station sends one message a day, for ever, in zeros and ones. It's sunny half of the time. Four kinds of weather, two digits each: 2 bits a day.\n\nYou can do better, if common things get *short* names. The catch: if Sun is **0**, no other code may start with 0, so a code of length 1 eats up half the room.",
    "viz": "bit-code",
    "goal": "Get the average down to 1.75 bits a day.",
    "hint": "Give each kind of weather as much room as its chance. Sun happens half of the time, so give it half of the room."
   },
   {
    "t": "say",
-   "h": "The limit nobody can beat",
-   "md": "Count the digits Ana sends in 8 typical days:\n\n- 4 sunny days × 1 digit = 4\n- 2 cloudy days × 2 digits = 4\n- 1 rainy day × 3 digits = 3\n- 1 snowy day × 3 digits = 3\n\n14 digits for 8 days: $14/8=1.75$ a day. Each code is exactly as long as the surprise.\n\nThat average surprise is called the **entropy**. Shannon proved that no code can beat it, as long as each day has nothing to do with the last.",
+   "h": "The wall",
+   "md": "1.75. Try for 1.74. Go back and shorten anything, and the bar overflows. It isn't that you're not clever enough. *Nobody* ever will be.\n\nEach code is exactly as long as the surprise of what it stands for. The average surprise is called the **entropy**, and Shannon proved that no code, no trick and no future genius can go below it (as long as each day is independent of the last).\n\nIt's a hard floor under anything that must arrive *exactly* as it was sent. (Films and songs go lower only by throwing something away.) A law of nature, about messages.",
    "deep": "In general, with chances $p$:\n\n$$H=\\sum p\\,\\log_2\\frac1p$$\n\nThe $\\sum$ means: work it out for each case, then add them all up.\n\nSuppose the true chances are $p$ but you build your code for chances $q$. You pay\n\n$$\\sum p\\,\\log_2\\frac1q$$\n\nbits on average, and that's never less than $H$. This is the **cross-entropy**. The extra cost is the price of believing the wrong thing.\n\nThe formula is the same as the one for entropy in physics, apart from the units, and it's no coincidence: both count the ways things could have been."
   },
   {
@@ -81,7 +63,7 @@
   },
   {
    "t": "say",
-   "h": "Prediction is compression",
+   "h": "Why this explains ChatGPT",
    "md": "If you can guess the next letter well, it rarely surprises you, so it costs few bits. Good predictor, short file.\n\nLanguage models are trained on exactly this: at each word, the penalty is how surprised the model was by the real one. Lower the average surprise and you have a better model, and also a better compressor.\n\nEnglish carries roughly **1 bit** of surprise per letter, though a typical file spends 8. Most of what we write could have been guessed."
   },
   {
@@ -119,6 +101,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Opens with a film going through a straw. The doors and the code stay, and the law behind them gets the spotlight."
+  },
   {
    "d": "2026-12-24",
    "t": "Starts with a guessing game: find a prize behind 16 doors. Bits, surprise and codes then follow from it, one at a time."

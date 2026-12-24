@@ -2,20 +2,20 @@
  "id": "nn-layers",
  "track": "neural",
  "title": "Folding paper to draw lines",
- "hook": "Why stacking simple layers can separate what no single line can.",
+ "hook": "In 1969 a proof took the wind out of AI. The way out can be done with a strip of paper.",
  "minutes": 7,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "The ribbon problem",
-   "md": "Ana has a ribbon with orange dots at both ends and blue dots in the middle. She may cut it once, straight across, and each piece must hold a single colour.\n\nImpossible. Wherever she cuts, one side is mixed.\n\nThen her daughter picks it up and folds it."
+   "h": "The impossible cut",
+   "md": "Loop has a rule for how long videos should be. Too short, and people feel cheated. Too long, and they leave. The good ones are in the *middle*.\n\nYou give the job to the simplest AI there is, one that makes a single cut: this side good, that side bad. It fails. Wherever it cuts, one side is mixed.\n\nIn 1969 two famous researchers proved how limited such machines are, and much of the field lost heart. The way out can be done with a strip of paper."
   },
   {
    "t": "play",
-   "h": "Fold it first",
-   "md": "You can't move the dots, but you can fold the ribbon. Dots that land on top of each other get cut together.",
+   "h": "Fold it",
+   "md": "Orange: videos people hate. Blue: videos they love. You can't move the dots, but you may *fold* the strip before cutting.",
    "viz": "fold-strip",
    "goal": "Separate the colours with one fold and one cut.",
    "opts": {
@@ -25,40 +25,14 @@
   },
   {
    "t": "say",
-   "h": "Why this is about AI",
-   "md": "The simplest neural network has Ana's problem. A single layer can only make *one straight cut*: spam on this side, not spam on that side. If the examples are mixed like the ribbon, one cut fails.\n\nSo networks learned to fold. Each layer bends the space a little, until in the end a straight cut is enough."
-  },
-  {
-   "t": "say",
-   "h": "Folding with numbers",
-   "md": "To a computer the ribbon is a line of numbers from 0 to 10. Folding it at 5 means keeping only the *distance to 5*.\n\n- 7 is 2 away from 5\n- 3 is also 2 away\n\nSo 3 and 7 land on the same spot, just as on the ribbon."
-  },
-  {
-   "t": "num",
-   "id": "dist",
-   "q": "You fold a number line at 5, so that every number becomes its distance to 5. Where does 9 land?",
-   "answer": 4,
-   "why": "9 is 4 away from 5. The number 1 lands there too.",
-   "hint": "How far is it from 5 to 9?"
-  },
-  {
-   "t": "say",
-   "h": "The part that bends",
-   "md": "A network makes that fold with two small helpers. One measures how far you are *above* 5, and says 0 if you're below. The other measures how far *below*, and says 0 if you're above. Add the two:\n\n- For 7: above **2**, below **0**, total 2\n- For 3: above **0**, below **2**, total 2\n\nThe rule \"if it's negative, say 0\" has a name, **ReLU**, and a short form, $\\max(0,z)$: the larger of 0 and $z$. That sharp corner at 0 is what lets a network bend.",
-   "deep": "Written out, the fold at 5 is $\\max(0,x-5)+\\max(0,5-x)$. For $x=7$ that's $2+0$, and for $x=3$ it's $0+2$."
-  },
-  {
-   "t": "num",
-   "id": "relu",
-   "q": "ReLU gives back the larger of 0 and the number you put in: $\\max(0,z)$. What does it give for $z=-3$?",
-   "answer": 0,
-   "why": "0 is larger than −3. For $z=3$ it would give 3.",
-   "hint": "Which is larger, 0 or −3?"
+   "h": "Every AI does origami",
+   "md": "That's the secret of \"deep\" learning. Each layer turns and stretches the space, and then *folds* it. Layer after layer, until things that were hopelessly tangled can be separated with one straight cut.\n\nCat or dog. Spam or not. Tumour or shadow. In the end it's always one clean cut, in a space that has been folded into the right shape.\n\nThe fold comes from an almost silly function called **ReLU**: if a number is negative, make it 0. That's all, $\\max(0,z)$. The crease is at zero.",
+   "deep": "Folding a line at 5 means keeping the distance to 5, and two ReLUs do it: $\\max(0,x-5)+\\max(0,5-x)$. For $x=7$ that's $2+0$, and for $x=3$ it's $0+2$, so 3 and 7 land on the same spot."
   },
   {
    "t": "play",
-   "h": "Now five stripes",
-   "md": "Ana's daughter gets a harder ribbon: orange, blue, orange, blue, orange. This time you get two folds, one after the other, and still a single cut.",
+   "h": "Two folds, five stripes",
+   "md": "Orange, blue, orange, blue, orange. You get two folds, one after the other, and still a single cut.",
    "viz": "fold-strip",
    "goal": "Separate five stripes with two folds and one cut.",
    "opts": {
@@ -69,10 +43,10 @@
   {
    "t": "num",
    "id": "stripes",
-   "q": "Fold a strip of paper in half and one cut goes through 2 thicknesses. Fold it again and it's 4. How many thicknesses can one cut go through after 10 folds?",
-   "answer": 1024,
-   "why": "$2^{10}=1024$. So ten folds and one cut can separate over a thousand stripes. This is why **depth** pays: each layer reuses all the folds before it.",
-   "hint": "Double 1, ten times."
+   "q": "Fold a strip of paper in half and one cut goes through 2 thicknesses. Fold again and it's 4. Suppose you need one cut to go through at least a million. How many folds does it take?",
+   "answer": 20,
+   "why": "$2^{20}$ is just over a million. *Twenty* folds do the work of a million separate cuts. This is why *deep* beats *wide*: every fold reuses all the ones before it.",
+   "hint": "Each fold doubles it. How many doublings make a million?"
   },
   {
    "t": "ask",
@@ -96,8 +70,8 @@
   },
   {
    "t": "say",
-   "h": "What it means for real networks",
-   "md": "Real networks fold in thousands of dimensions, and nobody chooses the folds. Training finds them, by gradient descent.\n\nTheory says that *one* very wide layer could imitate almost any shape. The catch is how wide: some patterns that a few dozen folds handle would need an astronomical number of units side by side.\n\nKnowing that a good set of folds *exists* doesn't mean training will find it. In practice it works better than theory can yet explain.",
+   "h": "Nobody chooses the folds",
+   "md": "Back at Loop, the length rule is solved. The network put one crease in the middle, and one cut did the rest: 40 seconds good, 4 seconds and 4 minutes bad.\n\nNobody told it where to fold. It found the crease by walking downhill in the fog. In a real model there are millions of creases, in thousands of dimensions, and *nobody knows what most of them are for*.\n\nThat's why there's a whole field of research trying to unfold these machines and read what's written inside.",
    "deep": "The claim about one wide layer is the **universal approximation theorem**, proved around 1989: with enough units, one hidden layer gets as close as you like to any continuous function on a bounded region.\n\nThe striped strip shows why depth helps. With one layer, each ReLU unit adds at most one kink to the line, so about a thousand stripes need about a thousand units. With depth, 10 folds of 2 units each are enough. Real networks don't fold this neatly, but the same effect is at work."
   }
  ],
@@ -115,6 +89,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "The ribbon became a real problem at the startup, and the lesson goes straight to the big idea: AI as origami."
+  },
   {
    "d": "2026-12-24",
    "t": "Told with a ribbon, and the ReLU function now arrives in three small steps with easy numbers."

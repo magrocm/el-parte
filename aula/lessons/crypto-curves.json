@@ -2,120 +2,101 @@
  "id": "crypto-curves",
  "track": "crypto",
  "title": "Adding points on a curve",
- "hook": "A strange way to add that gives stronger locks with much smaller keys.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A cave where every step drops you somewhere unexpected. It guards every bitcoin.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Ana needs a better lock",
-   "md": "Ana runs a bakery and is paid in bitcoin. She needs two numbers that belong together:\n\n- a **private key**, known only to her\n- a **public key**, which anyone may see\n\nGoing from private to public must be easy. Going back must be hopeless. Let's look for a machine that does that, starting with one that fails."
+   "h": "The cave with no map",
+   "md": "Teo's clock works, but the numbers have grown enormous, 617 digits, and the ravens complain about the weight.\n\nBrasa, now rather interested in locks, shows him her cave. It has a strange habit. You go in at the entrance and take the same kind of step again and again, and each one drops you *somewhere unexpected*.\n\n\"Tell me where you ended up,\" she says, \"and I'll bet you a cup that I can tell you how many steps you took.\"",
+   "viz": "saga",
+   "opts": {
+    "scene": "cave"
+   }
   },
   {
    "t": "play",
-   "h": "First try: a ring road",
-   "md": "There are 31 houses around a ring road, numbered in order. Ana's private key is the number of steps she walks. Her public key is the house where she stops, marked in blue.",
+   "h": "A bad cave first",
+   "md": "To see what makes hers special, look at a bad one: a round corridor with 31 doors, in order. Nuria walked some number of steps from door 0 and stopped at the blue ring.",
    "viz": "ring-road",
-   "goal": "Work out how many steps she took.",
-   "hint": "The houses are numbered in order. Just look."
+   "goal": "Tell how many steps she took.",
+   "hint": "Read the number off the wall."
   },
   {
    "t": "say",
-   "h": "Too easy to undo",
-   "md": "The road fails because its houses are *in order*. See where Ana stands and you know how far she walked.\n\nWhat if the same walk took you through the houses in a wild order, with each step landing somewhere unexpected? Then the final house would give no clue how far she walked, and you'd have to retrace the walk step by step.\n\nThe curve that Bitcoin uses is a road like that."
+   "h": "What we want",
+   "md": "That corridor is useless as a lock, because *where* you are gives away *how far* you walked.\n\nWe want a world in which steps can be added up like numbers (5 steps and 8 steps make 13), but where the places come in an order that looks like pure chaos.\n\nMathematicians had one lying around, for reasons that had nothing to do with secrets: the points of a **curve**."
   },
   {
    "t": "play",
    "h": "How to take a step",
-   "md": "Here a step is \"adding\" two points. There are three moves:\n\n1. Draw a line through $P$ and $Q$.\n2. Find where it crosses the curve again.\n3. Jump straight across to the mirror side. That's $P+Q$.\n\nDrag $P$ and $Q$ up and down and watch.",
+   "md": "On this curve you can *add* two points. Three moves:\n\n1. A line through $P$ and $Q$\n2. Find where it crosses the curve again\n3. Jump to the mirror image. That's $P+Q$.\n\nIt looks like a party trick. It turns out to obey the rules of ordinary addition.",
    "viz": "curve-add",
    "goal": "Make P + Q land on the green ring.",
    "hint": "Work backwards. The ring is the mirror of the third crossing, so aim the line at the spot straight below the ring."
   },
   {
-   "t": "ask",
-   "id": "flip",
-   "q": "You add two points on the curve. The line through them crosses the curve again at a point 3 units *above* the middle line. Where is the sum?",
-   "options": [
-    {
-     "t": "At that same crossing point, 3 above",
-     "why": "That's the second move. There's still one to go."
-    },
-    {
-     "t": "Straight below it, 3 under the line",
-     "why": "Line, crossing, mirror. The sum is the mirror image of the crossing.",
-     "ok": true
-    },
-    {
-     "t": "Halfway between the two first points",
-     "why": "It feels natural for a sum, but it isn't the rule, and that spot isn't even on the curve."
-    }
-   ]
-  },
-  {
    "t": "say",
-   "h": "Walking on the curve",
-   "md": "Pick a starting point and call it $G$. Everyone uses the same one.\n\nAdd $G$ to itself and you're at $2G$. (With a single point, use the line that just *touches* the curve there, then cross and mirror as before.) Add $G$ again and you're at $3G$. After 5 steps you're at $5G$.\n\nThat's a walk, like Ana's on the ring road. Computers do it with remainders, as on a clock, so the smooth curve turns into scattered points. Try it."
+   "h": "Steps in Brasa's cave",
+   "md": "Fix a starting point $G$, the entrance. Keep adding it: $G$, $2G$, $3G$… Each is one more step. (To add $G$ to itself, use the line that just touches the curve there.)\n\nNow the twist: do all the sums *on a clock*, Teo's trick. Nothing between whole numbers survives, so the smooth curve is gone and only a sprinkle of dots is left. The three moves still work, but the line now wraps round the edges like Pac-Man, and comes out in places nobody would guess."
   },
   {
    "t": "play",
-   "h": "The shuffled road",
-   "md": "The same game as before, with 31 stops again. But now watch where each step takes you. A place is written (across, up), so $(2,12)$ means 2 across and 12 up.",
+   "h": "The good cave",
+   "md": "31 stops again, exactly as many as in the corridor. A place is written (across, up). Find how many steps lead to the blue ring.",
    "viz": "curve-walk",
    "goal": "Find how many steps it takes to land on the blue ring.",
    "hint": "There's no clever way. Nothing tells you whether you're near, so try every number of steps."
   },
   {
    "t": "say",
-   "h": "Ana's two keys",
-   "md": "On this road:\n\n- Ana's **private key** is a number of steps. Call it $d$.\n- Her **public key** is the place where she ends up, written $dG$.\n\nWith 31 stops you found $d$ in seconds. Bitcoin's road has about $10^{77}$ stops, a 1 with 77 zeros. Nobody can walk it.\n\nBut then how does *Ana* get to her own public key?"
-  },
-  {
-   "t": "say",
-   "h": "The shortcut for those who know",
-   "md": "Say $d=13$. Ana doesn't take 13 steps. She *doubles*:\n\n$$G\\to2G\\to4G\\to8G$$\n\nThen she adds the pieces she needs: $8+4+1=13$. That's 3 doublings and 2 additions, 5 moves in all.\n\nA number that size is about $2^{256}$, so it takes about 256 doublings, and her phone does it at once. A thief can't use the shortcut, because he doesn't know which pieces to add."
-  },
-  {
-   "t": "num",
-   "id": "dbl",
-   "q": "Starting from $G$, how many doublings does it take to reach $16G$?",
-   "answer": 4,
-   "why": "$G\\to2G\\to4G\\to8G\\to16G$. Four moves instead of fifteen steps.",
-   "hint": "Write down the doublings: 2G, 4G…"
+   "h": "Keys",
+   "md": "That's the lock:\n\n- The **private key** is a number of steps, $d$.\n- The **public key** is the place where you end up, $dG$.\n\nBitcoin's cave has about $10^{77}$ places. Nobody can walk it.\n\nBut hold on. If nobody can walk $10^{76}$ steps, how do *you* get to your own public key?"
   },
   {
    "t": "ask",
-   "id": "exposed",
-   "q": "A Bitcoin public key is a point $dG$ on a curve: a public start $G$, added to itself $d$ times, where $d$ is the private key. What does the point give away?",
+   "id": "oneway",
+   "q": "On Bitcoin's curve, your public key is a starting point $G$ added to itself $d$ times, and $d$, your private key, has about 77 digits. How does your phone get there in an instant?",
    "options": [
     {
-     "t": "The private key in code, which the network can decode",
-     "why": "Nobody can decode it, and nobody needs to. The network only checks signatures against the point."
+     "t": "It really does all the additions, but chips are very fast",
+     "why": "All the computers on Earth couldn't take that many steps in the age of the universe."
     },
     {
-     "t": "Where you ended up, but not how many steps you took",
-     "why": "The start $G$ and the end are public. The count $d$ is the secret, and finding it from the two points is the hard problem behind all of this.",
+     "t": "It doubles: G, 2G, 4G, 8G… and adds the ones it needs",
+     "why": "About 256 doublings and up to 256 additions. For 13 steps: $8+4+1$. You can only do it if you *know* $d$. A thief doesn't know which pieces to add.",
      "ok": true
     },
     {
-     "t": "Nothing: it's a random point, with no link to the private key",
-     "why": "The link is exact: one $d$, one point. It's just very hard to follow backwards."
+     "t": "It uses a map of the cave that all the wallets share",
+     "why": "A map with $10^{77}$ places wouldn't fit in the galaxy."
     }
    ]
   },
   {
    "t": "say",
-   "h": "Why smaller keys are enough",
-   "md": "Ana could also have used the clock from *A secret agreed in public*. But clever shortcuts exist there, so its numbers must be huge. On a well-chosen curve the best published attack at Bitcoin's size is a smart search of about $2^{128}$ steps. The key has 256 binary digits, which is the same as those 77 ordinary ones.\n\nThat's why a curve key of 256 bits is rated about as strong as one of 3,072 bits in RSA, an older kind of lock.\n\n\"Best published\" is doing real work here: nobody has *proved* there's no shortcut. A large quantum computer would have one, and in December 2026 warnings appeared that ordinary ones might do better too. See *Is AI breaking Bitcoin's locks?*",
+   "h": "Why the ravens are happy",
+   "md": "On Teo's clock, clever shortcuts exist, so its numbers must be huge. In a well-chosen cave, the best attack published for Bitcoin's size is a smart kind of wandering that takes about $2^{128}$ steps.\n\nSo a key of 256 bits is rated as strong as one of 3,072 bits of RSA, the older standard. That's why your phone, your messaging apps and Bitcoin all use curves.\n\n\"Best attack *published*\" isn't \"best possible\". In December 2026 that difference made the news. See *Is AI breaking Bitcoin's locks?*",
    "deep": "Bitcoin's curve is called **secp256k1**. It divides by the prime $2^{256}-2^{32}-977$ and has just under $2^{256}$ points. That number of points is itself prime, so there's no smaller loop to get trapped in, just as your 31-point curve has none.\n\nWhy $2^{128}$ and not $2^{256}$? Two random walks among $n$ points tend to meet after about $\\sqrt n$ steps, and a meeting reveals the key. It's the birthday effect again."
+  },
+  {
+   "t": "say",
+   "h": "The bet",
+   "md": "So can Brasa tell how many steps you took? You doubled your way in. Going back, even the best way anyone has published takes her about $2^{128}$ steps. That's more than the grains of sand on all the beaches of a billion Earths.\n\nShe thinks about it for a while. Then she goes to the hoard, picks up a cup, and hands it over. It takes her some time to let go.",
+   "viz": "saga",
+   "opts": {
+    "scene": "cave",
+    "line": "It was my least favourite cup. I'd like that to be clear."
+   }
   }
  ],
  "recap": [
   "Adding points: draw the line, take the crossing, jump to the mirror side.",
   "Private key: a number of steps $d$. Public key: the place you reach, $dG$.",
   "If you know $d$, doubling gets you there fast. If you don't, no practical way back has been published at Bitcoin's size.",
-  "A ring road fails as a lock because its houses are in order."
+  "A corridor with its doors in order fails as a lock. A cave where every step lands somewhere unexpected doesn't."
  ],
  "sources": [
   {
@@ -130,6 +111,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter four: the dragon's cave, where every step lands somewhere silly. Straight to the idea, with less arithmetic on the way."
+  },
   {
    "d": "2026-12-24",
    "t": "Now a story, in smaller steps. You first try a lock that fails, see why, and then build the real one."

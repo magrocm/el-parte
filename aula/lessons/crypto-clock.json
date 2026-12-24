@@ -2,60 +2,54 @@
  "id": "crypto-clock",
  "track": "crypto",
  "title": "The clock that keeps secrets",
- "hook": "Easy to run forwards, and nobody knows a fast way back. The internet's keys grew out of it.",
- "minutes": 9,
- "version": 3,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A dragon collects things that can't be undone. A locksmith offers her a sum.",
+ "minutes": 8,
+ "version": 4,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Easy one way, hopeless the other",
-   "md": "Break an egg into a bowl: one second. Put it back together: never.\n\nMost things in arithmetic aren't like that. Whatever you add, you can take away. Whatever you multiply, you can divide again.\n\nTo keep a secret, though, we need a sum that behaves like the egg. Everyone should be able to do it, and nobody to undo it. It turns out that an ordinary *clock* is enough."
-  },
-  {
-   "t": "say",
-   "h": "Sums on a clock",
-   "md": "It's 10 o'clock. In 5 hours it will be 3, not 15. On a clock you go round, and only what's left over counts.\n\nMathematicians write it like this:\n\n$$15 \\bmod 12 = 3$$\n\nRead it as \"15, on a clock of 12, is 3\". Divide 15 by 12 and keep the **remainder**. A clock may have any number of hours: 7, 23, a million."
-  },
-  {
-   "t": "num",
-   "id": "mod1",
-   "q": "On a clock with 10 hours, where does $7\\times8$ land? (What is the remainder when you divide 56 by 10?)",
-   "answer": 6,
-   "why": "$7\\times8=56$, and 56 leaves 6 when divided by 10. You can also take remainders halfway through a calculation, so the numbers never grow large.",
-   "hint": "Divide 56 by 10. What's left over?"
-  },
-  {
-   "t": "say",
-   "h": "Powers on a clock",
-   "md": "Take a clock with 23 hours. Start at 5 and keep multiplying by 5:\n\n- $5$\n- $5\\times5=25$, which is $2$ on this clock\n- $2\\times5=10$\n\nNotice that you may go round *after every step*. You never need the giant number. So $5^3$, which is 125, lands on 10."
-  },
-  {
-   "t": "num",
-   "id": "next",
-   "q": "On a clock with 23 hours, a hand stands at 10. Multiply by 5. Where does it land?",
-   "answer": 4,
-   "why": "$10\\times5=50$. Take away 46, which is twice round the clock, and 4 is left.",
-   "hint": "How many times does 23 fit into 50?"
-  },
-  {
-   "t": "say",
-   "h": "Watch it jump",
-   "md": "Here are the powers of 5 on the 23-hour clock. Slide $x$, the number of 5s you multiply, and watch where the hand goes.",
-   "viz": "clock-powers",
+   "h": "The valley of Brasa",
+   "md": "Two towers face each other across a valley. In one lives Nuria, who draws maps. In the other, Teo, who forges locks. Between them lives Brasa, a dragon with excellent ears, a large hoard and nothing to do.\n\nBrasa reads every letter and hears every word. She also collects things that *can't be undone*. For a chance to live in peace, Teo offers her one: a sum that anybody can do and nobody can undo.\n\nShe doesn't believe there is such a thing. Do you?",
+   "viz": "saga",
    "opts": {
-    "plain": true
+    "scene": "lock"
    }
   },
   {
+   "t": "ask",
+   "id": "undo",
+   "q": "You do some ordinary arithmetic on a secret number, with no remainders. Which of these can't be undone from the result?",
+   "options": [
+    {
+     "t": "Multiplying it by a public number, such as 5",
+     "why": "Divide by 5. Done before breakfast."
+    },
+    {
+     "t": "Raising 5 to that power, and showing the result",
+     "why": "Ordinary powers grow steadily, so you can hunt: too big, too small, too big… A few dozen guesses are enough. In a minute you'll do it yourself."
+    },
+    {
+     "t": "Neither of them: there's a way back from both",
+     "why": "As long as the numbers climb steadily, you can hunt the secret down. One way to stop that is to change the *line* they climb on.",
+     "ok": true
+    }
+   ]
+  },
+  {
    "t": "say",
-   "h": "A game with two rounds",
-   "md": "I've chosen a secret exponent. You see only where the hand ended up. Can you find how many 5s I multiplied?\n\nFirst you'll play with ordinary powers, where 5, 25, 125 just keep growing. Then on a clock."
+   "h": "Bend the line into a circle",
+   "md": "So Teo builds a clock with 23 hours and does his sums on it. Go past the end and you start again.\n\nOn this clock $5\\times5=25$ lands on **2**. Another $\\times5$ gives 10, then 50, which lands on 4. The numbers no longer climb. They *jump*.\n\nIn symbols it's the remainder after dividing by 23: $5^3 \\bmod 23=10$.",
+   "viz": "clock-powers",
+   "opts": {
+    "plain": true
+   },
+   "after": "Slide the exponent and watch the hand. Could you guess the next jump?"
   },
   {
    "t": "play",
-   "h": "Seven tries",
-   "md": "The secret is between 1 and 96. The blue strip shows which exponents are still possible.",
+   "h": "Be the dragon",
+   "md": "Now you play Brasa. Teo has hidden an exponent between 1 and 96. In round 1 he uses ordinary powers. In round 2 he uses a clock with 97 hours. You get seven tries in each.",
    "viz": "power-hunt",
    "goal": "Win round 1, then use your seven tries on the clock.",
    "hint": "In round 1, always try the middle of the blue strip. In round 2, see whether that still helps."
@@ -83,8 +77,8 @@
   },
   {
    "t": "play",
-   "h": "Now go forwards, fast",
-   "md": "You've seen that going back is hard. Now check that going forwards is easy, even for a big exponent.\n\nYou start with one 5. You have two moves: **square** what you have, which *doubles* the exponent, or multiply by 5, which adds *one*.\n\nFor $5^6$ you'd go from 1 to 2 to 3 (two multiplications), then square: 6. Three moves. Now a bigger one.",
+   "h": "Now be Teo",
+   "md": "The lock is only worth something if Teo can close it *quickly*. He doesn't multiply 90 times. He has two moves: **square** what he has, which doubles the exponent, or multiply by 5, which adds one.",
    "viz": "power-build",
    "opts": {
     "target": 90,
@@ -95,22 +89,9 @@
   },
   {
    "t": "say",
-   "h": "Why it's so cheap",
-   "md": "Squaring doubles the exponent because\n\n$$(5^x)^2 = 5^x\\cdot 5^x = 5^{2x}$$\n\nTaking the remainder after every move keeps the numbers small. So a longer exponent costs little: one more binary digit doubles the exponents someone would have to search, and costs you two more moves at most.",
+   "h": "The gap",
+   "md": "This is the heart of public-key cryptography. Take the size that's really used.\n\n**Forwards**, squaring doubles the exponent, so even an exponent with 600 digits takes a few thousand moves. A phone does it before you blink.\n\n**Backwards**, each miss teaches you nothing. On a clock with a 617-digit number of hours, nobody knows a practical way, with every computer on Earth.\n\nThis is the **discrete logarithm** problem. Your browser has been leaning on it, or on a cousin of it, for decades.",
    "deep": "The hint's route to 90 is its binary form. $90 = 64+16+8+2$, or 1011010 in binary. Read it from the left: every new digit is a squaring, and every 1 after the first adds a multiplication by 5. That's 6 squarings and 3 multiplications, 9 moves.\n\nAn exponent with $k$ binary digits needs at most $2(k-1)$ moves. For 2,048 binary digits that's 4,094 at most.\n\nThe way back isn't a blind search either. Cleverer methods exist, and a paper in 2020 reported undoing one on a clock with a 240-digit prime. At 617 digits those methods are still far out of reach."
-  },
-  {
-   "t": "num",
-   "id": "sq",
-   "q": "Starting from $5$, how many squarings take you to $5^{1024}$?",
-   "answer": 10,
-   "why": "$1024 = 2^{10}$, so ten doublings do the work of a thousand single steps. For an exponent of 600 digits it takes about 2,000 squarings. Going one step at a time would outlast the universe.",
-   "hint": "How many times do you double 1 to reach 1,024?"
-  },
-  {
-   "t": "say",
-   "h": "Now with real sizes",
-   "md": "Your toy clock had 97 hours. A real one has a number of hours with 617 digits, and the secret exponent can be hundreds of digits long.\n\nForwards, a laptop needs a moment. Backwards, everything is public, the 5, the clock and the place where the hand stopped, and still nobody knows a practical way.\n\nYou've found your egg."
   },
   {
    "t": "ask",
@@ -131,6 +112,16 @@
      "why": "At this size no ordinary speed-up is enough. What would break it is a better *idea*, and Shor found one for quantum machines."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Brasa pays up",
+   "md": "Brasa works on Teo's sum all winter. In spring she admits defeat and signs a truce: the towers may talk, *as long as she can listen*.\n\n\"What good is a lock,\" she asks, \"if you both need the same key, and I hear you agree on it?\"\n\nIt's an excellent question. The answer took humanity until 1976, and it's the next chapter: *A secret agreed in public*.",
+   "viz": "saga",
+   "opts": {
+    "scene": "lock",
+    "line": "I tried 40,000 exponents. I'd like it noted that I was close. Was I close? You can't tell me, can you."
+   }
   }
  ],
  "recap": [
@@ -157,6 +148,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter one of a new saga. You play the dragon, then the locksmith. Same puzzles, much less school arithmetic."
+  },
   {
    "d": "2026-12-24",
    "t": "Slower and friendlier: it starts from a broken egg and an ordinary clock, and you do the first powers by hand."

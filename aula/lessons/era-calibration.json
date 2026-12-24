@@ -2,22 +2,23 @@
  "id": "era-calibration",
  "track": "era",
  "title": "Being right about how sure you are",
- "hook": "A skill you can measure and train. Good forecasters have it, and many people and models don't.",
+ "hook": "A quiz show against a chatbot that's 99% sure of everything. Being sure is expensive.",
  "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T08:56:50Z",
+ "version": 2,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "play",
-   "h": "How much is your \"I'm sure\" worth?",
-   "md": "Ten statements. For each, slide to how likely you think it is to be true. Guessing is fine. Pretending to be sure is what costs you.",
+   "h": "You against the bot",
+   "md": "You're on a quiz show, and your rival is a chatbot. You both start with €100. After every statement, you lose money according to how *wrong and sure* you were. A shrug costs a little. Being sure and wrong costs a fortune.\n\nThe bot says 99% to everything. It's rather well informed. Can you beat it?",
    "viz": "calib-quiz",
-   "goal": "Answer all ten and see how sure you were against how often you were right."
+   "goal": "Answer all ten and finish with more money than the bot.",
+   "hint": "You don't have to know more than it does. You only have to know what you don't know."
   },
   {
    "t": "say",
-   "h": "Two different skills",
-   "md": "Knowing things is one skill. Knowing *how well* you know them is another, called **calibration**.\n\nYou're calibrated if the things you call 70% likely happen about 70% of the time, the things you call 90% likely about 90%, and so on.\n\nYou can know little and still be perfectly calibrated. You can also know a great deal and be dangerously overconfident."
+   "h": "Why the bot lost",
+   "md": "The bot got seven out of ten, which may well be more than you. And it lost to anybody who simply shrugged at everything.\n\nThere's what you know, and there's how well you know *what you know*. That second skill is called **calibration**: when you say 70%, it happens about 70% of the time.\n\nNational weather services tend to be good at it, because they find out the next day, every day. Most of us never check, so we stay sure of ourselves, and wrong."
   },
   {
    "t": "ask",
@@ -41,31 +42,22 @@
   },
   {
    "t": "play",
-   "h": "What should you say?",
-   "md": "Suppose you lose points for every forecast. The penalty is the *square* of the gap between what you said and what happened. You believe something is 70% likely. Is it worth saying 100%?",
+   "h": "Can you cheat the score?",
+   "md": "You lose points by the *square* of the gap between what you said and what happened. Suppose you believe something is 70% likely. Would it pay to sound bolder and say 100%? Or safer, and say 50%?",
    "viz": "brier-bet",
    "goal": "Find the cheapest answer, then name it straight away for a new belief.",
    "hint": "Slide slowly. The orange dots draw a valley."
   },
   {
    "t": "say",
-   "h": "A score that rewards honesty",
+   "h": "A score that makes honesty pay",
    "md": "That penalty is the **Brier score**, after a 1950 paper on weather forecasts. In its usual yes-or-no form:\n\n$$(\\text{what you said}-\\text{what happened})^2$$\n\n\"What happened\" is 1 for yes and 0 for no. Average it over many forecasts. Lower is better, and answering 50% every time gives 0.25.\n\nYou can't game it. On average, the cheapest thing to say is what you really believe.",
    "deep": "Say you believe $p$ and answer $r$. With chance $p$ it happens and costs $(1-r)^2$. Otherwise it costs $r^2$. On average:\n\n$$p(1-r)^2+(1-p)r^2$$\n\nExpand it and tidy up, and you get\n\n$$(r-p)^2+p(1-p)$$\n\nThe second part doesn't depend on your answer. The first is zero only when $r=p$. So honesty wins, whatever you believe."
   },
   {
-   "t": "num",
-   "id": "brier",
-   "q": "You say something is 80% likely, and it doesn't happen. The Brier penalty is the squared gap between your forecast and the outcome, which counts as 1 if it happens and 0 if not. What do you pay?",
-   "answer": 0.64,
-   "why": "$(0.8-0)^2=0.64$. Had it happened, you'd have paid $(0.8-1)^2=0.04$. Being confidently wrong costs 16 times as much here as being confidently right.",
-   "tol": 0.005,
-   "hint": "\"Didn't happen\" counts as 0."
-  },
-  {
    "t": "say",
-   "h": "And the machines?",
-   "md": "A 2017 study found that modern neural networks were *worse* calibrated than those of ten years earlier: more accurate, but too sure of themselves. Turning their confidence down with a single number fixed most of it.\n\nA 2022 study found that the larger language models can be well calibrated on multiple-choice questions, as long as the answers are clearly laid out as options. Predicting beforehand whether they'd know an answer held up less well on new kinds of task.\n\nA fluent, certain tone tells you little. To know what a model's \"90%\" is worth, count how often it's right."
+   "h": "The bot's interview",
+   "md": "After the show, someone asks the bot how it feels. \"99% fine,\" it says.\n\nReal ones are a mixed bag. A 2017 study found that modern neural networks were *worse* calibrated than those of ten years earlier: more often right, and too sure of themselves. A 2022 one found that large language models can judge their own answers quite well, *if you ask in the right way*.\n\nSo a confident tone tells you nothing. Ask for a percentage, write it down, and count how often it comes true. It works with people too."
   },
   {
    "t": "ask",
@@ -84,6 +76,26 @@
     {
      "t": "As good as anyone can be, since weather is random",
      "why": "Real forecasts separate wet days from dry ones, so they score better than a constant 30%."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "train",
+   "q": "You want to get better at knowing *how sure to be*. Which habit would help most?",
+   "options": [
+    {
+     "t": "Reading more, so that you're right more often in general",
+     "why": "You'd know more, which is good. But the bot knew a lot too, and it lost to a shrug."
+    },
+    {
+     "t": "Writing down a percentage, and checking it when you find out",
+     "why": "It's how forecasters learn: a number, a result, a small sting. Without the check, everyone remembers having \"known it all along\".",
+     "ok": true
+    },
+    {
+     "t": "Always choosing a number near 50%, to stay on the safe side",
+     "why": "That's the shrug. It loses slowly, and it's no use to anybody who needs a decision."
     }
    ]
   }
@@ -112,6 +124,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now a duel: you against a chatbot that's 99% sure of everything. It goes broke, and you find out why."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

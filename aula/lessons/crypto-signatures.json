@@ -2,72 +2,63 @@
  "id": "crypto-signatures",
  "track": "crypto",
  "title": "Proof it was you",
- "hook": "How you spend a bitcoin without showing the key that owns it.",
+ "hook": "A forger, a furious dragon, and how you spend a bitcoin without showing the key.",
  "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "The order for 10 sacks",
-   "md": "Every week Ana sends her supplier Bo a message: *Send 10 sacks of flour.* One day a joker changes it to 90, and Ana gets a mountain of flour and a huge bill.\n\nShe needs a way to sign, so that Bo can tell two things: that the message is hers, and that nobody has touched it."
+   "h": "Forged letters",
+   "md": "Brasa now lends coins. Her clients send written orders: *Give Teo 10 coins. Signed, Nuria.*\n\nThe Magpie finds this delightful. He copies seals. He imitates handwriting. He turns 10 into 90. One morning the dragon pays out ninety coins and burns down half a hill.\n\nShe wants a signature with three properties: only Nuria can make it, anyone can check it, and it's *worthless on any other message*.",
+   "viz": "saga",
+   "opts": {
+    "scene": "scroll"
+   }
   },
   {
    "t": "ask",
    "id": "scan",
-   "q": "Ana's first idea is to add a photo of her handwritten signature to each message. What goes wrong?",
+   "q": "Why is a picture of your handwritten signature worthless for signing digital messages?",
    "options": [
     {
-     "t": "Bo can't be sure that a photo shows her real handwriting",
-     "why": "Even if he knew it perfectly, there's a bigger problem: the picture is the same on every message."
+     "t": "Because nobody could be sure that it's really your writing",
+     "why": "Even if it certainly were, there's a bigger problem: it's the same picture on every message."
     },
     {
-     "t": "Anyone can copy the photo and paste it under another message",
-     "why": "A picture doesn't depend on what it signs. A good digital signature must *change with every message*.",
+     "t": "Because anyone can copy it and paste it on another message",
+     "why": "A picture doesn't depend on *what* it signs. A good digital signature must change with every message.",
      "ok": true
     },
     {
-     "t": "The photo makes the message too large to send every week",
-     "why": "Size isn't the trouble. The joker could copy even a tiny picture."
+     "t": "Because a picture can be changed without anybody noticing",
+     "why": "Nobody needs to change it. A perfect copy does the job."
     }
    ]
   },
   {
    "t": "say",
-   "h": "A seal that depends on the words",
-   "md": "Imagine a wax seal whose pattern changes with every word of the letter. Change *10* to *90* and the seal no longer fits. And only Ana's ring can make the right pattern.\n\nWe can build that from numbers. We need two ingredients: Ana's private key, and a way to *use* it without giving it away. Start with the second."
+   "h": "The impossible-looking part",
+   "md": "Nuria has a private key: a number of steps $d$ in the cave. Everybody knows the place where it leads, her public key $P$.\n\nShe has to *use* $d$ on a message, in a way that anyone can check, without giving $d$ away. Not even a little, not even after a thousand signatures.\n\nThe trick is to hide it behind a second secret, used once and thrown away."
   },
   {
    "t": "play",
-   "h": "Hiding a number in plain sight",
-   "md": "Ana has a secret number. She adds a random number to it and shows only the total: 63. What can you say about her secret?",
+   "h": "Hide it in a sum",
+   "md": "Nuria adds a random number to her secret and shows only the total: 63. What can the Magpie work out about her secret?",
    "viz": "mask-sum",
    "goal": "Test at least six different possibilities.",
    "hint": "Move the slider and see which secret each random number would mean."
   },
   {
    "t": "say",
-   "h": "Ana's recipe, with small numbers",
-   "md": "Ana's private key is 6. To sign she does this:\n\n1. She picks a fresh random number, say 5, and notes the *place* where 5 steps on the curve lead. Call it $R$.\n2. She hashes the message together with $R$ into a number, say 2.\n3. She works out $5+2\\times6=17$.\n\nShe sends the message, $R$ and the 17. The message is mixed in through the 2, and her key through the 6. In letters:\n\n$$s=k+e\\,d$$\n\n$k$ is the random number, $e$ the hash and $d$ her key."
-  },
-  {
-   "t": "num",
-   "id": "sign",
-   "q": "A signature is made with $s=k+e\\,d$. Ana's key is $d=6$. This time her random number is $k=9$ and the message gives $e=4$. What is $s$?",
-   "answer": 33,
-   "why": "$9+4\\times6=9+24=33$. Another message, or another random number, and the signature is different.",
-   "hint": "Multiply first, then add."
-  },
-  {
-   "t": "say",
-   "h": "How Bo checks it",
-   "md": "Bo must check the 17 without knowing the 5 or the 6. Think of the ring road with its houses. Walk 17 steps, or walk 5, then 6, then 6 again. You end at the *same house*, because $5+6+6=17$.\n\nNow do that on the shuffled road, the curve. Ana tells everyone where 6 steps lead (her public key, $P$) and where 5 steps lead ($R$), but not the numbers of steps. Bo compares two places:\n\n- 17 steps from the start\n- $R$, plus $P$ twice\n\nThe same place? On a full-size curve, only someone who knew the 6 could have made that 17. (The hash includes $R$, so a cheat can't choose $R$ afterwards to make things fit.)",
-   "deep": "In letters the check is $sG=R+eP$. It works because\n\n$$sG=(k+ed)G=kG+e(dG)$$\n\nand $kG$ is $R$, while $dG$ is $P$.\n\nThis is a **Schnorr signature**, which Bitcoin has accepted since 2021 in Taproot addresses. Older addresses use ECDSA, a cousin with the same ingredients in a clumsier formula. In the real one, $R$ and the public key are hashed into $e$ too, and all sums are remainders after dividing by the number of points."
+   "h": "Watch her sign",
+   "md": "Nuria's key is **6** steps. She picks a random number, **5**, and shows only *where 5 steps lead* in the cave. A hash of that place and the message gives **2**. She publishes\n\n$$5+2\\times6=17$$\n\nThat's it. The message is in the 2, her key is in the 6, and both are hidden behind the 5, which she burns.\n\nBrasa can check it without knowing the 5 or the 6: *17 steps must end where 5 steps, plus twice 6 steps, end*. She only needs the places.",
+   "deep": "In letters: $s=k+e\\,d$, with $k$ the random number, $e$ the hash and $d$ the key. $R=kG$ is where the random number leads, and $P=dG$ is the public key. The check:\n\n$$sG=(k+ed)G=kG+e(dG)=R+eP$$\n\n$R$ goes *inside* the hash so that a cheat can't choose $R$ afterwards to make the sum fit.\n\nThis is a **Schnorr signature**, which Bitcoin has accepted since 2021 in Taproot addresses. Older addresses use ECDSA, a cousin with the same ingredients in a clumsier formula. In the real one, the public key is hashed into $e$ too, and all sums are remainders after dividing by the number of points."
   },
   {
    "t": "play",
-   "h": "Be the joker",
-   "md": "Here's a signed payment on a tiny curve. The two boxes are the two places that Bo compares, each written (across, up). $e$ is the message's number: this time it isn't 2. Change the message and see what happens. Then try to find a number $s$ that fools him.",
+   "h": "Be the Magpie",
+   "md": "A signed order, in a small cave. $s$ is the number Nuria publishes, $P$ is where her key leads, $R$ where her random number leads, and $e$ the hash. The two boxes are the places Brasa compares.\n\nChange the order, see her reject it, and try to find an $s$ that fools her.",
    "viz": "sign-lab",
    "goal": "Get a changed message accepted.",
    "hint": "Pick another message, then slide $s$ until both sides agree. Notice that you had to try them one by one."
@@ -75,14 +66,14 @@
   {
    "t": "ask",
    "id": "copy",
-   "q": "A signed Bitcoin payment is public. Why can't a thief copy your signature and use it on a payment to themselves?",
+   "q": "A signed Bitcoin payment is public. Why can't a thief copy your signature onto a payment to himself?",
    "options": [
     {
      "t": "The network remembers used signatures and refuses repeats",
      "why": "It doesn't need to. The signature would fail for a different message even if nobody had ever seen it before."
     },
     {
-     "t": "Another message gives another e, and the old s won't fit",
+     "t": "Another message changes the check, so the old one won't fit",
      "why": "The message is hashed into the check itself. Changing a single character changes $e$, and only the private key gives the matching $s$.",
      "ok": true
     },
@@ -94,8 +85,8 @@
   },
   {
    "t": "say",
-   "h": "One slip is enough",
-   "md": "The random number must be *fresh every time*. Suppose Ana is lazy and uses the same $k$ for two messages:\n\n$$17=k+2d$$\n\n$$29=k+4d$$\n\nThe $k$ is identical in both. A thief who sees the two signatures can make it disappear."
+   "h": "The day the lock was fine and the key fell out",
+   "md": "In 2010 a group of hackers got Sony's private key for signing PlayStation 3 software, the one that decides which programs a console will run.\n\nThey broke no curve and no hash. Sony had used **the same random number** $k$ every time.\n\nTwo signatures with the same $k$ are two equations with two unknowns. That's all it took. Try it."
   },
   {
    "t": "num",
@@ -104,11 +95,6 @@
    "answer": 6,
    "why": "Subtract one from the other and $k$ vanishes: $29-17=(4-2)\\,d$, so $12=2d$ and $d=6$. Two signatures, and the key is gone.",
    "hint": "Take the first line from the second. The $k$ vanishes, and only $d$ is left."
-  },
-  {
-   "t": "say",
-   "h": "It has happened",
-   "md": "In 2010 a group showed that Sony had signed PlayStation 3 software with the same \"random\" number every time. With the sum you just did, in its ECDSA form, they recovered Sony's private key.\n\nThe maths was fine and the curve wasn't broken. One careless number was enough.\n\nThis is how cryptography usually fails: not in the lock, but in how somebody uses it."
   },
   {
    "t": "ask",
@@ -129,6 +115,16 @@
      "ok": true
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "The new rule of the house",
+   "md": "From that day on, a sign hangs at the entrance to the cave: *No signature, no coins. No exceptions. Not even for the King.*\n\nThe Magpie turns up with a perfect copy of Nuria's handwriting, her seal and her voice. Brasa asks him to sign a *new* order. He leaves.\n\nEvery bitcoin that has ever moved was let through by a check like this one.",
+   "viz": "saga",
+   "opts": {
+    "scene": "scroll",
+    "line": "He offered me the photo of her signature. The PHOTO. I framed it."
+   }
   }
  ],
  "recap": [
@@ -155,6 +151,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter five: forged letters and a furious dragon. The recipe comes as one idea, with the worked numbers folded away, and the PlayStation story is the climax."
+  },
   {
    "d": "2026-12-24",
    "t": "Rebuilt around a story, with small numbers before any formula. You now make a signature by hand before you try to forge one."

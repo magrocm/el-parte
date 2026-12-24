@@ -2,55 +2,51 @@
  "id": "math-probability",
  "track": "math",
  "title": "The shape of chance",
- "hook": "Why so many different things end up following the same bell curve.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "How can a casino win 51 times in 100 and never lose?",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Why seven?",
-   "md": "Throw two dice and add them up. If you had to bet on a total, which would you choose?\n\nOld hands choose 7. Not because the dice prefer it, but because of *counting*. There's only one way to get 2: a one and a one. There are several ways to get 7."
-  },
-  {
-   "t": "num",
-   "id": "seven",
-   "q": "You throw two dice, a red one and a blue one. In how many ways can they add up to 7? (Red 1 and blue 6 is one way, red 6 and blue 1 is another.)",
-   "answer": 6,
-   "why": "1+6, 2+5, 3+4, 4+3, 5+2, 6+1. Six ways, out of 36. There's only one way to get 2.",
-   "hint": "Go through the red die: 1, 2, 3… What must the blue one be?"
-  },
-  {
-   "t": "say",
-   "h": "The middle always wins",
-   "md": "So middling totals are common and extreme ones are rare, because more combinations lead to the middle.\n\nWith more dice, this effect gets stronger. To get the highest total with ten dice you need ten sixes, a single combination. A middling total has *millions*.\n\nDoes this still happen if the dice are badly loaded? Make a strange one and find out."
+   "h": "The business that can't lose",
+   "md": "A casino pays €1 for every €1 you win on red. There are 18 red numbers and 18 black, and one green zero. That single zero is its whole advantage: 2.7 cents for every euro bet.\n\nSo on *one* bet, the casino wins 51 times in 100. It's nearly a coin toss! Nobody would build a palace on that.\n\nAnd yet they've built plenty. What do they know?"
   },
   {
    "t": "play",
-   "h": "Lose your die",
-   "md": "Tap the faces to make the die as strange as you can. Then raise the number of throws you add up.",
+   "h": "Run the casino",
+   "md": "People bet €1 on red. Slide the number of bets and watch what luck can still do to you.",
+   "viz": "casino-edge",
+   "goal": "Find where the casino is ahead 99% of the time.",
+   "hint": "At 1,000 bets luck still wins one night in five. Keep going."
+  },
+  {
+   "t": "say",
+   "h": "Luck grows slowly",
+   "md": "Two forces. The **edge** adds up: 100 times the bets, 100 times the profit. **Luck** partly cancels itself: a lucky guest here, an unlucky one there. It only grows like the *square root*: 100 times the bets, 10 times the swing.\n\nSo a tiny edge, repeated often enough, crushes any amount of luck. That's a casino. It's also an insurance company, and the trading firms that make a hair's breadth on each of a million trades.\n\nAnd it's why *you*, with one evening, can win, and your bank, with a million clients, can't afford to bother with luck.",
+   "deep": "After $n$ even bets of €1, the expected win is $n/37$ and the typical swing is about $\\sqrt n$. The ratio, $\\sqrt n/37$, grows without limit. At $n=1369$ they're equal. At $n\\approx7{,}400$ the edge is 2.33 times the swing, which gives 99%."
+  },
+  {
+   "t": "play",
+   "h": "A drunk walk",
+   "md": "See the square root with your own eyes. 200 people leave a bar and stagger along the street, one step up it or one step down, at random. How far do they get?",
+   "viz": "walk-spread",
+   "goal": "Predict the typical distance after 400 steps.",
+   "hint": "Do ups and downs add up, or cancel out? Decide before you slide."
+  },
+  {
+   "t": "play",
+   "h": "Now the magic",
+   "md": "One more surprise. Make the most crooked die you can. Then add up many throws, and watch what happens to its strangeness.",
    "viz": "odd-die",
    "goal": "Build your own die, then make the total match the bell by at least 95%.",
    "hint": "Tap the faces to change your die. Then raise the throws slowly and watch the spikes melt. The stranger the die, the longer it takes."
   },
   {
    "t": "say",
-   "h": "The central limit theorem",
-   "md": "Add up many *independent* things, none of which dominates, and the total follows the **bell curve**, whatever the single pieces look like.\n\nThe reason is counting. An extreme total needs almost every throw to go the same way, and that can happen in few ways. A middling total can happen in a huge number of ways. The details of the die wash out, and only two numbers survive: its **average** and its **spread**, which is how far a typical result lies from that average.",
+   "h": "The bell doesn't care",
+   "md": "Whatever you put in, the same **bell curve** comes out, as long as the pieces are independent and none of them dominates. Your crooked die, a million swings of the roulette wheel, the errors in a factory: all end up in the same shape.\n\nWhy? Because extremes need *everything* to go the same way, and there are very few ways for that to happen. The middle can be reached in countless ways.\n\nAll the detail of your strange die is washed away. Only two numbers survive: the average and the spread.",
    "deep": "The spread is called the **standard deviation**, written $\\sigma$. The bell has the shape\n\n$$e^{-(x-\\mu)^2/2\\sigma^2}$$\n\nwhere $\\mu$ is the average. About 68% of the results fall within one $\\sigma$ of it, 95% within two, and 99.7% within three.\n\nWhy that shape? Adding two independent bells gives another bell. It's the shape that repeated adding settles into."
-  },
-  {
-   "t": "play",
-   "h": "How far do you wander?",
-   "md": "A walker takes steps at random: one up or one down, by the toss of a coin. Watch how far 200 of them get.",
-   "viz": "walk-spread",
-   "goal": "Predict the typical distance after 400 steps.",
-   "hint": "Do ups and downs add up, or cancel out? Decide before you slide."
-  },
-  {
-   "t": "say",
-   "h": "The square root rule",
-   "md": "Random steps partly cancel out, so after $n$ of them you're typically\n\n$$\\sqrt n$$\n\nsteps away, not $n$. Four times the steps, twice the distance.\n\nTurn it round and you get the law of polls and tests: the error of an average shrinks like $\\frac{1}{\\sqrt n}$. To halve the error, you have to ask *four times* as many people."
   },
   {
    "t": "num",
@@ -61,6 +57,11 @@
    "hint": "You want the error 3 times smaller. How does $n$ have to change?",
    "tol": 1000,
    "show": "about 9,000"
+  },
+  {
+   "t": "say",
+   "h": "The day the bell lied",
+   "md": "On 19 October 1987 the Dow Jones fell 22.6% in one day. According to a bell curve fitted to ordinary days, such a day shouldn't happen once in the life of the universe. It happened on a Monday.\n\nThe bell has small print: the pieces must be *independent*. What breaks when everyone runs for the door at once?"
   },
   {
    "t": "ask",
@@ -81,15 +82,30 @@
      "why": "More data would show the fat tails more clearly. It wouldn't turn them into a bell."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Closing time",
+   "md": "So that's how a casino can't lose: a tiny edge, countless *independent* bets and patience.\n\nNow you also know how to break it. Make the bets stop being independent. If every gambler in the room copied the same bet, a single spin could ruin the house. That's why tables have limits.\n\nBanks have limits too, and models that assume everybody runs in a different direction. Now and then, everybody runs in the same one."
   }
  ],
  "recap": [
-  "Add many independent things, none dominant, and the total follows a bell curve.",
-  "Only the average and the spread of the pieces survive.",
-  "Random steps get you about $\\sqrt n$ away after $n$ steps.",
-  "If the pieces move together, as in a market panic, the bell badly underrates the extremes."
+  "An edge grows with the number of bets, luck only with its square root. That's why a casino can't lose.",
+  "Add up many independent things, none of them dominant, and a bell curve comes out, whatever went in.",
+  "To halve the error of a poll, ask four times as many people.",
+  "If everybody moves together, as in a crash, the bell badly underrates the extremes."
  ],
  "sources": [
+  {
+   "name": "Wikipedia: Roulette",
+   "url": "https://en.wikipedia.org/wiki/Roulette",
+   "what": "The house edge, wheel by wheel"
+  },
+  {
+   "name": "Wikipedia: Black Monday (1987)",
+   "url": "https://en.wikipedia.org/wiki/Black_Monday_(1987)",
+   "what": "The day the bell lied"
+  },
   {
    "name": "3Blue1Brown: But what is the Central Limit Theorem?",
    "url": "https://www.3blue1brown.com/lessons/clt",
@@ -102,6 +118,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now you run a casino. The square root, the bell curve and the crash of 1987 follow from one question: how can it not lose?"
+  },
   {
    "d": "2026-12-24",
    "t": "Starts with two dice and a bet, so you see why the middle wins before the bell curve appears."

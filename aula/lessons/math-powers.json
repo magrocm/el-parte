@@ -2,10 +2,10 @@
  "id": "math-powers",
  "track": "math",
  "title": "Small numbers, giant numbers",
- "hook": "Powers, roots and logarithms: the shorthand behind most lessons here, from a chessboard full of wheat.",
- "minutes": 8,
- "version": 1,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "One poisoned sack among a thousand, ten tasters, one evening. A refresher on powers and logs.",
+ "minutes": 6,
+ "version": 2,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
@@ -22,85 +22,85 @@
   },
   {
    "t": "say",
-   "h": "A short way to write it",
-   "md": "Nobody wants to write $2\\times2\\times2\\times2\\times2$. So we write\n\n$$2^5$$\n\nand say \"two to the five\". The small number, the **exponent**, counts how many 2s are multiplied.\n\nThree landmarks from the king's board will serve you well:\n\n- Square 11 holds $2^{10}$ grains, about a thousand\n- Square 21 holds $2^{20}$, about a million\n- Square 31 holds $2^{30}$, about a billion"
-  },
-  {
-   "t": "num",
-   "id": "five",
-   "q": "What is $2^5$?",
-   "answer": 32,
-   "why": "$2\\times2=4$, then 8, 16, 32.",
-   "hint": "Start at 2 and keep doubling until you've used five 2s."
-  },
-  {
-   "t": "say",
-   "h": "Multiplying is adding",
-   "md": "Take $2^3\\times2^4$ and write it out:\n\n$$(2\\cdot2\\cdot2)\\times(2\\cdot2\\cdot2\\cdot2)$$\n\nThat's seven 2s in a row, so it's $2^7$. You just *add* the exponents, $3+4=7$.\n\nDividing takes some away again: $2^7$ divided by $2^4$ is $2^3$."
-  },
-  {
-   "t": "num",
-   "id": "add",
-   "q": "$2^{10}\\times2^{10}=2^n$. What is $n$?",
-   "answer": 20,
-   "why": "Ten 2s and ten more make twenty: $10+10=20$. In words: a thousand thousands is a million.",
-   "hint": "Count the 2s."
-  },
-  {
-   "t": "say",
-   "h": "The square root cuts it in half",
-   "md": "Set out 16 grains in a neat square: 4 rows of 4. The side of the square is 4. That's the **square root** of 16, the number that gives 16 when multiplied *by itself*.\n\nNow look at the 2s. 16 is $2\\times2\\times2\\times2$, four of them. The side, 4, is $2\\times2$, just *two* of them. Half.\n\nIt always works: a square root *halves the exponent*. So $\\sqrt{2^{20}}=2^{10}$: from a million down to a thousand."
-  },
-  {
-   "t": "num",
-   "id": "root",
-   "q": "$\\sqrt{2^{40}}=2^n$. What is $n$?",
-   "answer": 20,
-   "why": "Half of 40. So the square root of about a trillion is about a million.",
-   "hint": "Split forty 2s into two equal groups."
-  },
-  {
-   "t": "say",
-   "h": "The same question, backwards",
-   "md": "\"I doubled 1 a few times and got 8. How many times?\" Three. That count has a name, the **logarithm**:\n\n$$\\log_2 8=3$$\n\nRead it as a question: *how many 2s must I multiply to reach 8?*\n\nA logarithm shrinks giant numbers to a size you can handle. A billion becomes about 30."
-  },
-  {
-   "t": "num",
-   "id": "log",
-   "q": "What is $\\log_2 32$?",
-   "answer": 5,
-   "why": "$2^5=32$, so it takes five doublings. You worked this out a moment ago, the other way round.",
-   "hint": "How many times do you double 1 to reach 32?"
+   "h": "Why our heads can't do this",
+   "md": "The first row of the board is a joke. The last square alone holds 9 million million million grains, more wheat than the world harvests in centuries.\n\nNobody *feels* doubling. It looks like nothing for ages, and then it's everything. It's why epidemics, compound interest and AI keep taking us by surprise.\n\nThree handles, so that you never need to calculate:\n\n- $2^{10}$: a thousand\n- $2^{20}$: a million\n- $2^{30}$: a billion"
   },
   {
    "t": "ask",
    "id": "hour",
-   "q": "A safe has $2^{40}$ possible combinations, and a machine needs one hour to try them all. How long does it need for a safe with $2^{41}$?",
+   "q": "A thief's computer can try every 40-bit password, $2^{40}$ of them, in one hour. You add a single bit. How long does it need now?",
    "options": [
     {
-     "t": "About one hour and 90 seconds",
-     "why": "That would be right if you were adding one more combination for every forty. But you're adding one more *doubling*."
+     "t": "One hour and 90 seconds, about a fortieth more",
+     "why": "That would be adding one more password for every forty. You added a *doubling*."
     },
     {
-     "t": "Two hours, twice as long as before",
-     "why": "One more in the exponent is one more doubling. For $2^{50}$ it would need a thousand hours, about six weeks, and for $2^{64}$ nearly two thousand years.",
+     "t": "Two hours, because the whole job has doubled",
+     "why": "And with 10 more bits, a thousand hours. With 64 bits in all, nearly two thousand years. That's why keys have 128 or 256: one more bit costs *you* nothing, and doubles the thief's work.",
      "ok": true
     },
     {
-     "t": "About 41 hours, one for each doubling",
-     "why": "The exponent isn't a number of hours. Each step up doubles the *whole* job."
+     "t": "Forty-one hours, one for each bit in the password",
+     "why": "Bits aren't hours. Each one doubles everything before it."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "The poisoned sack",
+   "md": "The king is not amused. That night, someone poisons *one* of the thousand sacks of wheat in his cellar. The poison takes until morning to work, and the feast is tomorrow.\n\nThe treasurer has ten brave tasters and *one* evening. Each may sip from as many sacks as he likes.\n\nTen people, a thousand sacks, a single try. The king starts writing the treasurer's epitaph. She asks for some chalk, and numbers the sacks in **binary**."
+  },
+  {
+   "t": "play",
+   "h": "Try it with sixteen",
+   "md": "16 sacks, 4 tasters. Under each number is its code in zeros and ones. A taster sips from every sack with a 1 in his column. In the morning, look who's ill.",
+   "viz": "poison-sacks",
+   "goal": "Find the poisoned sack twice in a row.",
+   "hint": "The ill tasters are the 1s. Add up their numbers: 8, 4, 2, 1."
+  },
+  {
+   "t": "say",
+   "h": "What the treasurer knew",
+   "md": "Every taster answers one yes-or-no question, and each answer *halves* the sacks that are left. Ten halvings turn 1,000 into 1.\n\nThat's a **logarithm**: how many halvings (or doublings) does it take? $\\log_2 1000\\approx10$. For the eight billion people on Earth it's 33.\n\nIf you meet a $\\log$ in another lesson, read it as \"how many doublings\" and carry on. It's doubling played backwards, and it's just as brutal."
+  },
+  {
+   "t": "ask",
+   "id": "halfexp",
+   "q": "A safe has $2^{40}$ combinations, about a trillion. A quantum computer can search them in about the *square root* of that many steps. How many is it?",
+   "options": [
+    {
+     "t": "About $2^{39}$: half as many as before",
+     "why": "That's half of the *number*. A square root is far more violent."
+    },
+    {
+     "t": "About $2^{20}$, which is only a million",
+     "why": "A square root **halves the exponent**: forty 2s split into two equal piles of twenty. You'll meet this whenever someone says what a quantum computer does to a hash.",
+     "ok": true
+    },
+    {
+     "t": "About 40, one for each doubling",
+     "why": "That would be the logarithm. If a quantum computer could do *that* to every search, no lock would be safe."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Epilogue",
+   "md": "The feast goes ahead. The treasurer is promoted. And the clever servant?\n\nIn some versions of the legend the king makes him a minister. In others he solves the problem in a more traditional way, with an axe.\n\nThe moral, for the lessons ahead: when somebody says \"it only doubles each time\", put down your glass and start counting."
   }
  ],
  "recap": [
-  "$2^5$ means five 2s multiplied. $2^{10}$ is about a thousand, $2^{20}$ a million, $2^{30}$ a billion.",
-  "Multiply powers by adding the exponents.",
+  "Doubling looks harmless and then explodes. $2^{10}$ is a thousand, $2^{20}$ a million, $2^{30}$ a billion.",
+  "One more bit doubles a thief's work.",
   "A square root halves the exponent.",
   "A logarithm asks: how many doublings?"
  ],
  "sources": [],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "A king, a chessboard and a poisoned cellar. No drill: you find one bad sack among many with a trick that explains logarithms."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

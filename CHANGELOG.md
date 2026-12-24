@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 24 Dec 2026 · The Aula tells stories
+
+- **26 lessons, all rewritten to your taste.** Hard ideas, told as stories, without school sums.
+- **The valley of Brasa:** cryptography is now a saga about a dragon who hears everything, from the first lock to quantum computers. Tap her: she talks.
+- **You work at Loop,** a small app that wants to beat TikTok. That's how the AI lessons go now, with a new one on how a feed works out who you are.
+- **The Teacher knows.** Your taste is in its instructions, so new lessons will be written this way.
+
 ## 23 Dec 2026 · Fewer tabs, and a Cartera you can see
 
 - **Five tabs instead of seven:** Hoy, Cartera, Ideas, Aula, and Buzón y más. You mostly read Hoy, so the rest now comes to you there. Nothing was removed: Archivo, Radar and Redacción are inside *Buzón y más*.

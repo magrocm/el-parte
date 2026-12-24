@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:56:26Z",
+ "updated": "2026-12-24T16:57:58Z",
  "tracks": [
   {
    "id": "math",
@@ -32,81 +32,82 @@
    "id": "math-powers",
    "track": "math",
    "title": "Small numbers, giant numbers",
-   "hook": "Powers, roots and logarithms: the shorthand behind most lessons here, from a chessboard full of wheat.",
+   "hook": "One poisoned sack among a thousand, ten tasters, one evening. A refresher on powers and logs.",
    "needs": [],
    "lesson": true,
-   "min": 8,
-   "version": 1,
-   "updated": "2026-12-24T15:56:26Z"
+   "min": 6,
+   "version": 2,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "A king, a chessboard and a poisoned cellar. No drill: you find one bad sack among many with a trick that explains logarithms."
   },
   {
    "id": "math-vectors",
    "track": "math",
    "title": "Meaning is a direction",
-   "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
+   "hook": "Spotify, TikTok and ChatGPT share one crazy idea: that meaning has a direction.",
    "needs": [],
    "lesson": true,
-   "min": 9,
-   "version": 3,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Now starts with a map of coffees. The dot product is one easy sum before you play with it."
+   "min": 8,
+   "version": 4,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Opens with the search box that reads minds, and drops the school sums. New question: king − man + woman."
   },
   {
    "id": "math-matrices",
    "track": "math",
    "title": "Machines that move space",
-   "hook": "A grid of numbers is a movement: it turns, stretches and leans everything at once.",
+   "hook": "A face filter puts the glasses on wrong. Four numbers can fix it, and they also run AI.",
    "needs": [
     "math-vectors"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Now with city blocks as directions, and one example worked out before you do your own."
+   "min": 7,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "One story: a face filter puts the glasses on wrong, and you find and fix the bug."
   },
   {
    "id": "math-derivatives",
    "track": "math",
    "title": "The slope of everything",
-   "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
+   "hook": "A philosopher appeals against a speeding fine: in an instant, nothing moves.",
    "needs": [
     "math-vectors"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Begins with a speed camera, so you meet the derivative as something you already know. Gears lead into the chain rule."
+   "min": 7,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Bo appeals against a speeding fine with a 2,400-year-old argument. Fewer sums, and the derivative as sensitivity."
   },
   {
    "id": "math-probability",
    "track": "math",
    "title": "The shape of chance",
-   "hook": "Why so many different things end up following the same bell curve.",
+   "hook": "How can a casino win 51 times in 100 and never lose?",
    "needs": [
     "math-derivatives"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts with two dice and a bet, so you see why the middle wins before the bell curve appears."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Now you run a casino. The square root, the bell curve and the crash of 1987 follow from one question: how can it not lose?"
   },
   {
    "id": "math-information",
    "track": "math",
    "title": "Surprise, measured",
-   "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
+   "hook": "How a 4K film fits through your Wi-Fi, and why the answer explains ChatGPT.",
    "needs": [
     "math-probability",
     "math-powers"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts with a guessing game: find a prize behind 16 doors. Bits, surprise and codes then follow from it, one at a time."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Opens with a film going through a straw. The doors and the code stay, and the law behind them gets the spotlight."
   },
   {
    "id": "math-eigen",
@@ -130,103 +131,103 @@
    "id": "crypto-clock",
    "track": "crypto",
    "title": "The clock that keeps secrets",
-   "hook": "Easy to run forwards, and nobody knows a fast way back. The internet's keys grew out of it.",
+   "hook": "A dragon collects things that can't be undone. A locksmith offers her a sum.",
    "needs": [
     "math-powers"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 3,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Slower and friendlier: it starts from a broken egg and an ordinary clock, and you do the first powers by hand."
+   "min": 8,
+   "version": 4,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter one of a new saga. You play the dragon, then the locksmith. Same puzzles, much less school arithmetic."
   },
   {
    "id": "crypto-dh",
    "track": "crypto",
    "title": "A secret agreed in public",
-   "hook": "Two strangers shout numbers across a crowded room and end up sharing a secret nobody else has.",
+   "hook": "Two towers, one dragon who hears everything. How do you agree on a secret?",
    "needs": [
     "crypto-clock"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 3,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Now starts with the paint trick, so you see the whole idea in colours before any number appears."
+   "min": 8,
+   "version": 4,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter two: two towers, a listening dragon and a thief who does voices. Fewer sums, same idea at full strength."
   },
   {
    "id": "crypto-hash",
    "track": "crypto",
    "title": "Fingerprints for anything",
-   "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
+   "hook": "A thief swaps one cup in a hoard of a million coins. One short number catches him.",
    "needs": [
     "crypto-clock"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts with a contract and a homemade hash that you break yourself. The real SHA-256 comes after you know what it has to resist."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter three: a stolen cup, and a chain of real tablets that crack when the Magpie cheats."
   },
   {
    "id": "crypto-curves",
    "track": "crypto",
    "title": "Adding points on a curve",
-   "hook": "A strange way to add that gives stronger locks with much smaller keys.",
+   "hook": "A cave where every step drops you somewhere unexpected. It guards every bitcoin.",
    "needs": [
     "crypto-dh",
     "math-powers"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Now a story, in smaller steps. You first try a lock that fails, see why, and then build the real one."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter four: the dragon's cave, where every step lands somewhere silly. Straight to the idea, with less arithmetic on the way."
   },
   {
    "id": "crypto-signatures",
    "track": "crypto",
    "title": "Proof it was you",
-   "hook": "How you spend a bitcoin without showing the key that owns it.",
+   "hook": "A forger, a furious dragon, and how you spend a bitcoin without showing the key.",
    "needs": [
     "crypto-curves",
     "crypto-hash"
    ],
    "lesson": true,
    "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Rebuilt around a story, with small numbers before any formula. You now make a signature by hand before you try to forge one."
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter five: forged letters and a furious dragon. The recipe comes as one idea, with the worked numbers folded away, and the PlayStation story is the climax."
   },
   {
    "id": "crypto-ai",
    "track": "crypto",
    "title": "Is AI breaking Bitcoin's locks?",
-   "hook": "AI cracked part of a shortened hash, then two labs warned of something bigger. What's known, and what isn't.",
+   "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
    "needs": [
     "crypto-hash",
     "crypto-signatures"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "More gradual: what a hash step does, why \"any two\" is easier than \"this one\", and the December news in two short screens."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter six: you're the armourer, and you stamp each headline harmless, watch or panic. The dates and agencies are folded away."
   },
   {
    "id": "crypto-bitcoin-pq",
    "track": "crypto",
    "title": "Bitcoin meets the quantum computer",
-   "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
+   "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
    "needs": [
     "crypto-signatures",
     "math-powers"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Follows Ana from a scary headline to her own coins, one idea at a time. The two quantum tools now come with an easy example each."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter seven: a heist. You play the glass dragon first and learn the rules by failing. It ends with a vote that has no right answer."
   },
   {
    "id": "crypto-zero",
@@ -241,88 +242,102 @@
    "id": "crypto-quantum",
    "track": "crypto",
    "title": "Locks for the quantum age",
-   "hook": "Lattices: hiding a secret in a forest of points that even a quantum computer gets lost in.",
+   "hook": "How do you hide a key from someone who sees every pattern? In the mist.",
    "needs": [
     "crypto-dh",
     "math-matrices"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "It now starts with a café bill that you can solve in your head, then spoils it with a sloppy waiter. The lattice became a city map."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Chapter eight, the finale: a lock made of mist. The café is gone, and the lattice is a forest."
   },
   {
    "id": "nn-descent",
    "track": "neural",
    "title": "Learning is rolling downhill",
-   "hook": "The one rule behind every model you've used: find which way is down, take a small step, repeat.",
+   "hook": "Lost at night on a hill, in fog, feeling the ground. That's how modern AI gets made.",
    "needs": [],
    "lesson": true,
    "min": 7,
-   "version": 2,
-   "updated": "2026-12-24T13:53:43Z",
-   "change": "It now opens in the fog: you find the bottom of a hidden valley by feeling the slope, before any formula. The hints no longer give the answers away."
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Set at a startup, with the surprise at the end: why more knobs make the search easier, not harder."
+  },
+  {
+   "id": "nn-feed",
+   "track": "neural",
+   "title": "How the feed knows you",
+   "hook": "You've just been hired to beat TikTok. A new user opens the app, and you know nothing about her.",
+   "needs": [
+    "math-vectors",
+    "nn-descent"
+   ],
+   "lesson": true,
+   "min": 9,
+   "version": 1,
+   "updated": "2026-12-24T16:57:58Z"
   },
   {
    "id": "nn-backprop",
    "track": "neural",
    "title": "Blame, sent backwards",
-   "hook": "One sweep tells a billion weights how much each of them was at fault.",
+   "hook": "A user leaves. A billion knobs had a say in it. Who's to blame?",
    "needs": [
     "nn-descent",
     "math-derivatives"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts in a bakery with two cooks, where you can work out the blame in your head. The rule comes from there."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Midnight at the startup: a user is gone and a billion knobs are suspects. The point, reuse from the end, now stands out."
   },
   {
    "id": "nn-layers",
    "track": "neural",
    "title": "Folding paper to draw lines",
-   "hook": "Why stacking simple layers can separate what no single line can.",
+   "hook": "In 1969 a proof took the wind out of AI. The way out can be done with a strip of paper.",
    "needs": [
     "nn-backprop",
     "math-matrices"
    ],
    "lesson": true,
    "min": 7,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Told with a ribbon, and the ReLU function now arrives in three small steps with easy numbers."
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "The ribbon became a real problem at the startup, and the lesson goes straight to the big idea: AI as origami."
   },
   {
    "id": "nn-attention",
    "track": "neural",
    "title": "Which words matter now",
-   "hook": "The step where every word looks at every other. It's the heart of modern AI.",
+   "hook": "“That was sick.” Praise or disgust? How eight researchers taught machines to tell.",
    "needs": [
     "nn-layers",
     "math-vectors"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Opens with a leak and three advisers, so you turn scores into shares by hand before any arrows appear."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "From *that was sick* to a party with name badges. The big idea comes first, and the arithmetic takes one line."
   },
   {
    "id": "nn-transformer",
    "track": "neural",
    "title": "A language model, end to end",
-   "hook": "Follow one word from your keyboard to the next word on screen.",
+   "hook": "It only guesses the next word. So how does it pass a law exam?",
    "needs": [
     "nn-attention",
     "math-information"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts with a game anyone can play, and you build a tiny model by counting before you meet the real one."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Starts from an uncomfortable fact: it only guesses the next word. You build a phone keyboard, and then find out what's missing."
   },
   {
    "id": "nn-scaling",
@@ -346,27 +361,27 @@
    "id": "phys-entropy",
    "track": "physics",
    "title": "Why time only runs one way",
-   "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
+   "hook": "Nothing in physics forbids a shattered screen from mending itself. So why doesn't it?",
    "needs": [],
    "lesson": true,
-   "min": 9,
-   "version": 4,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "You now count the arrangements of two and then three particles by hand, so the formula arrives as the name of something you've already done."
+   "min": 7,
+   "version": 5,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Opens with a shattered phone and the scandal behind it. The counting drill became one line."
   },
   {
    "id": "phys-waves",
    "track": "physics",
    "title": "Everything is a sum of waves",
-   "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
+   "hook": "Your phone names a song in a noisy bar. It never heard the melody.",
    "needs": [
     "phys-entropy"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Begins with a piano chord, and with adding waves point by point using easy numbers, before you build a cliff out of them."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Rebuilt around one question: how does your phone name a song in a noisy bar? You catch the song yourself."
   },
   {
    "id": "phys-light",
@@ -381,16 +396,16 @@
    "id": "phys-quantum",
    "track": "physics",
    "title": "One electron, two paths",
-   "hook": "The experiment that ordinary logic can't survive.",
+   "hook": "Open a second door, and the burglar can't get in any more.",
    "needs": [
     "phys-waves",
     "math-vectors"
    ],
    "lesson": true,
-   "min": 9,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Starts with two stones in a pond. The arrows now come as stopwatch hands, and the rule is three plain steps before any formula."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "A burglar who vanishes when you open a second door. Then the real experiment, and the strangest rule in science."
   },
   {
    "id": "phys-chips",
@@ -424,40 +439,41 @@
    "id": "era-base-rate",
    "track": "era",
    "title": "The 99% detector whose flags are usually wrong",
-   "hook": "The calculation that shows what an AI's accuracy claim really means.",
+   "hook": "At a Champions League final, police cameras raised 2,470 alerts. How many were right?",
    "needs": [],
    "lesson": true,
    "min": 7,
-   "version": 3,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Now told through a teacher and an accused student, with the two piles of essays counted out before the general rule."
+   "version": 4,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Opens with a true story: the 2017 Champions League final, and 2,297 false alarms."
   },
   {
    "id": "era-calibration",
    "track": "era",
    "title": "Being right about how sure you are",
-   "hook": "A skill you can measure and train. Good forecasters have it, and many people and models don't.",
+   "hook": "A quiz show against a chatbot that's 99% sure of everything. Being sure is expensive.",
    "needs": [
     "era-base-rate"
    ],
    "lesson": true,
    "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T08:56:50Z"
+   "version": 2,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "Now a duel: you against a chatbot that's 99% sure of everything. It goes broke, and you find out why."
   },
   {
    "id": "era-causality",
    "track": "era",
    "title": "Did it cause it, or just come first?",
-   "hook": "How to tell what works when all you have is data.",
+   "hook": "A company nearly dies of a mistake made with perfectly correct data.",
    "needs": [
     "era-base-rate"
    ],
    "lesson": true,
    "min": 8,
-   "version": 2,
-   "updated": "2026-12-24T15:56:26Z",
-   "change": "Opens with ice cream and sharks, so the idea of a hidden third thing is clear before the harder cases."
+   "version": 3,
+   "updated": "2026-12-24T16:57:58Z",
+   "change": "A startup hurts itself with correct data. Then you learn to do the fooling yourself."
   },
   {
    "id": "era-checking",

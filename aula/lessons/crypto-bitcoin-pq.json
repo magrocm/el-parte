@@ -2,15 +2,39 @@
  "id": "crypto-bitcoin-pq",
  "track": "crypto",
  "title": "Bitcoin meets the quantum computer",
- "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Ana reads the news",
-   "md": "Ana keeps some savings in bitcoin. Over breakfast she reads: *Quantum computers will break Bitcoin.*\n\nHer coins are guarded by two different things. **Hashes** hold the chain of blocks together, and **signatures** prove that a coin is hers.\n\nShe wonders which of the two would break, and whether her own coins are in danger. Let's find out in that order."
+   "h": "Brasa's cousin",
+   "md": "Brasa has a cousin made of glass. She's still small, and nobody knows when she'll be fully grown. She has one terrible gift: *show her a lock and she knows its key*.\n\nShe can't smash walls any faster than Brasa. She can't read minds. But one look at a public key, and she has the private one.\n\nHer real name is **quantum computer**. What should worry a dragon who keeps bitcoin?",
+   "viz": "saga",
+   "opts": {
+    "scene": "twin"
+   }
+  },
+  {
+   "t": "play",
+   "h": "Be the glass dragon",
+   "md": "You're the glass dragon, on a hillside above the valley, looking down at everybody's bitcoin. You're still young, so copying a key takes you *days*. Then you grow up, and it takes *minutes*.\n\nFive kinds of coins. Which can you take? You haven't been told the rules yet. Guess, get it wrong, and work them out.",
+   "viz": "coin-exposure",
+   "goal": "Pick the coins at risk from a slow thief, then from a fast one.",
+   "hint": "For each coin ask: has the key itself, not its hash, been visible for longer than the thief needs?"
+  },
+  {
+   "t": "say",
+   "h": "The envelope",
+   "md": "Here's the rule behind the game. She needs to *see the lock*, the public key.\n\nAnd Bitcoin did something clever, almost by accident. Most addresses don't show the lock. They show a **hash** of it: a lock in a sealed envelope. She can stare at an envelope all day.\n\nBut to *spend*, you must open it, so that everyone can check your signature. From then on, whatever is left at that address sits behind a lock on display."
+  },
+  {
+   "t": "say",
+   "h": "Her two gifts",
+   "md": "**The look.** *Shor's method* (1994) finds hidden rhythms in numbers. Public keys have one, and it leads straight to the private key.\n\n**The search.** *Grover's method* finds one thing among $N$ in about $\\sqrt N$ steps. That sounds deadly. But the hash in your envelope hides among at least $2^{160}$ possibilities. The square root is $2^{80}$, and at a million quantum steps a second, one after another, that's 38 billion years.\n\nOne gift is a skeleton key. The other is a better torch.",
+   "viz": "quantum-bars",
+   "deep": "A square root sounds huge, and on paper it is. But Grover's steps must run one after another, so a thousand machines don't make it a thousand times faster, only about thirty times. Each quantum step is also far slower than a step in a mining chip.\n\nHow big a machine does Shor need for Bitcoin's curve? Google's 2026 estimate is at most 1,200 *logical* (error-free) qubits and 90 million basic operations, about $2^{26}$. That might take fewer than 500,000 *physical* (real, error-prone) qubits and a matter of minutes. Other designs need fewer qubits but far longer. For comparison, Google's Willow chip has 105 physical qubits. Estimates have been falling, and nobody knows when such a machine will exist."
   },
   {
    "t": "ask",
@@ -34,47 +58,18 @@
   },
   {
    "t": "say",
-   "h": "Two tools for a quantum thief",
-   "md": "A quantum computer isn't a faster computer. It's good at a few special jobs. Two of them matter here:\n\n**The key copier.** From a picture of a lock (a public key) it works out the key (the private one). This is *Shor's method*, from 1994.\n\n**The fast searcher.** It looks for one thing among many in far fewer steps than usual, but not in an instant. This is *Grover's method*."
-  },
-  {
-   "t": "num",
-   "id": "doors",
-   "q": "Grover's method searches $N$ possibilities in about $\\sqrt N$ steps, the square root. Among a million doors, how many steps is that?",
-   "answer": 1000,
-   "why": "$1{,}000\\times1{,}000=1{,}000{,}000$. A huge saving. But hashes hide things among far more than a million doors.",
-   "hint": "What number times itself makes a million?"
-  },
-  {
-   "t": "say",
-   "h": "Why hashes survive",
-   "md": "The square root of $10\\times10\\times10\\times10$ is $10\\times10$: half as many tens. In the same way, a hash with $2^{256}$ doors takes the fast searcher $2^{128}$ steps. That's still hopeless, for anyone.\n\nThe key copier is another story: it takes about 90 million steps, by Google's 2026 estimate. Press the button and compare the two.",
-   "viz": "quantum-bars",
-   "deep": "A square root sounds huge, and on paper it is. But Grover's steps must run one after another, so a thousand machines don't make it a thousand times faster, only about thirty times. Each quantum step is also far slower than a step in a mining chip.\n\nHow big a machine does Shor need for Bitcoin's curve? Google's 2026 estimate is at most 1,200 *logical* (error-free) qubits and 90 million basic operations, about $2^{26}$. That might take fewer than 500,000 *physical* (real, error-prone) qubits and a matter of minutes. Other designs need fewer qubits but far longer. For comparison, Google's Willow chip has 105 physical qubits. Estimates have been falling, and nobody knows when such a machine will exist."
-  },
-  {
-   "t": "say",
-   "h": "The key inside the envelope",
-   "md": "So the danger is to *public keys*. But most Bitcoin addresses don't show one. They show only a hash of it, like a picture of a lock in a sealed envelope.\n\nThe envelope is opened when you *spend*: to check your signature, everyone must see the public key. From then on, anything left at that address is guarded by a lock that the thief can study."
+   "h": "Now look at your own",
+   "md": "Look at how your address starts:\n\n- ***bc1q***, ***1*** or ***3***: only the envelope shows, until your first payment out\n- ***bc1p***: the lock shows from the start\n- **On an exchange**: the exchange decides, so ask what it plans\n\nThere's no rush. She'd need about half a million physical qubits, by Google's 2026 estimate, and Google's own Willow chip has 105. Estimates have been falling, and nobody knows when she'll grow up.",
+   "deep": "How much is exposed? About 1.7 million bitcoin sit in very old payments with a visible key, many of them probably lost. With reused and *bc1p* addresses, estimates run to six or seven million, about a third of all coins."
   },
   {
    "t": "play",
-   "h": "Which coins could be taken?",
-   "md": "Ana looks through five kinds of coins. First she imagines a thief whose machine needs *days* to copy a key. Then one who needs only *minutes*.",
-   "viz": "coin-exposure",
-   "goal": "Pick the coins at risk from a slow thief, then from a fast one.",
-   "hint": "For each coin ask: has the key itself, not its hash, been visible for longer than the thief needs?"
-  },
-  {
-   "t": "say",
-   "h": "Ana checks her own coins",
-   "md": "Ana looks at how her address starts:\n\n- ***bc1q***, ***1*** or ***3***: only a hash shows, until the first payment out\n- ***bc1p***: the key shows from the start\n\nHers is *bc1q* and has never paid anyone. She's in the better group. Her cousin keeps his on an exchange, so the exchange decides, and he should ask what it plans.\n\nOverall, about **1.7 million** bitcoin sit in very old payments with a visible key. With reused and *bc1p* addresses, estimates run to six or seven million, about a third of all coins. No quantum thief can take them today."
-  },
-  {
-   "t": "say",
-   "h": "The repair, and why it's slow",
-   "md": "Can Ana just change the lock? Signatures that resist quantum computers do exist. The US standards body published three standards in 2024, two of them for signatures.\n\nA draft for Bitcoin, **BIP 360**, adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures. In December 2026 it's still a draft, and no new signature has been chosen, though several developers have made that their priority.\n\nThen comes the hard part: every owner has to *move their own coins*.",
-   "deep": "Size is another cost. A Schnorr signature takes 64 bytes. ML-DSA, one of the new standards, needs at least 2,420, about 38 times more, and block space is scarce. SLH-DSA, which relies only on hashes, is larger still.\n\nThen there's a question that maths can't settle: what about coins whose owners have died or lost the key? Freeze them and you break the promise that nobody can touch your coins. Leave them and they may go to whoever builds the machine first."
+   "h": "Freeze or leave?",
+   "md": "The repair exists on paper. New addresses, new signatures, and then the hard part: every owner has to *move their own coins*. In December 2026 it's still a draft, called BIP 360, and no new signature has been chosen.\n\nBut some owners never will move. They're dead, or they've lost the key. You have a vote.",
+   "viz": "freeze-vote",
+   "goal": "Hear the best argument against both sides.",
+   "hint": "Vote once, then vote the other way.",
+   "deep": "Size is another cost. A Schnorr signature takes 64 bytes. ML-DSA, one of the new standards, needs at least 2,420, about 38 times more, and block space is scarce. SLH-DSA, which relies only on hashes, is larger still.\n\nThen there's a question that maths can't settle: what about coins whose owners have died or lost the key? Freeze them and you break the promise that nobody can touch your coins. Leave them and they may go to whoever builds the machine first.\n\nBIP 360 adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures."
   },
   {
    "t": "ask",
@@ -95,6 +90,16 @@
      "why": "Hashes hide your key only until you spend. The signature itself rests on a problem that Shor's method solves."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Meanwhile, in the valley",
+   "md": "Brasa has moved her coins to an address that has never paid anyone. She's asked Teo about new locks, the ones made of mist. And she's stopped inviting her cousin to dinner.\n\nThat's about as much as a sensible dragon can do in 2026: keep the lock in its envelope, follow the upgrade, and be ready to move when it comes. Anyone who hurries you to move your coins to *their* safe new wallet is probably the Magpie.",
+   "viz": "saga",
+   "opts": {
+    "scene": "twin",
+    "line": "She asked to see my locks. \"Just a peek\", she said. I showed her the garden."
+   }
   }
  ],
  "recap": [
@@ -126,6 +131,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter seven: a heist. You play the glass dragon first and learn the rules by failing. It ends with a vote that has no right answer."
+  },
   {
    "d": "2026-12-24",
    "t": "Follows Ana from a scary headline to her own coins, one idea at a time. The two quantum tools now come with an easy example each."

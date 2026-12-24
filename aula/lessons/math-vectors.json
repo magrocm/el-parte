@@ -2,38 +2,30 @@
  "id": "math-vectors",
  "track": "math",
  "title": "Meaning is a direction",
- "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
- "minutes": 9,
- "version": 3,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "Spotify, TikTok and ChatGPT share one crazy idea: that meaning has a direction.",
+ "minutes": 8,
+ "version": 4,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "A map of coffees",
-   "md": "Ana rates every coffee she tastes with two numbers: how *bitter* and how *fruity* it is. One gets $(4,1)$, very bitter and hardly fruity. Another gets $(1,4)$.\n\nNow she can draw them: 4 steps right and 1 up for the first. Coffees that taste alike end up in the same direction.\n\nTwo numbers have become a *place on a map*. A list of numbers used like this is called a **vector**, and we draw it as an arrow."
+   "h": "The search that reads minds",
+   "md": "You type *that song that goes like a sad robot* into a search box, and it finds it. Nobody ever wrote those words next to that song.\n\nSpotify's playlists, TikTok's feed, ChatGPT and Google's search all rest on the same crazy idea: that *meaning has a direction*.\n\nTake a word, a song, a face, a person. Turn it into a list of numbers. Read the list as an arrow. Things that mean something similar point the same way."
   },
   {
-   "t": "say",
-   "h": "The same for words",
-   "md": "Computers do this with words. *Puppy* gets a list of numbers, and so does *dog*, and the two arrows point almost the same way. *Bank* points somewhere else.\n\nThat's how a search for *puppy* can find a page that only says *dog*.\n\nSo we need a sum that answers one question: **do these two arrows point the same way?**"
-  },
-  {
-   "t": "say",
-   "h": "The sum",
-   "md": "Take two arrows, say $(4,1)$ and $(2,3)$. Multiply the first numbers, multiply the second numbers, and add:\n\n$$(4,1)\\cdot(2,3)=4\\times2+1\\times3=11$$\n\nThat's the **dot product**. The next puzzle shows what it tells you."
-  },
-  {
-   "t": "num",
-   "id": "dot1",
-   "q": "What is the dot product $(2, 3)\\cdot(4, -1)$?",
-   "answer": 5,
-   "why": "$2\\times4 + 3\\times(-1) = 8-3 = 5$. It's positive, so the arrows lean the same way.",
-   "hint": "First times first, second times second, then add."
+   "t": "play",
+   "h": "Point at a meaning",
+   "md": "Here's a toy map where direction stands for meaning. I placed these words by hand. Real models learn the places on their own, from billions of sentences. Turn the arrow and see who answers.",
+   "viz": "word-map",
+   "goal": "Point the arrow so that **gold** is the closest match.",
+   "opts": {
+    "target": "gold"
+   }
   },
   {
    "t": "play",
    "h": "Feel the calculation",
-   "md": "Drag the tips. The number under the drawing is the **dot product**: multiply the matching parts, then add. Watch when it's large, when it's negative, and when it vanishes.",
+   "md": "How do you measure whether two arrows agree? With one sum, the **dot product**: multiply the matching numbers and add. So $(4,1)\\cdot(2,3)=4\\times2+1\\times3=11$.\n\nThat's all. But why would such a simple sum know anything about *direction*? Drag the tips and find out. Watch when it's large, when it's negative, and when it vanishes.",
    "viz": "vectors-dot",
    "goal": "Make the dot product exactly 0, then look at the angle.",
    "opts": {
@@ -43,8 +35,8 @@
   },
   {
    "t": "say",
-   "h": "What you just found",
-   "md": "What did you see?\n\n- Pointing roughly the same way: a *positive* number\n- Pointing roughly opposite ways: a *negative* one\n- At a right angle: exactly **zero**\n\nIn a formula, with $|a|$ for the length of an arrow and $\\theta$ for the angle between them:\n\n$$a\\cdot b=|a|\\,|b|\\cos\\theta$$\n\nThe $\\cos\\theta$, the **cosine**, is the part about direction: 1 for the same way, 0 for a right angle, −1 for opposite.",
+   "h": "The bridge",
+   "md": "Same way: positive. Opposite ways: negative. At a right angle: exactly **zero**, two things with nothing to say about each other.\n\n$$a\\cdot b=|a|\\,|b|\\cos\\theta$$\n\nOn the left, arithmetic so cheap that a chip does it by the million million. On the right, geometry that *means* something. Every answer from ChatGPT is an avalanche of the left side, bought for the sake of the right.",
    "deep": "Why are the two sides equal? Apply the law of cosines to the triangle made by $a$, $b$ and $a-b$:\n\n$$|a-b|^2=|a|^2+|b|^2-2|a||b|\\cos\\theta$$\n\nNow expand the left side by coordinates: $|a-b|^2=|a|^2+|b|^2-2(a_1b_1+a_2b_2)$. Compare the two lines and the rule drops out. The same argument works in any number of dimensions."
   },
   {
@@ -68,58 +60,64 @@
    ]
   },
   {
-   "t": "play",
-   "h": "Search by meaning",
-   "md": "Here is a tiny dictionary where direction stands for meaning. Turn the arrow. The three closest words by cosine light up. This is how modern search finds a document that never uses your exact words.",
-   "viz": "word-map",
-   "goal": "Point the arrow so that **gold** is the closest match.",
-   "opts": {
-    "target": "gold"
-   }
+   "t": "ask",
+   "id": "king",
+   "q": "In a famous early word map, researchers took the arrow for *king*, subtracted *man* and added *woman*. Which word was nearest to the result?",
+   "options": [
+    {
+     "t": "*Prince*, because it's the word closest in use to king",
+     "why": "Close in meaning, but the subtraction took out exactly the \"male\" part."
+    },
+    {
+     "t": "*Queen*: the step from man to woman is a direction too",
+     "why": "The map had learned, from raw text alone, that royalty and gender are separate directions. (In fact the nearest word is *king* itself, which the test leaves out. It's a little less magical than people tell it.)",
+     "ok": true
+    },
+    {
+     "t": "None: subtracting meanings gives a point with no sense",
+     "why": "That's what everybody expected. It's why the result became famous."
+    }
+   ]
   },
   {
    "t": "play",
-   "h": "How many dimensions?",
-   "md": "Real models don't use two numbers per word, but thousands. What does space look like there? Pick two arrows completely at random and measure the angle between them. Then do it 1,500 times.",
+   "h": "Room for everything",
+   "md": "A map with two dimensions fills up at once. Real ones have thousands. What's space like in there?\n\nTake two arrows at random and measure the angle. Do it 1,500 times. Then add dimensions.",
    "viz": "random-angles",
    "goal": "Find how many dimensions it takes for 95% of random pairs to be nearly at right angles.",
    "hint": "Just move the slider and watch the hill narrow."
   },
   {
-   "t": "ask",
-   "id": "dims",
-   "q": "In a space of thousands of dimensions, you pick two arrows at random. What angle would you expect between them?",
-   "options": [
-    {
-     "t": "Anything from 0° to 180°, all equally likely",
-     "why": "That's true in 2 dimensions. In thousands, almost everything lands at one angle."
-    },
-    {
-     "t": "Very close to 90°",
-     "ok": true,
-     "why": "With many coordinates the products cancel out, so random arrows are nearly perpendicular. That leaves room for a huge number of almost unrelated directions, which is why such a space can hold so many separate meanings."
-    },
-    {
-     "t": "Very close to 0°",
-     "why": "Sharing a direction by accident gets harder with every dimension you add, not easier."
-    }
-   ]
+   "t": "say",
+   "h": "Why this is a miracle",
+   "md": "In thousands of dimensions, nearly *everything* is at right angles to everything else. There's room for a gigantic number of directions that don't disturb each other: one for sarcasm, one for the sea, one for legal language, one for the 1980s.\n\nThe typical cosine between two random arrows shrinks like $1/\\sqrt n$. With 10,000 dimensions it's about 0.01. So if two arrows agree at 0.3, chance alone would hardly ever do that."
   },
   {
-   "t": "num",
-   "id": "spread",
-   "q": "For random arrows in $n$ dimensions, the cosine is typically about $1/\\sqrt{n}$ away from 0. How big is that for $n = 10{,}000$?",
-   "answer": 0.01,
-   "why": "$\\sqrt{10{,}000}=100$, and $1/100 = 0.01$. So a similarity of 0.3, weak in a flat drawing, is a strong signal in 10,000 dimensions.",
-   "tol": 0.0005,
-   "hint": "What number times itself gives 10,000?"
+   "t": "ask",
+   "id": "hub",
+   "q": "In a space with thousands of dimensions, two sentences in different languages have a cosine of 0.3. Random pairs give about 0.01. What does that suggest?",
+   "options": [
+    {
+     "t": "Not much: 0.3 is close to 0, so they're nearly unrelated",
+     "why": "In a flat drawing, yes. Up here, 0.3 is about 30 times what chance typically gives."
+    },
+    {
+     "t": "That they share meaning, in spite of the different words",
+     "why": "Languages that never touched can land in the same direction, because the *map* is about meaning. It's how a modern translator or a multilingual search works.",
+     "ok": true
+    },
+    {
+     "t": "That one of the two is a word-for-word copy of the other",
+     "why": "A copy would point exactly the same way: a cosine of 1."
+    }
+   ]
   }
  ],
  "recap": [
-  "A vector is a list of numbers you can picture as an arrow.",
-  "$a\\cdot b=|a||b|\\cos\\theta$: cheap arithmetic that measures direction. Zero means perpendicular.",
-  "Cosine similarity ignores length, so it compares meaning.",
-  "In high dimensions random directions are nearly perpendicular, so there's room for many meanings."
+  "Turn anything into a list of numbers, and meaning becomes a direction.",
+  "The dot product, $a\\cdot b=|a||b|\\cos\\theta$, measures how well two arrows agree. Zero means nothing in common.",
+  "Differences between meanings are directions too.",
+  "With thousands of dimensions there's room for a huge number of unrelated meanings."
  ],
  "sources": [
   {
@@ -129,6 +127,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Opens with the search box that reads minds, and drops the school sums. New question: king − man + woman."
+  },
   {
    "d": "2026-12-24",
    "t": "Now starts with a map of coffees. The dot product is one easy sum before you play with it."

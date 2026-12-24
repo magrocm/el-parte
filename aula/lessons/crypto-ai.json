@@ -2,25 +2,29 @@
  "id": "crypto-ai",
  "track": "crypto",
  "title": "Is AI breaking Bitcoin's locks?",
- "hook": "AI cracked part of a shortened hash, then two labs warned of something bigger. What's known, and what isn't.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Two alarms in one winter",
-   "md": "**November 2026.** A paper gives two messages with the same fingerprint under a *shortened* SHA-256, the hash Bitcoin uses. By its own account, AI agents did most of the work.\n\n**December 2026.** Anthropic and OpenAI say their unreleased models found weaknesses \"in some of the cryptography that protects the internet\". Reports point to elliptic curves, the kind of maths Bitcoin *signs* with.\n\nWhich one matters more to someone who owns bitcoin? Start with the hash."
+   "h": "The tireless apprentice",
+   "md": "A new apprentice arrives in the valley. It doesn't sleep, eat or get bored, and it has one hobby: tapping on Brasa's armour, scale by scale, looking for a loose one.\n\nThis chapter isn't only a fable. In the last weeks of 2026, AI systems found real cracks in real cryptography, and the headlines were alarming.\n\nBrasa calls for an inspection. You're the armourer. Tap, look, and tell her how worried she should be.",
+   "viz": "saga",
+   "opts": {
+    "scene": "cracks"
+   }
   },
   {
    "t": "say",
-   "h": "What a step does",
-   "md": "Pour milk into coffee and stir once: you can still see the streaks. Stir ten times and it looks even.\n\nSHA-256 does this with a message. It mixes the bits, then mixes the result, 64 times over. After enough steps, no trace of the message can be seen in the fingerprint.\n\nBut how many steps are enough? Watch it happen."
+   "h": "64 layers of armour",
+   "md": "SHA-256 is a mixer. It stirs your message 64 times, and each stir smears every change over all the bits.\n\nCryptographers attack it with fewer stirs on purpose: 20, 30, 38. It tells them how thick the armour is. So first: after how many stirs does it *look* perfect?"
   },
   {
    "t": "play",
-   "h": "Stir it one step at a time",
-   "md": "Two messages go in, *Pay Ana 10 euros* and *Pay Ana 11 euros*. The squares show the insides of the mixer. Orange marks where the two runs differ.",
+   "h": "Stir it",
+   "md": "Two messages, *Pay Ana 10 euros* and *Pay Ana 11 euros*, inside the mixer. Orange marks where the two runs differ.",
    "viz": "sha-rounds",
    "goal": "Find the first step where the difference looks random.",
    "opts": {
@@ -30,8 +34,8 @@
   },
   {
    "t": "say",
-   "h": "Looking random isn't enough",
-   "md": "To your eye, the stirring is done in about ten steps. Attackers do better: they pick pairs of messages whose differences *cancel out* on the way through, like two people pushing a door from opposite sides.\n\nSo cryptographers attack shortened versions on purpose, to measure the **safety margin**. A **collision** is a pair of messages with the same hash.",
+   "h": "Your eye gives up at 7. The apprentice doesn't.",
+   "md": "Attackers look for pairs of messages whose differences *cancel out* on the way through, like two people pushing a door from opposite sides. A pair with the same hash is called a **collision**.\n\nThey practise on thinner armour: the same mixer with fewer layers. After 12 years stuck at 31, the record jumped twice in 2026. The first real pair at 38 layers came in November, in work done mostly by AI agents.",
    "viz": "sha-rounds",
    "opts": {
     "mode": "record"
@@ -39,18 +43,9 @@
    "deep": "The 31-step attack of 2013 held the record for over a decade. In 2026 a university team described one for 37 steps, and others followed with 38 on paper. November's paper is the first with a real pair at 38, which anyone can check on a laptop. It's a preprint, so experts haven't formally reviewed it. According to one careful reader, its first page calls the work \"predominantly AI-generated\", by Claude agents under the author's direction.\n\nFor honesty's sake: Claude, made by Anthropic, also writes these lessons."
   },
   {
-   "t": "num",
-   "id": "jump",
-   "q": "One attack on a 38-step hash costs about $2^{55}$ operations. One published plan for 39 steps costs about $2^{99}$. The second is $2^n$ times harder. What is $n$? (For instance, $2^5$ is $2^2$ times as much as $2^3$: five doublings against three.)",
-   "answer": 44,
-   "why": "$2^{99}/2^{55}=2^{99-55}=2^{44}$, about 18 million million times harder, for *one* more step. That's how margins work: costs multiply. These figures date from November 2026 and are already being pushed down.",
-   "hint": "Dividing powers subtracts the exponents."
-  },
-  {
    "t": "say",
-   "h": "Any two, or this one?",
-   "md": "A room holds 23 people. The chance that *some two* of them share a birthday is about one half. The chance that somebody shares *yours* is only about 6%.\n\nForging works the same way. Making *any* two messages with the same hash is much easier than matching *one given* hash. November's paper did the easy kind, on a shortened version.\n\nOpening your address would need the hard kind.",
-   "deep": "With 23 people there are $23\\times22/2=253$ pairs, and each pair has a chance of 1 in 365. That's why pairs turn up so soon. Against *your* birthday there are only 22 comparisons.\n\nFor a 256-bit hash, *any pair* takes about $2^{128}$ tries and *one given* hash about $2^{256}$."
+   "h": "The wall at 39",
+   "md": "38 of 64. More than half. Is it nearly over?\n\nThe 38-layer attack costs about $2^{55}$ operations, a job for a few graphics cards. One estimate for 39 layers: about $2^{99}$. That's 18 million million times more, for *one* extra layer.\n\nThat's how armour works from the inside. It doesn't get a bit harder with each layer. It explodes.\n\n(These figures are from November 2026, and people are already pushing them down.)"
   },
   {
    "t": "ask",
@@ -74,39 +69,32 @@
   },
   {
    "t": "say",
-   "h": "The bigger alarm: signatures",
-   "md": "On 2 December the US government urged a faster move to new cryptography, citing discoveries made with AI. Three days later Anthropic and OpenAI confirmed that their models had found weaknesses \"in the underlying mathematics\" of some systems in use. They said there was no immediate threat to the public, and gave no details."
+   "h": "The scale that may really be loose",
+   "md": "The apprentice taps once more, somewhere else, and it *does* sound different.\n\nIn December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet. No immediate danger, they said, and *no details*. Hints point to elliptic curves. That's the cave, the maths that Bitcoin signs with.\n\nSome experts believe the hint. Others don't. No practical attack on Bitcoin's curve is public.",
+   "deep": "On 2 December 2026 the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. On 5 December the two labs confirmed weaknesses \"in the underlying mathematics\" of some systems in use. The NSA's advice, as reported, tells organisations to find where they use most elliptic curves. Some read it as a hint that curves are weak *without a quantum computer*.\n\nTwo papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Until then, reports about Bitcoin's curve are inference, not evidence."
+  },
+  {
+   "t": "play",
+   "h": "Your report",
+   "md": "Back in the armoury, four claims lie on the bench. Stamp each one: harmless today, worth watching, or time to panic.",
+   "viz": "armour-stamp",
+   "goal": "Stamp all four correctly.",
+   "hint": "Two questions do the job. Is it the full, real size? Has anybody actually run it?"
   },
   {
    "t": "say",
-   "h": "What we don't know",
-   "md": "The NSA's advice, as reported, tells organisations to find where they use most elliptic curves, the maths behind Bitcoin's signatures. Some experts read that as a hint that curves are what's weak, and *without a quantum computer*. Others don't.\n\nBitcoin's curve hasn't been named, and there's *no public practical attack* on it.",
-   "deep": "Two papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Until then, reports about Bitcoin's curve are inference, not evidence."
-  },
-  {
-   "t": "ask",
-   "id": "weigh",
-   "q": "You read: \"AI breaks Bitcoin's cryptography\". Which question best tells you whether your coins are in danger now?",
-   "options": [
-    {
-     "t": "Is it the real size and the full version, and has anyone run it?",
-     "why": "A 38-step hash, a tiny curve or a formula for enormous ones isn't the thing that guards your coins. A checked attack at full size would be. The labs are keeping their details private, so \"nothing public\" isn't the same as \"nothing there\".",
-     "ok": true
-    },
-    {
-     "t": "Was it done by an AI, or by human experts with a good record?",
-     "why": "An attack works or it doesn't, whoever found it. AI makes such finds more frequent, so expect more headlines, both real and empty."
-    },
-    {
-     "t": "Has the price of bitcoin fallen since the news came out?",
-     "why": "Prices react to fear and to rumours long before anyone has checked the maths. They tell you about the mood."
-    }
-   ]
+   "h": "Why the apprentice is good at this",
+   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. Bitcoin's developers are drafting some that rest on hashes alone."
   },
   {
    "t": "say",
-   "h": "What follows from all this",
-   "md": "AI has become good at finding attacks, because this work is a huge search with a clear test at the end. So margins that looked comfortable for thirty years may shrink faster than they used to.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. Hashes themselves are one of the strongest candidates, and Bitcoin's developers are drafting proposals that use them."
+   "h": "Your verdict",
+   "md": "\"So,\" says Brasa. \"Am I going to die?\"\n\nNot today. The hash is thick, with 26 layers between the record and the real thing. One scale under the wing may be loose, and the people who know won't say which. You'd be foolish to panic, and foolish not to have a second suit of armour on order.\n\nShe nods slowly. That's more or less what the world's cryptographers are doing.",
+   "viz": "saga",
+   "opts": {
+    "scene": "cracks",
+    "line": "Loose isn't broken. But I've booked the armourer."
+   }
   }
  ],
  "recap": [
@@ -148,6 +136,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter six: you're the armourer, and you stamp each headline harmless, watch or panic. The dates and agencies are folded away."
+  },
   {
    "d": "2026-12-24",
    "t": "More gradual: what a hash step does, why \"any two\" is easier than \"this one\", and the December news in two short screens."

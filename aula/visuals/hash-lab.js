@@ -15,7 +15,7 @@ function sha(str) {
 }
 const hex = H => H.map(v => (v >>> 0).toString(16).padStart(8, "0")).join(""), num = n => n.toLocaleString("en-US");
 if (K.opts.mode !== "mine") {
-  const ORIG = "Pay Ana 10 euros", base = sha(ORIG), inp = K.html("input"); K.set(inp, {type:"text", maxlength:50, "aria-label":"Message to fingerprint", autocomplete:"off", autocapitalize:"off", autocorrect:"off", spellcheck:"false"}); inp.value = ORIG;
+  const ORIG = "1,204,331 coins, 1 cup", base = sha(ORIG), inp = K.html("input"); K.set(inp, {type:"text", maxlength:50, "aria-label":"Message to fingerprint", autocomplete:"off", autocapitalize:"off", autocorrect:"off", spellcheck:"false"}); inp.value = ORIG;
   Object.assign(inp.style, {display:"block", width:"100%", font:"600 17px system-ui, sans-serif", padding:"11px 12px", border:`1.5px solid ${C.ink2}`, borderRadius:"12px", background:"transparent", color:C.ink, webkitUserSelect:"text", userSelect:"text", marginBottom:"12px"});
   const s = K.svg(126, "The 256 bits of the fingerprint, with the changed ones coloured"), cells = [];
   for (let i = 0; i < 256; i++) cells.push(el(s, "rect", {x:2 + i % 32 * 10.5, y:2 + Math.floor(i / 32) * 10.5, width:9, height:9, rx:2}));
@@ -30,7 +30,7 @@ if (K.opts.mode !== "mine") {
   };
   inp.addEventListener("input", () => { draw(); clearTimeout(wait); wait = setTimeout(() => draw(true), 700); }); K.button("Put the original back", () => { inp.value = ORIG; draw(); }); draw();
 } else {
-  const s = K.svg(150, "The latest fingerprint, and how many tries it has taken"), HEAD = "Ana pays Bo 10, note ";
+  const s = K.svg(150, "The latest fingerprint, and how many tries it has taken"), HEAD = "Brasa pays Teo 10, note ";
   const top = el(s, "text", {x:8, y:18, "font-size":15, "font-weight":700, fill:C.ink}), msg = el(s, "text", {x:8, y:44, "font-size":14, fill:C.ink2});
   const box = [...Array(8)].map((_, i) => [el(s, "rect", {x:8 + i * 41, y:58, width:36, height:44, rx:8, "stroke-width":2}), el(s, "text", {x:26 + i * 41, y:88, "font-size":22, "font-weight":700, "text-anchor":"middle", style:"font-family:ui-monospace,Menlo,monospace"})]);
   el(s, "text", {x:8, y:122, "font-size":12, fill:C.muted}, "First 8 of the 64 characters"); const cnt = el(s, "text", {x:332, y:122, "font-size":13, "font-weight":600, "text-anchor":"end", fill:C.ink});

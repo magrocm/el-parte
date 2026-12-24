@@ -2,62 +2,81 @@
  "id": "nn-transformer",
  "track": "neural",
  "title": "A language model, end to end",
- "hook": "Follow one word from your keyboard to the next word on screen.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "It only guesses the next word. So how does it pass a law exam?",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Finish my sentence",
-   "md": "Play a game with a friend. You say: *Once upon a…* Your friend says *time* without thinking. You say: *For breakfast I had coffee and…* Now there are several good answers: *toast*, *milk*, *a croissant*.\n\nA language model plays this game and nothing else. Given the text so far, it works out how likely each next piece is, picks one, adds it, and starts again.\n\nHow does that produce a sonnet?"
-  },
-  {
-   "t": "say",
-   "h": "The smallest possible player",
-   "md": "Let's build one. Read a short story and count: after *the*, which word came next, and how often?\n\nSay *the* appeared 10 times. It was followed 5 times by *boat*, 3 times by *sea* and twice by *man*. Then the chances after *the* are 50%, 30% and 20%.\n\nThat's a complete language model. It's a poor one, but it's real."
-  },
-  {
-   "t": "num",
-   "id": "count",
-   "q": "A tiny model counts words. In its text, *old* appears 8 times, and 6 of those times the next word is *man*. What chance, in percent, does it give to *man* after *old*?",
-   "answer": 75,
-   "why": "$6/8=75\\%$. Training a big model has the same aim, with much cleverer guessing than counting.",
-   "hint": "6 out of 8."
+   "h": "The parrot in the machine",
+   "md": "Here's an uncomfortable fact. When ChatGPT writes you a poem, a contract or a joke, it's doing *one* thing: guessing the next word. Then the next. It can't go back and change a word it has written.\n\nYour phone's keyboard does the same, and it can't write a poem to save its life.\n\nSo what's the difference between a keyboard and something that passes law exams? Let's build the keyboard first, and then see what's missing."
   },
   {
    "t": "play",
-   "h": "Write with a tiny model",
-   "md": "This one has counted a very short story. The bars are its chances for the next word. **Temperature** sets how daring it is when it picks.",
+   "h": "Build the keyboard",
+   "md": "This model read a very short story and counted which word follows which. Nothing else. Now it writes. **Temperature** is how daring it is when it picks.",
    "viz": "tiny-lm",
    "goal": "Press \"Write 24 words\" once at temperature 0 and once at 0.8 or more.",
    "hint": "Move the temperature all the way down, write, then move it up and write again."
   },
   {
    "t": "say",
-   "h": "What the dial does",
-   "md": "At **temperature** 0 the model always takes the favourite, and yours got stuck in a loop. Higher up, it gives unlikely words more of a chance. This is why the same question to a chatbot can bring different answers.\n\nYour tiny model sees only *one* word back, so its sentences drift. A real one sees everything written so far, thousands of words. The machine that makes that possible is the **transformer**."
+   "h": "Boring or drunk",
+   "md": "At temperature 0 it goes round in circles, too shy to say anything unexpected. Too high, and it babbles. Most language models have this dial, and it's why the same question can get you two answers.\n\nBut the real problem is its *memory*: one word. By the time it writes *boat* it has forgotten who was in it.\n\nWhat if, before each guess, it could look at **everything** written so far, and decide what matters?"
   },
   {
    "t": "play",
-   "h": "Follow one sentence through",
-   "md": "Back to the game: *The capital of Spain is…* You say *Madrid* at once. Here's how the machine gets there, in six stages. A **token** is a piece of text, often a word. The coloured blocks under each one are its list of numbers, its arrow.",
+   "h": "Six stages to Madrid",
+   "md": "*The capital of Spain is…* Follow the sentence through a real design, one stage at a time. You already know the parts: arrows, attention, folds. A **token** is a piece of text, often a word.\n\nBefore each step, guess: *which of the five words is about to change most?*",
    "viz": "lm-pipeline",
-   "goal": "Follow it to the sixth stage."
+   "goal": "Follow it to the end, and see where Madrid comes from."
   },
   {
    "t": "say",
-   "h": "Why the last word knows",
+   "h": "A compass needle",
    "md": "Think of the arrow of the last word, *is*, as a compass needle. At first it points nowhere special. *Spain* pulls it towards Spanish things: paella, Seville, Madrid. *Capital* pulls it towards capitals: Paris, Rome, Madrid. After many small pulls it points where both meet.\n\nThen the machine checks which words lie in that direction, and turns the scores into chances.\n\nNobody wrote a rule about capitals. The pulls were learned from text, one small correction at a time.",
    "deep": "At each layer, the word's arrow is never replaced, only added to. That's the shortcut from *Blame, sent backwards*, and it keeps training stable.\n\nTraining runs the whole thing on a huge amount of text, at every position at once. The penalty is the surprise at the real next token. Backpropagation then shares out the blame among all the weights. Later comes a second stage, where people's judgements and other tests teach it to be helpful, not just likely."
   },
   {
-   "t": "num",
+   "t": "ask",
+   "id": "why",
+   "q": "To predict the last line of a detective novel, *\"The murderer is…\"*, what would a perfect guesser need?",
+   "options": [
+    {
+     "t": "A list of the endings that detective novels usually have",
+     "why": "That gets you *the butler*. For this novel, it isn't enough."
+    },
+    {
+     "t": "To have worked out from the clues who did it",
+     "why": "That's why such a simple game can force something that looks a lot like understanding. To guess *well enough*, you have to model the world the text talks about.",
+     "ok": true
+    },
+    {
+     "t": "Luck: the last line of a good novel can't be predicted",
+     "why": "The clues are there. Good readers do it all the time."
+    }
+   ]
+  },
+  {
+   "t": "ask",
    "id": "memory",
-   "q": "GPT-3 has 175 billion weights. A **byte** is the space that one letter takes up in a file. If each weight takes 2 bytes, how many *gigabytes* does the model take up? (One gigabyte is a billion bytes.)",
-   "answer": 350,
-   "why": "$175\\times2=350$ GB. That doesn't fit in one ordinary graphics card, so it's split over several. Producing a *single* word uses almost all of those weights.",
-   "hint": "Work out how many bytes there are in all, then turn them into billions."
+   "q": "A model like GPT-3 has 175 billion weights. Your question has 20 words. How many of the weights does it use to produce *one* word of the answer?",
+   "options": [
+    {
+     "t": "Only the few thousand that know about your topic",
+     "why": "It would be lovely and cheap. But the knowledge isn't filed by topic. It's spread everywhere."
+    },
+    {
+     "t": "Practically all of them, for every single word",
+     "why": "Every word means a trip through the whole machine, hundreds of gigabytes of numbers. That's why AI needs so much electricity, and why newer designs try to wake up only a *part* of the model at a time.",
+     "ok": true
+    },
+    {
+     "t": "None: they're used only while the model is in training",
+     "why": "Training *sets* them. Answering *uses* them."
+    }
+   ]
   },
   {
    "t": "ask",
@@ -80,24 +99,9 @@
    ]
   },
   {
-   "t": "ask",
-   "id": "simple",
-   "q": "\"It only predicts the next word, so it can't understand anything.\" What's the best reply?",
-   "options": [
-    {
-     "t": "True: predicting is only copying, so nothing new can come out",
-     "why": "It writes sentences that nobody has written before. Copying can't explain that."
-    },
-    {
-     "t": "The task is simple to state, but doing it well can demand a lot",
-     "why": "To predict the last line of a detective story, it helps to work out who did it. How much of that happens inside is an open question that researchers study by looking inside the models. The training goal alone doesn't settle it.",
-     "ok": true
-    },
-    {
-     "t": "False: we know that it understands language just as people do",
-     "why": "We don't know that. It fails in ways that people don't, and nobody has a test that everyone accepts."
-    }
-   ]
+   "t": "say",
+   "h": "The rhyme",
+   "md": "So is it just a keyboard with a good memory? One last thing.\n\nIn 2025 researchers at Anthropic looked inside a model while it wrote a couplet. It should have been guessing one word at a time. But at the *start* of the second line, before writing a single word of it, the model was already holding possible *rhymes* in mind, and it built the line to get there.\n\nNobody had asked it to plan. The game was only ever \"guess the next word\". It seems that to play *really* well, planning helps."
   }
  ],
  "recap": [
@@ -107,6 +111,11 @@
   "It produces what is likely, not what is checked. Verify facts."
  ],
  "sources": [
+  {
+   "name": "Anthropic: Tracing the thoughts of a large language model (2025)",
+   "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+   "what": "The rhyme that was planned in advance"
+  },
   {
    "name": "3Blue1Brown: Transformers, the tech behind LLMs",
    "url": "https://www.3blue1brown.com/lessons/gpt",
@@ -124,6 +133,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Starts from an uncomfortable fact: it only guesses the next word. You build a phone keyboard, and then find out what's missing."
+  },
   {
    "d": "2026-12-24",
    "t": "Starts with a game anyone can play, and you build a tiny model by counting before you meet the real one."

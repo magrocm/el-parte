@@ -2,33 +2,20 @@
  "id": "phys-quantum",
  "track": "physics",
  "title": "One electron, two paths",
- "hook": "The experiment that ordinary logic can't survive.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "Open a second door, and the burglar can't get in any more.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Two stones in a pond",
-   "md": "Throw a stone into a still pond and rings spread out. Throw two, and the rings cross.\n\nWhere two *crests* meet, the water rises twice as high. Where a crest meets a *trough*, they cancel and the water lies flat.\n\nSo there are places where two waves together do *less* than one alone. Keep that picture in mind. We're about to need it for something that isn't a wave at all, or so everyone thought."
-  },
-  {
-   "t": "num",
-   "id": "pond",
-   "q": "At one spot in a pond, the first wave lifts the water by 3 cm. At the same moment the second wave pushes it *down* by 3 cm. How high is the water there, in cm?",
-   "answer": 0,
-   "why": "$3-3=0$. Two waves, and still water. That's **interference**.",
-   "hint": "Add them, with a minus sign for down."
-  },
-  {
-   "t": "say",
-   "h": "Now with electrons",
-   "md": "An electron is a tiny particle. Fire electrons at a wall with one narrow slit, and some land at a certain spot on the screen behind. Now open a *second* slit, so that there are two ways to get there.\n\nWith marbles, opening a second hole can only bring *more* marbles to a spot. With electrons there are spots where **none** arrive any more.\n\nAnd it happens even if you send them one at a time, with nobody else to bump into."
+   "h": "The burglar and the second door",
+   "md": "A museum has one door, and every night a burglar gets into room 7. The guards open a *second* door and wait. Now there are two ways in.\n\nThe burglar never appears in room 7 again.\n\nThey close the second door, and he's back. They open it: nothing. Giving him *more* ways to get there makes it impossible for him to arrive.\n\nIt makes no sense for a burglar. For an electron, it's what happens."
   },
   {
    "t": "play",
-   "h": "Fire them one by one",
-   "md": "Each electron makes a single dot. Let the pattern build up. Then switch on a detector that records which slit each one takes.",
+   "h": "Catch it in the act",
+   "md": "The doors are two slits in a wall, and room 7 is a spot on the screen behind. Fire electrons one at a time, so that each one is alone. Then do what the guards would do: put a detector at the slits to see which one it takes.",
    "viz": "two-slits",
    "goal": "Fire 1,000 with the detector off, then 1,000 with it on.",
    "hint": "Press \"Fire 1,000\", then the detector button, then \"Fire 1,000\" again."
@@ -56,12 +43,12 @@
   },
   {
    "t": "say",
-   "h": "An arrow for each path",
-   "md": "So what cancels, if there's only one electron? Not the electron, but its *possibilities*.\n\nQuantum theory gives each path a small arrow, like the hand of a stopwatch that turns along the way. Say it makes one full turn for every step of the path:\n\n- A path of 10 steps: 10 full turns, and the hand points **up** again\n- A path of 10 and a half steps: it points **down**\n\nUp and down cancel, and no electron lands there. A little further along the screen both hands point the same way, and many do.\n\nThe numbers are invented, but that's the idea."
+   "h": "Possibilities can cancel",
+   "md": "What cancels, if there's only one electron? Not the electron. Its *possibilities*.\n\nNature gives each path a little arrow, like the hand of a stopwatch that turns along the way. At the end it adds the arrows. If both point the same way, you get a long one. If they point opposite ways, they **cancel**, and the electron is never found there.\n\nChances can't do that. Two chances only ever add up. Possibilities can wipe each other out."
   },
   {
    "t": "play",
-   "h": "Add two arrows",
+   "h": "Find room 7",
    "md": "Two paths, two arrows. Put them end to end and see how far you get. The longer the result, the bigger the chance, shown by the green bar. Move along the screen.",
    "viz": "add-arrows",
    "goal": "Find a dark place, where the arrows cancel.",
@@ -69,9 +56,9 @@
   },
   {
    "t": "say",
-   "h": "The rule",
-   "md": "The arrows are called **amplitudes**. To get the chance:\n\n1. Add the arrows.\n2. Measure the length of the result.\n3. Square it.\n\nChances are never negative, so two chances can't cancel. Arrows can. That's what makes the dark stripes possible.\n\nIf anything records which way the electron went, you square each arrow *first* and then add. Nothing cancels, and the stripes are gone.",
-   "deep": "With $a_1$ and $a_2$ for the arrows and bars for their length, the rule is $P=|a_1+a_2|^2$. Expand the square, with $\\theta$ as the angle between the arrows:\n\n$$|a_1+a_2|^2=|a_1|^2+|a_2|^2+2|a_1||a_2|\\cos\\theta$$\n\nThe last term makes the stripes. It's the same cosine as in the dot product. When the path is recorded, that term vanishes.\n\nNobody has to be looking. A stray molecule that bounces off and carries away the information is enough. This leak, called **decoherence**, is a big part of why we don't see footballs interfere, and why quantum computers are so hard to build."
+   "h": "The strangest rule in science",
+   "md": "To get the chance: add the arrows, measure the result and *square* it. That's quantum mechanics, more or less all of it.\n\nAnd if anything, anywhere, keeps a record of which way it went? Then you square first and add afterwards. Nothing can cancel, and the stripes are gone.\n\nThe universe behaves differently depending on whether the information *exists*. It doesn't matter if anybody reads it.",
+   "deep": "With $a_1$ and $a_2$ for the arrows and bars for their length, the rule is $P=|a_1+a_2|^2$. Expand the square, with $\\theta$ as the angle between the arrows:\n\n$$|a_1+a_2|^2=|a_1|^2+|a_2|^2+2|a_1||a_2|\\cos\\theta$$\n\nThe last term makes the stripes. It's the same cosine as in the dot product. When the path is recorded, that term vanishes."
   },
   {
    "t": "num",
@@ -80,11 +67,6 @@
    "answer": 4,
    "why": "Two equal arrows in line are twice as long, and the chance is the square: $2^2=4$ times 1%. That's 2 points more than the plain sum. Nothing is created: elsewhere the pattern falls short of the sum, by the same amount in total.",
    "hint": "The arrow is twice as long. Then square."
-  },
-  {
-   "t": "say",
-   "h": "How far does it go?",
-   "md": "Single electrons were seen interfering in 1974, with a charged wire in place of the slits. Since then it has been done with atoms, with molecules of about 2,000 atoms and, in 2026, with metal clusters of more than 7,000. No size limit has been found, though the bigger the thing, the harder it is to keep the world from recording its path.\n\nThe arithmetic isn't in doubt: it has passed every test. What it *means* is. Does the electron take both paths? Does the world split? Physicists agree on the numbers and still argue about the story."
   },
   {
    "t": "ask",
@@ -105,6 +87,12 @@
      "why": "However gentle the detector, if it really tells the paths apart, the stripes go. It's a law, not poor engineering."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "The guards' verdict",
+   "md": "The guards write their report. \"The burglar comes in one piece. Nobody ever sees half a burglar. But if there are two doors, and *nothing in the world records which one he took*, both doors decide where he can be.\"\n\nTheir superior asks if this only happens with tiny burglars. So far, no limit has been found. It has been done with molecules of 2,000 atoms and, in 2026, with metal clusters of more than 7,000.\n\n\"And which door does he *really* use?\" On that, physicists agree on every number, and have been arguing about the answer for a hundred years.",
+   "deep": "Single electrons were first seen interfering in 1974, with a charged wire in place of the slits, and by 2012 with real slits. The bigger the thing, the harder it is to stop the world from recording its path: one stray molecule bouncing off is enough. That leak is called **decoherence**. It's a big part of why we don't see footballs interfere, and why quantum computers are so hard to build."
   }
  ],
  "recap": [
@@ -121,6 +109,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "A burglar who vanishes when you open a second door. Then the real experiment, and the strangest rule in science."
+  },
   {
    "d": "2026-12-24",
    "t": "Starts with two stones in a pond. The arrows now come as stopwatch hands, and the rule is three plain steps before any formula."

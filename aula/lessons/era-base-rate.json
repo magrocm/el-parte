@@ -2,54 +2,68 @@
  "id": "era-base-rate",
  "track": "era",
  "title": "The 99% detector whose flags are usually wrong",
- "hook": "The calculation that shows what an AI's accuracy claim really means.",
+ "hook": "At a Champions League final, police cameras raised 2,470 alerts. How many were right?",
  "minutes": 7,
- "version": 3,
- "updated": "2026-12-24T15:56:26Z",
+ "version": 4,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Marta and the flagged essay",
-   "md": "Marta teaches 1,000 students. A program checks every essay for AI writing, and it's proud of its record: it catches 99% of the cheats.\n\nToday it flags Diego's essay. He swears he wrote it himself.\n\nMarta is about to fail him. With a program that good, how sure can she be?"
+   "h": "The final in Cardiff",
+   "md": "June 2017. Real Madrid play Juventus in the Champions League final, and 170,000 people come to Cardiff. The police are trying out face recognition, to spot wanted people in the crowd.\n\nThe system raises **2,470** alerts.\n\nHow many were right?"
   },
   {
    "t": "ask",
-   "id": "guess",
-   "q": "A program catches 99% of AI-written essays, and wrongly flags 5% of honest ones. Suppose 1% of all essays are AI-written. One essay gets flagged. How likely is it to be AI-written?",
+   "id": "cardiff",
+   "q": "At the 2017 Champions League final in Cardiff, police face recognition raised 2,470 alerts among a crowd of about 170,000. About how many of the alerts were *wrong*?",
    "options": [
     {
-     "t": "About 99%",
-     "why": "99% is how often a *cheat gets flagged*. The question runs the other way: how often is a *flag* a cheat?"
+     "t": "About 5%, since such systems are very accurate",
+     "why": "That's how it feels. The accuracy of the camera isn't the point."
     },
     {
-     "t": "About 95%",
-     "why": "5% is the share of *honest essays* that get flagged, not the share of flags that are wrong."
+     "t": "About 50%, because the crowd was so large",
+     "why": "The crowd is the key, but it's far worse than that."
     },
     {
-     "t": "About 17%",
-     "ok": true,
-     "why": "Take 1,000 essays. About 10 are cheats, and nearly all get flagged. But 5% of the 990 honest ones is about 50 more flags. So 10 of 60 flags are right: about one in six."
+     "t": "About 93%, more than nine in ten of them",
+     "why": "2,297 false alarms. The police partly blamed poor images. But you're about to see that even an *excellent* system would have been wrong most of the time.",
+     "ok": true
     }
    ]
   },
   {
    "t": "say",
-   "h": "Marta's two piles",
-   "md": "Count it with Marta's 1,000 students.\n\n- **10** cheated (1%). The program flags nearly all of them: 10 flags.\n- **990** were honest. It wrongly flags 5% of them: about 50 flags.\n\nOn her desk lie 60 flagged essays, and 50 of those students did nothing wrong. Diego is probably one of them.\n\nThe program is good. But honest students are so *many* that a small mistake rate makes a big pile."
+   "h": "The arithmetic of crowds",
+   "md": "Suppose the system were superb: it catches 99% of wanted people, and mistakes an innocent face only once in a hundred.\n\nIn a crowd of 170,000 there may be 100 wanted people. It finds 99 of them. Well done!\n\nBut 1% of the other 169,900 is about **1,700 innocent people**. So 95% of its alerts are wrong.\n\nNothing is broken. There are simply so *many* innocent people that a tiny error rate, multiplied by all of them, buries the hits. It's the same with rare diseases, fraud alarms and programs that detect AI essays."
   },
   {
    "t": "play",
-   "h": "When is a flag a coin toss?",
-   "md": "Each dot is an essay. Orange ones are cheats, blue ones are honest essays flagged by mistake, and small grey ones are honest essays left alone. The tool still catches 99% of cheats.\n\nMake cheating more common until the two bars are level.",
+   "h": "Where's the tipping point?",
+   "md": "Take an AI-essay detector that catches 99% of cheats. Each dot is an essay: orange cheated, blue is honest and *flagged anyway*. How common must cheating be before a flag is even a coin toss?",
    "viz": "flag-tip",
    "goal": "Level the bars, then predict where they level for a new false alarm rate.",
    "hint": "At the level point, read the two percentages in the line under the bars."
   },
   {
    "t": "say",
-   "h": "The rule you just found",
+   "h": "The rule to remember",
    "md": "If a tool catches nearly everything, a flag is a coin toss when cheats are **about as common as false alarms are likely**. If cheats are rarer than that, most flags are wrong. The same goes for fraud, spam or a disease.\n\nYou need three numbers: how common cheats are (the **base rate**), how many cheats get flagged (the **hit rate**) and how many honest essays do (the **false alarm rate**).\n\n$$P(\\text{cheat}\\mid\\text{flag})=\\frac{\\text{right flags}}{\\text{all flags}}$$\n\nThe left side reads \"the probability of a cheat, given a flag\". This is **Bayes' rule**, done by counting.",
    "deep": "With base rate $b$, hit rate $h$ and false alarm rate $f$:\n\n$$P=\\frac{bh}{bh+(1-b)f}$$\n\nIt equals one half when $bh=(1-b)f$, which gives $b=\\frac{f}{f+h}$. For $h=0.99$ and $f=0.05$ that's 4.8%, close to 5%. The shortcut $b\\approx f$ works when $h$ is near 1 and $f$ is small. With a weak hit rate, the thing has to be more common still."
+  },
+  {
+   "t": "play",
+   "h": "Fix it",
+   "md": "Back to a detector with 1,000 essays and 10 cheats, where only 17% of the flags are right. You can afford two upgrades. Which two?",
+   "viz": "flag-upgrades",
+   "goal": "Make at least 90% of flags right, with two upgrades at most.",
+   "hint": "Test them one at a time first. Which ones cut the wrong flags by ten times or more?"
+  },
+  {
+   "t": "say",
+   "h": "Why a second opinion is worth so much",
+   "md": "Why did the *unrelated* test do so much? Follow the essays:\n\n- At the start: 10 cheats, 990 honest\n- Flagged once: 10 cheats, 50 honest. **17%** right\n- Flagged by both: 10 cheats, 2.5 honest. **80%** right\n\nCheats nearly all survive each test, and honest people are cut to a twentieth. Doubt gets divided, again and again, as long as the tests don't make the *same* mistakes.\n\nIn Cardiff that second test was a person with a photo in their hand, looking twice before stopping anybody.",
+   "deep": "Counted in **odds**, cheats against honest, it's a single multiplication:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere that factor is $0.99/0.05\\approx20$ for each flag.\n\nThe second factor of 20 is only fair if the tests are **independent**: when one wrongly flags an honest essay, the other is no more likely to, and the same goes for catching cheats. Real tests often share blind spots. A 2023 study found that several AI-text detectors kept flagging essays by non-native English writers as AI-written. A second detector of the same kind could repeat the error, not catch it."
   },
   {
    "t": "num",
@@ -61,20 +75,6 @@
    "show": "about 24",
    "hint": "Right flags: 26% of 100. Wrong flags: 9% of 900.",
    "why": "26 right flags and 81 wrong ones, so $26/107\\approx24\\%$. In this mix, three of every four accusations would hit an innocent writer. OpenAI withdrew the tool within six months, citing its low accuracy."
-  },
-  {
-   "t": "play",
-   "h": "Rescue the detector",
-   "md": "Back to the first tool: 1,000 essays, 10 cheats, 17% of flags right. You can afford two upgrades. Which two?",
-   "viz": "flag-upgrades",
-   "goal": "Make at least 90% of flags right, with two upgrades at most.",
-   "hint": "Test them one at a time first. Which ones cut the wrong flags by ten times or more?"
-  },
-  {
-   "t": "say",
-   "h": "Evidence multiplies",
-   "md": "Why did the second test do so much? Follow the counts:\n\n- At the start: 10 cheats, 990 honest\n- Flagged once: 10 cheats, 50 honest. $10/60\\approx17\\%$\n- Flagged by both: 10 cheats, 2.5 honest. $10/12.5=80\\%$\n\nCheats almost all survive each test. Honest essays are cut to a twentieth. So the **odds**, cheats against honest, grow about 20 times with each flag:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere that factor is $0.99/0.05\\approx20$. Testing only the doubtful 100 helps from the other end: it starts you at 10 to 90, not 10 to 990.",
-   "deep": "The second factor of 20 is only fair if the tests are **independent**: when one wrongly flags an honest essay, the other is no more likely to, and the same goes for catching cheats. Real tests often share blind spots. A 2023 study found that several AI-text detectors kept flagging essays by non-native English writers as AI-written. A second detector of the same kind could repeat the error, not catch it."
   },
   {
    "t": "ask",
@@ -125,6 +125,11 @@
  ],
  "sources": [
   {
+   "name": "The Guardian: Welsh police wrongly identify thousands as potential criminals (2018)",
+   "url": "https://www.theguardian.com/uk-news/2018/may/05/welsh-police-wrongly-identify-thousands-as-potential-criminals",
+   "what": "The Cardiff final, in detail"
+  },
+  {
    "name": "OpenAI: New AI classifier for indicating AI-written text",
    "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
    "what": "The 26% and 9%, and the note on its withdrawal"
@@ -141,6 +146,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Opens with a true story: the 2017 Champions League final, and 2,297 false alarms."
+  },
   {
    "d": "2026-12-24",
    "t": "Now told through a teacher and an accused student, with the two piles of essays counted out before the general rule."

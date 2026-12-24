@@ -2,60 +2,48 @@
  "id": "crypto-quantum",
  "track": "crypto",
  "title": "Locks for the quantum age",
- "hook": "Lattices: hiding a secret in a forest of points that even a quantum computer gets lost in.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "How do you hide a key from someone who sees every pattern? In the mist.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "The bill at the café",
-   "md": "Ana's café doesn't show its prices. On Monday, 1 coffee and 1 croissant cost 3 euros. On Tuesday, 2 coffees and 1 croissant cost 5.\n\nThe only difference is one more coffee, and 2 more euros. So a coffee costs 2 and a croissant costs 1. Two bills, two secrets, solved.\n\nThe locks of the quantum age are built from this puzzle, with one nasty twist."
-  },
-  {
-   "t": "num",
-   "id": "cafe",
-   "q": "In another café, 1 tea and 1 cake cost 7 euros, and 1 tea and 2 cakes cost 11. How much is a cake?",
-   "answer": 4,
-   "why": "One more cake adds 4 euros. Then a tea is 3. Two exact bills are enough, as long as one isn't just a multiple of the other.",
-   "hint": "Compare the two bills. What's the only difference?"
+   "h": "The forest in the mist",
+   "md": "How do you hide a key from someone who sees every pattern? Teo's answer: *don't make a pattern*.\n\nAt the edge of the valley there's a forest where the mist shifts everything by a step. Whatever you measure is *nearly* right. Even the glass dragon gets lost in it.\n\nHe'll build a lock out of a puzzle you could solve at school, by ruining it with a tiny bit of mist.",
+   "viz": "saga",
+   "opts": {
+    "scene": "mist"
+   }
   },
   {
    "t": "say",
-   "h": "The sloppy waiter",
-   "md": "Now the twist. The waiter is careless, and every bill may be *one euro too high or too low*.\n\nMonday's 3 may really be 2 or 4, and Tuesday's 5 may be 4 or 6. So one coffee, the difference, could cost anything from 0 to 4. The two errors have *added up*.\n\nWith more bills you can still find the prices that fit *all* the bills, give or take one euro. With two secret prices, that's easy.\n\nAnd with ordinary sums, enough bills would average the errors away.\n\nSo the real locks add one more twist: the sums go round a *clock*. With 500 secrets on a clock, nobody knows a practical way."
+   "h": "Two flasks",
+   "md": "Teo has two potions, red and blue. He won't say what a flask of each weighs. But he lets you use his scales:\n\n- 3 red and 5 blue flasks\n- 7 red and 2 blue flasks\n\nTwo readings, two unknowns. A minute's work.\n\nThe scales are round, like a clock with 17 marks, so they show only the remainder. That alone wouldn't stop you. But now the mist rolls in, and every reading may be *one mark off*. And Teo chooses each mixture at random and never repeats one, so you can't weigh the same thing ten times and take the average."
   },
   {
    "t": "play",
-   "h": "Find the secret pair",
-   "md": "The secret is two numbers, $a$ and $b$, from 0 to 16. Each square is one possible pair. Every bill you add rules out the pairs that don't fit.\n\nSums run on a 17-hour clock: past 16, they start again at 0.",
+   "h": "Weigh in the mist",
+   "md": "The secret is two weights, $a$ and $b$. Each square is a possible pair, and each weighing rules some out. First with clear scales, then in the mist.",
    "viz": "lwe-noise",
-   "goal": "Find the secret with exact bills, then with sloppy ones.",
-   "hint": "Keep adding equations. With exact bills it takes two. With sloppy ones it takes about four."
-  },
-  {
-   "t": "num",
-   "id": "count",
-   "q": "A secret is $n$ numbers, each from 0 to 16. For $n=2$ there are $17^2=289$ possible secrets. How many are there for $n=3$?",
-   "answer": 4913,
-   "why": "$17\\times17\\times17=4{,}913$. Each extra number multiplies the search by 17. With 500 numbers the count has over 600 digits.",
-   "hint": "Take the 289 pairs. For each one, the third number can take 17 values."
+   "goal": "Find both weights in clear air, then in the mist.",
+   "hint": "Keep weighing. In clear air it takes two, in the mist about four."
   },
   {
    "t": "say",
-   "h": "Small is easy, big is hopeless",
-   "md": "You won by checking all 289 pairs. Real keys hide more than 500 numbers, and then the count of possible secrets has hundreds of digits.\n\nChecking is out. Algebra is out too, because on a clock the errors pile up and can't be averaged away. This puzzle is called **learning with errors**.\n\nIt's the idea under ML-KEM, which already protects most of the human web traffic that Cloudflare, a large network, sees.",
+   "h": "From 2 flasks to 500",
+   "md": "With two flasks you simply try all 289 pairs. With 500, the number of combinations has hundreds of digits.\n\nWhat about algebra? In clear air, it solves 500 unknowns in no time. In the mist it destroys itself: each time you combine two weighings, their errors *add up*, and on round scales they soon cover every mark. After a few steps you're left with pure noise.\n\nA microscopic error turned a school exercise into something nobody can solve. This is **learning with errors**, and it already protects most of the human web traffic that Cloudflare, a large network, sees.",
    "deep": "Your phone gets round the noise because it *knows* the secret. It puts the secret into the equation, sees that the answer is off by a small amount, and drops the difference. Without the secret, the small error can't be told from any other number.\n\nTo send a bit, add half the clock (about 8 out of 17) to a noisy answer for a 1, and nothing for a 0. The owner subtracts their part and sees whether what's left is near 0 or near 8."
   },
   {
    "t": "say",
-   "h": "The same puzzle, as a map",
-   "md": "The café again, with bigger orders and exact bills. Monday: 4 coffees and 1 croissant. Tuesday: 1 coffee and 4 croissants.\n\nPut a dot on a map for every possible pair of prices, Monday's bill across and Tuesday's bill up. Coffee 2 and croissant 1 give bills of 9 and 6, so the dot is at $(9,6)$. One euro more on coffee moves it 4 across and 1 up. One more on the croissant moves it 1 across and 4 up.\n\nAll the dots form a *slanted grid*, a **lattice**. The sloppy waiter pushes you a little off a dot. Finding the prices means asking: which dot is the *nearest*?"
+   "h": "Why it's a forest",
+   "md": "Here's a beautiful change of view. Mark every *clear-air* set of readings as a tree. Because weights add up in regular steps, the trees stand in a perfect slanted grid, a **lattice**.\n\nThe mist leaves you standing a little way from a tree. Find the secret, and you've answered a simpler-sounding question: *which tree is the closest?*\n\nIn two dimensions you can see the answer. In 500, there's nothing to look at."
   },
   {
    "t": "play",
-   "h": "Good directions and bad ones",
-   "md": "The short green arrows and the long orange ones lead to exactly the same corners. Use each pair to find the corner nearest to the cross.",
+   "h": "Two sets of directions",
+   "md": "Teo isn't lost, because he has *good directions* for the forest: two short arrows. Everyone else gets two long ones. Both lead to exactly the same trees.",
    "viz": "lattice-round",
    "goal": "Drop the cross in five different places and compare the two guesses.",
    "hint": "Drag the cross somewhere new and let go, five times. Watch how far off the orange ring lands."
@@ -63,7 +51,7 @@
   {
    "t": "say",
    "h": "The short arrows are the key",
-   "md": "With short, square-ish arrows you count how many arrows fit each way, and round to whole numbers. With long, nearly parallel ones, a tiny rounding error throws you far away.\n\nSo publish the long arrows and keep the short ones. In two dimensions anyone can tidy the long pair back into a short one. In hundreds of dimensions, nobody knows how to do it in a reasonable time, not even with a quantum computer.",
+   "md": "With short arrows, you count steps, round to whole numbers, and there's your tree. With long, nearly parallel ones, a tiny rounding error throws you across the forest.\n\nThat's the lock: publish the long arrows and keep the short ones. In two dimensions you could tidy up the long pair. In hundreds, nobody knows how to do it in a reasonable time, not even with a quantum computer. And there's no rhythm in it that the glass dragon knows how to use.",
    "deep": "Tidying arrows is called **lattice reduction**. In two dimensions a method from around 1800 does it perfectly. In high dimensions the known methods either take exponential time or give arrows that are still too long, and the new standards are sized around the best of them.\n\nModern schemes don't literally hand out a long pair of arrows. They publish noisy equations, and the lattice appears when you try to solve them."
   },
   {
@@ -105,6 +93,16 @@
      "why": "The keys are longer: about 1,200 bytes against 32 for a modern curve. The switch costs something, and it's made anyway."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "The end of the saga, for now",
+   "md": "Look at what the valley has taught you. A sum that can't be undone. A secret agreed in public. A fingerprint that catches one swapped cup. A cave where nobody can count your steps. A signature that gives nothing away. And a lock made of mist.\n\nThose are most of the big ideas of public-key cryptography, the part that lets strangers trust each other.\n\nBrasa has asked for the short arrows. Teo said no.",
+   "viz": "saga",
+   "opts": {
+    "scene": "mist",
+    "line": "I only want to LOOK at the short arrows. As a friend. As a very large friend."
+   }
   }
  ],
  "recap": [
@@ -136,6 +134,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter eight, the finale: a lock made of mist. The café is gone, and the lattice is a forest."
+  },
   {
    "d": "2026-12-24",
    "t": "It now starts with a café bill that you can solve in your head, then spoils it with a sloppy waiter. The lattice became a city map."

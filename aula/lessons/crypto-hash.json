@@ -2,59 +2,50 @@
  "id": "crypto-hash",
  "track": "crypto",
  "title": "Fingerprints for anything",
- "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A thief swaps one cup in a hoard of a million coins. One short number catches him.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Did anyone change it?",
-   "md": "Bo sends Ana a contract of 200 pages. Did it arrive exactly as he wrote it? She could compare it with his copy, page by page, on the phone.\n\nOr each of them could boil the whole contract down to one short code and read that aloud. Same code, same contract.\n\nSuch a code is called a **hash**, a fingerprint of the document. Making one is easy. Making a *good* one isn't."
-  },
-  {
-   "t": "num",
-   "id": "toy",
-   "q": "Here's a homemade hash: add up the digits of a number and keep only the last digit of the total. What is the hash of 472?",
-   "answer": 3,
-   "why": "$4+7+2=13$, and the last digit is 3.",
-   "hint": "4 + 7 + 2, then drop the ten."
+   "h": "The missing cup",
+   "md": "Brasa sleeps on 1,204,331 coins and one golden cup. One night the Magpie swaps the cup for a painted copy.\n\nShe *knows* something is wrong. But her only list of the hoard is as long as the hoard, and the Magpie could have changed the list too.\n\nShe wants one short number for the *entire* hoard, short enough to keep in her head, which changes if anyone swaps a single coin. The dwarves sell such a thing. It's called a **hash**.",
+   "viz": "saga",
+   "opts": {
+    "scene": "hoard"
+   }
   },
   {
    "t": "ask",
-   "id": "bad",
-   "q": "Hash a number by adding its digits and keeping the last digit of the total. So 472 has the hash 3. Why is this a poor fingerprint?",
+   "id": "cheap",
+   "q": "To notice if a thief swaps anything in a hoard, someone proposes a cheap fingerprint: weigh the whole hoard and write down the total. Why is it useless against a clever thief?",
    "options": [
     {
-     "t": "Because one digit is too short to be written in a contract",
-     "why": "A short code is what we want. The trouble is how easy it is to cheat."
+     "t": "Weighing a big hoard takes far too long to do every night",
+     "why": "Too slow is a nuisance. This one fails even if weighing takes a second."
     },
     {
-     "t": "Because it's easy to find another number with the same hash",
-     "why": "Swap two digits and you have 274, also with hash 3. A cheat can change the document and keep the code. A good hash must make that hopeless.",
+     "t": "He can swap a cup for a copy that weighs exactly the same",
+     "why": "A cheat isn't an accident: he *aims*. A good hash must make it hopeless to build a different hoard with the same number.",
      "ok": true
     },
     {
-     "t": "Because you can't work out the number again from its hash",
-     "why": "That's fine, and even useful. A fingerprint isn't meant to contain the person."
+     "t": "The total doesn't tell you which of the coins was swapped",
+     "why": "Fair, but no short number can. Knowing *that* something changed is already worth a lot."
     }
    ]
   },
   {
-   "t": "say",
-   "h": "The real thing",
-   "md": "The hash that Bitcoin uses is called **SHA-256**. Give it a word or a whole film, and out come 256 **bits**, zeros and ones, always the same number of them.\n\nThey're usually written as 64 characters, each a digit or a letter from a to f.\n\nThe same input always gives the same hash. But what happens if you change one comma?"
-  },
-  {
    "t": "play",
-   "h": "Try to fool it a little",
-   "md": "This is the real SHA-256, running on your phone. The 256 squares are the bits of the fingerprint. Change one character and see how many of them flip.\n\nCould a tiny edit slip through almost unnoticed? Try, but don't expect to win.",
+   "h": "Try the dwarves' version",
+   "md": "This is **SHA-256**, the real one, the hash that Bitcoin uses. It turns anything, from a word to a film, into 256 bits.\n\nTry to do what the Magpie does: make a change so small that the fingerprint hardly moves.",
    "viz": "hash-lab",
    "goal": "Try five different edits and look at how many bits change.",
    "opts": {
     "mode": "avalanche"
    },
-   "hint": "Swap a letter, add a full stop, change 10 to 11. Pause after each edit so that it counts. Any five versions will do."
+   "hint": "Swap a digit, add a full stop, change 1 cup to 2 cups. Pause after each edit so that it counts. Any five versions will do."
   },
   {
    "t": "ask",
@@ -78,19 +69,19 @@
   },
   {
    "t": "say",
-   "h": "Why nobody has seen a repeat",
-   "md": "There are endless documents and only so many fingerprints, so some documents *must* share one. Yet nobody has ever found such a pair for SHA-256.\n\nThere are $2^{256}$ fingerprints, about a 1 with 77 zeros. Matches turn up sooner than you'd think: among only 23 people, two are likely to share a birthday. Even so, finding *any* two documents that match would take about $2^{128}$ tries. All of Bitcoin's miners together would need about ten billion years.\n\nIt isn't proved, though. An older hash, SHA-1, was broken in 2017.",
+   "h": "The pigeons that nobody sees",
+   "md": "There are endless possible hoards and only $2^{256}$ fingerprints. So some *must* share one. Two pigeons, one hole.\n\nAnd yet nobody has ever caught a pair. You'd expect to need about $2^{128}$ tries. All of Bitcoin's miners together would take around ten billion years.\n\nThat's a strange kind of safety. The disaster *exists*. It's just lost in a space too big to search. And no one has proved there's no shortcut: an older hash, SHA-1, fell in 2017.",
    "deep": "Why $2^{128}$ and not $2^{256}$? With $n$ files you have $\\frac{n(n-1)}{2}\\approx\\frac{n^2}{2}$ pairs, and any pair could match. So a match becomes likely when $n^2$ is about $2^{256}$, which means $n\\approx2^{128}$. The same count explains why 23 people are enough for an even chance of a shared birthday.\n\nThe SHA-1 attack took about 9 quintillion computations, far fewer than the $2^{80}$ that guessing would need. That gap is what \"broken\" means."
   },
   {
    "t": "say",
-   "h": "Turn it into a lottery",
-   "md": "Because nobody can steer a hash, a *rare* one is like a winning ticket: you only get it by trying many times.\n\nAnd here's the lovely part. Finding it takes thousands of tries, but *checking* it takes one. So a rare hash is proof that somebody did a lot of work.\n\nEach character of a hash is one of 16 symbols. So one hash in 16 starts with a zero, and one in $16\\times16=256$ starts with two."
+   "h": "Dragon money",
+   "md": "The neighbouring dragons want to use coins without trusting each other, or a king, to keep the accounts. So they carve every payment on stone tablets, open to all.\n\nBut who gets to carve the next one? If it's free, a cheat could carve a thousand false tablets before lunch.\n\nBrasa has an idea: **make it expensive**. A tablet only counts if its fingerprint starts with a row of zeros. Nobody can *aim* for that. You can only change a scribble in the corner and try again."
   },
   {
    "t": "play",
-   "h": "Mine something",
-   "md": "The message ends in a number that you may change freely. Each change gives a completely new hash. Hunt for one that starts with zeros.",
+   "h": "Carve a tablet",
+   "md": "The *note* number is the scribble in the corner. Every change gives a new hash. Hunt for zeros.",
    "viz": "hash-lab",
    "goal": "Find one zero, watch the computer find two, then work out how many tries three zeros need.",
    "opts": {
@@ -99,18 +90,18 @@
    "hint": "A character has 16 possible values. Three zeros in a row: one try in how many?"
   },
   {
-   "t": "num",
-   "id": "tries",
-   "q": "Each character of a hash is one of 16 symbols, all equally likely. On average, how many tries does it take to find a hash that starts with 4 zeros?",
-   "answer": 65536,
-   "why": "$16^4=65{,}536$. Each extra zero makes the search 16 times longer, but *checking* the result still takes a single hash. Hard to make, instant to check.",
-   "hint": "One zero takes 16 tries on average, two take $16\\times16$…"
+   "t": "say",
+   "h": "That's Bitcoin",
+   "md": "You've just mined. The scribble is called the **nonce**, the tablet is a **block**, and anyone can check your work with *one* hash. Every 2,016 blocks the network adjusts how rare the hash must be, so that blocks keep coming about every ten minutes, however many machines join.\n\nOne more touch, and it's the clever one. Each tablet carries the *fingerprint of the one before*. The Magpie doesn't know that yet.",
+   "deep": "Bitcoin hashes each block's 80-byte header with SHA-256 *twice*. The header holds the previous block's hash, a single hash that sums up all the payments, a time, the target and the spare number, called the **nonce**. Because the header sums up the payments, miners hash only 80 bytes however many payments there are."
   },
   {
-   "t": "say",
-   "h": "That lottery is Bitcoin mining",
-   "md": "Think of a notebook of payments, with a seal at the bottom of every page. A miner takes a page, or **block**, of payments, adds a spare number and hashes, over and over, until the result falls below a target. That's much like demanding many zeros at the front.\n\nEvery 2,016 blocks the network adjusts the target so that blocks keep taking about ten minutes in the long run, however many machines join.\n\nEach block also contains the hash of the one before. Change an old payment and its block's fingerprint changes, so the next block no longer points to it.",
-   "deep": "Bitcoin hashes each block's 80-byte header with SHA-256 *twice*. The header holds the previous block's hash, a single hash that sums up all the payments, a time, the target and the spare number, called the **nonce**. Because the header sums up the payments, miners hash only 80 bytes however many payments there are."
+   "t": "play",
+   "h": "The Magpie strikes",
+   "md": "Five real tablets, chained by their SHA-256 fingerprints. Two zeros make a tablet valid. Nuria paid the ravens 2 coins. The Magpie wants it to say something else. (He'd need Nuria's signature as well, but that's chapter five. Today he only fights the stone.)",
+   "viz": "tablet-chain",
+   "goal": "Let him cheat, then repair every tablet he breaks.",
+   "hint": "Press the button, then re-carve tablet after tablet."
   },
   {
    "t": "ask",
@@ -133,24 +124,14 @@
    ]
   },
   {
-   "t": "ask",
-   "id": "tamper",
-   "q": "Someone wants to undo their own Bitcoin payment, in a block that already has 100 more on top of it. What would they have to do?",
-   "options": [
-    {
-     "t": "Redo the work for that one block, then slot it back in",
-     "why": "Its new hash wouldn't match the one stored in the following block, so the chain would break right there."
-    },
-    {
-     "t": "Redo that block and the 100 after it, faster than new ones appear",
-     "why": "Every block carries the previous hash, so the change breaks all that follow. And the rest of the network keeps adding blocks meanwhile. That's why older payments are safer.",
-     "ok": true
-    },
-    {
-     "t": "Find a different payment that has the same fingerprint as this one",
-     "why": "That would work, and it's precisely what nobody knows how to do with SHA-256."
-    }
-   ]
+   "t": "say",
+   "h": "Case closed",
+   "md": "Now you know what he was up against. To change one old payment, he'd have to re-carve that tablet and *every* one after it, faster than all the other dragons together keep adding new ones.\n\nSo nobody guards the tablets. No king, no bank, no lock. The past is protected by the sheer work piled on top of it.\n\nThe cup, by the way, was in his nest.",
+   "viz": "saga",
+   "opts": {
+    "scene": "hoard",
+    "line": "One number. For the WHOLE hoard. I check it before bed. I've never slept better."
+   }
   }
  ],
  "recap": [
@@ -177,6 +158,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Chapter three: a stolen cup, and a chain of real tablets that crack when the Magpie cheats."
+  },
   {
    "d": "2026-12-24",
    "t": "Starts with a contract and a homemade hash that you break yourself. The real SHA-256 comes after you know what it has to resist."

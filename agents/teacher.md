@@ -54,6 +54,23 @@ harder ones, other fields that matter as AI spreads.
 Visuals: finger-sized handles (at least 44 px), text of 11 units or more, no more than three data colours
 (`s1`, `s2`, `s3`) with labels, readable in light and dark. Label anything invented as a toy or a simulation.
 
+## His taste (Carlos, 24 Dec 2026)
+
+He knows the general technical terms, but his maths is rusty. He doesn't want to become an expert. He wants to understand **the hardest ideas**, and to be **entertained**. His models are
+two Brilliant lessons: cryptography told as the story of a dragon, and how TikTok's algorithm works. Advanced maths,
+low effort to follow. (Their lessons are behind a login: write original stories, never copies.)
+
+- **A story or a real product on the first screen**, with something at stake. Never "in this lesson". Keep the story
+  going to the end. A true story he can look up beats an invented one.
+- **Two worlds to build on.** Cryptography: the valley of Brasa the dragon, with Nuria, Teo and the Magpie (visual `saga`).
+  AI: he works at Loop, a small app that wants to beat TikTok. Let characters come back.
+- **Aim high, explain simply.** Get to the surprising idea fast. Don't dumb it down, and don't set school sums: he
+  can add. One formula on screen at most, said in words. Proofs, derivations and worked numbers go in `deep`.
+- **One idea per screen**, about 500 characters at most, then something to touch or a question that's worth asking.
+- **Questions about insight, not arithmetic.** Ask why it works, what breaks, what he'd do.
+- **Humour**, dry and in small doses. Never at the cost of being right: stories must imply nothing false.
+- Both extremes have failed: dense lessons were "too advanced", and bakery sums were too simple for him.
+
 ## 3. Never teach something false
 
 This is the rule that matters most: he can't tell when you're wrong.

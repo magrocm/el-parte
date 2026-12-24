@@ -2,20 +2,20 @@
  "id": "phys-entropy",
  "track": "physics",
  "title": "Why time only runs one way",
- "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
- "minutes": 9,
- "version": 4,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "Nothing in physics forbids a shattered screen from mending itself. So why doesn't it?",
+ "minutes": 7,
+ "version": 5,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "A film you can't tell is reversed",
-   "md": "Film two billiard balls colliding and play it backwards. Nobody can tell. The laws of motion have no preferred direction of time.\n\nNow film an egg breaking. Everyone can tell. Yet an egg is only a great many particles, each obeying those same reversible laws. Where does the arrow come from?"
+   "h": "The missing undo button",
+   "md": "Your phone hits the floor and the screen shatters. Every splinter obeyed the laws of physics perfectly.\n\nHere's the scandal: those laws work *just as well backwards*. Film two billiard balls colliding, reverse the film, and no physicist can tell. So nothing in the laws forbids the splinters from jumping up, joining hands and landing in your palm.\n\nWhy has nobody ever seen it? Where does physics hide the arrow of time?"
   },
   {
    "t": "play",
-   "h": "Let the gas out",
-   "md": "All the particles start on the left. Remove the wall and watch the curve. Then press **Reverse time**, which flips every speed exactly.",
+   "h": "Press rewind",
+   "md": "A gas is locked in the left half of a box. Take away the wall, let it spread, and then do what nature never does: reverse every speed *exactly*.",
    "viz": "gas-box",
    "goal": "Remove the wall, let it mix, then reverse time and see where they end up.",
    "hint": "After the wall is gone, wait a few seconds, then press Reverse time and let it run to the end."
@@ -43,20 +43,12 @@
   },
   {
    "t": "say",
-   "h": "Count the ways",
-   "md": "Let's count, starting small. Two particles, A and B. Each can be on the left or on the right:\n\n- both left: **1** way\n- one on each side: **2** ways (A left and B right, or the reverse)\n- both right: **1** way\n\nFour arrangements, all equally likely. \"Mixed\" is already twice as common as \"all on the left\". Every particle you add doubles the number of arrangements."
-  },
-  {
-   "t": "num",
-   "id": "three",
-   "q": "Three particles can each be on the left or on the right. How many arrangements are there in all?",
-   "answer": 8,
-   "why": "$2\\times2\\times2=8$. Only one of them has all three on the left.",
-   "hint": "Two choices for each particle."
+   "h": "It isn't forbidden. It's outvoted.",
+   "md": "Two particles, left or right: four arrangements, one of them \"all on the left\". With ten, it's one in 1,024. Each particle doubles the ways to be a mess, and there's still only *one* way to be perfectly tidy.\n\nSo time's arrow isn't a force. It's an *election*, in which disorder has nearly all the votes."
   },
   {
    "t": "play",
-   "h": "How soon does it become hopeless?",
+   "h": "When does \"unlikely\" become \"never\"?",
    "md": "Each bar counts the arrangements with that split between left and right. The orange one, all on the left, is always a single arrangement. Watch what happens to the others.",
    "viz": "left-count",
    "goal": "Find the smallest number of particles that makes \"all on the left\" rarer than one in a million.",
@@ -64,22 +56,14 @@
   },
   {
    "t": "say",
-   "h": "Entropy is a count",
-   "md": "That's the whole secret of the arrow of time. Nothing *pushes* a gas to spread out. There are simply far more ways to be spread out than to be gathered in a corner.\n\nLudwig Boltzmann gave the count a name. If a situation can be arranged in $W$ ways, its **entropy** is\n\n$$S=k\\ln W$$\n\nThe $\\ln$ is a logarithm, which turns a giant number into a manageable one. The $k$ only sets the units. More ways, more entropy. And in anything big enough to see, the total entropy never goes down.",
+   "h": "On his gravestone",
+   "md": "Ludwig Boltzmann gave the count a name. If a situation can be arranged in $W$ ways, its **entropy** is\n\n$$S=k\\ln W$$\n\nMany of his colleagues didn't believe in atoms, let alone in counting them. Today the formula is carved on his grave in Vienna (with *log* in place of ln).\n\nRead it like this: *things drift towards what can happen in more ways*. Coffee cools, rooms get messy, phones break and don't unbreak. Count *everything* involved, and at any size you can see, the total never goes down.",
    "deep": "Why the logarithm? Put two boxes side by side. The number of arrangements *multiplies*, $W_1W_2$, but we want entropy to *add*, the way volume does. The logarithm is the function that turns products into sums: $\\ln(W_1W_2)=\\ln W_1+\\ln W_2$. The constant $k$ (Boltzmann's) only sets the units."
-  },
-  {
-   "t": "num",
-   "id": "ten",
-   "q": "With 10 particles that move at random between two halves of a box, one snapshot in how many shows all of them in the left half?",
-   "answer": 1024,
-   "why": "$2^{10}=1024$. With 10 you'd see it if you were patient. With 100, one in about $10^{30}$. A glass of air holds more than $10^{21}$ particles.",
-   "hint": "Two choices for each particle: $2\\times2\\times2\\cdots$"
   },
   {
    "t": "ask",
    "id": "fridge",
-   "q": "The total entropy, or disorder, of anything big enough to see never goes down. A fridge makes its inside colder and more orderly. Does it break that rule?",
+   "q": "Count everything involved, and total entropy (disorder) never goes down at any size you can see. A fridge makes its inside colder and more orderly. Does it break that rule?",
    "options": [
     {
      "t": "Yes, but only by a little",
@@ -98,8 +82,8 @@
   },
   {
    "t": "say",
-   "h": "The smallest possible price of forgetting",
-   "md": "In 1961 Rolf Landauer joined entropy to computing. Erasing one bit merges two possibilities into one, so the lost entropy must go somewhere, as heat:\n\n$$E \\ge kT\\ln 2$$\n\n$T$ is the temperature. At room temperature that is about $3\\times10^{-21}$ joules.\n\nToday's chips use far more than that for each operation. The gap says that this limit leaves a lot of room for cheaper computing, and with data centres competing for electricity, that room matters."
+   "h": "Delete one photo",
+   "md": "One more thing, about the phone. Delete a photo. How much heat *must* that cost, even for a perfect phone from the year 3000?\n\nIt sounds like a silly question. In 1961 Rolf Landauer answered it. Erasing a bit turns two possible pasts into one. The lost entropy has to go somewhere, and it leaves as heat: at least\n\n$$kT\\ln 2$$\n\nfor each bit. It's a ridiculously small amount, and real chips use far more. But it isn't zero.\n\nForgetting has a price, and the universe always collects."
   }
  ],
  "recap": [
@@ -116,6 +100,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Opens with a shattered phone and the scandal behind it. The counting drill became one line."
+  },
   {
    "d": "2026-12-24",
    "t": "You now count the arrangements of two and then three particles by hand, so the formula arrives as the name of something you've already done."

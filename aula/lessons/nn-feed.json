@@ -1,0 +1,148 @@
+{
+ "id": "nn-feed",
+ "track": "neural",
+ "title": "How the feed knows you",
+ "hook": "You've just been hired to beat TikTok. A new user opens the app, and you know nothing about her.",
+ "minutes": 9,
+ "version": 1,
+ "updated": "2026-12-24T16:57:58Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Your first day at Loop",
+   "md": "You've just been hired by **Loop**, a small app that wants to beat TikTok. Your boss puts a phone on the table.\n\n\"A new user opens the app. We know *nothing* about her. In ten minutes we must know her better than her sister does. She won't fill in a form, and if she's bored for eight seconds she's gone.\n\nYou have millions of videos. Which one do you show her?\""
+  },
+  {
+   "t": "play",
+   "h": "Be the user",
+   "md": "Before you build one, feel one. Decide what kind of person you are today: a thrill-seeker, a lover of calm things, a science nerd. Then swipe *honestly* and watch the map.",
+   "viz": "feed-sim",
+   "goal": "Let the feed guess your swipe right four times in a row.",
+   "hint": "Pick one taste and stick to it. If you change your mind all the time, it can't follow, and neither could TikTok."
+  },
+  {
+   "t": "say",
+   "h": "What just happened",
+   "md": "Nobody told the machine what \"funny\" is. Three things did the work:\n\n1. Every video is a **point** on a map, a list of numbers.\n2. You are an **arrow** on the same map.\n3. The guess is how well the two *line up*: their dot product.\n\nAfter every swipe it turned your arrow, towards what you watched or away from what you didn't, and more sharply when it was surprised. That's *gradient descent*, one swipe at a time.\n\nYou never said who you were. You just moved your thumb.",
+   "deep": "The guess is $p=\\sigma(3\\,w\\cdot v+b)$, where $v$ is the video, $w$ is you, and $\\sigma$ squeezes any number into a chance between 0 and 1. After a swipe $y$ (1 for watched, 0 for not), the toy does $w\\leftarrow w+0.55\\,(y-p)\\,v$. The bigger the surprise, the bigger the turn. The $b$ stands for how readily you watch anything at all, and it gets nudged too. This is **logistic regression**, trained live."
+  },
+  {
+   "t": "ask",
+   "id": "map",
+   "q": "In a small demo, a person placed each video on a map of tastes: silly, calm, curious… With millions of new videos a day, how do real systems place them?",
+   "options": [
+    {
+     "t": "An army of people watches them all and fills in the numbers",
+     "why": "There aren't enough people. And they'd choose the *wrong* axes, because we don't know what really separates tastes."
+    },
+    {
+     "t": "The map is learned from who watches what, with no labels",
+     "why": "If the same people finish two videos, the two must be close. Do that for everyone at once, and the map draws itself. Often nobody can say what an axis means.",
+     "ok": true
+    },
+    {
+     "t": "The app reads the hashtags, which describe the video well",
+     "why": "They help with a brand-new video. But people tag badly, and lie to get views."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "The map draws itself",
+   "md": "Imagine a giant table: a row for each user, a column for each video, and in each cell whether they watched it. Nearly every cell is *empty*.\n\nNow ask for a few numbers per user and a few per video, so that multiplying them fills in the cells you know. Then use them to *predict* the empty ones.\n\nThis is **matrix factorization**. It became famous in 2006, during a contest to improve Netflix's recommendations. Your taste, squeezed into a short list of numbers, by comparing you with strangers.",
+   "deep": "If $R$ is the table of users by videos, look for $R\\approx U V^{T}$, where each row of $U$ is a user and each row of $V$ a video, with perhaps a few hundred numbers each. You train on the known cells only, by gradient descent. Modern systems replace the plain product with neural networks that also take in the time of day, the last videos you saw, the sound and so on, but the core is still two arrows that should line up."
+  },
+  {
+   "t": "ask",
+   "id": "reward",
+   "q": "The first version of your video feed learns to get *clicks*. Clicks soar, and a month later people are leaving. What did it learn?",
+   "options": [
+    {
+     "t": "It learned to show the same kind of video again and again",
+     "why": "That can happen as well, but it wouldn't explain why clicks went up so much."
+    },
+    {
+     "t": "It learned shock titles and faces that disappoint once opened",
+     "why": "It gave you exactly what you asked for. In 2016 YouTube's engineers explained that they rank by *expected watch time*, because ranking by clicks favours clickbait. The number you choose to maximise **is** the product.",
+     "ok": true
+    },
+    {
+     "t": "It learned nothing: clicks are too random to learn from",
+     "why": "It learned very well. That was the problem."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Loop's servers are on fire",
+   "md": "It works, you launch, and at nine in the evening everything goes down. You're scoring *millions* of videos every time a thumb moves.\n\nYouTube described its way out in 2016, a **funnel**: a quick, rough model picks a few hundred candidates out of millions, and a slow, careful one ranks those.\n\nAnd TikTok? It hasn't published its recipe, but it has said what counts. Finishing a long video weighs a lot, your country or phone little, and a creator's followers aren't a direct factor. That's why a nobody can go viral overnight."
+  },
+  {
+   "t": "play",
+   "h": "The bubble problem",
+   "md": "New trouble. Your feed finds something she likes, and shows it for ever. It never discovers that she'd *love* something else. Show random videos all the time, on the other hand, and you waste what you know.\n\nHow often should you gamble?",
+   "viz": "explore-feed",
+   "goal": "Try both extremes, then find a setting where people enjoy at least 69% of their videos.",
+   "hint": "Try 0%, try 100%, then look in between, much nearer to one end."
+  },
+  {
+   "t": "say",
+   "h": "Explore or exploit",
+   "md": "The best answer is usually *a little, always*. That's why, now and then, your feed throws in something odd and watches what you do. TikTok says so openly: it adds videos outside your known interests on purpose.\n\nThis dilemma is everywhere. Go back to the restaurant you love, or try the new one? Stay in a job, or look around? Doctors face it in trials, and engineers call it the **multi-armed bandit**, after a row of slot machines."
+  },
+  {
+   "t": "ask",
+   "id": "loop",
+   "q": "A user watches three sad videos in a row, late at night. The feed shows her more. She watches those too. What is the feed really measuring?",
+   "options": [
+    {
+     "t": "What she wants, since she could have stopped at any time",
+     "why": "It measures what she *does* in that moment. Ask her tomorrow what she'd have liked to watch, and you may get another answer."
+    },
+    {
+     "t": "What holds her now, which isn't the same as what she wants",
+     "why": "And there's a loop: what it shows changes what she watches, which changes what it shows. The data isn't a mirror of her taste any more. It's partly the feed's own echo.",
+     "ok": true
+    },
+    {
+     "t": "Only noise: three videos are far too few to learn from",
+     "why": "You saw how few swipes it needed. Three strong signals are plenty to tilt a feed."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "You are an arrow, each video is a point, and the feed predicts how well they line up.",
+  "The map isn't drawn by people. It comes from who watches what.",
+  "What you choose to maximise is what you get: clicks, watch time, or something better.",
+  "Always explore a little, or you'll be stuck with the first thing that worked."
+ ],
+ "sources": [
+  {
+   "name": "TikTok: How TikTok recommends videos #ForYou (2020)",
+   "url": "https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you",
+   "what": "What TikTok itself says"
+  },
+  {
+   "name": "Covington and others: Deep Neural Networks for YouTube Recommendations (2016)",
+   "url": "https://research.google.com/pubs/archive/45530.pdf",
+   "what": "The funnel, and why watch time beats clicks"
+  },
+  {
+   "name": "Wikipedia: Matrix factorization",
+   "url": "https://en.wikipedia.org/wiki/Matrix_factorization_(recommender_systems)",
+   "what": "The idea and its Netflix history"
+  },
+  {
+   "name": "Wikipedia: Multi-armed bandit",
+   "url": "https://en.wikipedia.org/wiki/Multi-armed_bandit",
+   "what": "Explore or exploit, with the maths"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

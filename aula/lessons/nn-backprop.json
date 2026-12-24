@@ -2,67 +2,41 @@
  "id": "nn-backprop",
  "track": "neural",
  "title": "Blame, sent backwards",
- "hook": "One sweep tells a billion weights how much each of them was at fault.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A user leaves. A billion knobs had a say in it. Who's to blame?",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Too many rolls",
-   "md": "An order for 3 trays comes into the bakery. Ana doubles it, to be safe. Bo turns each tray into 4 rolls. Out come $3\\times2\\times4=24$ rolls, and the customer wanted fewer.\n\nWho should change what they do? Shouting at both of them equally would be unfair, because one of the two has more influence on the result.\n\nTraining a neural network is this problem, with a billion cooks."
+   "h": "Who lost the user?",
+   "md": "Midnight at Loop. Your feed showed Marta a video about knitting. She closed the app and hasn't come back.\n\nThe decision went through a network with a *billion* knobs. Each one had a tiny say in it. Your boss wants to know, for every single one, **how much was it to blame?**\n\nYou could nudge each knob, rerun everything and see if it helps. At ten reruns a second, that's *three years* for one lost user."
   },
   {
    "t": "play",
-   "h": "Nudge one cook at a time",
-   "md": "Raise Ana's number by 1 and see how many more rolls come out. Then do the same with Bo.",
+   "h": "A chain of two",
+   "md": "Start tiny. A signal of 3 goes through two of Loop's knobs, ×2 and then ×4, and comes out as 24. Raise each knob by 1. Which has more power over the result?",
    "viz": "two-cooks",
    "goal": "Find out who has more influence."
   },
   {
    "t": "say",
-   "h": "Why Ana counts for more",
-   "md": "When Ana's 2 becomes a 3, what comes *in* to her, the 3, counts once more. Then Bo multiplies it by 4. So the change is $3\\times4=12$.\n\nWhen Bo's 4 becomes a 5, what comes in to *him*, the 6, counts once more. Nobody comes after him. So the change is 6.\n\nInfluence = what comes **in** × everything that comes **after**."
-  },
-  {
-   "t": "num",
-   "id": "cooks",
-   "q": "An order of 5 goes through two cooks. The first multiplies by 3, the second by 2. If the first cook's number goes up by 1, how much does the final result go up?",
-   "answer": 10,
-   "why": "What comes in is 5, and what comes after multiplies by 2: $5\\times2=10$. Check: $5\\times4\\times2=40$, against $5\\times3\\times2=30$.",
-   "hint": "What comes in, times what comes after."
-  },
-  {
-   "t": "say",
-   "h": "From cooks to weights",
-   "md": "In a neural network the cooks are called **weights**. A model multiplies numbers by its weights, passes them on, and gives an answer. If the answer is too high or too low, each weight gets its share of **blame**: how much a small nudge to it would change the result.\n\nReal networks have many paths that split and join. Take the smallest one."
-  },
-  {
-   "t": "say",
-   "h": "A kitchen with two paths",
-   "md": "An order of 1 goes to *two* kitchens at once.\n\n- Top: ×2, then ×3, which gives 6\n- Bottom: ×1, then ×1, which gives 1\n\nTogether, 7. But 6 was wanted: 1 too many. Who has the most influence?\n\nThe first cook at the top: 1 comes in, and ×3 comes after. Influence $1\\times3=3$. The second cook at the top: 2 come in, and nobody comes after. Influence 2. Both cooks at the bottom: 1.\n\nSo it's the first cook at the top."
+   "h": "Power = what comes in × what comes after",
+   "md": "The first one is twice as powerful, for a reason worth remembering:\n\n- it *receives* 3, and everything after multiplies by 4: $3\\times4=12$\n- the second receives 6, and nothing comes after: 6\n\nA knob is powerful if something **big flows into it** and if what it does gets **amplified downstream**."
   },
   {
    "t": "play",
    "h": "Find the culprit",
-   "md": "Now you. The first network is the kitchen you've just seen, and then come new ones. Each line multiplies by its weight, and the last circle adds up what arrives. The answer is always 1 too high.\n\nTap the weight with the most influence. Watch out for minus signs: they change the direction, not the size.",
+   "md": "A small network with two paths that join. The answer came out 1 too high. Which knob had the most influence? Tap it. Minus signs change the direction, not the size.",
    "viz": "blame-net",
    "goal": "Name the most guilty weight in two networks in a row.",
    "hint": "For each weight: what comes in, times what comes after it. A minus sign doesn't make a number small."
   },
   {
    "t": "say",
-   "h": "The trick: start at the end",
-   "md": "For the *last* weights, nothing comes after, so their blame is easy. For the ones before them, \"everything after\" has *just been worked out*. So go backwards and reuse it:\n\n$$\\text{blame}=\\text{input}\\times\\text{blame at its output}$$\n\nThis is **backpropagation**. One sweep, from the end to the start, gives every weight its blame, even if there are a billion.",
+   "h": "The trick worth billions",
+   "md": "To know a knob's power you need \"everything that comes after\". For the *last* layer that's easy: nothing does. For the one before, it's the layer you've just done.\n\nSo start at the **end** and walk backwards, reusing every result:\n\n$$\\text{blame}=\\text{input}\\times\\text{blame at its output}$$\n\nOne walk through the network, and all billion knobs know their share. Not a billion reruns: *about the cost of a few*.\n\nThis is **backpropagation**. Without it there's no ChatGPT, no AlphaFold and no face unlock.",
    "deep": "In your game the error was simply the miss, so blame started at 1. Real training usually *squares* the miss: $L=(y-t)^2$, where $y$ is the answer and $t$ the right one. Then the slope at the end is $\\frac{dL}{dy}=2(y-t)$, and a miss of 1 starts the blame at 2.\n\nIf $y=w_3h_1+w_4h_2$, then $\\frac{dL}{dw_3}=2h_1$, and the blame passed on to $h_1$ is $2w_3$. If $h_1=w_1x$, then\n\n$$\\frac{dL}{dw_1}=2w_3\\times x$$\n\nWhen something feeds several places, add up the blame that comes back from each."
-  },
-  {
-   "t": "num",
-   "id": "rule",
-   "q": "In backpropagation, \"blame\" is how fast the error changes when you nudge a number. The number 4 comes into a weight, and the blame at that weight's output is −3. What is the weight's own blame?",
-   "answer": -12,
-   "why": "$4\\times(-3)=-12$. It's negative, so raising this weight would *lower* the error. Training will turn it up.",
-   "hint": "Input times the blame at the output. Mind the sign."
   },
   {
    "t": "ask",
@@ -86,15 +60,15 @@
   },
   {
    "t": "play",
-   "h": "Send it back fifty layers",
-   "md": "Whisper a story through fifty people. If each one tells a little less of it, nothing arrives. If each one exaggerates a little, a monster arrives.\n\nBlame travels the same way through the **layers** of a deep network, multiplied at each one. Here the factor is the same each time. Each grid line is a thousand times the one below.",
+   "h": "The whisper problem",
+   "md": "For decades it worked on paper and failed in deep networks. Play fifty rounds of the whispering game: if each person tells a little less, nothing arrives. If each exaggerates a little, a monster arrives.\n\nBlame is multiplied at every layer on its way back. How close to 1 must the factor be to survive fifty?",
    "viz": "blame-chain",
    "goal": "With all 50 layers, find a factor below 1 and one above 1 that still bring usable blame (0.1 to 10) to the first layer.",
    "hint": "Set the layers to 50 first. Then see how far from 1.00 the factor can go."
   },
   {
    "t": "say",
-   "h": "Why depth was so hard",
+   "h": "A motorway for blame",
    "md": "At 50 layers a factor of 0.80 leaves the first layer with about a hundred-thousandth of the blame. It barely learns. At 1.20 it gets thousands of times too much. These are called **vanishing** and **exploding gradients** (*gradient* is the usual word for all this blame).\n\nPart of the cure is a shortcut: each layer *adds* its work to what came in and doesn't replace it. Blame then has a path back with a factor of exactly 1. The big language models are built this way.",
    "deep": "With a shortcut, a layer computes $y=x+f(x)$. Its slope is $1+f'(x)$. Even if $f'(x)$ is close to 0, the factor stays close to 1. These are called **residual connections**. Careful starting weights and rescaling the numbers inside each layer help too.\n\nThe real picture is messier than one factor per layer: blame is a long list of numbers, and each layer multiplies it by a grid of them."
   },
@@ -117,12 +91,16 @@
      "why": "A neighbour fed by a different number can still get blame. Only the weights fed by this 0 get none."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "One o'clock in the morning",
+   "md": "The report is on your boss's desk. A billion knobs, each with its share of the blame for Marta's knitting video, in one sweep. Most get a turn too small to notice. A few get a bigger one.\n\nTomorrow Loop will show her something slightly different. And after the next million swipes, by a million people, it'll be a different feed altogether.\n\nMarta comes back on Thursday. She watches a skateboarding dog to the end. Nobody told the machine to try it."
   }
  ],
  "recap": [
-  "Influence = what comes in × everything that comes after.",
-  "For a weight, that influence on the error is its blame, or gradient.",
-  "Work from the end to the start and reuse each result: one sweep serves every weight.",
+  "A knob's power: what flows into it × how much gets amplified after it.",
+  "Work from the end to the start and reuse each result: one sweep gives every weight its blame.",
   "Many factors in a row can vanish or explode. Shortcuts give blame a path with a factor of 1."
  ],
  "sources": [
@@ -133,6 +111,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Midnight at the startup: a user is gone and a billion knobs are suspects. The point, reuse from the end, now stands out."
+  },
   {
    "d": "2026-12-24",
    "t": "Starts in a bakery with two cooks, where you can work out the blame in your head. The rule comes from there."

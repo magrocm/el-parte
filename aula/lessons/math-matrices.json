@@ -2,78 +2,63 @@
  "id": "math-matrices",
  "track": "math",
  "title": "Machines that move space",
- "hook": "A grid of numbers is a movement: it turns, stretches and leans everything at once.",
- "minutes": 8,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "A face filter puts the glasses on wrong. Four numbers can fix it, and they also run AI.",
+ "minutes": 7,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Four numbers that move everything",
-   "md": "Turn a photo. Lean a word into italics. Mirror a selfie. Your phone does all three with the same tool: a small grid of numbers called a **matrix**.\n\nIt has to move every point of the picture, and there are millions. Yet four numbers are enough. How can four numbers know where a million points should go?"
-  },
-  {
-   "t": "say",
-   "h": "Directions to a point",
-   "md": "Tell a friend how to reach a café: *3 blocks east, 2 blocks north*. Two numbers, and they'll find it.\n\nNow suppose the city is redrawn overnight. One block east now takes you somewhere else, and so does one block north, all over the city in the same way. Your directions still work! Your friend takes 3 of the *new* east steps and 2 of the *new* north ones.\n\nSo to move the whole city you only need to say where *two* steps go."
+   "h": "The bug in the glasses",
+   "md": "Friday, six in the evening, at Loop. The new filter puts glasses on people's faces. When someone tilts their head, the glasses lean *the wrong way*. Ten thousand people are laughing at it, and not in the way you'd planned.\n\nThe filter has thousands of points. It runs sixty times a second. And whoever wrote it has left you just this: a few grids of numbers.\n\nA grid like that is a **matrix**. Four numbers move every point of the picture. To fix the bug, you need to know how four numbers can do that."
   },
   {
    "t": "play",
-   "h": "Move the grid",
-   "md": "Drag the two arrows. Everything else follows. The dashed F shows where the solid one should end up.",
+   "h": "Drive a matrix",
+   "md": "Drag the two arrows. The whole picture follows, and the four numbers in the corner change with you. The dashed F shows where the solid one should be.",
    "viz": "matrix-bend",
    "goal": "Match the dashed F.",
    "hint": "The foot of the F's stem stays put. Its stem runs along the *up* arrow and its bars along the *right* arrow. Where must each one point?"
   },
   {
    "t": "say",
-   "h": "Why two arrows are enough",
-   "md": "Every place is so many steps right and so many up. So once you know where *one* step right and *one* step up land, you know everything.\n\nWe write a place as (across, up). In the puzzle, one step right had to land on $(0,1)$: nothing across, one up. One step up had to land on $(-1,\\frac12)$: one to the left, half a step up. Write each landing place as a *column*, and that's the matrix:\n\n$$\\begin{pmatrix}0&-1\\\\1&\\frac12\\end{pmatrix}$$\n\nThe grid lines stay straight and evenly spaced. That's what makes this a **linear** movement.",
+   "h": "What the four numbers are",
+   "md": "Look at what you did. You only placed *two* arrows: where one step right goes, and where one step up goes. The left column of the grid is the first, the right column the second.\n\nEverything else had no choice, because every point is just \"so many steps right and so many up\", and those directions still work in the bent picture.\n\nSo a matrix is nothing but **two landing places, written side by side**. In 3D it's three. In a neural network it's thousands.",
    "deep": "To move the point $(x,y)$, take $x$ copies of the first column and $y$ copies of the second:\n\n$$\\begin{pmatrix}a&c\\\\b&d\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}ax+cy\\\\bx+dy\\end{pmatrix}$$\n\nEach row of the answer is a dot product: a row of the matrix with the point. The number that multiplies every area (the one under the drawing) is the **determinant**, $ad-bc$. If it's 0, the whole plane is squashed onto a line, and nothing can undo that."
   },
   {
-   "t": "say",
-   "h": "One worked example",
-   "md": "A matrix sends *one step right* to $(1,2)$ and *one step up* to $(3,0)$. Where does the point $(2,1)$ go?\n\nThat point is 2 steps right and 1 step up. So:\n\n- twice $(1,2)$ is $(2,4)$\n- once $(3,0)$ is $(3,0)$\n- together: $(5,4)$\n\nThat's all there is to \"multiplying a matrix by a vector\". Your turn."
-  },
-  {
-   "t": "num",
-   "id": "apply",
-   "q": "A matrix sends one step right, $(1,0)$, to $(2,1)$, and one step up, $(0,1)$, to $(-1,3)$. The point $(2,1)$ is two steps right and one up. Where does it land? Give the *first* coordinate.",
-   "answer": 3,
-   "why": "Two copies of $(2,1)$ plus one of $(-1,3)$: $(4-1,\\;2+3)=(3,5)$. So the first coordinate is 3.",
-   "hint": "Two copies of the first landing place, plus one of the second."
-  },
-  {
    "t": "play",
-   "h": "Two moves in a row",
-   "md": "Now do one movement after another. Two of these four, in the right order, land the F on the dashed one.",
+   "h": "Fix the filter",
+   "md": "Now the bug. The glasses need two movements to sit on this tilted face. Each one is right. Somebody applied them in the *wrong order*.",
    "viz": "matrix-order",
-   "goal": "Land on the target with two movements.",
-   "hint": "The target stands on its side, and its area hasn't changed. Which two movements could do that? Then try both orders."
+   "goal": "Put the glasses on the face with two movements.",
+   "hint": "The face is on its side and slanted, and it isn't mirrored or stretched. Two movements do that. Try them in both orders.",
+   "opts": {
+    "face": 1
+   }
   },
   {
    "t": "say",
-   "h": "Doing one, then another",
-   "md": "Two movements in a row are one single movement, with a matrix of its own. Working it out is called **multiplying** the matrices.\n\nThat's where the odd fact comes from that $AB$ and $BA$ differ. You just saw why: leaning and then turning isn't turning and then leaning.\n\nIt's also why graphics chips run AI so well. Both jobs are mountains of matrix multiplication."
+   "h": "Fixed. And a coincidence worth billions",
+   "md": "Two movements in a row are *one* movement, with a matrix of its own. And $AB$ isn't $BA$: leaning and then turning isn't turning and then leaning. That was the bug.\n\nChips were built to multiply matrices absurdly fast, so that games would look good. Then somebody noticed that a neural network layer is *also* a matrix: numbers in, a whole space turned and stretched, numbers out.\n\nThat coincidence turned a maker of gaming cards into one of the most valuable companies in the world."
   },
   {
    "t": "ask",
    "id": "undo",
-   "q": "One matrix movement can never be undone, whatever you do next. Which one?",
+   "q": "A photo filter moves the points of a picture by a matrix. Afterwards you want the original back. For which filter is that impossible, however clever you are?",
    "options": [
     {
-     "t": "Turning everything by 37 degrees around the centre",
-     "why": "Turn it back by 37 degrees and you're where you started."
+     "t": "One that turns the picture and then shrinks it a thousand times",
+     "why": "Tiny isn't gone. Turn it back and enlarge it (with exact numbers) and it's all there."
     },
     {
-     "t": "Squashing the whole plane flat onto a single line",
-     "why": "Many different points land on the same spot, and nothing remembers which was which. The lost information can't be recovered.",
+     "t": "One whose two columns point in exactly the same direction",
+     "why": "Then every point lands on one single line. Different points fall on the same spot, and nothing remembers which was which. Its **determinant**, the number that multiplies areas, is 0.",
      "ok": true
     },
     {
-     "t": "Making everything a million times smaller than before",
-     "why": "Tiny isn't gone. Multiply by a million and it's all back."
+     "t": "One that leans the picture so far that you can't recognise it",
+     "why": "It looks hopeless, but every point still has its own place. Lean it back."
     }
    ]
   },
@@ -96,6 +81,11 @@
      "why": "That would only stretch each number on its own. A full matrix also mixes them together."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Monday",
+   "md": "The filter works. And you can't stop thinking about it: a layer of an AI does to *meanings* what your filter does to faces. It turns, stretches and leans a space with thousands of dimensions, so that things that were mixed up drift apart.\n\nBut there's something that no turning, stretching or leaning can do, however many you put in a row. Straight lines stay straight. You can never **fold**.\n\nAnd without folding, there's no intelligence. That's *Folding paper to draw lines*."
   }
  ],
  "recap": [
@@ -117,6 +107,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "One story: a face filter puts the glasses on wrong, and you find and fix the bug."
+  },
   {
    "d": "2026-12-24",
    "t": "Now with city blocks as directions, and one example worked out before you do your own."

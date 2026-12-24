@@ -2,63 +2,50 @@
  "id": "nn-attention",
  "track": "neural",
  "title": "Which words matter now",
- "hook": "The step where every word looks at every other. It's the heart of modern AI.",
- "minutes": 9,
- "version": 2,
- "updated": "2026-12-24T15:56:26Z",
+ "hook": "“That was sick.” Praise or disgust? How eight researchers taught machines to tell.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-24T16:57:58Z",
  "steps": [
   {
    "t": "say",
-   "h": "Who do you listen to?",
-   "md": "There's a leak in Ana's bakery. Three people have advice: Lucía, who's a plumber, her neighbour Pau, and a stranger called Eli.\n\nAna doesn't listen to only one of them, and she doesn't give all three the same weight either. She shares out her **attention**: a lot for Lucía, some for Pau, little for Eli.\n\nTomorrow she has a legal question, and the shares will be quite different."
+   "h": "\"That was sick\"",
+   "md": "A comment under a skate video: *that was sick*. Under a video of a car crash: *that was sick*. Same words. Your moderation system must know which one is praise.\n\nFor decades computers were bad at this. Many systems gave each word *one* fixed meaning. In 2017 eight researchers, most of them at Google, proposed something else: let every word **look at all the others**, the video's title included, and decide what it means *here*.\n\nThey called the paper *Attention Is All You Need*. They weren't exaggerating much."
   },
   {
    "t": "play",
-   "h": "Turn scores into shares",
-   "md": "Give each person a score for how relevant they are. The machine turns the scores into shares that add up to 100%.",
-   "viz": "share-dial",
-   "goal": "Give Lucía at least 90% of the attention.",
-   "hint": "Raise her score and lower the others. It takes a lead of about 3 points."
-  },
-  {
-   "t": "say",
-   "h": "Words do the same",
-   "md": "In a language model, every *word* is Ana. To work out what it means here, it listens to the other words, some much more than others.\n\nWhy would it need to? Because the same word can mean different things. See for yourself."
-  },
-  {
-   "t": "play",
-   "h": "One word changes another",
-   "md": "Read the sentence. What is **it**?",
+   "h": "You do it without noticing",
+   "md": "Read it, and tap what **it** stands for. Then change one word at the *end*.",
    "viz": "what-is-it",
    "goal": "Find what *it* stands for, in both versions.",
    "hint": "Put each word in place of *it* and read the sentence again."
   },
   {
    "t": "say",
-   "h": "Questions and labels",
-   "md": "How did Ana know who to listen to? She had a question: *who knows about water?* And each person had a label: *plumber*, *neighbour*, *stranger*. Where question and label matched, she listened.\n\nIn a language model, each word carries both:\n\n- a **query**, the question it asks the others\n- a **key**, the label it shows to them\n\nFor *it*, the question might be: *which thing do I stand for?* Both are arrows. The more a query and a key point the same way, the higher the score. That's all a word needs to find the ones that matter."
+   "h": "A room full of people with name badges",
+   "md": "Picture the words of a sentence at a party. Each one wears a badge that says what it has to offer, its **key**. And each one walks around with a question, its **query**.\n\n*It* wanders about asking: \"which thing do I stand for?\" *Trophy* wears a badge: \"object, can be big\". They match, and they talk. *Because* has nothing to say to them.\n\nQuestion and badge are arrows. How well they match is, once again, a dot product. Then each word updates its meaning with what it heard."
   },
   {
    "t": "play",
-   "h": "Aim the question",
-   "md": "The word **bank** could mean money or a riverside. The grey arrows are the keys of the other words. The blue one is the query of *bank*. Drag it, and the bars show how it shares out its attention.",
+   "h": "Money or river?",
+   "md": "*Bank* has to find out what it means. The grey arrows are the badges of the other words, and the blue one is the question it asks. Drag it. The bars show who it listens to.",
    "viz": "attend-one",
    "goal": "Get *bank* to give at least 70% of its attention to *river*.",
    "hint": "Point it towards *river*, but a little away from *muddy*. Then make it longer: length sharpens the choice."
   },
   {
    "t": "say",
-   "h": "From score to share",
-   "md": "How does the machine turn scores into shares? It exaggerates the differences first, by *doubling* once for every point. Say the scores are 3, 1 and 0:\n\n1. Double: $2^3=8$, $2^1=2$, $2^0=1$\n2. Add them up: 11\n3. Divide: 8 of 11 is 73%, 2 of 11 is 18%, 1 of 11 is 9%\n\nA lead of two points became *four times* the attention. This is called **softmax**. The word's new meaning is a mix of the others, in those shares.\n\nReal models, and the sliders you moved earlier, multiply by 2.72 for each point, not by 2. The idea is the same.",
+   "h": "Who gets listened to",
+   "md": "Scores have to become shares of attention that add up to 100%. The recipe exaggerates on purpose: *each extra point multiplies your share*.\n\nIf each point doubles it, scores of 3, 1 and 0 become 8, 2 and 1: shares of 73%, 18% and 9%. A small lead takes nearly everything. Real models multiply by 2.72, not 2.\n\nIt's called **softmax**, and you'll find it at the exit of every chatbot too, choosing the next word.",
    "deep": "As a formula, with $e\\approx2.72$:\n\n$$\\text{share}=\\frac{e^{\\text{score}}}{\\text{sum of all the }e^{\\text{score}}}$$\n\nEach word really makes three arrows from its current meaning, with three learned matrices: the query (what am I looking for?), the key (what do I offer?) and a **value** (what do I hand over if chosen?). The result for a word is the sum of all the values, each times its share, and it's added to the word's old meaning.\n\nIn the 2017 paper the scores are also divided by $\\sqrt{d}$, where $d$ is how many numbers each arrow holds. Without that, arrows with many numbers give big scores, and softmax would pick almost a single word."
   },
   {
-   "t": "num",
-   "id": "soft",
-   "q": "To share out attention, a machine doubles once for each point of score, and then divides by the total. Three words score 3, 2 and 2. What percentage does the first one get?",
-   "answer": 50,
-   "why": "$2^3=8$, and the others give 4 and 4. The total is 16, and $8/16=50\\%$. One point ahead means twice the attention.",
-   "hint": "8, 4 and 4. Add them, then divide 8 by the total."
+   "t": "play",
+   "h": "Play with the exaggeration",
+   "md": "Back to the trophy. The word *it* has compared its question with three badges. Set how well each one matches, and watch how its attention gets shared out.",
+   "viz": "share-dial",
+   "goal": "Make *it* give at least 90% of its attention to *trophy*.",
+   "hint": "Raise *trophy* and lower the others. It takes a lead of about 3 points."
   },
   {
    "t": "num",
@@ -90,8 +77,8 @@
   },
   {
    "t": "say",
-   "h": "Many questions at once",
-   "md": "One question per word isn't enough. *It* wants to know what it refers to, but also whether it's the subject, and which verb goes with it. So models run many attentions side by side, called **heads**, each with its own questions and labels.\n\nNobody tells a head what to look for. Some turn out to do things we can name, such as finding the word that came after an earlier copy of this one. Most are harder to read."
+   "h": "A hundred parties at once",
+   "md": "One question per word isn't enough. *It* wants to know what it refers to, but also whether it's the subject, and which verb goes with it. So models run many attentions side by side, called **heads**, each with its own questions and badges.\n\nNobody tells a head what to look for. Some turn out to do things we can name, such as finding the word that came after an earlier copy of this one. Most are harder to read."
   },
   {
    "t": "ask",
@@ -100,7 +87,7 @@
    "options": [
     {
      "t": "A mark in each word's arrow that depends on its position",
-     "why": "The place in the sentence is mixed into the arrows, so questions and labels can depend on it. Without that, and with every word seeing every other, the two sentences would look the same.",
+     "why": "The place in the sentence is mixed into the arrows, so questions and badges can depend on it. Without that, and with every word seeing every other, the two sentences would look the same.",
      "ok": true
     },
     {
@@ -112,6 +99,11 @@
      "why": "The same weights are used at every position. Only the marking differs."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "So, was it sick?",
+   "md": "Now run your moderation system on the two comments. In both, *sick* asks: \"which way am I meant?\"\n\nUnder the skate video, *trick*, *insane* and a row of flames answer. Under the crash, *ambulance* and *hope they're OK* do. Same word, same arrow at the start, and two different arrows at the end.\n\nThat's the whole idea, repeated a hundred times over in every answer you get from a chatbot. Meaning isn't *in* the words. It's in how they look at each other."
   }
  ],
  "recap": [
@@ -133,6 +125,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "From *that was sick* to a party with name badges. The big idea comes first, and the arithmetic takes one line."
+  },
   {
    "d": "2026-12-24",
    "t": "Opens with a leak and three advisers, so you turn scores into shares by hand before any arrows appear."

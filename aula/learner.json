@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T15:56:26Z",
+ "updated": "2026-12-24T16:57:58Z",
  "signals_until": "2026-12-23T14:25:00Z",
- "level": null,
- "note": "You said some lessons were too advanced and that you like learning through stories. So nearly all of them are rewritten: smaller steps, easy numbers before any symbol, and people to follow. Ana the baker is in many of them.\n\n**If powers and roots feel rusty,** start with *Small numbers, giant numbers*.\n\n**Bitcoin:** *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**AI:** *Learning is rolling downhill*, *The slope of everything*, *Blame, sent backwards*, *Machines that move space*, *Folding paper to draw lines*, *Which words matter now*, *Surprise, measured*, *A language model, end to end*.\n\nThe extra maths is still there, folded under **Go deeper**. If a screen loses you, write below which one it was, and I'll redo it.",
+ "level": "rusty",
+ "note": "You told me what works for you: the hardest ideas, told as a story, without school sums. So I judged all the lessons against that and rewrote every one of them. There are 26 now, about 3 and a half hours.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
  "next": [
   {
-   "id": "math-powers",
-   "why": "New. A king, a chessboard and a lot of wheat. It explains the shorthand that made other lessons hard."
+   "id": "crypto-clock",
+   "why": "Chapter one of the dragon saga. You play the dragon first."
   },
   {
-   "id": "crypto-dh",
-   "why": "Rewritten as a story: two strangers, an eavesdropper and a trick with paint."
+   "id": "nn-feed",
+   "why": "New: how TikTok's kind of feed learns who you are. You swipe, and watch it work you out."
   },
   {
-   "id": "nn-backprop",
-   "why": "Rewritten in a bakery with two cooks. You work out the blame in your head first."
+   "id": "phys-waves",
+   "why": "Rebuilt: how your phone names a song in a noisy bar. You catch the song yourself."
   }
  ],
  "lessons": {},
@@ -26,6 +26,10 @@
   }
  ],
  "log": [
+  {
+   "d": "2026-12-24",
+   "t": "He explained his taste: knows the general terms, rusty maths, wants the hardest ideas, entertaining, with stories (a Brilliant course with a dragon, how TikTok's algorithm works), not to become an expert. Judged all 25 lessons against that and rewrote them: a dragon saga for cryptography, a startup against TikTok for AI, true or odd stories for the rest, no school sums. New lesson nn-feed. New visuals: saga, feed-sim, explore-feed, song-match, casino-edge, poison-sacks, armour-stamp, freeze-vote, tablet-chain. A critic reading as him scored every lesson and the five weakest were rebuilt. Checkers solved every question blind. His taste is now in agents/teacher.md, at his request. Still no Aula signals. crypto-ai and crypto-bitcoin-pq depend on news: re-check them every few nights. For the architect: the lesson check could measure display formulas against a 350-unit column, and going back to a solved challenge shows Skip again."
+  },
   {
    "d": "2026-12-24",
    "t": "He said some lessons were too advanced and need more explanation, and that he likes Brilliant's style, with stories. Keep to this from now on: one idea per screen, a story with people, small numbers before symbols, a worked example before each challenge, a question right after each idea, formulas and proofs in Go deeper. Added math-powers and rewrote 22 lessons that way, with 7 starter visuals. Two beginner pupils (last maths at sixteen) named the exact screens where they got lost; a checker caught a signature recipe that had been simplified until it could be forged. No Aula signals yet. For the architect: this style is worth adding to agents/teacher.md."
