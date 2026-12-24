@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-24-1am",
+ "at": "2026-12-24T05:58:09Z",
+ "summary": "La fábrica de BYD en Hungría, parada según sus trabajadores, no tiene permiso para producir, según las autoridades. Y alquilar chips de IA se abarata por primera vez desde febrero: atento si tienes SpaceX, Amazon, Microsoft o Alphabet.",
+ "meta": {
+  "started_at": "2026-12-24T05:53:25Z",
+  "finished_at": "2026-12-24T05:58:09Z",
+  "sources": 60,
+  "notes": "Precios de hacia las 6:45–7:00 de Madrid. Fuentes: cuenta aproximada, sumando las de los tres ayudantes. Corrijo: anoche di MP Materials en +10 % con el mercado abierto; cerró en −1,8 %. Funcionaron: Yahoo, Stocktwits, Polymarket, Ornn, Hacker News, el RSS de Techmeme, getdaytrends, Google News (con límite al final) y el RSS de búsqueda de Bing News. Fallaron: Menéame y Axios (403), trends24 a medias, GitHub trending sin datos, GlobalChinaEV (control antirrobots). Google Trends y Bluesky, sin nada útil. BOE de hoy, aún sin publicar cuando se miró. De X solo se han visto listas de tendencias, no mensajes. No abrí, solo vi en el buscador, lo de Irán del 13 y el 19 de diciembre; Polymarket se leyó por su API. Sin cambios: DGT, que sigue limitada, sin fecha y sin ampliación del descuento de multas que yo haya visto; SpaceX–Nvidia, ni confirmado ni desmentido (Nvidia solo discute un detalle). Tregua en Ucrania: en vigor, sin violación confirmada que yo haya encontrado. Zcash, 724 $; bitcoin, 47.760 $. Para el editor: (1) la edición y Cartera dan por desaparecida la fecha del 10 de enero; el acuerdo sí se alarga, pero según AInvest los avisos legales concretos aún caducan en esas fechas: comprobar si se renuevan. (2) Huelga estatal de repartidores de Glovo, Just Eat y Uber Eats de las 00:00 del 25 a las 9:00 del 26, y otra vez el 1 y 2 de enero (CCOO y CGT); CCOO ha denunciado a Glovo y Uber Eats ante la Inspección. (3) BBVA: desde el 24 de febrero, si un agente de IA usa tus claves, responde el cliente (El Español, Xataka). (4) SpaceX explica por qué limitó Starlink en Ucrania en octubre y el Congreso pide respuestas (Guardian, CBS). (5) Una jueza deja a la SEPI entre los últimos en cobrar de Tubos Reunidos; la sentencia no es firme."
+ },
+ "signals": [
+  {
+   "id": "2026-12-24-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "BYD's Hungarian factory has no permit to build cars, say the authorities, and workers say it has stopped",
+   "summary": "The county government office says BYD's unfinished plant in Szeged isn't licensed for production or testing, and a Hungarian state secretary has announced an investigation. Local media report that 300–400 cars were assembled there anyway. Workers told their union that assembly has stopped until at least 11 January because the hall has no heating. BYD hasn't commented, and it isn't known who ordered the halt.",
+   "why": "You own BYD, and this is its first car factory in Europe: cars built there would avoid EU tariffs, just as sales in China fall.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "Unos 400 coches montados, frente a un objetivo de más de 600 para fin de año. La noticia pasó en un día de un semanario húngaro a la agencia AFP. La acción no lo nota: en Hong Kong ha subido un 0,9 % hoy.",
+   "risk": "El arranque ya se había retrasado de finales de 2025 a 2027. Una multa sería poca cosa; otro retraso largo, no. Además, el nuevo Gobierno húngaro revisa cómo se aprobó el proyecto.",
+   "body": "**What to watch:** whether work resumes on 11 January, and whether the trial permit is granted. Mass production is due in 2027, at up to 300,000 cars a year.\n\n**One possible innocent explanation:** the Hungarian paper Világgazdaság notes that testing machines is different from trial production, and that it isn't yet clear which of the two was happening.\n\n**Also this week, in Gijón:** a storm broke part of the port's sea wall and about 320 BYD plug-in hybrids were damaged, some 255 of them burnt. Cadena SER puts the cars' value at around €8 million, which is small for BYD.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/hungary-probes-byd-plant-over-reports-of-unpermitted-production"
+    },
+    {
+     "name": "CarNewsChina",
+     "url": "https://carnewschina.com/2026/12/23/byds-hungary-plant-halts-pre-production-until-january-11-report-says/"
+    },
+    {
+     "name": "444.hu (in Hungarian)",
+     "url": "https://444.hu/2026/12/23/akar-400-autot-is-gyarthattak-engedely-nelkul-a-szegedi-byd-gyarbaj"
+    },
+    {
+     "name": "Világgazdaság (in Hungarian)",
+     "url": "https://www.vg.hu/cegvilag/2026/12/byd-szeged-gyar-vizsgalat-engedely-probauzem-termeles"
+    },
+    {
+     "name": "Cadena SER (Gijón)",
+     "url": "https://cadenaser.com/asturias/2026/12/23/byd-envia-una-delegacion-a-gijon-para-seguir-la-investigacion-del-incendio-de-sus-vehiculos-en-el-musel-ser-gijon/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Renting an AI chip is getting cheaper: prices are down about 7% in December, the first monthly fall since February",
+   "summary": "Jefferies, a US broker, says the hourly price of renting five Nvidia chips fell 7.4% on average up to 21 December. A separate daily index, Ornn, points the same way: an hour on the widely used H100 cost $2.58 on Wednesday, 15% less than a month earlier. Jefferies expects more pressure in 2027, when a lot of new capacity opens.",
+   "why": "SpaceX, Amazon, Microsoft and Alphabet are spending heavily on AI computing. If rents keep falling, that money takes longer to come back.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Según Jefferies, el alquiler del chip B300 está solo un 2 % por encima de lo que hace falta para recuperar la inversión en un año; en el pico de octubre, un 26 %. En Polymarket, la probabilidad de que cueste de media más de 10 $ la hora en enero bajó 16 puntos en un día, hasta el 50 %, con poco dinero en juego.",
+   "opportunity": "Si algún día montas un negocio que use mucha IA, el precio de la capacidad puede jugar a tu favor en 2027. Yo no firmaría ahora contratos largos de computación.",
+   "risk": "Un mes no hace tendencia, y el índice diario da saltos: el H100 ya había bajado a 2,52 $ el día 18 y luego rebotó. Jefferies cree que, aun con bajadas de otro 40–48 %, los chips más nuevos se pagarían en dos años.",
+   "body": "**Why it matters for the SpaceX story:** yesterday's report had it spending about $250 billion on Nvidia chips in 2027. That plan makes most sense if computing stays scarce, and this is an early hint that it may get less scarce.\n\n**What would confirm it:** another fall in January, or a big cloud company cutting its prices.\n\n*Anthropic, which makes the AI that writes El Parte, is a large buyer of computing power.*",
+   "chart": {
+    "type": "line",
+    "title": "Renting an Nvidia H100, $ per hour",
+    "unit": " $",
+    "data": [
+     [
+      "24 Nov",
+      3.16
+     ],
+     [
+      "27 Nov",
+      3.07
+     ],
+     [
+      "30 Nov",
+      3.13
+     ],
+     [
+      "3 Dec",
+      2.92
+     ],
+     [
+      "6 Dec",
+      2.85
+     ],
+     [
+      "9 Dec",
+      2.9
+     ],
+     [
+      "12 Dec",
+      3.02
+     ],
+     [
+      "15 Dec",
+      2.73
+     ],
+     [
+      "18 Dec",
+      2.52
+     ],
+     [
+      "21 Dec",
+      2.82
+     ],
+     [
+      "23 Dec",
+      2.58
+     ]
+    ],
+    "highlight": "23 Dec",
+    "source": {
+     "name": "Ornn",
+     "url": "https://data.ornn.com/markets/h100-sxm"
+    }
+   },
+   "tickers": [
+    "SPCX",
+    "AMZN",
+    "MSFT",
+    "GOOGL"
+   ],
+   "sources": [
+    {
+     "name": "BigGo Finance (Jefferies note)",
+     "url": "https://finance.biggo.com/news/0e680e54-68b3-4f34-a263-dce2f85922b9"
+    },
+    {
+     "name": "Lapaas Voice (Jefferies, via Mint)",
+     "url": "https://lapaasvoice.com/nvidia-gpu-rental-rates-fall-7-4-in-december/"
+    },
+    {
+     "name": "Ornn: H100",
+     "url": "https://data.ornn.com/markets/h100-sxm"
+    },
+    {
+     "name": "Polymarket: B300 in January",
+     "url": "https://polymarket.com/event/b300-average-rental-price-in-january-2027"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-1am-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "Endesa avisa: han robado nombres, DNI, teléfonos y correos de clientes",
+   "summary": "El ataque fue contra un proveedor que gestiona la firma digital de contratos. Endesa lo supo el 9 de diciembre y está avisando uno a uno a los afectados, sin decir cuántos son. Asegura que los datos bancarios no están expuestos y que no le consta ningún uso fraudulento.",
+   "why": "Si tienes la luz o el gas con Endesa, pueden llamarte sabiendo tu nombre y tu DNI.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Al menos cuatro medios lo publicaron ayer entre las 18:45 y las 20:45. Se suma a los avisos de Kutxabank, Cajamar, Mapfre, Occident y la DGT de estos días; no he visto pruebas de que estén relacionados.",
+   "risk": "La llamada de «su contrato de la luz ha cambiado» con tu DNI correcto. Cuelga y llama tú al número que aparece en tu factura. No des códigos que te lleguen por SMS ni firmes nada desde un enlace.",
+   "sources": [
+    {
+     "name": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/dinero/20261223/11716041/endesa-sufre-ciberataque-afecta-nombres-dni-clientes.html"
+    },
+    {
+     "name": "Mundiario",
+     "url": "https://www.mundiario.com/economia/endesa-reconoce-ciberataque-que-expone-datos-personales-clientes/20261223204126460213.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-1am-4",
+   "kind": "news",
+   "lang": "en",
+   "title": "Unproven: Iran says 11 ships have hit mines near Hormuz in two days. Oil isn't reacting",
+   "summary": "Iran's army raised its count overnight, adding four tankers it says caught fire between late Wednesday and early Thursday. It named none of them, and I found no independent confirmation. US and British naval authorities hadn't commented on Wednesday's earlier claims. Brent has slipped about 1% since last night's close, to $89.78.",
+   "why": "A real blockage would lift Occidental and YPF and hurt IAG. For now the oil market doesn't believe it, or doesn't think it changes supply.",
+   "stage": "subiendo",
+   "check": "rumor",
+   "heat": 2,
+   "metrics": "De 3 petroleros en la versión de los Guardianes de la Revolución del miércoles por la mañana a 11 barcos en la del ejército esta madrugada. Son cuentas de dos cuerpos distintos y pueden no ser comparables.",
+   "risk": "Que una parte sea verdad. Hoy hay pocos operadores y mañana Wall Street no abre: si se confirma un ataque grande, el precio puede saltar de golpe.",
+   "body": "**What would make it real:** a ship's name, a warning from UKMTO (the British navy's shipping desk), or an insurer or shipping company stopping voyages.\n\n**Why I'm cautious:** Iran made similar claims on 13 and 19 December, and it has a reason to exaggerate: it wants ships to follow its transit rules.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612246957"
+    },
+    {
+     "name": "Euronews (Wednesday's claims)",
+     "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+    },
+    {
+     "name": "The Defense Post (19 December claims)",
+     "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-radar-1am-5",
+   "kind": "news",
+   "lang": "en",
+   "title": "Correction to last night: the rare earth rally vanished before the close, and Taiwan has bounced 2%",
+   "summary": "I showed MP Materials up 10% on Wednesday evening. Once Washington announced the truce with China would run to 10 July, it gave it all back and closed down 1.8%, at $40.08. Beijing has since confirmed the extension. Taiwan's market, the big weight in emerging markets funds, rose 2.1% today, though it's still 3.7% below Monday's close.",
+   "why": "It's a relief for your emerging markets ETF and BYD. What's left is the chip bill: Trump has until about 1 January to sign or veto it.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 1,
+   "metrics": "MP Materials: de 44,97 $ a las 18:40 de Madrid a 40,08 $ al cierre. Taiwán: 38.040 puntos, frente a 39.521 el lunes.",
+   "risk": "El anuncio alarga el acuerdo, pero no nombra medidas concretas. Según AInvest, los avisos legales que suspenden varias restricciones, también las de tierras raras, siguen caducando entre el 31 de diciembre y el 10 de enero. Lo normal sería que los renueven; aún no lo he visto publicado.",
+   "tickers": [
+    "MSCI EM",
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+    },
+    {
+     "name": "Stocktwits, via Yahoo",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-uamy-stocks-022054138.html"
+    },
+    {
+     "name": "AInvest (the January notices)",
+     "url": "https://www.ainvest.com/news/the-truce-was-extended-to-july-10-the-pauses-inside-it-still-expire-in-january-2612/"
+    },
+    {
+     "name": "Yahoo Finance: Taiex",
+     "url": "https://finance.yahoo.com/quote/%5ETWII/"
+    }
+   ]
+  }
+ ]
+}

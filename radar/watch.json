@@ -17,6 +17,10 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Sin novedades hoy. Siguen las fechas del 30 dic y el 7 ene (cierre del seguimiento: 5 ene)."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Amurrio seguirá produciendo mientras haya caja y pedidos. Una jueza pone a la SEPI entre los últimos en cobrar sus 146 M€; no es firme. Nada nuevo para los accionistas. Siguen las fechas del 30 dic y el 7 ene."
     }
    ],
    "verdict": null
@@ -38,6 +42,10 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Se enfría: Zcash cae un 10 % en el día, a 702 $, y bitcoin está en 46.900 $, casi donde lo dejé. Sin propuesta formal nueva. Si Zcash vuelve a los 600 $ sin noticias, la cierro como apagada."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Zcash aguanta en 724 $ y bitcoin en 47.760 $. Sin propuesta formal nueva."
     }
    ],
    "verdict": null
@@ -59,6 +67,10 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Se concreta: Reuters dice, con dos fuentes, que Pekín estudia limitar o prohibir la exportación si la ley sale adelante. MP Materials, +10 % tras el +14 % de ayer. Nada decidido y Trump sin firmar."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Se desinfla: con la tregua hasta el 10 de julio, confirmada por Pekín, MP Materials pasa del +10 % que di anoche a cerrar en −1,8 %. La dejo abierta hasta que Trump decida sobre la ley, hacia el 1 ene, y se vea si se renuevan los avisos legales que caducan hasta el 10 ene."
     }
    ],
    "verdict": null
@@ -97,6 +109,10 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Taipéi ya había cerrado cuando hice este barrido. En Nueva York, TSMC pierde un 0,7 % y el ETF de emergentes que uso de referencia, un 0,3 %: sin contagio por ahora."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Rebota un 2,1 %, hasta 38.040 puntos; TSMC, +2,7 %. Aún no recupera los 39.500 que marqué para darla por apagada."
     }
    ],
    "verdict": null
@@ -110,6 +126,10 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Limitada desde el lunes 21 y sin fecha de vuelta. Mirar si amplía el plazo del descuento de multas, si confirma el robo de datos y qué pasa con las bajas de coches antes del 1 ene."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Sin novedades: sigue limitada y sin fecha. No he visto ampliación del descuento de multas ni solución para las bajas de coches."
     }
    ],
    "verdict": null
@@ -123,6 +143,62 @@
     {
      "at": "2026-12-23T17:43:31Z",
      "t": "Una sola fuente anónima, en el NYT. La acción sube un 4,5 %, también por Starship. Cuaja si lo confirma alguna de las dos empresas o hay nueva financiación; se apaga si lo desmienten. Cierre del seguimiento: 6 ene."
+    },
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Ni confirmado ni desmentido; Nvidia solo discute un detalle. La acción cerró en 154,91 $, +3 %. Lo enlazo con la bajada del alquiler de chips."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "byd-hungria",
+   "title": "BYD: fábrica de Hungría sin permiso y, según la plantilla, parada",
+   "stage": "subiendo",
+   "first_seen": "2026-12-24T05:58:09Z",
+   "log": [
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Unos 400 coches montados sin licencia, según medios locales; investigación abierta. Cuaja si el 11 ene no se reanuda o se retrasa otra vez el arranque; se apaga si llega el permiso. Cierre del seguimiento: 7 ene, o antes si se aclara."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "alquiler-chips-ia",
+   "title": "Alquilar chips de IA se abarata",
+   "stage": "subiendo",
+   "first_seen": "2026-12-24T05:58:09Z",
+   "log": [
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "−7,4 % en diciembre según Jefferies; H100 a 2,58 $ la hora en Ornn, −15 % en un mes. Cuaja si el H100 baja de 2,50 $ o una gran nube recorta precios; se apaga si vuelve a 3 $. Cierre del seguimiento: 7 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "endesa-datos",
+   "title": "Endesa: datos de clientes robados a un proveedor",
+   "stage": "subiendo",
+   "first_seen": "2026-12-24T05:58:09Z",
+   "log": [
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Nombres, DNI, teléfonos y correos; sin cifra de afectados. Mirar si la da, y si aparecen estafas con esos datos. Cierre del seguimiento: 7 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "ormuz-minas",
+   "title": "Ormuz: Irán dice que 11 barcos han chocado con minas",
+   "stage": "subiendo",
+   "first_seen": "2026-12-24T05:58:09Z",
+   "log": [
+    {
+     "at": "2026-12-24T05:58:09Z",
+     "t": "Sin confirmar, y el Brent baja a 89,78 $. Cuaja si lo confirma UKMTO o una naviera, o si el Brent pasa de 95 $; se apaga si no aparece ninguna prueba. Cierre del seguimiento: 7 ene."
     }
    ],
    "verdict": null
