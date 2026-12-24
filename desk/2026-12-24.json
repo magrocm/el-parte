@@ -1,0 +1,571 @@
+{
+ "date": "2026-12-24",
+ "meta": {
+  "started_at": "2026-12-24T01:21:12Z",
+  "finished_at": "2026-12-24T01:27:10Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 2
+   }
+  ],
+  "sources": 44,
+  "notes": "Jueves de Nochebuena: cuatro helpers Sonnet en paralelo, sin mesa de ideas; hilo de oficios dentro de negocios. Trajeron 20 noticias; con fusiones y descartes quedan 13. Páginas abiertas por los helpers: unas 44 (España 13, Mercados 11, Mundo 11, IA y negocios 9), algo por encima del tope. El helper de Mundo descargó cinco artículos dos veces. Mis comprobaciones pasaron de las 5 previstas: unas 20 páginas intentadas (3 sin texto útil) y una búsqueda. «sources» es la suma aproximada de páginas de los helpers, sin contar feeds. Los RSS de Europa Press, Guardian, Al Jazeera y NBC funcionaron bien; Google News dejó de responder a mitad de la noche."
+ },
+ "notes_for_editor": "- **Señales:** el móvil de Carlos se reconectó el 23 dic a las 15:25 de Madrid (#1) y mandó 11 eventos. Abrió El Parte el 16, el 17 y el 23, y el 23 estuvo solo unos 8 segundos (Hoy, Ideas, Buzón). Ninguna reacción ni mensaje nuevo. Ya puedes quitar el aviso de reconectar.\n- **Nochebuena:** mesa corta, 13 noticias y sin ideas (jueves). Si solo caben 8: espana-1, espana-2, mercados-1, mercados-2, mercados-4, mundo-1, mundo-2 e ia-1.\n- **Cortes (espana-1):** los 186/157/7 los leí en Qué!; elDiario.es confirma el reparto 3-3-2-1 e Infobae el cese y el dinero. Qué! da a Armengol la vicepresidencia tercera; por votos (80) sería la segunda: no pongo el orden. Lo del castellano es una previsión de elDiario.es. «Asfixiar» lo leyó el helper.\n- **Investidura (espana-2):** la página de Feijóo no nos cargó, ni la del Rey: fechas de titulares y entradillas de Europa Press. Solo en titulares: El Mundo habla del 12 y 13 de enero para la toma de posesión.\n- **Fiscalía Europea (espana-3):** abrí El Español. Afecta a personas con nombre: mantén «presunto» y la versión de Vox. Maldita (solo helper) recoge que el 18 dic no había nadie formalmente investigado.\n- **Cartera (mercados-1):** cierres de Yahoo (tools/prices.js). Reuters vía AOL abierto: 85 % de CME, 3,4 % subyacente. El horario de Nueva York lo abrió el helper en la NYSE. Madrid cierra hoy a las 14:00 según un extracto de Bankinter: por eso no está en la pieza. El radar ya contó el PCE: aquí va dentro de la cartera.\n- **Tregua y chips (mercados-2):** NBC y Yahoo/Newsmax abiertos; no el WSJ. Un extracto da el 1 de enero como fecha límite para firmar; lo busqué y no lo confirmé, así que no está. Tampoco digo si el Congreso podría anular el veto en la práctica. Bloomberg titula que Trump «insinúa» el veto.\n- **SpaceX (mercados-3):** el radar ya dio los 250.000 M$; lo nuevo son las rebajas y Starlink. Todo es del NYT con fuentes anónimas, leído en The Next Web, que no lo ha verificado. No atribuyas la subida del 3 % a esto. Starlink: el límite es a la velocidad del terminal en movimiento, no a la conexión; es una lectura mía del texto del Guardian, que lo compara con el límite de las carreteras.\n- **Kaspi (mercados-4):** abrí Fortune (tono de opinión) y comprobé los cierres de HEPS en Yahoo. Lo de «cómo trata a los minoritarios» es lectura nuestra. Buen tema para el asesor.\n- **Tubos Reunidos:** no lo traigo; el radar del 22 (tarde) ya contó las dos ofertas. Lo que no decía: una es de 27,5 M€, más 15 M€ si se cumplen hitos, y la otra de 1 M€; EITB no aclara cuál es la de Tubacex (https://orain.eus/es/actualidad/economia/2026/12/21/tubos-reunidos-recibe-dos-ofertas-ambas-solo-la-planta-trapagaran/).\n- **Ucrania (mundo-1):** el helper puso mal la hora; 00:01 en Moscú son las 22:01 en Madrid. No sabemos si la tregua se cumple ni qué aceptó Kiev exactamente: míralo antes de cerrar. El Guardian hablaba de 19 muertos y Al Jazeera de 20.\n- **Petróleo (mundo-2):** el parón iraquí tiene una sola fuente anónima; búscale confirmación. Brent de febrero: 93,90 a 90,65 $ (Yahoo). El Guardian da 91,01 $ durante la sesión. Ninguna fuente liga los movimientos de OXY, YPF e IAG al crudo.\n- **Cuba (mundo-3):** la relación con el proyecto es nuestra. Solo la abrió el helper.\n- **McKinsey (ia-1):** el FT es de pago; leí el resumen de Dealroom.\n- **Racc (negocios-1):** solo la abrió el helper. La lectura sobre los oficios es nuestra.\n- **Fuera, por si quieres una línea:** Chile cierra la mina de cobre Los Bronces, de Anglo American, sin fecha de reapertura (164.600 t en 2025; https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis). HTGroup, ambulancias de Valladolid, compra la británica DMT y sus dueños exploran venderlo (https://www.expansion.com/empresas/2026/12/23/grupo-ambulancias-htg-acelera-reino-unido-tercera-compra-pais.html). Cloudflare dice que sus avisos por ciberataques suben un 3.000 % en diciembre: no pude abrir TechCrunch y no da la base.\n- **DGT:** nada nuevo visto; no se buscó a fondo. Sin noticias propias de IAG, OHLA, KO, DPZ, HHH, OXY, ETH ni DOT.\n\n**Pulso (para refrescar), cierres del 23 dic:** S&P 500 7.378,44 (+0,8 %), Nasdaq 25.028,96 (+1,1 %), IBEX 19.464,3 (+0,9 %). GOOGL 289,42 (−0,2 %); MSFT 460,21 (+0,3 %); AMZN 273,24 (+0,2 %); UBER 61,22 (+0,5 %); OXY 51,93 (−0,8 %); YPF 37,59 (−2,9 %); NVO 39,28 (+1,3 %); KO 93,59 (+0,3 %); DPZ 372,15 (+1,9 %); MSTR 61,41 (−0,2 %); IAG 5,526 € (+1,5 %); OHLA 4,01 € (−0,2 %); KSPI 88,89 (+0,9 %); HHH 73,51 (−0,1 %); SPCX 154,91 (+3,0 %); EEM 56,94 (+0,4 %). Madrugada del 24 (~02:25): BTC 47.098 $ (cierre del 22: 47.984 $); ETH 1.528 $; DOT 0,556 $; Brent febrero 90,55 $; oro 3.626,90 $; EUR/USD 1,0679; bono EE. UU. 10 años 5,03 %; VIX 15,68. **BZ=F es el Brent de marzo** (88,36 $): no lo mezcles.",
+ "candidates": [
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-23",
+   "id": "2026-12-24-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "Álvarez de Toledo preside el Congreso con 186 votos, y la nueva Mesa cesa al letrado mayor el primer día",
+   "summary": "PP y Vox estrenaron ayer su mayoría: 186 votos para Cayetana Álvarez de Toledo, 157 para Francina Armengol y 7 en blanco. En el Senado repite Pedro Rollán, con 156. La Mesa del Congreso (PP 3, Vox 2, PSOE 3, ERC 1) cesó a Fernando Galindo como letrado mayor y lo sustituye por Sara Sieira, que venía del Senado. PP y Vox proponen además reducir a la mitad la subvención fija de cada grupo; se verá el 7 de enero.",
+   "why": "La Mesa decide qué leyes se tramitan y a qué ritmo, y Vox tiene la vicepresidencia primera con Pepa Millán.",
+   "tags": [
+    "política",
+    "Cortes",
+    "PP",
+    "Vox"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press: vicepresidencias",
+     "url": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html"
+    },
+    {
+     "name": "Infobae: primeras decisiones",
+     "url": "https://www.infobae.com/espana/2026/12/23/primeras-decisiones-la-mesa-del-congreso-cesa-al-letrado-mayor-y-el-pp-y-vox-proponen-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario/"
+    },
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html"
+    },
+    {
+     "name": "Qué!: los votos",
+     "url": "https://www.que.es/2026/12/23/alvarez-toledo-presidenta-congreso/"
+    },
+    {
+     "name": "Europa Press: Senado",
+     "url": "https://www.europapress.es/nacional/noticia-pedro-rollan-reelegido-presidente-senado-mayoria-absoluta-pp-apoyo-vox-20261223130444.html"
+    }
+   ],
+   "body": "**Qué promete.** Ejercer con independencia, también frente a un Gobierno del PP, limitar el abuso del decreto ley y que haya Presupuestos cada año.\n\n**El relevo del letrado.** Galindo avaló en 2023 la tramitación de la amnistía. A Sieira la propuso el PP madrileño en noviembre para el Constitucional.\n\n**El dinero de los grupos.** Hoy cada uno cobra 30.346,72 € fijos al mes más 1.746,16 € por diputado. La idea es bajar lo fijo a unos 15.000 € y subir la parte por escaño, sin decir cuánto. El PSOE lo ve como un intento de «asfixiar» a las minorías; PP y Vox, como ahorro y equidad.\n\n**Lo que viene.** elDiario.es dice que una de sus primeras propuestas será que en los debates solo se use el castellano. Rufián (ERC) avisa de que su grupo desobedecerá.",
+   "chart": {
+    "type": "bar",
+    "title": "Votos para presidir el Congreso",
+    "unit": "",
+    "data": [
+     [
+      "Á. de Toledo",
+      186
+     ],
+     [
+      "Armengol",
+      157
+     ],
+     [
+      "En blanco",
+      7
+     ]
+    ],
+    "highlight": "Á. de Toledo",
+    "source": {
+     "name": "Qué!",
+     "url": "https://www.que.es/2026/12/23/alvarez-toledo-presidenta-congreso/"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "Feijóo quiere ser investido la semana del 11 de enero; Vox aún no dice si entrará en el Gobierno",
+   "summary": "El Rey recibirá a los partidos el 28 y 29 de diciembre. Vox apoyará la investidura, pero deja para la primera quincena de enero decir si habrá coalición, junto al acuerdo de programa. Si entra, Abascal estará en el Ejecutivo: «Donde esté Vox estaré yo». El PP insiste en la coalición, aunque admite que «todas las hipótesis» están abiertas.",
+   "why": "De ese acuerdo saldrán los impuestos, la vivienda y la inmigración de los próximos años, y todavía no hay texto.",
+   "tags": [
+    "política",
+    "investidura",
+    "PP",
+    "Vox"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press: Abascal",
+     "url": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html"
+    },
+    {
+     "name": "Europa Press: investidura",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html"
+    },
+    {
+     "name": "Europa Press: consultas del Rey",
+     "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html"
+    },
+    {
+     "name": "Europa Press: el PP",
+     "url": "https://www.europapress.es/nacional/noticia-pp-insiste-coalicion-vox-dar-estabilidad-admite-todas-hipotesis-estan-abiertas-20261223102820.html"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "La Fiscalía Europea acude al Supremo por los asistentes de Vox en la Eurocámara",
+   "summary": "Pide que se nombre un juez de garantías porque uno de los tres asistentes afectados, Alfonso Carreto, es ahora diputado por Cádiz y está aforado. Sospecha que cobraban de la Eurocámara mientras trabajaban para el partido. También ha pedido levantar la inmunidad del eurodiputado Jorge Buxadé. No hay acusación ni condena, y Vox sostiene que los contratos son legales.",
+   "why": "Toca al socio que negocia entrar en el Gobierno, a menos de tres semanas de la fecha prevista para la investidura.",
+   "tags": [
+    "política",
+    "tribunales",
+    "Vox",
+    "UE"
+   ],
+   "sources": [
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html"
+    },
+    {
+     "name": "Maldita.es",
+     "url": "https://maldita.es/desinfo/20261223/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/"
+    }
+   ],
+   "body": "**Por qué es inédito.** Es la primera vez que la Fiscalía Europea se dirige a la Sala Penal del Supremo, que nunca ha tenido que nombrar un juez de garantías para una investigación que no instruye uno de sus magistrados.\n\n**Qué se investiga.** Fraude en ayudas europeas, malversación y falsedad documental, presuntos todos. El 17 de diciembre la UDEF pasó más de diez horas en la sede de Vox y copió correos. El de Carreto no, por estar aforado."
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-23",
+   "id": "2026-12-24-espana-4",
+   "lang": "es",
+   "kind": "news",
+   "title": "España creció un 0,7 % en verano, una décima más de lo calculado, con más gasto público y menos inversión",
+   "summary": "El INE revisa al alza el tercer trimestre; en un año, el PIB sube un 2,7 %. El gasto público aceleró al 1,1 % trimestral, mientras el consumo de los hogares se frenó al 0,8 % y la inversión al 0,7 %, su menor alza desde la primavera de 2025. La construcción no creció nada.",
+   "why": "Es la economía que hereda el nuevo Gobierno, y la construcción parada importa para tu proyecto de oficios.",
+   "tags": [
+    "economía",
+    "INE",
+    "construcción"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Tercer trimestre de 2026, por sectores",
+    "unit": "%",
+    "data": [
+     [
+      "Agricultura",
+      1.4
+     ],
+     [
+      "Servicios",
+      0.9
+     ],
+     [
+      "Industria",
+      0.6
+     ],
+     [
+      "Construcción",
+      0
+     ]
+    ],
+    "highlight": "Construcción",
+    "source": {
+     "name": "Europa Press / INE",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mercados-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Your stocks on Wednesday: SpaceX +3.0%, Domino's +1.9%, YPF −2.9%. Core inflation makes a January Fed rise likely",
+   "summary": "The S&P 500 rose 0.8% and the Nasdaq 1.1%; IAG gained 1.5% in Madrid. Core PCE inflation, which leaves out food and energy, reached 3.4% in November, the highest in three years. Futures put the chance of another quarter-point rise on 26–27 January at 85%. Bitcoin was near $47,100 at 02:25 Madrid, down about 2% from Tuesday's close.",
+   "why": "A rate rise would weigh most on your growth stocks and bitcoin, and the US 10-year yield is already 5.03%.",
+   "tags": [
+    "portfolio",
+    "Fed",
+    "bitcoin"
+   ],
+   "sources": [
+    {
+     "name": "Reuters via AOL: PCE",
+     "url": "https://www.aol.com/articles/monthly-us-inflation-slows-expected-134312000.html"
+    },
+    {
+     "name": "Yahoo Finance: SPCX",
+     "url": "https://finance.yahoo.com/quote/SPCX/"
+    },
+    {
+     "name": "Yahoo Finance: YPF",
+     "url": "https://finance.yahoo.com/quote/YPF/"
+    },
+    {
+     "name": "Yahoo Finance: S&P 500",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+     "name": "Coinpaper: ETF flows",
+     "url": "https://coinpaper.com/41130/bitcoin-et-fs-extend-outflow-streak-as-investors-withdraw-77-million"
+    },
+    {
+     "name": "NYSE: holiday hours",
+     "url": "https://www.nyse.com/markets/hours-calendars"
+    }
+   ],
+   "body": "**Inflation.** The headline rate eased to 3.8% from 3.9%, helped by a 7.9% fall in petrol prices. Core inflation ran at a 3.7% annualised pace over the last three months, against the Fed's 2% target. The Fed's rate is now 4.00–4.25%.\n\n**Bitcoin.** US spot ETFs lost $77.3 million on Tuesday and $216.6 million on Monday, even as the price jumped.\n\n**Trading hours.** New York closes early today, at 19:00 Madrid. Both markets are shut on Friday.",
+   "chart": {
+    "type": "hbar",
+    "title": "Your stocks on 23 December",
+    "unit": "%",
+    "data": [
+     [
+      "SpaceX",
+      3.0
+     ],
+     [
+      "Domino's",
+      1.9
+     ],
+     [
+      "IAG",
+      1.5
+     ],
+     [
+      "Novo",
+      1.3
+     ],
+     [
+      "Kaspi",
+      0.9
+     ],
+     [
+      "Alphabet",
+      -0.2
+     ],
+     [
+      "Occidental",
+      -0.8
+     ],
+     [
+      "YPF",
+      -2.9
+     ]
+    ],
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/SPCX/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mercados-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "US and China extend their trade truce to 10 July, while Trump leaves a veto of the chip bill open",
+   "summary": "Treasury Secretary Scott Bessent announced the six-month extension on Wednesday. Under the truce, Washington agreed not to add new tech restrictions and Beijing not to block rare earths. The chip bill Congress has just passed would do the opposite. Trump told the Wall Street Journal it 'could drive these stocks down very substantially' and declined to rule out a veto.",
+   "why": "It eases the China risk for BYD and your emerging markets fund for now, but signing the bill could put it back.",
+   "tags": [
+    "China",
+    "chips",
+    "trade"
+   ],
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+    },
+    {
+     "name": "Newsmax via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-hasnt-ruled-veto-ai-211645794.html"
+    },
+    {
+     "name": "The Guardian: rare earths",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+    }
+   ],
+   "body": "**The votes.** The bill passed the Senate by unanimous consent and the House 331–0. Overriding a veto takes two-thirds of each chamber.\n\n**Who objects.** Beijing, which has threatened to retaliate, and Europe: allies would get 150 days to match US controls. Dutch Prime Minister Rob Jetten called it 'bad news for businesses and consumers alike'.\n\n**What we don't know.** Bessent gave no new terms, and the Chinese embassy hadn't replied to NBC."
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "SpaceX gets bigger Nvidia rebates than all other customers combined, the New York Times reports",
+   "summary": "The paper, citing unnamed sources, says that was true in some recent quarters, and that SpaceX is now Nvidia's biggest customer and gets chips and repairs faster. SpaceX didn't respond; Nvidia disputed one part, about Musk's search for other chips. Separately, SpaceX says that in October it stopped Starlink working in Ukraine on anything moving faster than 80 mph, over unauthorised use in drones.",
+   "why": "You own SpaceX: cheap, fast chips are an advantage that rests partly on Musk's friendship with Nvidia's boss, whose job is under scrutiny.",
+   "tags": [
+    "SpaceX",
+    "Nvidia",
+    "Starlink"
+   ],
+   "sources": [
+    {
+     "name": "The Next Web on the NYT report",
+     "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+    },
+    {
+     "name": "The Guardian: Starlink",
+     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+    }
+   ],
+   "body": "**The bill.** One source says SpaceX is set to spend about $250 billion on Nvidia chips in 2027, about a third of Nvidia's projected sales. It borrowed $40 billion to buy AI chips, Musk said in October.\n\n**Both ways.** Nvidia held about $21 billion of SpaceX shares at the end of June.\n\n**Starlink.** The limit, 128 km/h, matches Ukraine's highest road speed. SpaceX says it later lifted it on contracted connections in Ukrainian-held territory, but not in Russian-occupied areas."
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mercados-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Kaspi takes its Turkish shop off Nasdaq, and small shareholders are left without a market",
+   "summary": "Hepsiburada, 93.5% owned by Kaspi, expects to leave Nasdaq around 7 January. Its shares fell as much as 59% on Monday and closed on Wednesday at $1.75, against $2.41 before the news. They won't be listed anywhere else, and nobody has to buy out the minority. The company cites the cost of a US listing; Fortune notes the move is lawful.",
+   "why": "Your Kaspi shares barely moved, but this shows how it treats minority shareholders, and in Kaspi you are one.",
+   "tags": [
+    "Kaspi",
+    "portfolio",
+    "governance"
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/23/hepsiburada-nasdaq-delisting-kaspi-minority-shareholders/"
+    },
+    {
+     "name": "Yahoo Finance: HEPS",
+     "url": "https://finance.yahoo.com/quote/HEPS/"
+    },
+    {
+     "name": "Yahoo Finance: KSPI",
+     "url": "https://finance.yahoo.com/quote/KSPI/"
+    }
+   ],
+   "chart": {
+    "type": "line",
+    "title": "Hepsiburada, closing price",
+    "unit": " $",
+    "data": [
+     [
+      "17 Dec",
+      2.36
+     ],
+     [
+      "18 Dec",
+      2.41
+     ],
+     [
+      "21 Dec",
+      1.65
+     ],
+     [
+      "22 Dec",
+      1.81
+     ],
+     [
+      "23 Dec",
+      1.75
+     ]
+    ],
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/HEPS/"
+    }
+   }
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Ukraine's Christmas truce began last night, hours after Russian strikes killed at least 20",
+   "summary": "Russia's Defence Ministry set it for 48 hours, from about 22:00 Madrid time on Wednesday to 22:00 on Friday. It is the first of three truces brokered by the US; the others cover New Year and 5–7 January. Zelensky said the strikes before it involved 36 ballistic missiles, 40 other missiles and more than 240 drones.",
+   "why": "If it holds over Christmas, the next two truces become a real test of whether talks can go further.",
+   "tags": [
+    "Ukraine",
+    "Russia"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Drones hit three tankers off Basra and a security source says Iraq can't export oil, yet Brent fell 3.5%",
+   "summary": "The export halt rests on one unnamed Iraqi security official who spoke to Al Jazeera. Nobody has claimed the attacks, and Iraq says the drones didn't come from its territory. Brent still closed at $90.65, after Trump said he had 'no immediate plan' to strike Iran. Goldman Sachs expects it to average $88 next year and to ease to $78 by December 2027.",
+   "why": "Occidental and YPF fell with oil while IAG, which buys fuel, rose; a confirmed halt in Iraq could reverse that.",
+   "tags": [
+    "oil",
+    "Iraq",
+    "Iran"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "name": "The Guardian: oil",
+     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ],
+   "body": "**Unconfirmed.** Iran says at least four tankers hit mines and caught fire in the Strait of Hormuz. No outside party has confirmed it.\n\n**Why it matters.** Oil brings in about 90% of Iraq's government revenue, and most of its exports leave through Basra."
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-23",
+   "id": "2026-12-24-mundo-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "US drills near Guantánamo fuel talk of an invasion of Cuba; none has been announced",
+   "summary": "US Southern Command confirmed maritime and amphibious training in the Caribbean, including near Guantánamo. Al Jazeera says Trump is weighing ways to topple the government after new sanctions last week. Secretary of State Marco Rubio speaks of 'a process, not a singular event'. The UN says 76% of essential medicines are unavailable on the island.",
+   "why": "Cuba was one of the places you thought of for bringing tradespeople to Spain, and this makes any plan there much harder to count on.",
+   "tags": [
+    "Cuba",
+    "US"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-23",
+   "id": "2026-12-24-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "McKinsey asks its consultants to stop 'mindless' AI use after consumption jumps 30-fold",
+   "summary": "Between January and September its use of tokens, the units AI is billed by, rose about 30 times and spending about six, according to the Financial Times. A tenth of users account for nearly two-thirds. There is no cap: staff see their cost next to their colleagues', the finance chief calls the top 1%, and people are taught to use cheaper models and shorter prompts. Spending is still expected to double next year.",
+   "why": "A habit you can copy at work, and a sign that Alphabet, Microsoft and Amazon's AI customers have started watching the bill.",
+   "tags": [
+    "AI",
+    "companies",
+    "costs"
+   ],
+   "sources": [
+    {
+     "name": "Dealroom, summarising the FT",
+     "url": "https://dealroom.co/news/184421-mckinsey-reins-in-ai-as-token-use-jumps-30x-spending-climbs-6x/"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "McKinsey, Jan–Sep 2026: times higher",
+    "unit": "x",
+    "data": [
+     [
+      "AI use",
+      30
+     ],
+     [
+      "AI spending",
+      6
+     ]
+    ],
+    "source": {
+     "name": "Dealroom, citing the FT",
+     "url": "https://dealroom.co/news/184421-mckinsey-reins-in-ai-as-token-use-jumps-30x-spending-climbs-6x/"
+    }
+   }
+  },
+  {
+   "section": "negocios",
+   "importance": 3,
+   "published": "2026-12-22",
+   "id": "2026-12-24-negocios-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "El Racc compra una empresa familiar de grúas porque cada vez hay menos",
+   "summary": "Se queda con el 100 % de Marthe Asistencia, fundada en Mataró en 1969: unos 110 empleados, 200 vehículos, 4,9 millones de euros de facturación y 332.121 euros de beneficio. El precio no se ha publicado. Expansión lo explica por la caída de la oferta de grúas desde la pandemia. El Racc podría comprar más en Cataluña.",
+   "why": "Es una salida posible para tu proyecto de oficios: cuando falta oferta, el gran cliente compra al proveedor familiar.",
+   "tags": [
+    "negocios",
+    "servicios",
+    "compras"
+   ],
+   "sources": [
+    {
+     "name": "Expansión",
+     "url": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html"
+    }
+   ]
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Catálogo, arraigo y competidores:** en pocas búsquedas no encontramos nada nuevo desde el 14 dic: ni qué haría un Gobierno PP-Vox con el arraigo, ni compras en HomeServe, Habitissimo, IKEA o Zinco. Sin confirmar si ha salido el catálogo del primer trimestre de 2027.\n- **Costes:** el coste laboral medio fue de 3.219 € al mes en el tercer trimestre, +3,5 % ([INE, 17 dic](https://www.ine.es/dyngs/Prensa/ETCL3T26.htm)). En construcción, +4,4 %, hasta 3.215 € ([EjePrime](https://www.ejeprime.com/mercado/el-coste-laboral-en-la-construccion-crece-el-44-hasta-los-32152-euros-hasta-septiembre), visto solo en el buscador). La actividad de la construcción no creció en ese trimestre ([Europa Press](https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html))."
+  }
+ ],
+ "topic_ideas": [
+  "Hilo «Gobierno Feijóo: qué cambia para ti»: el 28 empiezan las consultas del Rey y en enero debería haber texto del pacto.",
+  "Negocios familiares sin relevo que acaban comprados por su gran cliente (grúas, ambulancias, fontanería): quién compra y a qué precio."
+ ]
+}
