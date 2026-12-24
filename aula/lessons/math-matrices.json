@@ -1,0 +1,115 @@
+{
+ "id": "math-matrices",
+ "track": "math",
+ "title": "Machines that move space",
+ "hook": "A grid of numbers is a movement: it turns, stretches and leans everything at once.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Four numbers that move everything",
+   "md": "Turn a photo. Lean a word into italics. Mirror a selfie. Your phone does all three with the same tool: a small grid of numbers called a **matrix**.\n\nIt has to move every point of the picture, and there are millions. Yet four numbers are enough. How can four numbers know where a million points should go?"
+  },
+  {
+   "t": "play",
+   "h": "Move the grid",
+   "md": "Drag the two arrows. Everything else follows. The dashed F shows where the solid one should end up.",
+   "viz": "matrix-bend",
+   "goal": "Match the dashed F.",
+   "hint": "The foot of the F's stem stays put. Its stem runs along the *up* arrow and its bars along the *right* arrow. Where must each one point?"
+  },
+  {
+   "t": "say",
+   "h": "Why two arrows are enough",
+   "md": "Any point is so many steps right and so many up. Decide where *one* step right and *one* step up land, and every other point follows.\n\nWrite those two landing places as columns and you have the matrix. The match for the dashed F sends right to $(0,1)$ and up to $(-1,\\frac12)$:\n\n$$\\begin{pmatrix}0&-1\\\\1&\\frac12\\end{pmatrix}$$\n\nThe grid lines stay straight and evenly spaced. That's what makes this a **linear** movement.",
+   "deep": "To move the point $(x,y)$, take $x$ copies of the first column and $y$ copies of the second:\n\n$$\\begin{pmatrix}a&c\\\\b&d\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}ax+cy\\\\bx+dy\\end{pmatrix}$$\n\nEach row of the answer is a dot product: a row of the matrix with the point. The number that multiplies every area (the one under the drawing) is the **determinant**, $ad-bc$. If it's 0, the whole plane is squashed onto a line, and nothing can undo that."
+  },
+  {
+   "t": "num",
+   "id": "apply",
+   "q": "A matrix sends one step right, $(1,0)$, to $(2,1)$, and one step up, $(0,1)$, to $(-1,3)$. The point $(2,1)$ is two steps right and one up. Where does it land? Give the *first* coordinate.",
+   "answer": 3,
+   "why": "Two copies of $(2,1)$ plus one of $(-1,3)$: $(4-1,\\;2+3)=(3,5)$. So the first coordinate is 3.",
+   "hint": "Two copies of the first landing place, plus one of the second."
+  },
+  {
+   "t": "play",
+   "h": "Two moves in a row",
+   "md": "Now do one movement after another. Two of these four, in the right order, land the F on the dashed one.",
+   "viz": "matrix-order",
+   "goal": "Land on the target with two movements.",
+   "hint": "The target stands on its side, and its area hasn't changed. Which two movements could do that? Then try both orders."
+  },
+  {
+   "t": "say",
+   "h": "Doing one, then another",
+   "md": "Two movements in a row are one single movement, with a matrix of its own. Working it out is called **multiplying** the matrices.\n\nThat's where the odd fact comes from that $AB$ and $BA$ differ. You just saw why: leaning and then turning isn't turning and then leaning.\n\nIt's also why graphics chips run AI so well. Both jobs are mountains of matrix multiplication."
+  },
+  {
+   "t": "ask",
+   "id": "undo",
+   "q": "One matrix movement can never be undone, whatever you do next. Which one?",
+   "options": [
+    {
+     "t": "Turning everything by 37 degrees around the centre",
+     "why": "Turn it back by 37 degrees and you're where you started."
+    },
+    {
+     "t": "Squashing the whole plane flat onto a single line",
+     "why": "Many different points land on the same spot, and nothing remembers which was which. The lost information can't be recovered.",
+     "ok": true
+    },
+    {
+     "t": "Making everything a million times smaller than before",
+     "why": "Tiny isn't gone. Multiply by a million and it's all back."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "ai",
+   "q": "A layer of a neural network turns 1,000 numbers into 1,000 others by multiplying by a matrix. How many weights does that matrix hold?",
+   "options": [
+    {
+     "t": "2,000: one for each number going in and one for each coming out",
+     "why": "Each output depends on *all* the inputs, and each of those links has its own weight."
+    },
+    {
+     "t": "1,000,000: one for each pair of an input and an output",
+     "why": "$1{,}000\\times1{,}000$. Every column says where one input lands in a space of 1,000 dimensions. This is where the billions of weights in big models come from.",
+     "ok": true
+    },
+    {
+     "t": "1,000: one for each of the numbers passing through the layer",
+     "why": "That would only stretch each number on its own. A full matrix also mixes them together."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A matrix is a movement of space that keeps grid lines straight and evenly spaced.",
+  "Its columns say where one step right and one step up land. Everything else follows.",
+  "Two movements in a row make one: the product. The order matters.",
+  "If space is squashed flat, there's no way back."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: Linear transformations and matrices",
+   "url": "https://www.3blue1brown.com/lessons/linear-transformations",
+   "what": "The same grid, animated"
+  },
+  {
+   "name": "3Blue1Brown: Matrix multiplication as composition",
+   "url": "https://www.3blue1brown.com/lessons/matrix-multiplication",
+   "what": "Why order matters"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

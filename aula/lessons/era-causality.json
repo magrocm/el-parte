@@ -1,0 +1,110 @@
+{
+ "id": "era-causality",
+ "track": "era",
+ "title": "Did it cause it, or just come first?",
+ "hook": "How to tell what works when all you have is data.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "play",
+   "h": "Which treatment do you want?",
+   "md": "These are real figures from a study of kidney stones. Two treatments, 350 patients each.",
+   "viz": "two-treatments",
+   "goal": "Choose the treatment you'd want for yourself.",
+   "hint": "Split the patients by the size of their stones. Yours is one or the other."
+  },
+  {
+   "t": "say",
+   "h": "Better in both, worse in total",
+   "md": "Treatment A wins with small stones *and* with large ones. Put everyone together, and B wins. Nobody made a mistake with the sums.\n\nDoctors gave A to most of the *hard* cases. So A's total carries their low success rate. This reversal is called **Simpson's paradox**.\n\nThe size of the stone affects both the choice of treatment and the result. Something that does that is a **confounder**.",
+   "deep": "The counts: A cured 81 of 87 small stones and 192 of 263 large ones. B cured 234 of 270 small and 55 of 80 large. In total, 273 of 350 against 289 of 350.\n\nA was open surgery and B a newer keyhole method, used in different years, and the gaps inside each group are small enough to be partly luck. So the figures teach the paradox better than they teach surgery. Should you always split the data? No, and the numbers alone won't tell you when. You have to think about what causes what."
+  },
+  {
+   "t": "num",
+   "id": "mix",
+   "q": "Drug A cures 90% of easy cases and 30% of hard ones. It was given to 10 easy cases and 90 hard ones. What percentage of its patients did it cure?",
+   "answer": 36,
+   "why": "9 of the 10 easy cases and 27 of the 90 hard ones: 36 of 100. A drug that cures only 80% of easy cases and 20% of hard ones, but gets 90 easy and 10 hard, would score 74%, and look twice as good.",
+   "hint": "Count the cured in each group, then add."
+  },
+  {
+   "t": "play",
+   "h": "Sell a useless pill",
+   "md": "This pill does nothing. Nobody lies about the figures either. You only decide *who chooses to take it*.",
+   "viz": "useless-pill",
+   "goal": "Make it look at least 20 points better, then let a coin decide.",
+   "hint": "Healthy habits do the work. Get the people who exercise to choose the pill."
+  },
+  {
+   "t": "say",
+   "h": "What the coin does",
+   "md": "A coin knows nothing about you. So when it decides who takes the pill, large groups end up alike, on average, in *everything*: exercise, age, money, even things nobody thought of measuring. If the trial is run well and a difference remains, it comes from the pill or from chance, and you can work out how much chance to expect.\n\nThat's the power of a **randomised trial**. Companies do the same with websites and call it an A/B test."
+  },
+  {
+   "t": "ask",
+   "id": "mediator",
+   "q": "A new drug works by lowering blood pressure. In a good trial, fewer people who took it had strokes. An analyst compares only people who ended with the *same* blood pressure, drug or no drug, and finds no difference. Is the drug useless?",
+   "options": [
+    {
+     "t": "Yes: once you compare like with like, the benefit disappears",
+     "why": "It feels like the kidney stones, but stone size came *before* the treatment. This blood pressure came *after* it, and because of it."
+    },
+    {
+     "t": "No: the comparison removed the very thing the drug does",
+     "why": "The drug helps *by* lowering pressure. Hold that fixed and you hide its effect. Split by what came before the treatment, not by what it caused.",
+     "ok": true
+    },
+    {
+     "t": "We can't tell, because trials with drugs are never reliable",
+     "why": "This one was a good trial, and it gave an answer. It was the extra comparison that spoiled it."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "When you can't toss a coin",
+   "md": "You can't make people smoke for twenty years to see what happens. So look for places where chance did the tossing: a rule that changed on one side of a border, a lottery for school places, a cut-off that separates people who are almost the same.\n\nOr build the case from many sides, as was done with smoking: the more people smoke, the more fall ill; the risk falls after they stop; and we know how smoke damages the lungs.\n\nAI makes finding patterns nearly free. Knowing which ones are causes is still the scarce part."
+  },
+  {
+   "t": "ask",
+   "id": "collide",
+   "q": "Among famous actors, the most talented seem to be less good-looking, and the other way round. In the population as a whole there's no such link. What best explains it?",
+   "options": [
+    {
+     "t": "Fame needs one or the other, so the group itself makes the link",
+     "why": "If you need talent *or* looks to become famous, those who lack one must have the other. Selecting the group created the pattern. Beware of data drawn only from successes.",
+     "ok": true
+    },
+    {
+     "t": "Talent takes up time that actors would spend on their looks",
+     "why": "A nice story, but then you'd see it among all actors, not just the famous ones."
+    },
+    {
+     "t": "Good looks lower the talent, but only once people are famous",
+     "why": "Fame doesn't change talent backwards. The pattern comes from who got into the group."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A group can win in every part and lose in the total, if the parts are mixed unequally.",
+  "A confounder affects both the choice and the result, and can fake an effect or hide one.",
+  "Random choice makes large groups alike on average, even in what you didn't measure.",
+  "Ask: who ended up in this group, and why?"
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Simpson's paradox",
+   "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+   "what": "The kidney stones, and other real cases"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

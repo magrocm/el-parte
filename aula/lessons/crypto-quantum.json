@@ -1,0 +1,126 @@
+{
+ "id": "crypto-quantum",
+ "track": "crypto",
+ "title": "Locks for the quantum age",
+ "hook": "Lattices: hiding a secret in a forest of points that even a quantum computer gets lost in.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Hiding a secret in plain noise",
+   "md": "Quantum computers are superb at finding hidden *patterns*, and that breaks today's public keys. So the new locks avoid tidy patterns.\n\nThey take a problem you could solve at school, two equations with two unknowns, $a$ and $b$, and ruin it with a little **noise**: every answer may be off by one.\n\nCan being slightly wrong keep a secret from the best computers on Earth?"
+  },
+  {
+   "t": "play",
+   "h": "Find the secret pair",
+   "md": "The secret is two whole numbers from 0 to 16. Each equation you add rules out the pairs that don't fit. Blue squares are still possible.",
+   "viz": "lwe-noise",
+   "goal": "Find the secret with exact equations, then with noisy ones.",
+   "hint": "Keep adding equations. With noise it takes about four, not two."
+  },
+  {
+   "t": "say",
+   "h": "Small is easy, big is hopeless",
+   "md": "Exact equations fall to school algebra at any size. With noise, algebra backfires: each time you combine equations their errors add up, until nothing is left but noise.\n\nYou escaped by checking all $17^2=289$ pairs. Real keys hide more than 500 numbers. Checking isn't an option, and nobody knows a quick way round.\n\nThis is **learning with errors**, the idea under ML-KEM, which already protects most of the human web traffic that Cloudflare, a large network, sees.",
+   "deep": "Your phone gets round the noise because it *knows* the secret. It puts the secret into the equation, sees that the answer is off by a small amount, and drops the difference. Without the secret, the small error can't be told from any other number.\n\nTo send a bit, add half the clock (about 8 out of 17) to a noisy answer for a 1, and nothing for a 0. The owner subtracts their part and sees whether what's left is near 0 or near 8."
+  },
+  {
+   "t": "num",
+   "id": "count",
+   "q": "A secret is $n$ numbers, each from 0 to 16. For $n=2$ there are $17^2=289$ possible secrets. How many are there for $n=3$?",
+   "answer": 4913,
+   "why": "$17\\times17\\times17=4{,}913$. Each extra number multiplies the search by 17. With 500 numbers the count has over 600 digits.",
+   "hint": "$17\\times289$"
+  },
+  {
+   "t": "play",
+   "h": "The same problem, as a picture",
+   "md": "Take every answer the exact equations could give. Those points form a slanted grid, a **lattice**. Noise pushes the real answer slightly *off* the grid. So finding the secret means asking: which grid point is closest?\n\nTwo short arrows build this lattice. So do two long ones.",
+   "viz": "lattice-round",
+   "goal": "Drop the cross in five different places and compare the two guesses.",
+   "hint": "Drag the cross somewhere new and let go, five times. Watch how far off the orange ring lands."
+  },
+  {
+   "t": "say",
+   "h": "The short arrows are the key",
+   "md": "With short, square-ish arrows you count how many arrows fit each way, and round to whole numbers. With long, nearly parallel ones, a tiny rounding error throws you far away.\n\nSo publish the long arrows and keep the short ones. In two dimensions anyone can tidy the long pair back into a short one. In hundreds of dimensions, nobody knows how to do it in a reasonable time, not even with a quantum computer.",
+   "deep": "Tidying arrows is called **lattice reduction**. In two dimensions a method from around 1800 does it perfectly. In high dimensions the known methods either take exponential time or give arrows that are still too long, and the new standards are sized around the best of them.\n\nModern schemes don't literally hand out a long pair of arrows. They publish noisy equations, and the lattice appears when you try to solve them."
+  },
+  {
+   "t": "ask",
+   "id": "proof",
+   "q": "New locks based on lattices are replacing today's public keys. How sure are we that they'll hold?",
+   "options": [
+    {
+     "t": "It's proved that no quantum computer can open them",
+     "why": "There's no such proof, as there wasn't one for the old locks. What exists is decades of failed attempts."
+    },
+    {
+     "t": "No attack comes close, but new ideas still turn up",
+     "why": "In November 2026 an AI system found a new quantum method against lattices. It's far too slow to matter at the sizes in use, and experts still advise moving to the new locks. But it lowered some experts' confidence, and it shows why the question stays open.",
+     "ok": true
+    },
+    {
+     "t": "They were invented recently, so nobody has tested them",
+     "why": "Lattice problems have been attacked for decades, and these designs went through years of public competition."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "now",
+   "q": "Nobody has a large quantum computer yet. Why are browsers already switching to quantum-safe key exchange?",
+   "options": [
+    {
+     "t": "Because today's connections are already being broken",
+     "why": "No break of today's well-made exchanges is publicly known. The main reason is about the future, though AI-found weaknesses in older cryptography, announced in December 2026, have added a second one."
+    },
+    {
+     "t": "Because recorded traffic could be opened years from now",
+     "why": "Whoever stores your messages today can wait. Secrets that must last ten years need protection now. Signatures are less urgent, since a forgery only works once the machine exists.",
+     "ok": true
+    },
+    {
+     "t": "Because the new method uses shorter keys and is easier to run",
+     "why": "The keys are longer: about 1,200 bytes against 32 for a modern curve. The switch costs something, and it's made anyway."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Two equations with two unknowns are easy. Add noise and hundreds of unknowns, and nobody knows how to solve them.",
+  "The same problem as a picture: find the nearest point of a slanted grid in hundreds of dimensions.",
+  "Short arrows make it easy, long ones hopeless. The short ones are the secret.",
+  "No proof, but years of attacks. The move has begun because recorded traffic can wait."
+ ],
+ "sources": [
+  {
+   "name": "NIST: Post-Quantum Cryptography",
+   "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+   "what": "ML-KEM, ML-DSA and SLH-DSA, the published standards"
+  },
+  {
+   "name": "Cloudflare: Radar 2026 year in review",
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+   "what": "How much of the web already uses the new exchange"
+  },
+  {
+   "name": "Wikipedia: Learning with errors",
+   "url": "https://en.wikipedia.org/wiki/Learning_with_errors",
+   "what": "The noisy equations, in general"
+  },
+  {
+   "name": "PostQuantum: Anthropic's lattice attack and ML-KEM",
+   "url": "https://postquantum.com/post-quantum/anthropic-lattice-attack-ml-kem/",
+   "what": "What the 2026 AI result does and doesn't change"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

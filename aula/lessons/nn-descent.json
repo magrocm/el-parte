@@ -3,27 +3,30 @@
  "track": "neural",
  "title": "Learning is rolling downhill",
  "hook": "The one rule behind every model you've used: find which way is down, take a small step, repeat.",
- "minutes": 6,
- "version": 1,
- "updated": "2026-12-22T22:00:00Z",
+ "minutes": 7,
+ "version": 2,
+ "updated": "2026-12-24T13:53:43Z",
  "steps": [
   {
-   "t": "say",
-   "h": "A machine with knobs",
-   "md": "A neural network is a formula with adjustable numbers, called **weights**. Small ones have thousands. The largest have hundreds of billions or more.\n\nTraining means finding good values. For that you need one number that says how wrong the model is: the **loss**. Lower is better. Learning is the search for low ground."
+   "t": "play",
+   "h": "Find the bottom in the fog",
+   "md": "You're on a hillside in thick fog and want the lowest point. You can't see the valley. You can only feel the ground under your feet: how high you are, and which way it slopes.\n\nThat's the position every AI model is in while it learns.",
+   "viz": "fog-walk",
+   "goal": "Reach the bottom in seven looks.",
+   "hint": "Go against the slope. Take big steps while it's steep and small ones as it flattens."
   },
   {
    "t": "play",
    "h": "Fit a line by hand",
-   "md": "The smallest possible model has two weights: a line's tilt and its height. The orange bars are its misses. Shrink them with the sliders.",
+   "md": "Now with a real model, the smallest possible: a line with two adjustable numbers, called **weights**. One sets its tilt, the other its height. Large models have hundreds of billions.\n\nThe orange bars are its misses. Their average square is the **loss**, one number that says how wrong the model is. Height on the hill was the loss.",
    "viz": "fit-line",
    "goal": "Bring the average squared miss below 0.30. If you lose patience, press **Let it learn**.",
-   "hint": "Set the height so the line starts near the leftmost point, then tilt."
+   "hint": "Set the height so that the line starts near the leftmost point, then tilt."
   },
   {
    "t": "say",
    "h": "Which way is down?",
-   "md": "With two knobs you could feel your way. With billions you need a rule. At any point, the **slope** of the loss tells you what happens if you nudge a weight up. So go the other way:\n\n$$w \\leftarrow w - \\eta\\,\\frac{dL}{dw}$$\n\n$\\eta$ (eta) is the step size, or *learning rate*. Steep slope, big step. Flat ground, stop. This is **gradient descent**.",
+   "md": "With two knobs you could feel your way. With billions you need a rule. In the fog you had one: go against the **slope**, and take smaller steps as it flattens.\n\n$$w \\leftarrow w - \\eta\\,\\frac{dL}{dw}$$\n\n$w$ is a weight, $\\frac{dL}{dw}$ is the slope of the loss, and $\\eta$ (eta) is the step size, or *learning rate*. This is **gradient descent**.",
    "deep": "With many weights, the slopes form a vector, the **gradient** $\\nabla L$. It points in the direction of steepest climb. Why? The change in loss for a small move $d$ is the dot product $\\nabla L\\cdot d$, and a dot product is largest when the two arrows line up. So the steepest way down is exactly $-\\nabla L$."
   },
   {
@@ -44,7 +47,7 @@
    "opts": {
     "goal": "deep"
    },
-   "hint": "Two ways work: drag the ball past the ridge, or use a step size just big enough to jump it (a little over 0.50)."
+   "hint": "Where you start matters, and so does how far each step can carry you. Try both."
   },
   {
    "t": "ask",
@@ -72,16 +75,16 @@
    "q": "A model has a billion weights. One way to get the slopes is to nudge each weight and rerun the model. How much cheaper is the method actually used, **backpropagation**?",
    "options": [
     {
-     "t": "About twice as cheap",
+     "t": "About twice as cheap, since it does half the work",
      "why": "Nudging takes a billion runs. Half a billion would still be hopeless."
     },
     {
-     "t": "It gets all billion slopes for the cost of a few runs",
+     "t": "All the slopes at once, for the cost of a few runs",
      "ok": true,
-     "why": "It works backwards from the error and reuses every intermediate result, so all the slopes arrive in one sweep. Without that, large models couldn't be trained. It's next on your map."
+     "why": "It works backwards from the error and reuses every intermediate result, so all the slopes arrive in one sweep. Without that, large models couldn't be trained. See *Blame, sent backwards*."
     },
     {
-     "t": "It isn't cheaper, only more accurate",
+     "t": "No cheaper, but the slopes come out more exact",
      "why": "The saving is the point: a few runs in place of a billion."
     }
    ]
@@ -101,6 +104,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "It now opens in the fog: you find the bottom of a hidden valley by feeling the slope, before any formula. The hints no longer give the answers away."
+  },
   {
    "d": "2026-12-22",
    "t": "First version"

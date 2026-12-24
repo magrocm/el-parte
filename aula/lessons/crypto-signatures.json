@@ -1,0 +1,112 @@
+{
+ "id": "crypto-signatures",
+ "track": "crypto",
+ "title": "Proof it was you",
+ "hook": "How you spend a bitcoin without showing the key that owns it.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Spend it without showing it",
+   "md": "To spend a bitcoin you must prove you hold the private key. Show it, and whoever sees it can take everything. Hide it, and why would anyone believe you?\n\nThe way out is a pair of numbers that only the key's owner could have made, that anyone can check, and that works for *one message only*. That's a **digital signature**."
+  },
+  {
+   "t": "play",
+   "h": "Try to forge one",
+   "md": "Ana signed *Pay Bo 10*. Her signature is a number, $s$, and a point, $R$. The network turns $s$ into one point, and turns the message plus her public key $P$ into another. If they're equal, the payment is good.\n\nChange the message and see. Then try to fool the check.",
+   "viz": "sign-lab",
+   "goal": "Get a changed message accepted.",
+   "hint": "Pick another message, then slide s until both sides agree. Notice how you found it."
+  },
+  {
+   "t": "say",
+   "h": "How the check works",
+   "md": "Ana's private key is $d$ and her public point is $P=dG$. To sign, she also picks a fresh random number $k$, for one use only, and publishes $R=kG$. A hash of $R$ and the message gives $e$. Then she works out\n\n$$s=k+e\\,d$$\n\nThe signature is $R$ and $s$. Anyone can test that\n\n$$sG=R+eP$$\n\nThe network never sees $d$ or $k$. In $s$ each one hides the other.",
+   "deep": "Why does it work? Multiply the recipe for $s$ by $G$:\n\n$$sG=(k+ed)G=kG+e(dG)$$\n\nand that is $R+eP$.\n\nThis is a **Schnorr signature**, which Bitcoin has accepted since 2021 in Taproot addresses. Older addresses use ECDSA, a cousin with the same ingredients in a clumsier formula. In the real one, the public key is hashed into $e$ too, and all sums are remainders after dividing by the number of points."
+  },
+  {
+   "t": "ask",
+   "id": "copy",
+   "q": "A signed Bitcoin payment is public. Why can't a thief copy your signature and use it on a payment to themselves?",
+   "options": [
+    {
+     "t": "The network remembers used signatures and refuses repeats",
+     "why": "It doesn't need to. The signature would fail for a different message even if nobody had ever seen it before."
+    },
+    {
+     "t": "Another message gives another e, and the old s won't fit",
+     "why": "The message is hashed into the check itself. Changing a single character changes $e$, and only the private key gives the matching $s$.",
+     "ok": true
+    },
+    {
+     "t": "The signature is encrypted, and only miners can open it",
+     "why": "Nothing is encrypted. The signature is there for all to see, and that does no harm."
+    }
+   ]
+  },
+  {
+   "t": "num",
+   "id": "reuse",
+   "q": "A signature is a number $s=k+e\\,d$, where $d$ is the private key and $k$ should be a fresh random number each time. A lazy signer uses the *same* $k$ twice. The first signature has $e=2$ and $s=17$. The second has $e=4$ and $s=29$. What is the private key $d$?",
+   "answer": 6,
+   "why": "Subtract one from the other and $k$ vanishes: $29-17=(4-2)\\,d$, so $12=2d$ and $d=6$. Two signatures, and the key is gone.",
+   "hint": "Write both equations, then subtract."
+  },
+  {
+   "t": "say",
+   "h": "It has happened",
+   "md": "In 2010 a group showed that Sony had signed PlayStation 3 software with the same \"random\" number every time. With the sum you just did, in its ECDSA form, they recovered Sony's private key.\n\nThe maths was fine and the curve wasn't broken. One careless number was enough.\n\nThis is how cryptography usually fails: not in the lock, but in how somebody uses it."
+  },
+  {
+   "t": "ask",
+   "id": "lost",
+   "q": "You lose the only copy of your private key, but you still have your public key and all your old signatures. What can you do?",
+   "options": [
+    {
+     "t": "Rebuild it from the old signatures, if there are enough",
+     "why": "Each signature hides the key behind its own fresh random number. A thousand of them bring a thousand new unknowns, so they never pin the key down."
+    },
+    {
+     "t": "Ask the network to give you a new key for the same coins",
+     "why": "There's nobody to ask. The network knows only one rule: a valid signature moves the coins."
+    },
+    {
+     "t": "Nothing: those signatures can't be turned back into the key",
+     "why": "Each one was hidden behind a fresh random number. That's the price of a system without a help desk. The same property that keeps thieves out keeps you out.",
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A signature proves you hold the key without showing it, for one message only.",
+  "Sign: $s=k+ed$. Check: $sG=R+eP$.",
+  "Change the message and $e$ changes, so the old signature fails.",
+  "Reuse the random $k$ once and anyone can work out your key."
+ ],
+ "sources": [
+  {
+   "name": "BIP 340: Schnorr Signatures for secp256k1",
+   "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+   "what": "The exact recipe Bitcoin uses"
+  },
+  {
+   "name": "Wikipedia: Schnorr signature",
+   "url": "https://en.wikipedia.org/wiki/Schnorr_signature",
+   "what": "The same idea, step by step"
+  },
+  {
+   "name": "Wikipedia: ECDSA",
+   "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm",
+   "what": "The older cousin, and the PlayStation 3 story"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

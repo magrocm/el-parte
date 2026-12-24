@@ -1,0 +1,109 @@
+{
+ "id": "math-information",
+ "track": "math",
+ "title": "Surprise, measured",
+ "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "How much is news worth?",
+   "md": "\"The sun rose this morning.\" True, and worthless. \"It snowed in Madrid in July.\" Now you're listening.\n\nIn 1948 Claude Shannon turned that feeling into a number. He ignored what a message *means* and asked only how surprising it is.\n\nThat number tells you how far a file can be compressed, and it's the score that language models are trained on.",
+   "viz": "surprise-curve",
+   "after": "Slide from certain to unlikely. Each halving of the chance adds one bit."
+  },
+  {
+   "t": "say",
+   "h": "Surprise in bits",
+   "md": "If something had a chance $p$, seeing it happen brings you\n\n$$\\log_2\\frac1p$$\n\n**bits** of information. A coin toss: $p=\\frac12$, one bit. Something certain: zero.\n\nWhy a logarithm? Two independent surprises should *add up*, but their chances *multiply*. The logarithm turns one into the other. (It does the same job for entropy in physics.)"
+  },
+  {
+   "t": "num",
+   "id": "bits",
+   "q": "One of 8 equally likely doors hides a prize, and someone tells you which. How many bits of information is that?",
+   "answer": 3,
+   "why": "The chance was $\\frac18$, and $2^3=8$, so 3 bits. It's also the number of yes-or-no questions you'd need if you halved the doors each time.",
+   "hint": "How many times must you halve 8 to reach 1?"
+  },
+  {
+   "t": "play",
+   "h": "Pack the weather",
+   "md": "You send the day's weather in zeros and ones, every day, for ever. Pretend that each day is independent of the last. Common weather should get a short code. But there's a catch. If Sun is **0**, no other code may *start* with 0, or you couldn't tell where one ends. So a code of length 1 uses up *half* of all the codes there are, and one of length 2 a quarter.",
+   "viz": "bit-code",
+   "goal": "Get the average down to 1.75 bits a day.",
+   "hint": "Match the space to the chance. Sun happens half the time. How long is a code that takes up half the space?"
+  },
+  {
+   "t": "say",
+   "h": "The limit nobody can beat",
+   "md": "You gave each kind of weather exactly its own surprise in bits. The average is the **entropy**:\n\n$$H=\\sum p\\,\\log_2\\frac1p$$\n\nThe $\\sum$ means: work it out for each case and add them up. For your weather, $\\frac12\\cdot1+\\frac14\\cdot2+\\frac18\\cdot3+\\frac18\\cdot3=1.75$. Shannon proved that no code can do better on average, however clever. If a message is already pure surprise, it can't be squeezed at all.",
+   "deep": "Suppose the true chances are $p$ but you build your code for chances $q$. You pay\n\n$$\\sum p\\,\\log_2\\frac1q$$\n\nbits on average, and that's never less than $H$. This is the **cross-entropy**. The extra cost is the price of believing the wrong thing.\n\nThe formula is the same as the one for entropy in physics, apart from the units, and it's no coincidence: both count the ways things could have been."
+  },
+  {
+   "t": "ask",
+   "id": "zip",
+   "q": "You compress a file with ZIP. Then you compress the ZIP file again. What happens?",
+   "options": [
+    {
+     "t": "It shrinks again by about the same share as before",
+     "why": "The first pass has already used up the patterns. There's little left to predict."
+    },
+    {
+     "t": "Almost nothing, as what is left looks like pure noise",
+     "why": "A well-compressed file has nearly one full bit of surprise in every bit. No pattern, no saving. It may even grow a little, because of the wrapping.",
+     "ok": true
+    },
+    {
+     "t": "It shrinks once more, but the file can no longer be opened",
+     "why": "It can be opened. ZIP never throws anything away. It just doesn't get smaller."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Prediction is compression",
+   "md": "If you can guess the next letter well, it rarely surprises you, so it costs few bits. Good predictor, short file.\n\nLanguage models are trained on exactly this: at each word, the penalty is how surprised the model was by the real one. Lower the average surprise and you have a better model, and also a better compressor.\n\nEnglish carries roughly **1 bit** of surprise per letter, though a typical file spends 8. Most of what we write could have been guessed."
+  },
+  {
+   "t": "ask",
+   "id": "models",
+   "q": "Two language models read the same page. Model A's average surprise is 3 bits per word, model B's is 4. What does this tell you?",
+   "options": [
+    {
+     "t": "B is the better one, because it finds the text more informative",
+     "why": "The text is the same for both. More surprise only means worse guesses."
+    },
+    {
+     "t": "A gave the real words twice the chance that B did, on average",
+     "why": "One bit less is one halving less. So for a typical word, A had given twice as much chance to what was actually written.",
+     "ok": true
+    },
+    {
+     "t": "A is right 3 times out of 4, and B is always right",
+     "why": "Bits of surprise aren't a success rate. They're a measure of how much chance was given to the truth."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Surprise is $\\log_2\\frac1p$ bits: each halving of the chance adds one.",
+  "Entropy is the average surprise, and no code can beat it.",
+  "Good codes give short names to common things.",
+  "Predicting well and compressing well are the same skill. Language models are trained on surprise."
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Entropy (information theory)",
+   "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)",
+   "what": "The full definition and its history"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

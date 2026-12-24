@@ -1,0 +1,97 @@
+{
+ "id": "math-probability",
+ "track": "math",
+ "title": "The shape of chance",
+ "hook": "Why so many different things end up following the same bell curve.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Where do the odd shapes go?",
+   "md": "Take a badly loaded die that lands on 1 half the time. Nothing about it looks like a smooth, symmetric bell.\n\nNow throw it 40 times and add up the results. Do that again and again, and draw how often each total appears. The strange die is gone. You get the same bell as for heights, for measurement errors, and for the votes in an opinion poll.\n\nWho told the die about the bell?"
+  },
+  {
+   "t": "play",
+   "h": "Lose your die",
+   "md": "Tap the faces to make the die as strange as you can. Then raise the number of throws you add up.",
+   "viz": "odd-die",
+   "goal": "Build your own die, then make the total match the bell by at least 95%.",
+   "hint": "Tap the faces to change your die. Then raise the throws slowly and watch the spikes melt. The stranger the die, the longer it takes."
+  },
+  {
+   "t": "say",
+   "h": "The central limit theorem",
+   "md": "Add up many *independent* things, none of which dominates, and the total follows the **bell curve**, whatever the single pieces look like.\n\nThe reason is counting. An extreme total needs almost every throw to go the same way, and that can happen in few ways. A middling total can happen in a huge number of ways. The details of the die wash out, and only two numbers survive: its **average** and its **spread**, which is how far a typical result lies from that average.",
+   "deep": "The spread is called the **standard deviation**, written $\\sigma$. The bell has the shape\n\n$$e^{-(x-\\mu)^2/2\\sigma^2}$$\n\nwhere $\\mu$ is the average. About 68% of the results fall within one $\\sigma$ of it, 95% within two, and 99.7% within three.\n\nWhy that shape? Adding two independent bells gives another bell. It's the shape that repeated adding settles into."
+  },
+  {
+   "t": "play",
+   "h": "How far do you wander?",
+   "md": "A walker takes steps at random: one up or one down, by the toss of a coin. Watch how far 200 of them get.",
+   "viz": "walk-spread",
+   "goal": "Predict the typical distance after 400 steps.",
+   "hint": "Do ups and downs add up, or cancel out? Decide before you slide."
+  },
+  {
+   "t": "say",
+   "h": "The square root rule",
+   "md": "Random steps partly cancel out, so after $n$ of them you're typically\n\n$$\\sqrt n$$\n\nsteps away, not $n$. Four times the steps, twice the distance.\n\nTurn it round and you get the law of polls and tests: the error of an average shrinks like $\\frac{1}{\\sqrt n}$. To halve the error, you have to ask *four times* as many people."
+  },
+  {
+   "t": "num",
+   "id": "poll",
+   "q": "A poll of 1,000 people has a margin of error of about 3 points: its result is usually within 3 points of the truth. The error of an average shrinks like $1/\\sqrt n$. About how many people would you need for a margin of 1 point?",
+   "answer": 9000,
+   "why": "An error 3 times smaller needs $3^2=9$ times as many people. That's why polls stop at around a thousand: more precision gets expensive fast.",
+   "hint": "You want the error 3 times smaller. How does $n$ have to change?",
+   "tol": 1000,
+   "show": "about 9,000"
+  },
+  {
+   "t": "ask",
+   "id": "tails",
+   "q": "Someone models daily stock returns with a bell curve and says a 10% fall in one day \"should happen less than once in the age of the universe\". It has happened several times. What went wrong?",
+   "options": [
+    {
+     "t": "Nothing: very unlikely events do happen now and then",
+     "why": "Once, perhaps. Several times in a century, when the model says never, means that the model is wrong."
+    },
+    {
+     "t": "It assumes that each piece of news and each sale stands alone",
+     "why": "In a panic people sell *because* others are selling. The moves pile up in place of cancelling. Real markets have **fat tails**: extreme days are far more common than the bell allows.",
+     "ok": true
+    },
+    {
+     "t": "They used too few days of data to draw the bell properly",
+     "why": "More data would show the fat tails more clearly. It wouldn't turn them into a bell."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Add many independent things, none dominant, and the total follows a bell curve.",
+  "Only the average and the spread of the pieces survive.",
+  "Random steps get you about $\\sqrt n$ away after $n$ steps.",
+  "If the pieces move together, as in a market panic, the bell badly underrates the extremes."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: But what is the Central Limit Theorem?",
+   "url": "https://www.3blue1brown.com/lessons/clt",
+   "what": "The same surprise, built up slowly"
+  },
+  {
+   "name": "Wikipedia: Galton board",
+   "url": "https://en.wikipedia.org/wiki/Galton_board",
+   "what": "A machine that draws the bell with falling beads"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

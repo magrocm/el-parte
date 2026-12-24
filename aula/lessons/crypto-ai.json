@@ -1,0 +1,140 @@
+{
+ "id": "crypto-ai",
+ "track": "crypto",
+ "title": "Is AI breaking Bitcoin's locks?",
+ "hook": "AI cracked part of a shortened hash, then two labs warned of something bigger. What's known, and what isn't.",
+ "minutes": 8,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Two alarms in one winter",
+   "md": "**November 2026.** A paper gives two messages with the same fingerprint under a *shortened* SHA-256, the hash Bitcoin uses. By its own account, AI agents did most of the work.\n\n**December 2026.** Anthropic and OpenAI say their unreleased models found weaknesses \"in some of the cryptography that protects the internet\". Reports point to elliptic curves, the kind of maths Bitcoin *signs* with.\n\nWhich one matters more to someone who owns bitcoin? Start with the hash."
+  },
+  {
+   "t": "play",
+   "h": "Stir it one step at a time",
+   "md": "SHA-256 stirs a message 64 times. Here are the insides of two runs whose messages differ in one character. Orange marks the bits that differ.",
+   "viz": "sha-rounds",
+   "goal": "Find the first step where the difference looks random.",
+   "opts": {
+    "mode": "mix"
+   },
+   "hint": "The changed character goes in at step 3. Look for where the line stops climbing and starts to wobble."
+  },
+  {
+   "t": "say",
+   "h": "Looking random isn't enough",
+   "md": "To your eye, the stirring is done in about ten steps. Attackers do better: they pick pairs of messages whose differences *cancel out* on the way through.\n\nSo cryptographers attack shortened versions on purpose, to measure the **safety margin**. A **collision** is a pair of messages with the same hash.",
+   "viz": "sha-rounds",
+   "opts": {
+    "mode": "record"
+   },
+   "deep": "The 31-step attack of 2013 held the record for over a decade. In 2026 a university team described one for 37 steps, and others followed with 38 on paper. November's paper is the first with a real pair at 38, which anyone can check on a laptop. It's a preprint, so experts haven't formally reviewed it. According to one careful reader, its first page calls the work \"predominantly AI-generated\", by Claude agents under the author's direction.\n\nFor honesty's sake: Claude, made by Anthropic, also writes these lessons."
+  },
+  {
+   "t": "num",
+   "id": "jump",
+   "q": "One attack on a 38-step hash costs about $2^{55}$ operations. One published plan for 39 steps costs about $2^{99}$. The second is $2^n$ times harder. What is $n$?",
+   "answer": 44,
+   "why": "$2^{99}/2^{55}=2^{99-55}=2^{44}$, about 18 million million times harder, for *one* more step. That's how margins work: costs multiply. These figures date from November 2026 and are already being pushed down.",
+   "hint": "Dividing powers subtracts the exponents."
+  },
+  {
+   "t": "ask",
+   "id": "which",
+   "q": "Suppose someone could make *pairs* of messages with the same SHA-256 hash, choosing both messages freely. What would that let them do to Bitcoin right away?",
+   "options": [
+    {
+     "t": "Spend coins held at addresses, since those are made from hashes",
+     "why": "For that they'd have to match a hash that *already exists*, made by someone else. That takes at least $2^{160}$ tries, one address at a time, and a pair of their own doesn't help."
+    },
+    {
+     "t": "Cheat a partner they build something with, but not take others' coins",
+     "why": "A pair helps only when the attacker prepares both messages in advance, for instance in a contract agreed between several people. Coins already in place and blocks already mined don't fall to it.",
+     "ok": true
+    },
+    {
+     "t": "Mine faster than everyone else, since mining is a race of hashes",
+     "why": "Mining needs a hash below a target, not two that match. Being able to make pairs gives no lead in that race."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "The bigger alarm: signatures",
+   "md": "On 2 December the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. Three days later the two labs confirmed they'd found weaknesses \"in the underlying mathematics\", with no immediate threat to the public. They haven't said what is weak.\n\nThe NSA's advice, as reported, tells organisations to find where they use most elliptic curves. Some experts read that as a hint that curves are what's weak, and *without a quantum computer*. Others don't.\n\nBitcoin's curve hasn't been named, and there's *no public practical attack* on it.",
+   "deep": "Two papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Until then, reports about Bitcoin's curve are inference, not evidence."
+  },
+  {
+   "t": "ask",
+   "id": "weigh",
+   "q": "You read: \"AI breaks Bitcoin's cryptography\". Which question best tells you whether your coins are in danger now?",
+   "options": [
+    {
+     "t": "Is it the real size and the full version, and has anyone run it?",
+     "why": "A 38-step hash, a tiny curve or a formula for enormous ones isn't the thing that guards your coins. A checked attack at full size would be. The labs are keeping their details private, so \"nothing public\" isn't the same as \"nothing there\".",
+     "ok": true
+    },
+    {
+     "t": "Was it done by an AI, or by human experts with a good record?",
+     "why": "An attack works or it doesn't, whoever found it. AI makes such finds more frequent, so expect more headlines, both real and empty."
+    },
+    {
+     "t": "Has the price of bitcoin fallen since the news came out?",
+     "why": "Prices react to fear and to rumours long before anyone has checked the maths. They tell you about the mood."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "What follows from all this",
+   "md": "AI has become good at finding attacks, because this work is a huge search with a clear test at the end. So margins that looked comfortable for thirty years may shrink faster than they used to.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. Hashes themselves are one of the strongest candidates, and Bitcoin's developers are drafting proposals that use them."
+  }
+ ],
+ "recap": [
+  "The full 64-step SHA-256 is unbroken. The record for a real pair is 38 steps.",
+  "Making a pair is far easier than matching a hash that already exists, and only the second would open addresses.",
+  "In December 2026 two AI labs reported weaknesses in cryptography in use, without details. Reports point to elliptic curves, which Bitcoin signs with.",
+  "No practical attack on Bitcoin's curve is public. Ask: real size, full version, actually run?"
+ ],
+ "sources": [
+  {
+   "name": "Joint statement from Anthropic and OpenAI (5 December 2026)",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "what": "The announcement itself, in a few paragraphs"
+  },
+  {
+   "name": "Symbolic Software: The Post-Quantum Transition Is Now an Operational Priority",
+   "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/",
+   "what": "Cryptographers on what the December warnings do and don't say"
+  },
+  {
+   "name": "ReasonCore: New algorithms for elliptic curves",
+   "url": "https://reasoncore.dev/post/new-l12-algorithms-for-elliptic-curve-discrete-logs-leave-p-256-and-secp256k1-intact",
+   "what": "The two mid-December papers compared"
+  },
+  {
+   "name": "Goldzweig: A Collision for 38-Step SHA-256 (preprint, 2026)",
+   "url": "https://eprint.iacr.org/2026/2913",
+   "what": "The first real pair at 38 steps"
+  },
+  {
+   "name": "Zhang and others: Collision Attacks on SHA-256 up to 37 Steps (2026)",
+   "url": "https://eprint.iacr.org/2026/232",
+   "what": "The jump that ended a 12-year wait"
+  },
+  {
+   "name": "808bits: How close the new SHA-256 collision gets to breaking Bitcoin",
+   "url": "https://808bits.com/articles/sha-256-38-step-collision-bitcoin/",
+   "what": "A careful walk through what is at risk"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

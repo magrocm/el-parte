@@ -1,0 +1,119 @@
+{
+ "id": "nn-transformer",
+ "track": "neural",
+ "title": "A language model, end to end",
+ "hook": "Follow one word from your keyboard to the next word on screen.",
+ "minutes": 8,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "It only ever writes one word",
+   "md": "Ask a chatbot for a poem, a contract or a computer program. Underneath, it does a single thing: given the text so far, it works out the chance of each possible *next piece*. It picks one, adds it to the text, and starts again.\n\nNobody hands it a plan, and it can't go back and change a word it has written. How does that produce a sonnet?"
+  },
+  {
+   "t": "play",
+   "h": "Write with a tiny model",
+   "md": "This is a real language model, about the smallest there is. It has counted which word follows which in a very short story. Now it writes its own.",
+   "viz": "tiny-lm",
+   "goal": "Press \"Write 24 words\" once at temperature 0 and once at 0.8 or more.",
+   "hint": "Move the temperature all the way down, write, then move it up and write again."
+  },
+  {
+   "t": "say",
+   "h": "What the dial does",
+   "md": "At **temperature** 0 the model always takes the favourite, and yours got stuck in a loop. Higher up, it gives unlikely words more of a chance. This is why the same question to a chatbot can bring different answers.\n\nYour tiny model sees only *one* word back, so its sentences drift. A real one sees everything written so far, thousands of words. The machine that makes that possible is the **transformer**."
+  },
+  {
+   "t": "play",
+   "h": "Follow one sentence through",
+   "md": "Here is what happens between *The capital of Spain is* and the next word. Go through the six stages.",
+   "viz": "lm-pipeline",
+   "goal": "Follow it to the sixth stage."
+  },
+  {
+   "t": "say",
+   "h": "Why the last word knows",
+   "md": "The arrow for *is* starts out meaning just \"is\". Layer after layer, attention brings in *Spain* and *capital*, and the small networks add what they've stored about them. At the end the arrow points at *Madrid*.\n\nThen a dot product with every token in the list gives the scores, and softmax turns them into chances. You've now met nearly every part: vectors, matrices, kinks, attention, softmax. What's left is mostly housekeeping, such as marking positions and keeping the numbers in a sensible range.",
+   "deep": "At each layer, the word's arrow is never replaced, only added to. That's the shortcut from *Blame, sent backwards*, and it keeps training stable.\n\nTraining runs the whole thing on a huge amount of text, at every position at once. The penalty is the surprise at the real next token. Backpropagation then shares out the blame among all the weights. Later comes a second stage, where people's judgements and other tests teach it to be helpful, not just likely."
+  },
+  {
+   "t": "num",
+   "id": "memory",
+   "q": "GPT-3 has 175 billion weights. If each one is stored in 2 bytes, how many *gigabytes* does the model take up? (One gigabyte is a billion bytes.)",
+   "answer": 350,
+   "why": "$175\\times2=350$ GB. That doesn't fit in one ordinary graphics card, so it's split over several. Producing a *single* word uses almost all of those weights.",
+   "hint": "Work out how many bytes there are in all, then turn them into billions."
+  },
+  {
+   "t": "ask",
+   "id": "wrong",
+   "q": "A language model confidently gives you a court ruling that doesn't exist. What best explains it?",
+   "options": [
+    {
+     "t": "It looked it up in its files and picked the wrong record",
+     "why": "It has no files to look in, unless it's connected to a search tool. It has weights, which produce likely text."
+    },
+    {
+     "t": "It wrote what a real ruling would probably look like",
+     "why": "A plausible name, date and number are what usually comes next, so they get high chances. Nothing in that step checks that the ruling exists. For facts, make it open a source, and open it yourself.",
+     "ok": true
+    },
+    {
+     "t": "It was set to a temperature that was much too high",
+     "why": "At 0 it can invent just as well: then it gives you its *favourite* invention, every time."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "simple",
+   "q": "\"It only predicts the next word, so it can't understand anything.\" What's the best reply?",
+   "options": [
+    {
+     "t": "True: predicting is only copying, so nothing new can come out",
+     "why": "It writes sentences that nobody has written before. Copying can't explain that."
+    },
+    {
+     "t": "The task is simple to state, but doing it well can demand a lot",
+     "why": "To predict the last line of a detective story, it helps to work out who did it. How much of that happens inside is an open question that researchers study by looking inside the models. The training goal alone doesn't settle it.",
+     "ok": true
+    },
+    {
+     "t": "False: we know that it understands language just as people do",
+     "why": "We don't know that. It fails in ways that people don't, and nobody has a test that everyone accepts."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A language model gives chances for the next token, picks one, and repeats.",
+  "Temperature sets how much of a chance the unlikely ones get.",
+  "Tokens become arrows. Attention gathers context, small networks add knowledge, over many layers.",
+  "It produces what is likely, not what is checked. Verify facts."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: Transformers, the tech behind LLMs",
+   "url": "https://www.3blue1brown.com/lessons/gpt",
+   "what": "The same journey, with real sizes"
+  },
+  {
+   "name": "Vaswani and others: Attention Is All You Need (2017)",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "what": "Where the transformer comes from"
+  },
+  {
+   "name": "Wikipedia: GPT-3",
+   "url": "https://en.wikipedia.org/wiki/GPT-3",
+   "what": "The 175 billion weights"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

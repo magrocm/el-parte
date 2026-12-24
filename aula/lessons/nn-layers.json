@@ -1,0 +1,96 @@
+{
+ "id": "nn-layers",
+ "track": "neural",
+ "title": "Folding paper to draw lines",
+ "hook": "Why stacking simple layers can separate what no single line can.",
+ "minutes": 6,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "One cut is not enough",
+   "md": "A strip of paper has orange dots at both ends and blue dots in the middle. You may cut it once, straight across, and each piece must hold a single colour.\n\nImpossible. Wherever you cut, one side is mixed.\n\nThe simplest network has the same problem: a single layer can draw only one straight cut. In 1969 this looked like bad news for the whole field. The way out is something you can do with paper."
+  },
+  {
+   "t": "play",
+   "h": "Fold it first",
+   "md": "You can't move the dots, but you can fold the strip. Dots that land on top of each other get cut together.",
+   "viz": "fold-strip",
+   "goal": "Separate the colours with one fold and one cut.",
+   "opts": {
+    "folds": 1
+   },
+   "hint": "Fold so that the two orange ends land on top of each other."
+  },
+  {
+   "t": "say",
+   "h": "A fold is a piece of a network",
+   "md": "In numbers, folding at 5 means taking the *distance* to 5. So 3 and 7 both become 2, and land on top of each other.\n\nA network builds that from two small units. One keeps how far you are *above* 5, the other how far *below*, and each gives 0 on its wrong side:\n\n$$\\max(0,\\,x-5)\\;+\\;\\max(0,\\,5-x)$$\n\nFor $x=7$ that's $2+0$. For $x=3$ it's $0+2$. The function $\\max(0,z)$ is called **ReLU**. It lets positive numbers through and turns negative ones into 0. That small kink is what lets a network bend things."
+  },
+  {
+   "t": "play",
+   "h": "Now five stripes",
+   "md": "Orange, blue, orange, blue, orange. This time you get two folds, one after the other, and still a single cut.",
+   "viz": "fold-strip",
+   "goal": "Separate five stripes with two folds and one cut.",
+   "opts": {
+    "folds": 2
+   },
+   "hint": "First make the strip mirror itself: fold it in the middle. That leaves an easier strip, like the last one."
+  },
+  {
+   "t": "num",
+   "id": "stripes",
+   "q": "Fold a strip of paper in half and one cut goes through 2 thicknesses. Fold it again and it's 4. How many thicknesses can one cut go through after 10 folds?",
+   "answer": 1024,
+   "why": "$2^{10}=1024$. So ten folds and one cut can separate over a thousand stripes. This is why **depth** pays: each layer reuses all the folds before it.",
+   "hint": "Double 1, ten times."
+  },
+  {
+   "t": "ask",
+   "id": "linear",
+   "q": "Someone builds a network with 50 layers, but leaves out the kink, so each layer only multiplies by a matrix. What can it do?",
+   "options": [
+    {
+     "t": "About 50 times as much as a network with a single layer",
+     "why": "Extra layers help only when there's a bend between them. Without one they merge."
+    },
+    {
+     "t": "Exactly what a single layer can do, and nothing more",
+     "why": "Movements in a row make one movement: 50 matrices multiply into one. Without a kink nothing ever folds, so you're back to a single straight cut.",
+     "ok": true
+    },
+    {
+     "t": "Nothing at all, since signals can't pass without the kink",
+     "why": "Signals pass perfectly well. They just can't be bent on the way."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "What it means for real networks",
+   "md": "Real networks fold in thousands of dimensions, and nobody chooses the folds. Training finds them, by gradient descent.\n\nTheory says that *one* very wide layer could imitate almost any shape. The catch is how wide: some patterns that a few dozen folds handle would need an astronomical number of units side by side.\n\nKnowing that a good set of folds *exists* doesn't mean training will find it. In practice it works better than theory can yet explain.",
+   "deep": "The claim about one wide layer is the **universal approximation theorem**, proved around 1989: with enough units, one hidden layer gets as close as you like to any continuous function on a bounded region.\n\nThe striped strip shows why depth helps. With one layer, each ReLU unit adds at most one kink to the line, so about a thousand stripes need about a thousand units. With depth, 10 folds of 2 units each are enough. Real networks don't fold this neatly, but the same effect is at work."
+  }
+ ],
+ "recap": [
+  "A single layer makes one straight cut.",
+  "A kink such as ReLU, $\\max(0,z)$, lets a layer fold space.",
+  "Folds multiply: $n$ folds can handle about $2^n$ stripes.",
+  "Without the kink, any number of layers collapses into one."
+ ],
+ "sources": [
+  {
+   "name": "A Neural Network Playground",
+   "url": "https://playground.tensorflow.org/",
+   "what": "Watch a small network bend its borders as it trains"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

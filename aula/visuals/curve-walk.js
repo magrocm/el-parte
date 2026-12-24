@@ -1,0 +1,11 @@
+// The same curve with remainders after dividing by 43: 31 points in all. Walk by adding G; find how many steps reach the ring.
+const {C, el} = K, p = 43, mod = v => (v % p + p) % p, inv = a => { let r = 1, e = p - 2; a = mod(a); while (e) { if (e & 1) r = r * a % p; a = a * a % p; e >>= 1; } return r; };
+const add = (A, B) => { if (!A) return B; if (!B) return A; if (A[0] === B[0] && mod(A[1] + B[1]) === 0) return null; const m = A[0] === B[0] ? mod(3 * A[0] * A[0] * inv(2 * A[1])) : mod((B[1] - A[1]) * inv(B[0] - A[0])), x = mod(m * m - A[0] - B[0]); return [x, mod(m * (A[0] - x) - A[1])]; };
+const G = [2, 12], W = [null]; for (let i = 1; i < 31; i++) W.push(add(W[i - 1], G));
+const s = K.svg(306, "The thirty points of the small curve, and the walk between them"), X = x => 20 + x * 7.2, Y = y => 292 - y * 6.7; el(s, "rect", {x:10, y:2, width:322, height:298, rx:10, fill:"none", stroke:C.grid});
+const mir = el(s, "line", {x1:10, x2:332, y1:Y(21.5), y2:Y(21.5), stroke:C.grid, "stroke-dasharray":"4 4"}), path = el(s, "path", {fill:"none", stroke:C.s2, "stroke-width":1.4, "stroke-opacity":.6}); const dots = W.map(q => q && el(s, "circle", {cx:X(q[0]), cy:Y(q[1]), r:4, fill:C.dim}));
+const ring = el(s, "circle", {r:13, fill:"none", stroke:C.s1, "stroke-width":3}), cur = el(s, "circle", {r:8, fill:C.s2, stroke:C.card, "stroke-width":2}), r = K.read(); let key, moved = false;
+const fresh = () => { key = 12 + Math.floor(Math.random() * 18); if (sl.value === key) key = key > 20 ? 14 : 25; K.set(ring, {cx:X(W[key][0]), cy:Y(W[key][1])}); };
+function draw() { const k = sl.value; K.set(path, {d:W.slice(1, k + 1).map((q, i) => (i ? "L" : "M") + X(q[0]) + "," + Y(q[1])).join("")}); dots.forEach((d, i) => d && K.set(d, {fill:i <= k ? C.s2 : C.dim})); K.set(cur, {cx:X(W[k][0]), cy:Y(W[k][1])}); const ok = k === key;
+  r.innerHTML = ok ? `<b>${k} steps.</b> You found the private key by walking. Bitcoin's curve has about 10<sup>77</sup> points.` : `${k === 1 ? "G itself" : `${k} × G`} is at (${W[k]}). The ring is the public key: how many steps is it from G?`; if (ok && moved) K.solved(); }
+const sl = K.slider({label:"Steps: add G this many times", min:1, max:30, value:1, on:() => { moved = true; draw(); }, color:C.s2}); K.button("New ring", () => { fresh(); draw(); }); fresh(); draw();

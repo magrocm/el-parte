@@ -3,9 +3,9 @@
  "track": "physics",
  "title": "Why time only runs one way",
  "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
- "minutes": 6,
- "version": 2,
- "updated": "2026-12-23T02:29:30Z",
+ "minutes": 7,
+ "version": 3,
+ "updated": "2026-12-24T13:53:43Z",
  "steps": [
   {
    "t": "say",
@@ -48,9 +48,17 @@
    "deep": "Why the logarithm? Put two boxes side by side. The number of arrangements *multiplies*, $W_1W_2$, but we want entropy to *add*, the way volume does. The logarithm is the function that turns products into sums: $\\ln(W_1W_2)=\\ln W_1+\\ln W_2$. The constant $k$ (Boltzmann's) only sets the units."
   },
   {
+   "t": "play",
+   "h": "How soon does it become hopeless?",
+   "md": "Each bar counts the arrangements with that split between left and right. The orange one, all on the left, is always a single arrangement. Watch what happens to the others.",
+   "viz": "left-count",
+   "goal": "Find the smallest number of particles that makes \"all on the left\" rarer than one in a million.",
+   "hint": "Every extra particle doubles the number of arrangements. How many doublings make a million?"
+  },
+  {
    "t": "num",
    "id": "ten",
-   "q": "With 10 particles that move at random, one snapshot in how many shows all of them on the left?",
+   "q": "With 10 particles that move at random between two halves of a box, one snapshot in how many shows all of them in the left half?",
    "answer": 1024,
    "why": "$2^{10}=1024$. With 10 you'd see it if you were patient. With 100, one in about $10^{30}$. A glass of air holds more than $10^{21}$ particles.",
    "hint": "Two choices for each particle: $2\\times2\\times2\\cdots$"
@@ -95,6 +103,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "You now count the arrangements yourself and find how few particles it takes to make \"never\" a fair word."
+  },
   {
    "d": "2026-12-23",
    "t": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is."

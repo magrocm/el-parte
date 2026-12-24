@@ -1,0 +1,119 @@
+{
+ "id": "crypto-bitcoin-pq",
+ "track": "crypto",
+ "title": "Bitcoin meets the quantum computer",
+ "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
+ "minutes": 8,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "ask",
+   "id": "what",
+   "q": "One day someone builds a large, reliable quantum computer. What is the most direct danger to Bitcoin?",
+   "options": [
+    {
+     "t": "It mines all the blocks, because it hashes so much faster",
+     "why": "Its gain on hashes is modest, and the machine is slow. A 2026 paper from Google's team calls quantum attacks on mining infeasible."
+    },
+    {
+     "t": "It works out private keys from public ones, and signs",
+     "why": "That's the real one. A quantum method from 1994 undoes the step from private key to public key. The thief then signs like the owner, and the network can't tell.",
+     "ok": true
+    },
+    {
+     "t": "It rewrites the old blocks, because it can break the chain",
+     "why": "The chain is held together by hashes and by work. Those hold up far better than signatures do."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Two attacks, two fates",
+   "md": "**Shor's method** finds hidden repeating patterns. It turns a public key back into the private one.\n\n**Grover's method** speeds up blind search, but only to the *square root* of the steps. For a 256-bit hash, $2^{256}$ becomes $2^{128}$, still hopeless. (A 256-bit curve key starts at $2^{128}$, thanks to that smart search.)",
+   "viz": "quantum-bars",
+   "deep": "A square root sounds huge, and on paper it is. But Grover's steps must run one after another, so a thousand machines don't make it a thousand times faster, only about thirty times. Each quantum step is also far slower than a step in a mining chip.\n\nHow big a machine does Shor need for Bitcoin's curve? Google's 2026 estimate is at most 1,200 *logical* (error-free) qubits and 90 million basic operations, about $2^{26}$. That might take fewer than 500,000 *physical* (real, error-prone) qubits and a matter of minutes. Other designs need fewer qubits but far longer. For comparison, Google's Willow chip has 105 physical qubits. Estimates have been falling, and nobody knows when such a machine will exist."
+  },
+  {
+   "t": "num",
+   "id": "grover",
+   "q": "Grover's method cuts a search of $N$ possibilities to about $\\sqrt N$ steps. Some Bitcoin addresses use a hash with $2^{160}$ possibilities. That leaves about $2^n$ steps. What is $n$?",
+   "answer": 80,
+   "why": "A square root halves the exponent: $\\sqrt{2^{160}}=2^{80}$. For ordinary machines $2^{80}$ isn't safe: all of Bitcoin's miners together do that many hashes in under an hour. For quantum steps, which are far slower, it's still a very long way.",
+   "hint": "What number times itself gives $2^{160}$? Think about how exponents add."
+  },
+  {
+   "t": "play",
+   "h": "Which coins could be taken?",
+   "md": "The attack starts from a **public key**. Many addresses show only a *hash* of it, and keep the key itself out of sight until the first payment.",
+   "viz": "coin-exposure",
+   "goal": "Pick the coins at risk from a slow thief, then from a fast one.",
+   "hint": "For each coin ask: has the key itself, not its hash, been visible for longer than the thief needs?"
+  },
+  {
+   "t": "say",
+   "h": "How much is exposed",
+   "md": "About **1.7 million** bitcoin sit in very old payments that show their public key, many of them probably lost. With reused and Taproot addresses, estimates run to six or seven million, roughly a third of all coins. No quantum thief can take them today.\n\n**Your own coins:** look at the start of the address. *bc1q*, *1* and *3* show only a hash until the first payment out. *bc1p* shows the key at once. Not reusing addresses is good practice anyway, and there's no rush. A block explorer tells you whether an address has ever paid. On an exchange, the exchange decides, so ask what it plans."
+  },
+  {
+   "t": "say",
+   "h": "The repair, and why it's slow",
+   "md": "Signatures that resist quantum computers exist. The US standards body published three standards in 2024, two of them for signatures.\n\nA draft for Bitcoin, **BIP 360**, adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures. In December 2026 it's still a draft, and no new signature has been chosen, though several developers have made that their priority.\n\nThen comes the hard part: every owner has to *move their own coins*.",
+   "deep": "Size is another cost. A Schnorr signature takes 64 bytes. ML-DSA, one of the new standards, needs at least 2,420, about 38 times more, and block space is scarce. SLH-DSA, which relies only on hashes, is larger still.\n\nThen there's a question that maths can't settle: what about coins whose owners have died or lost the key? Freeze them and you break the promise that nobody can touch your coins. Leave them and they may go to whoever builds the machine first."
+  },
+  {
+   "t": "ask",
+   "id": "plan",
+   "q": "You hold bitcoin for the long term, on a *bc1q* address that has never made a payment. Late in 2026, what's a sensible view of the *quantum* risk?",
+   "options": [
+    {
+     "t": "Urgent: move the coins this week to any wallet sold as quantum-safe",
+     "why": "No public machine is close to the size needed, and your address shows only a hash of the key. Urgency is also what a scammer would sell you."
+    },
+    {
+     "t": "Open: follow the upgrade, and move once new addresses exist",
+     "why": "You're in the better-protected group. When new addresses with new signatures arrive, you'll have to move the coins yourself. Quantum isn't the only reason to follow it: *Is AI breaking Bitcoin's locks?* covers the other one.",
+     "ok": true
+    },
+    {
+     "t": "Settled: hashes protect everything that matters in Bitcoin",
+     "why": "Hashes hide your key only until you spend. The signature itself rests on a problem that Shor's method solves."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "The quantum danger is to signatures, not to mining: Shor breaks public keys, Grover only halves a hash's exponent.",
+  "Coins are exposed when their public key is visible for longer than the thief needs.",
+  "About 1.7 million bitcoin have been exposed from the start. Reused addresses add millions more.",
+  "The repair needs new addresses, new signatures, and every owner to move. In December 2026 it's still a draft."
+ ],
+ "sources": [
+  {
+   "name": "Babbush and others: Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities (2026)",
+   "url": "https://arxiv.org/abs/2603.28846",
+   "what": "The size of machine needed, and which coins are exposed"
+  },
+  {
+   "name": "BIP 360: Pay-to-Merkle-Root",
+   "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+   "what": "The draft itself, with its limits spelled out"
+  },
+  {
+   "name": "Bitcoin Optech: Quantum resistance",
+   "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
+   "what": "Follow the debate among developers"
+  },
+  {
+   "name": "NIST: Post-Quantum Cryptography",
+   "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+   "what": "The new standards"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

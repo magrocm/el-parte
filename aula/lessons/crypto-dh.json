@@ -3,9 +3,9 @@
  "track": "crypto",
  "title": "A secret agreed in public",
  "hook": "Two strangers shout numbers across a crowded room and end up sharing a secret nobody else has.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-22T22:00:00Z",
+ "minutes": 8,
+ "version": 2,
+ "updated": "2026-12-24T13:53:43Z",
  "steps": [
   {
    "t": "say",
@@ -13,16 +13,21 @@
    "md": "To send you a secret message, I need a key we both know. To give you the key, I need a secure way to send it. For centuries the answer was a courier.\n\nIn 1976 Whitfield Diffie and Martin Hellman published a way out: agree on the key **in the open**, with everyone listening. All it takes is the clock that only runs forwards."
   },
   {
-   "t": "play",
+   "t": "say",
    "h": "Watch it happen",
-   "md": "Everyone knows $g=5$ and the clock $p=23$. Alice and Bob each pick a secret exponent and shout only the result. Then each raises *the other's* number to their *own* secret. Move the sliders and compare the bottom corners.",
+   "md": "Everyone knows $g=5$ and the clock $p=23$. Alice and Bob each pick a secret exponent and shout only the result. Then each raises *the other's* number to their *own* secret. Move the sliders: the two bottom corners always agree.",
    "viz": "dh-exchange",
-   "goal": "Get Alice and Bob to share the secret **9**.",
    "opts": {
-    "mode": "swap",
-    "target": 9
-   },
-   "hint": "Set both secrets low and move one step at a time. Small secrets are enough."
+    "mode": "swap"
+   }
+  },
+  {
+   "t": "play",
+   "h": "Now you're Alice",
+   "md": "Bob is waiting, and Eve hears every word. Pick a secret, shout your number, and turn Bob's into a shared secret that Eve can't work out.",
+   "viz": "dh-you",
+   "goal": "Choose the right calculation first time, twice in a row.",
+   "hint": "It has to use something that only you know, and Bob must reach the same number from his side."
   },
   {
    "t": "say",
@@ -66,7 +71,7 @@
    "opts": {
     "mode": "attack"
    },
-   "deep": "Trying everything isn't the best attack. A method called the *number field sieve* is far quicker, which is why real keys of this kind need 2,048 bits (617 digits) or more. Most connections today use the same exchange on an **elliptic curve**, where no such shortcut is known, so 256 bits are enough."
+   "deep": "Trying everything isn't the best attack. A method called the *number field sieve* is far quicker, which is why real keys of this kind need 2,048 bits (617 digits) or more. Most connections today use the same exchange on an **elliptic curve**, where no practical shortcut has been published at 256 bits. In December 2026 AI labs warned of weaknesses in some cryptography in use, one more reason why curves are now being replaced. *Is AI breaking Bitcoin's locks?* has the story."
   },
   {
    "t": "ask",
@@ -113,6 +118,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "You now play Alice yourself, with Eve listening, and have to choose the calculation that makes the secret. The old slider puzzle could be won without thinking."
+  },
   {
    "d": "2026-12-22",
    "t": "First version"

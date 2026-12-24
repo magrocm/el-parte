@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:56:50Z",
+ "updated": "2026-12-24T13:55:40Z",
  "tracks": [
   {
    "id": "math",
@@ -35,18 +35,23 @@
    "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
    "needs": [],
    "lesson": true,
-   "min": 6,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "min": 7,
+   "version": 2,
+   "updated": "2026-12-24T13:53:43Z",
+   "change": "A new visual shows the strangest fact in the lesson: in many dimensions, random arrows are nearly always at right angles. It also opens with a better question."
   },
   {
    "id": "math-matrices",
    "track": "math",
-   "title": "Machines that bend space",
-   "hook": "A grid of numbers is a movement: it turns, stretches and folds everything at once.",
+   "title": "Machines that move space",
+   "hook": "A grid of numbers is a movement: it turns, stretches and leans everything at once.",
    "needs": [
     "math-vectors"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "math-derivatives",
@@ -68,7 +73,11 @@
    "hook": "Why so many different things end up following the same bell curve.",
    "needs": [
     "math-derivatives"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "math-information",
@@ -77,7 +86,11 @@
    "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
    "needs": [
     "math-probability"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "math-eigen",
@@ -118,9 +131,10 @@
     "crypto-clock"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "min": 8,
+   "version": 2,
+   "updated": "2026-12-24T13:53:43Z",
+   "change": "You now play Alice yourself, with Eve listening, and have to choose the calculation that makes the secret. The old slider puzzle could be won without thinking."
   },
   {
    "id": "crypto-hash",
@@ -142,7 +156,11 @@
    "hook": "A strange way to add that gives stronger locks with much smaller keys.",
    "needs": [
     "crypto-dh"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "crypto-signatures",
@@ -152,7 +170,38 @@
    "needs": [
     "crypto-curves",
     "crypto-hash"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
+  },
+  {
+   "id": "crypto-ai",
+   "track": "crypto",
+   "title": "Is AI breaking Bitcoin's locks?",
+   "hook": "AI cracked part of a shortened hash, then two labs warned of something bigger. What's known, and what isn't.",
+   "needs": [
+    "crypto-hash",
+    "crypto-signatures"
+   ],
+   "lesson": true,
+   "min": 8,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
+  },
+  {
+   "id": "crypto-bitcoin-pq",
+   "track": "crypto",
+   "title": "Bitcoin meets the quantum computer",
+   "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
+   "needs": [
+    "crypto-signatures"
+   ],
+   "lesson": true,
+   "min": 8,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "crypto-zero",
@@ -171,7 +220,11 @@
    "needs": [
     "crypto-dh",
     "math-matrices"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "nn-descent",
@@ -180,9 +233,10 @@
    "hook": "The one rule behind every model you've used: find which way is down, take a small step, repeat.",
    "needs": [],
    "lesson": true,
-   "min": 6,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "min": 7,
+   "version": 2,
+   "updated": "2026-12-24T13:53:43Z",
+   "change": "It now opens in the fog: you find the bottom of a hidden valley by feeling the slope, before any formula. The hints no longer give the answers away."
   },
   {
    "id": "nn-backprop",
@@ -206,7 +260,11 @@
    "needs": [
     "nn-backprop",
     "math-matrices"
-   ]
+   ],
+   "lesson": true,
+   "min": 6,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "nn-attention",
@@ -216,7 +274,11 @@
    "needs": [
     "nn-layers",
     "math-vectors"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "nn-transformer",
@@ -226,7 +288,11 @@
    "needs": [
     "nn-attention",
     "math-information"
-   ]
+   ],
+   "lesson": true,
+   "min": 8,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "nn-scaling",
@@ -253,10 +319,10 @@
    "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
    "needs": [],
    "lesson": true,
-   "min": 6,
-   "version": 2,
-   "updated": "2026-12-23T02:29:30Z",
-   "change": "The last formula was cut off on a phone screen. Now it fits, and it says what $T$ is."
+   "min": 7,
+   "version": 3,
+   "updated": "2026-12-24T13:53:43Z",
+   "change": "You now count the arrangements yourself and find how few particles it takes to make \"never\" a fair word."
   },
   {
    "id": "phys-waves",
@@ -288,7 +354,11 @@
    "needs": [
     "phys-waves",
     "math-vectors"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "phys-chips",
@@ -350,7 +420,11 @@
    "hook": "How to tell what works when all you have is data.",
    "needs": [
     "era-base-rate"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T13:55:40Z"
   },
   {
    "id": "era-checking",

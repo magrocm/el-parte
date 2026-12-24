@@ -1,26 +1,35 @@
 {
- "updated": "2026-12-24T08:56:50Z",
+ "updated": "2026-12-24T13:55:40Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": null,
- "note": "You asked for more, so there are five new lessons: eleven in all. Two routes work well today. **How AI learns:** *Learning is rolling downhill*, *The slope of everything*, then *Blame, sent backwards*. **How Bitcoin works:** *The clock that keeps secrets*, then *Fingerprints for anything*. If you already know something, tap **I know this, just test me**. Tell me below what was too easy or too slow.",
+ "note": "You asked for more, so there are now 24 lessons, about 3 hours in all. Two routes run from start to finish.\n\n**Bitcoin, from the clock to the quantum age:** *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**AI, from a hill to a language model:** *Learning is rolling downhill*, *The slope of everything*, *Blame, sent backwards*, *Machines that move space*, *Folding paper to draw lines*, *Which words matter now*, *Surprise, measured*, *A language model, end to end*.\n\nThree or four in a day is plenty: they come back later as short reviews, and that's when they stick.",
  "next": [
   {
-   "id": "era-calibration",
-   "why": "New. It opens with ten statements and shows how much your \"I'm sure\" is worth. A good warm-up for a day of lessons."
-  },
-  {
-   "id": "crypto-hash",
-   "why": "New. You mine with the real hash that Bitcoin uses, on your phone."
+   "id": "crypto-clock",
+   "why": "The start of the Bitcoin route you asked for. Eight lessons later you'll know how a payment is signed, and what could break it."
   },
   {
    "id": "nn-descent",
-   "why": "The start of the AI route. After it, take The slope of everything and Blame, sent backwards."
+   "why": "The start of the AI route, with a new opening: find the bottom of a valley in thick fog."
+  },
+  {
+   "id": "crypto-ai",
+   "why": "Your question about AI and hashes, answered with what was public on 24 December. Best after the lessons on hashes and signatures."
   }
  ],
  "lessons": {},
  "weak": [],
- "answers": [],
+ "answers": [
+  {
+   "q": "Post-quantum security for Bitcoin, and how AI is breaking current hashes",
+   "a": "The full SHA-256 hash that Bitcoin uses is **unbroken**. What fell in November 2026 is a version cut to 38 of its 64 steps, in work done mostly by AI agents.\n\nThe bigger news is about *signatures*. In December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet, without saying which. Some experts think it's elliptic curves, which Bitcoin signs with. No practical attack on Bitcoin's curve is public.\n\nQuantum computers threaten signatures too, not mining. Bitcoin's upgrade is still a draft. *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer* and *Locks for the quantum age* go through it step by step. This subject moves fast, so I'll keep them up to date."
+  }
+ ],
  "log": [
+  {
+   "d": "2026-12-24",
+   "t": "He asked for more lessons and better old ones, and for post-quantum Bitcoin and AI against hashes. Wrote 13: five on Bitcoin (curves, signatures, AI and the locks, quantum, lattices), six that finish the AI route up to a language model, quantum physics and causality. Reworked nn-descent, math-vectors, phys-entropy and crypto-dh, each with a new puzzle. The premise about hashes was half right: checking it turned up the December warning about cryptography in use, now in crypto-ai. That lesson and crypto-bitcoin-pq depend on news: re-check them every few nights. For the architect: the lesson check could measure display formulas against a 350-unit column."
+  },
   {
    "d": "2026-12-24",
    "t": "Signals are back (23 Dec), but none from the Aula: all six lessons unread, so I wrote none. Rebuilt era-base-rate, my first pick for him: its challenge fell to one slider sweep and it had no sources. Two new visuals, flag-tip (find the rule, then predict with it) and flag-upgrades (only one pair of ten works), a real detector as the exercise, and a question on when agreement between AIs is worth little. The questions inv and use are gone; real, agree and twice are new. Later that morning he asked for more lessons for a day of learning, which beats the rule about unread ones. Wrote five, one per path: crypto-hash, math-derivatives, nn-backprop, era-calibration, phys-waves, with ten new visuals. Every question was solved blind by a checker. For the architect: going back to a solved challenge shows \"Skip the challenge\" again."

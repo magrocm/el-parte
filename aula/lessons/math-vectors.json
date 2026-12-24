@@ -3,14 +3,14 @@
  "track": "math",
  "title": "Meaning is a direction",
  "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
- "minutes": 6,
- "version": 1,
- "updated": "2026-12-22T22:00:00Z",
+ "minutes": 7,
+ "version": 2,
+ "updated": "2026-12-24T13:53:43Z",
  "steps": [
   {
    "t": "say",
-   "h": "Everything becomes a list of numbers",
-   "md": "A neural network can't read. Before it touches a word, a photo or a share price, it turns it into a list of numbers, like $(4, 1)$.\n\nSuch a list is a **vector**, and the trick that makes it useful is to draw it: 4 to the right, 1 up. The list is now an *arrow*. Two things that mean something similar get arrows that point the same way.\n\nSo \"how similar are these?\" becomes \"how close are these directions?\". One small calculation answers that, and it runs trillions of times inside every AI answer."
+   "h": "How does it know a puppy is a dog?",
+   "md": "Type *puppy* into a good search engine and it finds pages that only say *dog*. Nobody gave it a list of synonyms. How does it know?\n\nIt turned every word into a list of numbers, like $(4, 1)$. Such a list is a **vector**. Draw it, 4 to the right and 1 up, and it's an *arrow*. Words that mean similar things get arrows that point the same way.\n\nSo \"how similar?\" becomes \"how close in direction?\". One small calculation answers that, and it runs trillions of times inside AI answers."
   },
   {
    "t": "play",
@@ -68,9 +68,17 @@
    }
   },
   {
+   "t": "play",
+   "h": "How many dimensions?",
+   "md": "Real models don't use two numbers per word, but thousands. What does space look like there? Pick two arrows completely at random and measure the angle between them. Then do it 1,500 times.",
+   "viz": "random-angles",
+   "goal": "Find how many dimensions it takes for 95% of random pairs to be nearly at right angles.",
+   "hint": "Just move the slider and watch the hill narrow."
+  },
+  {
    "t": "ask",
    "id": "dims",
-   "q": "Real models use thousands of dimensions, not two. Pick two random arrows there. What angle would you expect between them?",
+   "q": "In a space of thousands of dimensions, you pick two arrows at random. What angle would you expect between them?",
    "options": [
     {
      "t": "Anything from 0° to 180°, all equally likely",
@@ -79,7 +87,7 @@
     {
      "t": "Very close to 90°",
      "ok": true,
-     "why": "With many coordinates the products cancel out, so random arrows are nearly perpendicular. A high-dimensional space has room for a huge number of almost unrelated directions, which is why it can hold so many separate meanings."
+     "why": "With many coordinates the products cancel out, so random arrows are nearly perpendicular. That leaves room for a huge number of almost unrelated directions, which is why such a space can hold so many separate meanings."
     },
     {
      "t": "Very close to 0°",
@@ -111,6 +119,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "A new visual shows the strangest fact in the lesson: in many dimensions, random arrows are nearly always at right angles. It also opens with a better question."
+  },
   {
    "d": "2026-12-22",
    "t": "First version"

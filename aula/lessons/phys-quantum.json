@@ -1,0 +1,111 @@
+{
+ "id": "phys-quantum",
+ "track": "physics",
+ "title": "One electron, two paths",
+ "hook": "The experiment that ordinary logic can't survive.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T13:55:40Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Open a door, and fewer get through",
+   "md": "Fire electrons at a wall with one narrow slit. Some land at a certain spot on the screen behind it. Now open a *second* slit, so there are two ways to get there.\n\nCommon sense says that more electrons should land on that spot, or at least as many. Instead, **none** do.\n\nIt works even if you send the electrons one at a time, with nobody else to bump into."
+  },
+  {
+   "t": "play",
+   "h": "Fire them one by one",
+   "md": "Each electron makes a single dot. Let the pattern build up. Then switch on a detector that records which slit each one takes.",
+   "viz": "two-slits",
+   "goal": "Fire 1,000 with the detector off, then 1,000 with it on.",
+   "hint": "Press \"Fire 1,000\", then the detector button, then \"Fire 1,000\" again."
+  },
+  {
+   "t": "ask",
+   "id": "split",
+   "q": "Each electron arrives whole, at a single point. Yet the points add up to stripes, which need both slits. What does that rule out?",
+   "options": [
+    {
+     "t": "That each electron takes one slit and isn't affected by the other",
+     "why": "If it did, the pattern would be the sum of two single-slit hills, with no dark gaps. That's what you saw with the detector on.",
+     "ok": true
+    },
+    {
+     "t": "That electrons can be detected as separate particles at all",
+     "why": "They're always found whole, one dot each. That part of the particle picture survives."
+    },
+    {
+     "t": "That chance has any role in where an electron ends up",
+     "why": "Chance is right at the centre: each dot is unpredictable. Only the pattern is fixed."
+    }
+   ],
+   "review": false
+  },
+  {
+   "t": "play",
+   "h": "Add two arrows",
+   "md": "Quantum theory gives each path not a chance but an **arrow**. The longer the path, the more its arrow has turned. Put the two arrows end to end and *square* the length of the result: that's the chance.",
+   "viz": "add-arrows",
+   "goal": "Find a dark place, where the arrows cancel.",
+   "hint": "Move slowly away from the middle until the arrows point in opposite directions."
+  },
+  {
+   "t": "say",
+   "h": "Chances don't add. Arrows do.",
+   "md": "These arrows are called **amplitudes**. For two paths:\n\n$$P=|a_1+a_2|^2$$\n\nTwo chances can never cancel, because they're never negative. Two arrows can, and they can also reinforce each other more than you'd expect. The next question shows by how much.\n\nIf anything in the world records which way the electron went, the rule changes to $|a_1|^2+|a_2|^2$, and the stripes are gone.",
+   "deep": "Expand the square, with $\\theta$ as the angle between the arrows:\n\n$$|a_1+a_2|^2=|a_1|^2+|a_2|^2+2|a_1||a_2|\\cos\\theta$$\n\nThe last term makes the stripes. It's the same cosine as in the dot product. When the path is recorded, that term vanishes.\n\nNobody has to be looking. A stray molecule that bounces off and carries away the information is enough. This leak, called **decoherence**, is a big part of why we don't see footballs interfere, and why quantum computers are so hard to build."
+  },
+  {
+   "t": "num",
+   "id": "four",
+   "q": "Each of two paths alone would give a chance of 1% at some spot. At that spot their amplitudes line up perfectly. What is the chance with both paths open, in percent?",
+   "answer": 4,
+   "why": "Two equal arrows in line are twice as long, and the chance is the square: $2^2=4$ times 1%. That's 2 points more than the plain sum. Nothing is created: elsewhere the pattern falls short of the sum, by the same amount in total.",
+   "hint": "The arrow is twice as long. Then square."
+  },
+  {
+   "t": "say",
+   "h": "How far does it go?",
+   "md": "Single electrons were seen interfering in 1974, with a charged wire in place of the slits. Since then it has been done with atoms, with molecules of about 2,000 atoms and, in 2026, with metal clusters of more than 7,000. No size limit has been found, though the bigger the thing, the harder it is to keep the world from recording its path.\n\nThe arithmetic isn't in doubt: it has passed every test. What it *means* is. Does the electron take both paths? Does the world split? Physicists agree on the numbers and still argue about the story."
+  },
+  {
+   "t": "ask",
+   "id": "watch",
+   "q": "Why do the stripes vanish when you record which slit each electron takes?",
+   "options": [
+    {
+     "t": "Because a conscious person now knows where the electron went",
+     "why": "No person is needed. The stripes vanish even if nobody ever reads the record."
+    },
+    {
+     "t": "Because the path left a trace, so the two arrows no longer add",
+     "why": "Once the world is different depending on the path, the two arrows lead to different endings and can't cancel. Any trace that tells the paths apart will do, from a detector or from a passing molecule.",
+     "ok": true
+    },
+    {
+     "t": "Because our detectors are clumsy, and a gentle one would keep them",
+     "why": "However gentle the detector, if it really tells the paths apart, the stripes go. It's a law, not poor engineering."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "With two paths open, some places get *fewer* hits than with one.",
+  "Each path has an amplitude, an arrow. Add the arrows, then square.",
+  "Arrows can cancel. Chances can't.",
+  "If anything records the path, the stripes disappear, even if nobody looks."
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Double-slit experiment",
+   "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+   "what": "The history, from light to large molecules"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}
