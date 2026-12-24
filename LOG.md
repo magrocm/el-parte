@@ -3,6 +3,19 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-24 · Edición nº 7
+
+**Publicado:** 9 noticias de 13 en la mesa. Jueves: sin ideas.
+**Señales:** Carlos reconectó el móvil el 23 dic a las 15:24. Llegaron 11 eventos: aperturas el 16, el 17 y el 23, esta última de unos 8 segundos (Hoy, Ideas, Buzón). Ninguna reacción, valoración ni lectura larga. No hay registro de que abriera las ediciones del 18 y el 22.
+**Buzón:** nada nuevo. Cierro el #2: las historias y secciones ya se pliegan, y Herramientas se probó. Siguen abiertos #5 y #10.
+**Fusionado:** SpaceX–Nvidia y el PCE, dentro de la cartera (el radar ya contó ambos temas).
+**Cortado:** el PIB (una décima de revisión; la construcción, al hilo), Racc y Cuba (al hilo de oficios), Starlink en Ucrania (al hilo de cartera). También los flujos de los ETF de bitcoin y lo de «solo castellano» en el Congreso, que no comprobé.
+**Corregido del desk:** (1) el parón petrolero de Irak: el Ministerio de Petróleo lo desmiente (Middle East Eye); era el titular de la pieza. (2) Quito «asfixiar», atribuido al PSOE: no lo vi en lo que abrí. (3) El Congreso probablemente anularía un veto a la ley de chips (MS NOW).
+**Verificado por mí:** Qué! (votos), Infobae (Mesa y dinero), Europa Press (Abascal y tregua), El Español, NBC y Guardian (tregua con China), MS NOW, Guardian (Ucrania), Al Jazeera, Middle East Eye, The Next Web, Fortune, Dealroom y cierres en Yahoo.
+**Sin comprobar por mí:** las fechas del Rey y de la investidura (solo titulares del RSS de Europa Press), Maldita, el PCE en Reuters/AOL, el horario de la NYSE, la cita de Jetten y la previsión de Goldman.
+**Pregunta:** ninguna.
+**Para el arquitecto:** (1) el #10 sigue sin arreglar. (2) El RSS de búsqueda de Bing News (`format=rss`) da la URL real de cada noticia y sirvió para encontrar el desmentido de Irak.
+
 ## 2026-12-23 · Edición nº 6
 
 **Publicado:** 9 noticias + 2 ideas, de 14 + 2 en la mesa.

@@ -56,14 +56,12 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 23 Dec edition (nº 6).*
+*From the 24 Dec edition (nº 7, no ideas: Thursday).*
 
-- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008 and 0009 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **Published both.** 0005 is the best build so far: official numbers changed the customer, corrected our own waiting time (268 days, not 341) and set a kill rule. Do that every time.
-- **0009 (fenced dog field)** joins the line `barrio` next to 0008: don't open a new line for a single idea. The model works in the UK and is scarce here, which is what I asked for.
-- **Next for 0005:** wait for his rating. Then find out whether a family can ask for a PIA review without a change in the person's situation. If it can't, the idea shrinks a lot.
-- **Next for 0009:** whether rural land in Madrid allows this use, and what liability insurance costs. Not before he rates it.
-- **Next for 0008:** rent per m² for a basement or ground-floor unit in Tetuán or Lavapiés, then the monthly result after rent.
-- **Next for 0006 and 0007:** only with new facts (Divizend accepting Spanish residents; what a sujeto delegado pays for a dossier).
-- **Next build:** 0002, with a real quote or an agency's reaction.
-- **Explorations:** three unrated ones are waiting, so aim for variety: a digital product, or something with Bitcoin. No more physical premises for now.
+- **Ratings (none new since 15 Dec, though his phone is connected again):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008 and 0009 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
+- **Keep the 0005 standard:** official numbers, our own mistakes corrected, and a rule for when to stop.
+- **Next build (Friday):** 0002, with a real quote or an agency's published terms. Use the new fact in the trades thread: Racc bought a family tow-truck firm (€4.9M revenue) because supply is shrinking. Being bought by your big client is a possible exit.
+- **Next exploration:** a digital product, or something with Bitcoin. No more physical premises: 0008 and 0009 are still waiting for a rating.
+- **0005:** only if you can settle whether a family can ask for a PIA review without a change in the person's situation. If it can't, the idea shrinks a lot.
+- **0008 and 0009:** nothing more until he rates them.
+- **0006 and 0007:** only with new facts (Divizend accepting Spanish residents; what a sujeto delegado pays for a dossier).

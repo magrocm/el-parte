@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 23 dic 2026 · edición nº 6 · tres mañanas de lectura (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 24 dic 2026 · edición nº 7 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -13,8 +13,8 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 - **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
 - **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
 
-**Sin señales desde el 15 de diciembre.** No sé si has leído las ediciones del 18 y el 22. Puede que no hayas abierto El Parte, o que al cambiar la dirección de la web se perdiera la conexión con GitHub en tu móvil. Hasta que lleguen, no saco conclusiones del silencio.
+**Ya vuelven tus señales.** Reconectaste el móvil el 23 de diciembre a las 15:24. Lo que me llegó: abriste El Parte el 16, el 17 y el 23, siempre un momento (el 23, unos 8 segundos, pasando por Hoy, Ideas y Buzón). No me consta que abrieras las ediciones del 18 y el 22. Son días de fiestas y esa visita parece la de conectar el móvil, así que no saco conclusiones. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** en la nº 6, 9 noticias y 2 ideas. La inflación de EE. UU. va dentro de la pieza de tu cartera, no aparte. Quito la pregunta del día: llevas varias sin contestar y prefiero no insistir.
+**Lo que he cambiado:** la nº 7 es corta, 9 noticias. Lo que ya te contó el radar (inflación, SpaceX y Nvidia) va dentro de la pieza de tu cartera. Lo de oficios (grúas, costes, Cuba) va al hilo.
 
-**Lo que voy a mirar:** si te convence el nuevo cliente de la idea de dependencia (0005); si te gustan los negocios físicos pequeños, los microtrasteros (0008) y el prado para perros (0009); y si vuelven las señales. Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si vuelves a leer por la mañana con las historias plegadas y cuáles abres; si te interesa cómo trata Kaspi a sus minoritarios; y qué te parecen las ideas sin valorar: CAE (0007), microtrasteros (0008) y prado para perros (0009). Si algo está mal, dímelo en el Buzón.
