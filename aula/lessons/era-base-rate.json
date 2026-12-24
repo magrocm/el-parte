@@ -1,16 +1,16 @@
 {
  "id": "era-base-rate",
  "track": "era",
- "title": "The 99% detector that's usually wrong",
- "hook": "The one calculation that protects you from most claims about how accurate an AI is.",
- "minutes": 5,
- "version": 1,
- "updated": "2026-12-22T22:00:00Z",
+ "title": "The 99% detector whose flags are usually wrong",
+ "hook": "The calculation that shows what an AI's accuracy claim really means.",
+ "minutes": 6,
+ "version": 2,
+ "updated": "2026-12-24T02:30:50Z",
  "steps": [
   {
    "t": "ask",
    "id": "guess",
-   "q": "A tool catches 99% of AI-written essays and wrongly flags only 5% of honest ones. Suppose 1% of students cheat. An essay is flagged. How likely is it to be cheating?",
+   "q": "A tool catches 99% of AI-written essays and wrongly flags 5% of honest ones. Suppose 1% of all essays are AI-written. One gets flagged. How likely is it to be AI-written?",
    "options": [
     {
      "t": "About 99%",
@@ -23,72 +23,118 @@
     {
      "t": "About 17%",
      "ok": true,
-     "why": "Most people say 95% or more. But of 1,000 essays, about 10 flags are right and 50 are wrong, because honest essays are so many. That's about one in six."
+     "why": "Take 1,000 essays. About 10 are cheats, and nearly all get flagged. But 5% of the 990 honest ones is about 50 more flags. So 10 of 60 flags are right: about one in six."
     }
    ]
   },
   {
    "t": "play",
-   "h": "See the crowd",
-   "md": "Here are 1,000 essays. The orange ones are cheats. Honest essays are so many that 5% of them outnumbers all the cheats together.",
-   "viz": "base-rate",
-   "goal": "Change anything you like until a flag is right at least 90% of the time.",
-   "opts": {
-    "base": 1,
-    "hit": 99,
-    "fa": 5,
-    "target": 90,
-    "bad": "Cheats",
-    "ok": "Honest"
-   },
-   "hint": "Improving the 99% does almost nothing. Try the other two sliders."
+   "h": "When is a flag a coin toss?",
+   "md": "Each dot is an essay. Orange ones are cheats, blue ones are honest essays flagged by mistake, and small grey ones are honest essays left alone. The tool still catches 99% of cheats.\n\nMake cheating more common until the two bars are level.",
+   "viz": "flag-tip",
+   "goal": "Level the bars, then predict where they level for a new false alarm rate.",
+   "hint": "At the level point, read the two percentages in the line under the bars."
   },
   {
    "t": "say",
-   "h": "Three numbers, not one",
-   "md": "What a flag is worth depends on:\n\n- the **base rate**: how common the thing is\n- the **hit rate**: how many real cases it catches\n- the **false alarm rate**: how many innocent ones it flags\n\n$$P(\\text{cheat}\\mid\\text{flag})=\\frac{\\text{true flags}}{\\text{true flags}+\\text{false flags}}$$\n\nThis is **Bayes' rule**. When something is rare, the false alarm rate decides almost everything. \"99% accurate\" leaves out the two numbers you need.",
-   "deep": "There's a version you can do in your head, using odds:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere the old odds are 1 to 99, and the detector multiplies them by $0.99/0.05\\approx20$. That gives 20 to 99, or about 1 in 6. A second *independent* test would multiply by 20 again, to 400 to 99, about 80%. That's why doctors repeat tests."
+   "h": "The rule you just found",
+   "md": "If a tool catches nearly everything, a flag is a coin toss when cheats are **about as common as false alarms are likely**. If cheats are rarer than that, most flags are wrong. The same goes for fraud, spam or a disease.\n\nYou need three numbers: how common cheats are (the **base rate**), how many cheats get flagged (the **hit rate**) and how many honest essays do (the **false alarm rate**).\n\n$$P(\\text{cheat}\\mid\\text{flag})=\\frac{\\text{right flags}}{\\text{all flags}}$$\n\nThe left side reads \"the probability of a cheat, given a flag\". This is **Bayes' rule**, done by counting.",
+   "deep": "With base rate $b$, hit rate $h$ and false alarm rate $f$:\n\n$$P=\\frac{bh}{bh+(1-b)f}$$\n\nIt equals one half when $bh=(1-b)f$, which gives $b=\\frac{f}{f+h}$. For $h=0.99$ and $f=0.05$ that's 4.8%, close to 5%. The shortcut $b\\approx f$ works when $h$ is near 1 and $f$ is small. With a weak hit rate, the thing has to be more common still."
   },
   {
    "t": "num",
-   "id": "inv",
-   "q": "An AI checks 2,000 invoices, of which 10 are fraudulent. It catches all 10 and wrongly flags 1% of the rest. Roughly what percentage of its flags are real fraud?",
-   "answer": 33.4,
-   "why": "1% of the 1,990 honest invoices is about 20 false flags. So $10/(10+20)\\approx33\\%$. Still useful: a person now checks 30 invoices, not 2,000. It would be a disaster only if flags led straight to accusations.",
+   "id": "real",
+   "q": "In 2023 OpenAI released a tool to spot AI-written text. In its own tests it caught 26% of AI texts and wrongly flagged 9% of human ones. Take 1,000 texts, 100 of them written by AI. What percentage of its flags are right?",
+   "answer": 24.3,
    "tol": 1,
    "unit": "%",
-   "show": "about 33",
-   "hint": "Count false flags first: 1% of about 2,000."
+   "show": "about 24",
+   "hint": "Right flags: 26% of 100. Wrong flags: 9% of 900.",
+   "why": "26 right flags and 81 wrong ones, so $26/107\\approx24\\%$. In this mix, three of every four accusations would hit an innocent writer. OpenAI withdrew the tool within six months, citing its low accuracy."
+  },
+  {
+   "t": "play",
+   "h": "Rescue the detector",
+   "md": "Back to the first tool: 1,000 essays, 10 cheats, 17% of flags right. You can afford two upgrades. Which two?",
+   "viz": "flag-upgrades",
+   "goal": "Make at least 90% of flags right, with two upgrades at most.",
+   "hint": "Test them one at a time first. Which ones cut the wrong flags by ten times or more?"
+  },
+  {
+   "t": "say",
+   "h": "Evidence multiplies",
+   "md": "Why did the second test do so much? Follow the counts:\n\n- At the start: 10 cheats, 990 honest\n- Flagged once: 10 cheats, 50 honest. $10/60\\approx17\\%$\n- Flagged by both: 10 cheats, 2.5 honest. $10/12.5=80\\%$\n\nCheats almost all survive each test. Honest essays are cut to a twentieth. So the **odds**, cheats against honest, grow about 20 times with each flag:\n\n$$\\text{new odds}=\\text{old odds}\\times\\frac{\\text{hit rate}}{\\text{false alarm rate}}$$\n\nHere that factor is $0.99/0.05\\approx20$. Testing only the doubtful 100 helps from the other end: it starts you at 10 to 90, not 10 to 990.",
+   "deep": "The second factor of 20 is only fair if the tests are **independent**: when one wrongly flags an honest essay, the other is no more likely to, and the same goes for catching cheats. Real tests often share blind spots. A 2023 study found that several AI-text detectors kept flagging essays by non-native English writers as AI-written. A second detector of the same kind could repeat the error, not catch it."
   },
   {
    "t": "ask",
-   "id": "use",
-   "q": "A company says its AI detects a rare disease \"with 99.5% accuracy\". What should you ask first?",
+   "id": "agree",
+   "q": "You ask three AI models about a legal deadline and all three give the same date. When is that agreement worth the least as evidence?",
    "options": [
     {
-     "t": "Which model it uses",
-     "why": "Interesting, but it won't tell you what a positive result means."
-    },
-    {
-     "t": "How rare the disease is and how many healthy people it flags",
+     "t": "When they all learned it from one web page",
      "ok": true,
-     "why": "If 1 person in 1,000 has it, a program that always says \"healthy\" is 99.9% accurate and useless. The base rate and the false alarms tell you what a positive result is worth."
+     "why": "Then it's one source heard three times. Agreement counts when the errors are independent, so check something that could fail differently, such as the law itself."
     },
     {
-     "t": "Whether 99.5% could be raised to 99.9%",
-     "why": "\"Accuracy\" is the wrong number to raise. Always answering \"healthy\" would score that well."
+     "t": "When each of them is right only 80% of the time",
+     "why": "Three separate sources that are each right 80% of the time make strong evidence when they agree. Shared errors do more damage than modest accuracy."
+    },
+    {
+     "t": "When they word their answers very differently",
+     "why": "Different wording says little either way. What matters is whether a mistake in one would show up in the others."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "twice",
+   "q": "1 person in 1,000 has a disease. A test catches 99% of cases and wrongly flags 2% of healthy people. You test positive, and so does a second, unrelated test that's just as good. How likely are you to have it?",
+   "options": [
+    {
+     "t": "About 5%",
+     "why": "That's after one positive test. Of 1,000 people, 1 is ill and about 20 healthy ones get flagged. The second test cuts those 20 to less than one."
+    },
+    {
+     "t": "About 71%",
+     "ok": true,
+     "why": "Each positive multiplies the odds by $0.99/0.02\\approx50$. From 1 to 999 you reach about 1 to 20, then about 5 to 2, which is 71%. Likely, but far from certain."
+    },
+    {
+     "t": "Over 99%",
+     "why": "Two good tests feel like proof, but you started at 1 to 999. Two factors of about 50 bring you to about 5 to 2."
     }
    ]
   }
  ],
  "recap": [
   "\"How often a cheat is flagged\" and \"how often a flag is a cheat\" are different questions.",
-  "For rare things, false alarms from the large innocent group swamp the real hits.",
-  "Ask for three numbers: base rate, hit rate and false alarm rate.",
-  "A weak flag can still be a good filter if a person checks it."
+  "Rule of thumb: if something is rarer than the false alarm rate, most flags are wrong.",
+  "New odds = old odds × hit rate ÷ false alarm rate.",
+  "A second check helps only if it fails in different ways from the first."
  ],
- "sources": [],
+ "sources": [
+  {
+   "name": "OpenAI: New AI classifier for indicating AI-written text",
+   "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
+   "what": "The 26% and 9%, and the note on its withdrawal"
+  },
+  {
+   "name": "Liang and others, GPT detectors are biased against non-native English writers (2023)",
+   "url": "https://arxiv.org/abs/2304.02819",
+   "what": "A blind spot that several detectors share"
+  },
+  {
+   "name": "Stanford Encyclopedia of Philosophy: Bayes' Theorem",
+   "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+   "what": "The rule in full, with the odds form"
+  }
+ ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "The opening puzzle now leads to a rule of thumb you find yourself, and to choosing two upgrades that rescue a bad detector. With a real AI-text detector that its own maker withdrew."
+  },
   {
    "d": "2026-12-22",
    "t": "First version"

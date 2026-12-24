@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:29:30Z",
+ "updated": "2026-12-24T02:30:50Z",
  "tracks": [
   {
    "id": "math",
@@ -305,13 +305,14 @@
   {
    "id": "era-base-rate",
    "track": "era",
-   "title": "The 99% detector that's usually wrong",
-   "hook": "The one calculation that protects you from most claims about how accurate an AI is.",
+   "title": "The 99% detector whose flags are usually wrong",
+   "hook": "The calculation that shows what an AI's accuracy claim really means.",
    "needs": [],
    "lesson": true,
-   "min": 5,
-   "version": 1,
-   "updated": "2026-12-22T22:00:00Z"
+   "min": 6,
+   "version": 2,
+   "updated": "2026-12-24T02:30:50Z",
+   "change": "The opening puzzle now leads to a rule of thumb you find yourself, and to choosing two upgrades that rescue a bad detector. With a real AI-text detector that its own maker withdrew."
   },
   {
    "id": "era-calibration",
