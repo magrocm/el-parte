@@ -1,0 +1,120 @@
+{
+ "id": "era-calibration",
+ "track": "era",
+ "title": "Being right about how sure you are",
+ "hook": "A skill you can measure and train. Good forecasters have it, and many people and models don't.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T08:56:50Z",
+ "steps": [
+  {
+   "t": "play",
+   "h": "How much is your \"I'm sure\" worth?",
+   "md": "Ten statements. For each, slide to how likely you think it is to be true. Guessing is fine. Pretending to be sure is what costs you.",
+   "viz": "calib-quiz",
+   "goal": "Answer all ten and see how sure you were against how often you were right."
+  },
+  {
+   "t": "say",
+   "h": "Two different skills",
+   "md": "Knowing things is one skill. Knowing *how well* you know them is another, called **calibration**.\n\nYou're calibrated if the things you call 70% likely happen about 70% of the time, the things you call 90% likely about 90%, and so on.\n\nYou can know little and still be perfectly calibrated. You can also know a great deal and be dangerously overconfident."
+  },
+  {
+   "t": "ask",
+   "id": "miss",
+   "q": "A forecaster says there's a 90% chance that a bill passes. It fails. Was the forecast wrong?",
+   "options": [
+    {
+     "t": "Yes: 90% means it was going to pass",
+     "why": "90% leaves room for a failure one time in ten. If her 90% calls *never* failed, she should have gone higher."
+    },
+    {
+     "t": "You can't tell from one case",
+     "why": "Gather all the times she said 90%. If about nine in ten came true, she's calibrated. A single miss is part of the deal.",
+     "ok": true
+    },
+    {
+     "t": "No: a forecast with a percentage can't be wrong",
+     "why": "It can, over many cases. If only half of her 90% calls came true, she'd be badly wrong about how sure to be."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "What should you say?",
+   "md": "Suppose you lose points for every forecast. The penalty is the *square* of the gap between what you said and what happened. You believe something is 70% likely. Is it worth saying 100%?",
+   "viz": "brier-bet",
+   "goal": "Find the cheapest answer, then name it straight away for a new belief.",
+   "hint": "Slide slowly. The orange dots draw a valley."
+  },
+  {
+   "t": "say",
+   "h": "A score that rewards honesty",
+   "md": "That penalty is the **Brier score**, after a 1950 paper on weather forecasts. In its usual yes-or-no form:\n\n$$(\\text{what you said}-\\text{what happened})^2$$\n\n\"What happened\" is 1 for yes and 0 for no. Average it over many forecasts. Lower is better, and answering 50% every time gives 0.25.\n\nYou can't game it. On average, the cheapest thing to say is what you really believe.",
+   "deep": "Say you believe $p$ and answer $r$. With chance $p$ it happens and costs $(1-r)^2$. Otherwise it costs $r^2$. On average:\n\n$$p(1-r)^2+(1-p)r^2$$\n\nExpand it and tidy up, and you get\n\n$$(r-p)^2+p(1-p)$$\n\nThe second part doesn't depend on your answer. The first is zero only when $r=p$. So honesty wins, whatever you believe."
+  },
+  {
+   "t": "num",
+   "id": "brier",
+   "q": "You say something is 80% likely, and it doesn't happen. The Brier penalty is the squared gap between your forecast and the outcome, which counts as 1 if it happens and 0 if not. What do you pay?",
+   "answer": 0.64,
+   "why": "$(0.8-0)^2=0.64$. Had it happened, you'd have paid $(0.8-1)^2=0.04$. Being confidently wrong costs 16 times as much here as being confidently right.",
+   "tol": 0.005,
+   "hint": "\"Didn't happen\" counts as 0."
+  },
+  {
+   "t": "say",
+   "h": "And the machines?",
+   "md": "A 2017 study found that modern neural networks were *worse* calibrated than those of ten years earlier: more accurate, but too sure of themselves. Turning their confidence down with a single number fixed most of it.\n\nA 2022 study found that the larger language models can be well calibrated on multiple-choice questions, as long as the answers are clearly laid out as options. Predicting beforehand whether they'd know an answer held up less well on new kinds of task.\n\nA fluent, certain tone tells you little. To know what a model's \"90%\" is worth, count how often it's right."
+  },
+  {
+   "t": "ask",
+   "id": "useful",
+   "q": "It rains on 30% of days where you live. A forecaster says \"30%\" every single day. What do you make of her?",
+   "options": [
+    {
+     "t": "Badly calibrated, because she never changes",
+     "why": "She says 30%, and it rains 30% of the time. By definition, that's calibrated."
+    },
+    {
+     "t": "Calibrated, but she tells you nothing about today",
+     "why": "A good forecaster also has to *separate* the days: 80% before the wet ones, 5% before the dry ones, and still be right about how often. The Brier score rewards both.",
+     "ok": true
+    },
+    {
+     "t": "As good as anyone can be, since weather is random",
+     "why": "Real forecasts separate wet days from dry ones, so they score better than a constant 30%."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Calibrated means your 70% comes true about 70% of the time.",
+  "One miss proves nothing. Judge many forecasts together.",
+  "Brier score: the squared gap between what you said and what happened. Honesty costs least.",
+  "To train it: write down a percentage before you find out, and check later."
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Brier score",
+   "url": "https://en.wikipedia.org/wiki/Brier_score",
+   "what": "The formula, its history and how to take it apart"
+  },
+  {
+   "name": "Guo and others, On Calibration of Modern Neural Networks (2017)",
+   "url": "https://arxiv.org/abs/1706.04599",
+   "what": "More accurate, and too sure of themselves"
+  },
+  {
+   "name": "Kadavath and others, Language Models (Mostly) Know What They Know (2022)",
+   "url": "https://arxiv.org/abs/2207.05221",
+   "what": "When a language model can judge its own answers"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

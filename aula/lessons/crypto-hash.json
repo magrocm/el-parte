@@ -1,0 +1,147 @@
+{
+ "id": "crypto-hash",
+ "track": "crypto",
+ "title": "Fingerprints for anything",
+ "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T08:56:50Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "64 characters that stand for anything",
+   "md": "Take a film of 100 billion bits, or the word *hi*. A **hash function** turns either into a fingerprint of exactly 256 **bits** (zeros and ones). It's usually written as 64 characters, each a digit or a letter from a to f.\n\nThere are endless files and only so many fingerprints, so countless files must share fingerprints. Yet nobody has ever found two files with the same fingerprint under **SHA-256**, the one Bitcoin uses.\n\nHow can something that must happen never be seen?"
+  },
+  {
+   "t": "play",
+   "h": "Try to fool it a little",
+   "md": "This is the real SHA-256, running on your phone. Change one character and look at the 256 bits. Can a small enough edit leave most of them alone?",
+   "viz": "hash-lab",
+   "goal": "Try five different edits and get as few changed bits as you can.",
+   "opts": {
+    "mode": "avalanche"
+   },
+   "hint": "Swap a letter, add a full stop, change 10 to 11. Pause after each edit so that it counts. Any five versions will do."
+  },
+  {
+   "t": "ask",
+   "id": "half",
+   "q": "You change one letter in a long contract and hash it again with SHA-256. About how many of the 256 output bits change?",
+   "options": [
+    {
+     "t": "One or two, as only one letter changed",
+     "why": "That would let anyone creep towards a chosen fingerprint in small steps. A good hash is built so that small edits don't make small changes."
+    },
+    {
+     "t": "About half of them, in no visible pattern",
+     "why": "Each bit behaves like a coin toss: it changes or it doesn't. So about 128 change, and which ones tells you nothing about the edit.",
+     "ok": true
+    },
+    {
+     "t": "All 256, since the contract is now different",
+     "why": "If every bit always flipped, the new fingerprint would be a perfect mirror of the old one, and easy to predict. Half is the most confusing amount."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Why nobody has seen a repeat",
+   "md": "There are $2^{256}$ fingerprints, about $10^{77}$. To forge a file with *one given* fingerprint, the only known way is to keep guessing, about $2^{256}$ times.\n\nFinding *any* two files that match is easier, but still takes about $2^{128}$ tries. Repeats exist. They're just hidden in a space too large to search.\n\nThis isn't proved. An older hash, SHA-1, was broken in 2017 when researchers built two different PDFs with the same fingerprint.",
+   "deep": "Why $2^{128}$ and not $2^{256}$? With $n$ files you have $\\frac{n(n-1)}{2}\\approx\\frac{n^2}{2}$ pairs, and any pair could match. So a match becomes likely when $n^2$ is about $2^{256}$, which means $n\\approx2^{128}$. The same count explains why 23 people are enough for an even chance of a shared birthday.\n\nThe SHA-1 attack took about 9 quintillion computations, far fewer than the $2^{80}$ that guessing would need. That gap is what \"broken\" means."
+  },
+  {
+   "t": "play",
+   "h": "Mine something",
+   "md": "Nobody can choose a fingerprint, so a rare one proves you did the work. Here the message has a spare number that you can change freely. Hunt for a hash that starts with zeros.",
+   "viz": "hash-lab",
+   "goal": "Find one zero, let the computer find two, then buy the right batch for three.",
+   "opts": {
+    "mode": "mine"
+   },
+   "hint": "A character has 16 possible values. Three zeros in a row: one try in how many?"
+  },
+  {
+   "t": "num",
+   "id": "tries",
+   "q": "Each character of a hash is one of 16 symbols, all equally likely. On average, how many tries does it take to find a hash that starts with 4 zeros?",
+   "answer": 65536,
+   "why": "$16^4=65{,}536$. Each extra zero makes the search 16 times longer, but *checking* the result still takes a single hash. Hard to make, instant to check.",
+   "hint": "$16\\times16\\times16\\times16$"
+  },
+  {
+   "t": "say",
+   "h": "That lottery is Bitcoin mining",
+   "md": "A miner takes a block of payments, adds a spare number and hashes, over and over, until the result falls below a target. That's much like demanding many zeros at the front.\n\nEvery 2,016 blocks the network adjusts the target so that blocks keep taking about ten minutes in the long run, however many machines join.\n\nEach block also contains the hash of the one before. Change an old payment and its block's fingerprint changes, so the next block no longer points to it.",
+   "deep": "Bitcoin hashes each block's 80-byte header with SHA-256 *twice*. The header holds the previous block's hash, a single hash that sums up all the payments, a time, the target and the spare number, called the **nonce**. Because the header sums up the payments, miners hash only 80 bytes however many payments there are."
+  },
+  {
+   "t": "ask",
+   "id": "memory",
+   "q": "Bitcoin finds a block every 10 minutes on average. Nobody has found one for 9 minutes. How much longer should you expect to wait, on average?",
+   "options": [
+    {
+     "t": "About 1 minute",
+     "why": "It feels as if one is due. But every hash is a fresh lottery ticket, and past misses don't improve the next one."
+    },
+    {
+     "t": "About 10 minutes",
+     "why": "The search has no memory. After 9 minutes of misses, the network is exactly where it started. The same goes for a roulette wheel after a run of reds.",
+     "ok": true
+    },
+    {
+     "t": "About 5 minutes",
+     "why": "There's no halfway point to be at. No progress builds up in a search like this."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "tamper",
+   "q": "Someone wants to undo their own Bitcoin payment, in a block that already has 100 more on top of it. What would they have to do?",
+   "options": [
+    {
+     "t": "Redo the work for that one block, then slot it back in",
+     "why": "Its new hash wouldn't match the one stored in the following block, so the chain would break right there."
+    },
+    {
+     "t": "Redo that block and the 100 after it, faster than new ones appear",
+     "why": "Every block carries the previous hash, so the change breaks all that follow. And the rest of the network keeps adding blocks meanwhile. That's why older payments are safer.",
+     "ok": true
+    },
+    {
+     "t": "Find a different payment that has the same fingerprint as this one",
+     "why": "That would work, and it's precisely what nobody knows how to do with SHA-256."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A hash turns any data into a short, fixed-size fingerprint. Change one letter and about half the bits flip.",
+  "Repeats must exist, but finding one takes about $2^{128}$ tries with SHA-256, as far as anyone knows.",
+  "A rare hash proves work: hard to find, instant to check.",
+  "The search has no memory: a miss never brings you closer."
+ ],
+ "sources": [
+  {
+   "name": "Satoshi Nakamoto: Bitcoin, A Peer-to-Peer Electronic Cash System",
+   "url": "https://bitcoin.org/bitcoin.pdf",
+   "what": "Nine pages. Section 4 is the lottery you just played"
+  },
+  {
+   "name": "Bitcoin developer guide: Block chain",
+   "url": "https://developer.bitcoin.org/devguide/block_chain.html",
+   "what": "Targets, headers and the 2,016-block adjustment"
+  },
+  {
+   "name": "SHAttered",
+   "url": "https://shattered.io/",
+   "what": "How SHA-1 was broken in 2017"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

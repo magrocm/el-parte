@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:30:50Z",
+ "updated": "2026-12-24T08:56:50Z",
  "tracks": [
   {
    "id": "math",
@@ -55,7 +55,11 @@
    "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
    "needs": [
     "math-vectors"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T08:56:50Z"
   },
   {
    "id": "math-probability",
@@ -125,7 +129,11 @@
    "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
    "needs": [
     "crypto-clock"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T08:56:50Z"
   },
   {
    "id": "crypto-curves",
@@ -184,7 +192,11 @@
    "needs": [
     "nn-descent",
     "math-derivatives"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T08:56:50Z"
   },
   {
    "id": "nn-layers",
@@ -253,7 +265,11 @@
    "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
    "needs": [
     "phys-entropy"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T08:56:50Z"
   },
   {
    "id": "phys-light",
@@ -318,10 +334,14 @@
    "id": "era-calibration",
    "track": "era",
    "title": "Being right about how sure you are",
-   "hook": "A skill you can measure and train. Good forecasters have it, and most people and models don't.",
+   "hook": "A skill you can measure and train. Good forecasters have it, and many people and models don't.",
    "needs": [
     "era-base-rate"
-   ]
+   ],
+   "lesson": true,
+   "min": 7,
+   "version": 1,
+   "updated": "2026-12-24T08:56:50Z"
   },
   {
    "id": "era-causality",

@@ -1,0 +1,123 @@
+{
+ "id": "phys-waves",
+ "track": "physics",
+ "title": "Everything is a sum of waves",
+ "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T08:56:50Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "Corners made of curves",
+   "md": "The purest sound is a **sine wave**: a smooth, endless swell. No corner anywhere.\n\nNow the claim. Take any shape you like, even one with sheer cliffs. You can build it by *adding up* smooth waves and nothing else.\n\nJoseph Fourier was behind this idea two hundred years ago. It sounds false. See if you can do it."
+  },
+  {
+   "t": "play",
+   "h": "Build a cliff",
+   "md": "The dashed line jumps straight up and down. Each slider sets how much of one wave goes in: $\\sin x$ swings once per repeat, $\\sin 2x$ twice, and so on. The blue line is their sum.",
+   "viz": "wave-mixer",
+   "goal": "Reach a 92% match with the square shape.",
+   "hint": "Two of the five waves only get in the way. Set the first to 1.00, then find out which ones help."
+  },
+  {
+   "t": "say",
+   "h": "The recipe you found",
+   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\tfrac17\\sin7x+\\cdots$$\n\nWith five waves you have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
+   "deep": "Does it ever become perfect? Almost. At any point away from the jump, the sum gets as close as you like. But right beside the jump there's always a small overshoot, about 9% of the jump's height. Adding waves makes it *narrower*, but it never drops below that 9%. It's called the **Gibbs phenomenon**.\n\nAlso, \"any shape\" has small print: mathematicians needed over a century to settle exactly which shapes work, and in what sense. Anything you could draw or record is fine."
+  },
+  {
+   "t": "num",
+   "id": "seventh",
+   "q": "A square wave is $\\sin x+\\frac13\\sin3x+\\frac15\\sin5x+\\cdots$. How much of the 9th wave, $\\sin9x$, does it need? Answer as a decimal.",
+   "answer": 0.111,
+   "why": "The pattern is one over the wave's number, for odd numbers: $1/9\\approx0.111$. The 8th and 10th waves would get 0.",
+   "tol": 0.002,
+   "show": "1/9, about 0.111",
+   "hint": "1, 1/3, 1/5, 1/7…"
+  },
+  {
+   "t": "play",
+   "h": "Now run it backwards",
+   "md": "Here is a signal with three pure tones mixed inside. How do you get them back out? Lay a **probe** wave over it and multiply the two, point by point. Then see whether the result leans up or cancels out.",
+   "viz": "wave-probe",
+   "goal": "Find and mark the three hidden tones.",
+   "hint": "Try every probe from 1 to 12. Most cancel to exactly zero. Three don't."
+  },
+  {
+   "t": "say",
+   "h": "Why the probe works",
+   "md": "A tone multiplied by itself is never negative, so its average can't cancel. For a wave of height 1 that average is $\\frac12$, so double it to get the amount:\n\n$$a_n = 2\\times\\text{average of }\\big(s(x)\\,\\sin nx\\big)$$\n\nHere $s(x)$ is the signal and $a_n$ is how much of wave $n$ it holds.\n\nTwo *different* waves are above and below zero in equal measure once multiplied, so they average to exactly zero. Each probe hears its own tone and is deaf to the rest.\n\nIf you've done *Meaning is a direction*, this is its dot product, with waves in place of arrows.",
+   "deep": "Why zero? A product of two sines is a difference of two cosines:\n\n$$\\sin ax\\,\\sin bx=\\tfrac12\\big[\\cos(a-b)x-\\cos(a+b)x\\big]$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$. That happens only when $a=b$, and it leaves $\\tfrac12$. Hence the 2 in the formula.\n\nReal signals also use cosines, because a tone may start at any point of its swing."
+  },
+  {
+   "t": "ask",
+   "id": "jpeg",
+   "q": "JPEG cuts a photo into small squares and writes each one as a sum of waves. How does that make the file smaller?",
+   "options": [
+    {
+     "t": "It rounds off the fine ripples, which your eye hardly misses",
+     "why": "In most squares nearly all the picture is in the slow waves. JPEG stores the fast ones roughly or drops them. Press too hard and you see the blocks.",
+     "ok": true
+    },
+    {
+     "t": "A list of waves always takes less space than a list of pixels",
+     "why": "By itself it takes the same: a square of 64 pixels becomes 64 amounts. The saving comes from what you can then throw away."
+    },
+    {
+     "t": "It stores only one wave for each square of the photo",
+     "why": "One flat tone or ripple per square would look dreadful. It keeps as many as the detail needs."
+    }
+   ]
+  },
+  {
+   "t": "ask",
+   "id": "chart",
+   "q": "You rebuild five years of Bitcoin prices perfectly as a sum of waves. What does that tell you about next month?",
+   "options": [
+    {
+     "t": "Nothing much by itself",
+     "why": "*Any* chart of the past can be rebuilt this way, even one made with coin tosses. A perfect fit is guaranteed, so it's no evidence of a real cycle. Run those waves onwards and they simply replay the five years from the start.",
+     "ok": true
+    },
+    {
+     "t": "The biggest waves show the cycles that will continue",
+     "why": "Random charts have big slow waves too. To believe in a cycle you'd need it to predict data that wasn't used to find it."
+    },
+    {
+     "t": "It would work, if you used enough waves",
+     "why": "More waves fit the past better, and you already had a perfect fit. The future isn't in there."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Almost any shape is a sum of pure waves. The list of amounts is its spectrum.",
+  "A square wave is $\\sin x+\\frac13\\sin3x+\\frac15\\sin5x+\\cdots$",
+  "To find how much of a wave is inside: multiply by it and average. It's a dot product.",
+  "A perfect fit to the past is guaranteed, so it proves nothing about the future."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: But what is the Fourier Transform?",
+   "url": "https://www.3blue1brown.com/lessons/fourier-transforms",
+   "what": "Another way to see the probe, by winding a signal round a circle"
+  },
+  {
+   "name": "Wikipedia: Gibbs phenomenon",
+   "url": "https://en.wikipedia.org/wiki/Gibbs_phenomenon",
+   "what": "The overshoot that never goes away"
+  },
+  {
+   "name": "Wikipedia: JPEG",
+   "url": "https://en.wikipedia.org/wiki/JPEG",
+   "what": "Waves inside your photos"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

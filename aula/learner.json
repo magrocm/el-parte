@@ -1,16 +1,20 @@
 {
- "updated": "2026-12-24T02:30:50Z",
+ "updated": "2026-12-24T08:56:50Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": null,
- "note": "I don't know you yet. Six lessons are ready, with at least one on each path. Start wherever looks most fun. If you already know something, tap **I know this, just test me** and skip it in a minute.",
+ "note": "You asked for more, so there are five new lessons: eleven in all. Two routes work well today. **How AI learns:** *Learning is rolling downhill*, *The slope of everything*, then *Blame, sent backwards*. **How Bitcoin works:** *The clock that keeps secrets*, then *Fingerprints for anything*. If you already know something, tap **I know this, just test me**. Tell me below what was too easy or too slow.",
  "next": [
   {
-   "id": "era-base-rate",
-   "why": "Rebuilt tonight and still one of the shortest. You find a rule you can use the next time someone quotes an accuracy figure at you."
+   "id": "era-calibration",
+   "why": "New. It opens with ten statements and shows how much your \"I'm sure\" is worth. A good warm-up for a day of lessons."
   },
   {
-   "id": "crypto-clock",
-   "why": "Two games you win by understanding. It opens the path to how a bitcoin is signed."
+   "id": "crypto-hash",
+   "why": "New. You mine with the real hash that Bitcoin uses, on your phone."
+  },
+  {
+   "id": "nn-descent",
+   "why": "The start of the AI route. After it, take The slope of everything and Blame, sent backwards."
   }
  ],
  "lessons": {},
@@ -19,7 +23,7 @@
  "log": [
   {
    "d": "2026-12-24",
-   "t": "Signals are back (23 Dec), but none from the Aula: all six lessons unread, so I wrote none. Rebuilt era-base-rate, my first pick for him: its challenge fell to one slider sweep and it had no sources. Two new visuals, flag-tip (find the rule, then predict with it) and flag-upgrades (only one pair of ten works), a real detector as the exercise, and a question on when agreement between AIs is worth little. The questions inv and use are gone; real, agree and twice are new."
+   "t": "Signals are back (23 Dec), but none from the Aula: all six lessons unread, so I wrote none. Rebuilt era-base-rate, my first pick for him: its challenge fell to one slider sweep and it had no sources. Two new visuals, flag-tip (find the rule, then predict with it) and flag-upgrades (only one pair of ten works), a real detector as the exercise, and a question on when agreement between AIs is worth little. The questions inv and use are gone; real, agree and twice are new. Later that morning he asked for more lessons for a day of learning, which beats the rule about unread ones. Wrote five, one per path: crypto-hash, math-derivatives, nn-backprop, era-calibration, phys-waves, with ten new visuals. Every question was solved blind by a checker. For the architect: going back to a solved challenge shows \"Skip the challenge\" again."
   },
   {
    "d": "2026-12-23",

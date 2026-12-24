@@ -1,0 +1,8 @@
+// Build a square wave out of five pure waves by setting how much of each goes in.
+const {C, el} = K, s = K.svg(150, "A square target shape and the sum of your waves"), X = i => 8 + i / 240 * 324, Y = v => 75 - v * 52, N = 240, A = Math.PI / 4;
+const tgt = i => { const t = i / N * 2 % 1; return t < .5 ? A : -A; }, sin = (n, i) => Math.sin(2 * Math.PI * n * i / N * 2);
+el(s, "line", {x1:8, x2:332, y1:75, y2:75, stroke:C.grid}); { let d = `M8,${Y(A)}`; for (let h = 0; h < 4; h++) d += `H${8 + (h + 1) * 81}` + (h < 3 ? `V${Y(h % 2 ? A : -A)}` : ""); el(s, "path", {d, fill:"none", stroke:C.s2, "stroke-width":2.5, "stroke-dasharray":"6 4"}); }
+const cur = el(s, "path", {fill:"none", stroke:C.s1, "stroke-width":3}); K.legend([[C.s2, "Target"], [C.s1, "Sum of your waves"]]); const r = K.read(), a = [.5, .5, 0, 0, 0]; let moved = false;
+function draw() { let d = "", e = 0, E = 0; for (let i = 0; i <= N; i++) { let v = 0; a.forEach((q, k) => v += q * sin(k + 1, i)); d += (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1); if (i < N) { e += (v - tgt(i)) ** 2; E += tgt(i) ** 2; } } K.set(cur, {d}); const m = Math.max(0, Math.round(100 * (1 - e / E))); r.innerHTML = `Match: <b>${m}%</b>${m >= 92 ? ". Corners out of curves." : ""}`; if (moved && m >= 92) K.solved(); }
+["sin x: 1 wave", "sin 2x: 2 waves", "sin 3x: 3 waves", "sin 4x: 4 waves", "sin 5x: 5 waves"].forEach((n, k) => K.slider({label:n, min:0, max:1.2, step:.05, value:a[k], fmt:v => v.toFixed(2), on:v => { a[k] = v; moved = true; draw(); }, color:C.s1}));
+K.caption("Waves are counted per repeat of the pattern. Two repeats are drawn."); draw();

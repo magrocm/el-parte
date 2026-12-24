@@ -1,0 +1,120 @@
+{
+ "id": "math-derivatives",
+ "track": "math",
+ "title": "The slope of everything",
+ "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T08:56:50Z",
+ "steps": [
+  {
+   "t": "ask",
+   "id": "cube",
+   "q": "Every side of a cube grows by 1%. By about how much does its volume grow?",
+   "options": [
+    {
+     "t": "About 1%",
+     "why": "That's one side's worth. But length, width and height all grew, and each adds its own 1%."
+    },
+    {
+     "t": "About 3%",
+     "why": "$1.01^3=1.0303$. Three directions, each adding about 1%. The tiny leftovers hardly count, and that is the whole trick of this lesson.",
+     "ok": true
+    },
+    {
+     "t": "About 10%",
+     "why": "$1.01^3$ is only 1.0303. You'd need sides about 3.2% longer to gain 10%."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Zoom until it gives in",
+   "md": "This is the curve $y=x^2$. It bends everywhere. Now zoom in on one point and watch what happens to the bend.",
+   "viz": "zoom-slope",
+   "goal": "Read the slope at x = 1, 2 and 3. Then predict it at 2.5.",
+   "hint": "Zoom past ×50 at the first point, then tap the other two. Look at how the three slopes grow."
+  },
+  {
+   "t": "say",
+   "h": "What you just measured",
+   "md": "Seen from close enough, a smooth curve looks like a straight line, and a line has a **slope**: steps up for each step right. The slope at $x$ is called the **derivative**, written $\\frac{dy}{dx}$: a tiny change in $y$ over the tiny change in $x$ that caused it.\n\nFor $y=x^2$ you found\n\n$$\\frac{dy}{dx}=2x$$\n\nRead it as an exchange rate. At $x=3$ the rate is 6, so nudge $x$ up by 0.01 and $y$ rises by about 0.06.",
+   "deep": "Here's why it is exactly $2x$. Nudge $x$ by a small $h$:\n\n$$(x+h)^2=x^2+2xh+h^2$$\n\nSo $y$ grew by $2xh+h^2$. Divide by the nudge $h$ and you get $2x+h$. Let $h$ shrink towards zero and only $2x$ is left. The cube works the same way: the derivative of $x^3$ is $3x^2$, and that 3 is the 3 in your 3%."
+  },
+  {
+   "t": "num",
+   "id": "nudge",
+   "q": "For $y=x^2$ the slope is $2x$. You're at $x=5$ and nudge $x$ up by $0.01$. About how much does $y$ rise?",
+   "answer": 0.1,
+   "why": "The slope is $2\\times5=10$, and $10\\times0.01=0.1$. The exact rise is $5.01^2-25=0.1001$. The estimate misses by only 0.0001.",
+   "tol": 0.0015,
+   "hint": "Slope × nudge."
+  },
+  {
+   "t": "play",
+   "h": "Two machines in a row",
+   "md": "A number goes through one machine, and the result goes through another. The orange bars show a tiny nudge travelling through with it. *Triple* makes any nudge 3 times bigger. *Square* depends on what enters it.",
+   "viz": "chain-machines",
+   "goal": "Choose two machines that make the nudge exactly 12 times bigger.",
+   "hint": "Square multiplies a nudge by twice whatever goes in. What must go in to get 12?"
+  },
+  {
+   "t": "say",
+   "h": "Rates in a row multiply",
+   "md": "That's the **chain rule**. Call the first input $x$, the number in the middle $u$ and the result $y$. Then\n\n$$\\frac{dy}{dx}=\\frac{dy}{du}\\times\\frac{du}{dx}$$\n\n*Add 5* passes a nudge on unchanged, a factor of 1. But it moved the number from 1 to 6, where squaring has a factor of 12. So a step can matter without stretching anything, by changing *where* the next one happens.\n\nA neural network is built from many such machines, in long rows and side by side."
+  },
+  {
+   "t": "num",
+   "id": "chain",
+   "q": "A drives B, and B drives C. When A rises a little, B rises 3 times as much. When B rises a little, C *falls* 2 times as much. A goes up by 0.1. By how much does C change? Use a minus sign for a fall.",
+   "answer": -0.6,
+   "why": "$3\\times(-2)=-6$, and $-6\\times0.1=-0.6$. The rates multiply, sign included.",
+   "tol": 0.001,
+   "hint": "Multiply the two rates first. One is negative."
+  },
+  {
+   "t": "ask",
+   "id": "flat",
+   "q": "At some point a smooth curve has a slope of exactly zero. What do you know about that point?",
+   "options": [
+    {
+     "t": "It's the lowest point of the curve",
+     "why": "It could be. But the top of a hill is flat as well."
+    },
+    {
+     "t": "A tiny step barely changes the height",
+     "why": "That's all it says. It could be a valley, a hilltop, or a flat stretch on the way up, like $x^3$ at 0. A learning machine that only follows the slope can get stuck at any of them.",
+     "ok": true
+    },
+    {
+     "t": "The curve has the value zero there",
+     "why": "Slope and height are different things. $y=x^2+7$ has slope zero at $x=0$, at a height of 7."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Zoom in enough and a smooth curve looks straight. The slope there is the derivative.",
+  "A derivative is an exchange rate: small change out = slope × small change in.",
+  "For $y=x^2$ the slope is $2x$.",
+  "Chain rule: rates in a row multiply."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: The paradox of the derivative",
+   "url": "https://www.3blue1brown.com/lessons/derivatives",
+   "what": "The same idea, told with a moving car"
+  },
+  {
+   "name": "3Blue1Brown: Visualizing the chain rule and product rule",
+   "url": "https://www.3blue1brown.com/lessons/chain-rule-and-product-rule",
+   "what": "More ways to combine rates"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

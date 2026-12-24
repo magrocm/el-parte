@@ -1,0 +1,11 @@
+// Blame passed back through many layers, multiplied by the same factor at each one. Log scale.
+const {C, el} = K, s = K.svg(214, "Blame reaching each layer, on a scale where each line is a thousand times the one below"), Y = v => 104 - Math.max(-6, Math.min(6, Math.log10(v))) * 15, f = v => v >= 1e6 || v < 1e-4 ? v.toExponential(0).replace(/e([+-])(\d+)/, (_, a, b) => ` × 10${(a === "-" ? "⁻" : "") + b.replace(/\d/g, d => "⁰¹²³⁴⁵⁶⁷⁸⁹"[d])}`) : v >= 100 ? Math.round(v).toLocaleString("en-US") : String(+v.toPrecision(2));
+el(s, "rect", {x:52, y:Y(10), width:280, height:Y(.1) - Y(10), fill:C.s3, "fill-opacity":.16});
+for (const [e, t] of [[6, "million"], [3, "1,000"], [0, "1"], [-3, "1/1,000"], [-6, "millionth"]]) { el(s, "line", {x1:52, x2:332, y1:Y(10 ** e), y2:Y(10 ** e), stroke:C.grid}); el(s, "text", {x:47, y:Y(10 ** e) + 4, "font-size":11, "text-anchor":"end", fill:C.muted}, t); }
+const g = el(s, "g"); el(s, "text", {x:52, y:210, "font-size":12, fill:C.ink2}, "← first layer"); el(s, "text", {x:332, y:210, "font-size":12, "text-anchor":"end", fill:C.ink2}, "last layer: blame comes in here");
+K.caption("Bars stop at a million and at a millionth."); K.legend([[C.s2, "Blame reaching a layer"], [C.s3, "Usable at the first layer"]]); const r = K.read(); let lo = 0, hi = 0;
+function draw() {
+  const n = L.value, m = F.value, w = 280 / n; g.replaceChildren(); for (let i = 0; i < n; i++) { const v = m ** (n - i), y = Y(v); el(g, "rect", {x:52 + i * w + w * .12, width:w * .76, y:Math.min(y, 104) - (Math.abs(y - 104) < 1 ? 1 : 0), height:Math.max(2, Math.abs(y - 104)), fill:C.s2, rx:Math.min(2, w * .3)}); }
+  const v = m ** n, ok = v >= .1 && v <= 10; r.innerHTML = `${m.toFixed(2)} multiplied ${n} ${n === 1 ? "time" : "times"}: the first layer gets <b>${f(v)}</b>. ${ok ? "It can learn." : v < 1 ? "Blame has <b>vanished</b>: it barely learns." : "Blame has <b>exploded</b>: its steps are wild."}`; if (ok && n === 50) { if (m < .995) lo = m; if (m > 1.005) hi = m; if (lo || hi) r.innerHTML += ` <b>${lo && hi ? "Found on both sides." : `Now one ${lo ? "above" : "below"} 1.`}</b>`; if (lo && hi) K.solved(); }
+}
+const on = draw, L = K.slider({label:"Layers", min:1, max:50, value:5, on, color:C.s1}), F = K.slider({label:"Factor at each layer", min:.5, max:1.5, step:.01, value:.8, fmt:v => "×" + v.toFixed(2), on, color:C.s2}); draw();

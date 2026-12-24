@@ -1,0 +1,111 @@
+{
+ "id": "nn-backprop",
+ "track": "neural",
+ "title": "Blame, sent backwards",
+ "hook": "One sweep tells a billion weights how much each of them was at fault.",
+ "minutes": 7,
+ "version": 1,
+ "updated": "2026-12-24T08:56:50Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "A billion suspects",
+   "md": "A model has a billion adjustable numbers, its **weights**. It gives one wrong answer. Which weights were at fault, and by how much?\n\nYou could nudge each one, rerun the model and see whether the error moves. That's a billion reruns to learn from one mistake.\n\nReal training gets all billion answers from *one* sweep. You can work out how by finding the guilty weight in a very small network."
+  },
+  {
+   "t": "play",
+   "h": "Find the culprit",
+   "md": "Follow the numbers from left to right. Each line multiplies by its weight, and the last circle adds up what arrives. The answer came out 1 too high.\n\nWhich weight, nudged a little, would change that error most?",
+   "viz": "blame-net",
+   "goal": "Name the most guilty weight in two networks in a row.",
+   "hint": "Two things make a weight powerful: a big number coming into it, and big weights between it and the answer. A minus sign doesn't make a weight small."
+  },
+  {
+   "t": "say",
+   "h": "Blame has a simple rule",
+   "md": "A weight's blame is what came **in** times the blame of what it **leads to**:\n\n$$\\text{blame}(w)=\\text{input}\\times\\text{blame at its output}$$\n\nIt's the slope of the error with respect to that weight, and the rule is the chain rule. Start at the end, where the error is, and walk back. (Errors are squared here, so a miss of 1 starts the blame at 2.) This is **backpropagation**.\n\nA positive blame means \"turn me down\". A negative one means \"turn me up\".",
+   "deep": "The error in your game was the squared miss, $L=(y-t)^2$, where $y$ is the answer and $t$ the right one. Its slope is $\\frac{dL}{dy}=2(y-t)$. With a miss of 1, blame starts at 2.\n\nIf $y=w_3h_1+w_4h_2$, then $\\frac{dL}{dw_3}=2h_1$, and the blame passed on to $h_1$ is $2w_3$. If $h_1=w_1x$, then\n\n$$\\frac{dL}{dw_1}=2w_3\\times x$$\n\nWhen something feeds several places, add up the blame that comes back from each."
+  },
+  {
+   "t": "num",
+   "id": "rule",
+   "q": "In backpropagation, \"blame\" is how fast the error changes when you nudge a number. The number 4 comes into a weight, and the blame at that weight's output is −3. What is the weight's own blame?",
+   "answer": -12,
+   "why": "$4\\times(-3)=-12$. It's negative, so raising this weight would *lower* the error. Training will turn it up.",
+   "hint": "Input times the blame at the output. Mind the sign."
+  },
+  {
+   "t": "ask",
+   "id": "back",
+   "q": "Why does backpropagation work from the end of the network to the start, not the other way round?",
+   "options": [
+    {
+     "t": "Because later layers were built first",
+     "why": "All the layers are there from the start. What matters is which results you can reuse."
+    },
+    {
+     "t": "Because each layer's blame is built from the next one's",
+     "why": "The error sits at the end. Once a layer's blame is known, the layer before needs only one more small step. Nothing is worked out twice, so the sweep costs about as much as a few ordinary runs.",
+     "ok": true
+    },
+    {
+     "t": "Because errors only ever happen in the last layers",
+     "why": "The error is *measured* at the end, but any weight may have caused it. That's the reason to send the blame back."
+    }
+   ]
+  },
+  {
+   "t": "play",
+   "h": "Send it back fifty layers",
+   "md": "Deep networks stack their units in many **layers**, each feeding the next. Blame gets multiplied at every layer on its way back. Suppose the factor is the same each time. The scale is steep: every grid line is a thousand times the one before.",
+   "viz": "blame-chain",
+   "goal": "With all 50 layers, find a factor below 1 and one above 1 that still bring usable blame (0.1 to 10) to the first layer.",
+   "hint": "Set the layers to 50 first. Then see how far from 1.00 the factor can go."
+  },
+  {
+   "t": "say",
+   "h": "Why depth was so hard",
+   "md": "At 50 layers a factor of 0.80 leaves the first layer with about a hundred-thousandth of the blame. It barely learns. At 1.20 it gets thousands of times too much. These are called **vanishing** and **exploding gradients** (*gradient* is the usual word for all this blame).\n\nPart of the cure is a shortcut: each layer *adds* its work to what came in and doesn't replace it. Blame then has a path back with a factor of exactly 1. The big language models are built this way.",
+   "deep": "With a shortcut, a layer computes $y=x+f(x)$. Its slope is $1+f'(x)$. Even if $f'(x)$ is close to 0, the factor stays close to 1. These are called **residual connections**. Careful starting weights and rescaling the numbers inside each layer help too.\n\nThe real picture is messier than one factor per layer: blame is a long list of numbers, and each layer multiplies it by a grid of them."
+  },
+  {
+   "t": "ask",
+   "id": "zero",
+   "q": "For one training example, the number coming into a weight is exactly 0. What does that weight learn from this example?",
+   "options": [
+    {
+     "t": "Nothing: its blame is zero this time",
+     "why": "Blame is input times the blame at the output, and the input is 0. Nudging the weight wouldn't change the answer at all. It needs other examples to learn from.",
+     "ok": true
+    },
+    {
+     "t": "A lot: it must be raised so the 0 gets through",
+     "why": "No weight can rescue a 0, because anything times 0 is 0."
+    },
+    {
+     "t": "The same as its neighbours in that layer",
+     "why": "A neighbour fed by a different number can still get blame. Only the weights fed by this 0 get none."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A weight's blame is the slope of the error: how much a small nudge would change it.",
+  "Blame = what came in × the blame at its output. That's the chain rule.",
+  "Going backwards reuses every result, so one sweep serves all the weights.",
+  "Many factors in a row can vanish or explode. Shortcuts give blame a path with a factor of 1."
+ ],
+ "sources": [
+  {
+   "name": "3Blue1Brown: Backpropagation calculus",
+   "url": "https://www.3blue1brown.com/lessons/backpropagation-calculus",
+   "what": "The same chain of blame, with the symbols animated"
+  }
+ ],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}
