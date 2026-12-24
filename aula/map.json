@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:55:40Z",
+ "updated": "2026-12-24T15:56:26Z",
  "tracks": [
   {
    "id": "math",
@@ -29,16 +29,27 @@
  ],
  "nodes": [
   {
+   "id": "math-powers",
+   "track": "math",
+   "title": "Small numbers, giant numbers",
+   "hook": "Powers, roots and logarithms: the shorthand behind most lessons here, from a chessboard full of wheat.",
+   "needs": [],
+   "lesson": true,
+   "min": 8,
+   "version": 1,
+   "updated": "2026-12-24T15:56:26Z"
+  },
+  {
    "id": "math-vectors",
    "track": "math",
    "title": "Meaning is a direction",
    "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
    "needs": [],
    "lesson": true,
-   "min": 7,
-   "version": 2,
-   "updated": "2026-12-24T13:53:43Z",
-   "change": "A new visual shows the strangest fact in the lesson: in many dimensions, random arrows are nearly always at right angles. It also opens with a better question."
+   "min": 9,
+   "version": 3,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Now starts with a map of coffees. The dot product is one easy sum before you play with it."
   },
   {
    "id": "math-matrices",
@@ -49,9 +60,10 @@
     "math-vectors"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 8,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Now with city blocks as directions, and one example worked out before you do your own."
   },
   {
    "id": "math-derivatives",
@@ -62,9 +74,10 @@
     "math-vectors"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T08:56:50Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Begins with a speed camera, so you meet the derivative as something you already know. Gears lead into the chain rule."
   },
   {
    "id": "math-probability",
@@ -75,9 +88,10 @@
     "math-derivatives"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts with two dice and a bet, so you see why the middle wins before the bell curve appears."
   },
   {
    "id": "math-information",
@@ -85,12 +99,14 @@
    "title": "Surprise, measured",
    "hook": "What a bit really is, and why predicting well and compressing well are the same skill.",
    "needs": [
-    "math-probability"
+    "math-probability",
+    "math-powers"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts with a guessing game: find a prize behind 16 doors. Bits, surprise and codes then follow from it, one at a time."
   },
   {
    "id": "math-eigen",
@@ -115,12 +131,14 @@
    "track": "crypto",
    "title": "The clock that keeps secrets",
    "hook": "Easy to run forwards, and nobody knows a fast way back. The internet's keys grew out of it.",
-   "needs": [],
+   "needs": [
+    "math-powers"
+   ],
    "lesson": true,
-   "min": 7,
-   "version": 2,
-   "updated": "2026-12-23T02:29:30Z",
-   "change": "You now feel the one-way trick yourself: seven tries that work on ordinary powers and fail on the clock, then a puzzle to climb to a huge power in nine moves."
+   "min": 9,
+   "version": 3,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Slower and friendlier: it starts from a broken egg and an ordinary clock, and you do the first powers by hand."
   },
   {
    "id": "crypto-dh",
@@ -131,10 +149,10 @@
     "crypto-clock"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 2,
-   "updated": "2026-12-24T13:53:43Z",
-   "change": "You now play Alice yourself, with Eve listening, and have to choose the calculation that makes the secret. The old slider puzzle could be won without thinking."
+   "min": 9,
+   "version": 3,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Now starts with the paint trick, so you see the whole idea in colours before any number appears."
   },
   {
    "id": "crypto-hash",
@@ -145,9 +163,10 @@
     "crypto-clock"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T08:56:50Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts with a contract and a homemade hash that you break yourself. The real SHA-256 comes after you know what it has to resist."
   },
   {
    "id": "crypto-curves",
@@ -155,12 +174,14 @@
    "title": "Adding points on a curve",
    "hook": "A strange way to add that gives stronger locks with much smaller keys.",
    "needs": [
-    "crypto-dh"
+    "crypto-dh",
+    "math-powers"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Now a story, in smaller steps. You first try a lock that fails, see why, and then build the real one."
   },
   {
    "id": "crypto-signatures",
@@ -172,9 +193,10 @@
     "crypto-hash"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Rebuilt around a story, with small numbers before any formula. You now make a signature by hand before you try to forge one."
   },
   {
    "id": "crypto-ai",
@@ -186,9 +208,10 @@
     "crypto-signatures"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "More gradual: what a hash step does, why \"any two\" is easier than \"this one\", and the December news in two short screens."
   },
   {
    "id": "crypto-bitcoin-pq",
@@ -196,12 +219,14 @@
    "title": "Bitcoin meets the quantum computer",
    "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
    "needs": [
-    "crypto-signatures"
+    "crypto-signatures",
+    "math-powers"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Follows Ana from a scary headline to her own coins, one idea at a time. The two quantum tools now come with an easy example each."
   },
   {
    "id": "crypto-zero",
@@ -222,9 +247,10 @@
     "math-matrices"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "It now starts with a café bill that you can solve in your head, then spoils it with a sloppy waiter. The lattice became a city map."
   },
   {
    "id": "nn-descent",
@@ -248,9 +274,10 @@
     "math-derivatives"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T08:56:50Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts in a bakery with two cooks, where you can work out the blame in your head. The rule comes from there."
   },
   {
    "id": "nn-layers",
@@ -262,9 +289,10 @@
     "math-matrices"
    ],
    "lesson": true,
-   "min": 6,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 7,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Told with a ribbon, and the ReLU function now arrives in three small steps with easy numbers."
   },
   {
    "id": "nn-attention",
@@ -276,9 +304,10 @@
     "math-vectors"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Opens with a leak and three advisers, so you turn scores into shares by hand before any arrows appear."
   },
   {
    "id": "nn-transformer",
@@ -290,9 +319,10 @@
     "math-information"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts with a game anyone can play, and you build a tiny model by counting before you meet the real one."
   },
   {
    "id": "nn-scaling",
@@ -319,10 +349,10 @@
    "hook": "The laws of motion work just as well backwards. So why does a broken egg never mend?",
    "needs": [],
    "lesson": true,
-   "min": 7,
-   "version": 3,
-   "updated": "2026-12-24T13:53:43Z",
-   "change": "You now count the arrangements yourself and find how few particles it takes to make \"never\" a fair word."
+   "min": 9,
+   "version": 4,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "You now count the arrangements of two and then three particles by hand, so the formula arrives as the name of something you've already done."
   },
   {
    "id": "phys-waves",
@@ -333,9 +363,10 @@
     "phys-entropy"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T08:56:50Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Begins with a piano chord, and with adding waves point by point using easy numbers, before you build a cliff out of them."
   },
   {
    "id": "phys-light",
@@ -356,9 +387,10 @@
     "math-vectors"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 9,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Starts with two stones in a pond. The arrows now come as stopwatch hands, and the rule is three plain steps before any formula."
   },
   {
    "id": "phys-chips",
@@ -395,10 +427,10 @@
    "hook": "The calculation that shows what an AI's accuracy claim really means.",
    "needs": [],
    "lesson": true,
-   "min": 6,
-   "version": 2,
-   "updated": "2026-12-24T02:30:50Z",
-   "change": "The opening puzzle now leads to a rule of thumb you find yourself, and to choosing two upgrades that rescue a bad detector. With a real AI-text detector that its own maker withdrew."
+   "min": 7,
+   "version": 3,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Now told through a teacher and an accused student, with the two piles of essays counted out before the general rule."
   },
   {
    "id": "era-calibration",
@@ -422,9 +454,10 @@
     "era-base-rate"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 1,
-   "updated": "2026-12-24T13:55:40Z"
+   "min": 8,
+   "version": 2,
+   "updated": "2026-12-24T15:56:26Z",
+   "change": "Opens with ice cream and sharks, so the idea of a hidden third thing is clear before the harder cases."
   },
   {
    "id": "era-checking",

@@ -3,34 +3,32 @@
  "track": "math",
  "title": "The slope of everything",
  "hook": "One idea tells you how any quantity reacts to a nudge, and chains together without limit.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T08:56:50Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
-   "t": "ask",
-   "id": "cube",
-   "q": "Every side of a cube grows by 1%. By about how much does its volume grow?",
-   "options": [
-    {
-     "t": "About 1%",
-     "why": "That's one side's worth. But length, width and height all grew, and each adds its own 1%."
-    },
-    {
-     "t": "About 3%",
-     "why": "$1.01^3=1.0303$. Three directions, each adding about 1%. The tiny leftovers hardly count, and that is the whole trick of this lesson.",
-     "ok": true
-    },
-    {
-     "t": "About 10%",
-     "why": "$1.01^3$ is only 1.0303. You'd need sides about 3.2% longer to gain 10%."
-    }
-   ]
+   "t": "say",
+   "h": "The speedometer",
+   "md": "Bo drives from Madrid to Valencia, about 360 km, in 4 hours. That's 90 km an hour on average. But at 11:32 a camera catches him doing 131.\n\nWhat does \"131 at 11:32\" even mean? In a single *instant* he doesn't move at all.\n\nThis camera takes two photos, 0.1 seconds apart. In between he moved 3.64 metres. That's 36.4 metres a second, or 131 km an hour. That's the idea of this lesson: to get the speed *now*, look at a tiny step."
+  },
+  {
+   "t": "num",
+   "id": "speed",
+   "q": "A car moves 2 metres in 0.1 seconds. What is its speed in metres per second?",
+   "answer": 20,
+   "why": "$2/0.1=20$. Small distance over small time.",
+   "hint": "How many tenths of a second are there in one second?"
+  },
+  {
+   "t": "say",
+   "h": "Slope is speed",
+   "md": "Draw distance against time, and speed becomes *steepness*. A steep line means fast, a flat line means stopped.\n\nFor a straight line, steepness is easy: steps up for each step right. That's called the **slope**.\n\nA curve has a different steepness at every point. But look closely enough, and a curve gives in."
   },
   {
    "t": "play",
    "h": "Zoom until it gives in",
-   "md": "This is the curve $y=x^2$. It bends everywhere. Now zoom in on one point and watch what happens to the bend.",
+   "md": "This is the curve $y=x^2$. Read $x^2$ as \"$x$ times itself\": 2 gives 4, and 3 gives 9. It bends everywhere. Now zoom in on one point and watch what happens to the bend.",
    "viz": "zoom-slope",
    "goal": "Read the slope at x = 1, 2 and 3. Then predict it at 2.5.",
    "hint": "Zoom past ×50 at the first point, then tap the other two. Look at how the three slopes grow."
@@ -38,8 +36,8 @@
   {
    "t": "say",
    "h": "What you just measured",
-   "md": "Seen from close enough, a smooth curve looks like a straight line, and a line has a **slope**: steps up for each step right. The slope at $x$ is called the **derivative**, written $\\frac{dy}{dx}$: a tiny change in $y$ over the tiny change in $x$ that caused it.\n\nFor $y=x^2$ you found\n\n$$\\frac{dy}{dx}=2x$$\n\nRead it as an exchange rate. At $x=3$ the rate is 6, so nudge $x$ up by 0.01 and $y$ rises by about 0.06.",
-   "deep": "Here's why it is exactly $2x$. Nudge $x$ by a small $h$:\n\n$$(x+h)^2=x^2+2xh+h^2$$\n\nSo $y$ grew by $2xh+h^2$. Divide by the nudge $h$ and you get $2x+h$. Let $h$ shrink towards zero and only $2x$ is left. The cube works the same way: the derivative of $x^3$ is $3x^2$, and that 3 is the 3 in your 3%."
+   "md": "At $x=3$ you found a slope of 6. Check it with plain numbers:\n\n- $3\\times3=9$\n- $3.01\\times3.01=9.06$\n\nYou moved 0.01 to the right, and the curve went up 0.06, *six times* as much. If this were Bo's drive, 6 would be his speed at that moment.\n\nThis \"slope right here\" is called the **derivative**, and for this curve it's always twice $x$:\n\n$$\\frac{dy}{dx}=2x$$\n\nRead the left side as \"a tiny change in $y$ for a tiny change in $x$\".",
+   "deep": "Here's why it is exactly $2x$. Nudge $x$ by a small $h$:\n\n$$(x+h)^2=x^2+2xh+h^2$$\n\nSo $y$ grew by $2xh+h^2$. Divide by the nudge $h$ and you get $2x+h$. Let $h$ shrink towards zero and only $2x$ is left. The cube works the same way: the derivative of $x^3$ is $3x^2$."
   },
   {
    "t": "num",
@@ -49,6 +47,31 @@
    "why": "The slope is $2\\times5=10$, and $10\\times0.01=0.1$. The exact rise is $5.01^2-25=0.1001$. The estimate misses by only 0.0001.",
    "tol": 0.0015,
    "hint": "Slope × nudge."
+  },
+  {
+   "t": "ask",
+   "id": "cube",
+   "q": "A small change can be read as a slope. Every side of a cube grows by 1%. By about how much does its volume grow?",
+   "options": [
+    {
+     "t": "About 1%",
+     "why": "That's one side's worth. But length, width and height all grew, and each adds its own 1%."
+    },
+    {
+     "t": "About 3%",
+     "why": "$1.01^3=1.0303$. Three directions, each adding about 1%. The tiny leftovers hardly count. (The derivative of $x^3$ is $3x^2$, and this is the same 3.)",
+     "ok": true
+    },
+    {
+     "t": "About 10%",
+     "why": "$1.01^3$ is only 1.0303. You'd need sides about 3.2% longer to gain 10%."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "A chain of gears",
+   "md": "Turn a big gear once, and the small one next to it turns 3 times. If that one drives another that turns twice as fast, the last gear turns $3\\times2=6$ times.\n\nRates in a row *multiply*. It's the same with nudges that pass through several steps. The next puzzle has one twist: some steps multiply a nudge by an amount that depends on *where you are*."
   },
   {
    "t": "play",
@@ -61,7 +84,7 @@
   {
    "t": "say",
    "h": "Rates in a row multiply",
-   "md": "That's the **chain rule**. Call the first input $x$, the number in the middle $u$ and the result $y$. Then\n\n$$\\frac{dy}{dx}=\\frac{dy}{du}\\times\\frac{du}{dx}$$\n\n*Add 5* passes a nudge on unchanged, a factor of 1. But it moved the number from 1 to 6, where squaring has a factor of 12. So a step can matter without stretching anything, by changing *where* the next one happens.\n\nA neural network is built from many such machines, in long rows and side by side."
+   "md": "It's the gears again: 3 times faster, then 2 times, makes 6. This is the **chain rule**. Call the first number $x$, the one in the middle $u$ and the last one $y$. Then\n\n$$\\frac{dy}{dx}=\\frac{dy}{du}\\times\\frac{du}{dx}$$\n\n*Add 5* passes a nudge on unchanged, a factor of 1. But it moved the number from 1 to 6, where squaring has a factor of 12. So a step can matter without stretching anything, by changing *where* the next one happens.\n\nA neural network is built from many such machines, in long rows and side by side."
   },
   {
    "t": "num",
@@ -112,6 +135,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Begins with a speed camera, so you meet the derivative as something you already know. Gears lead into the chain rule."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

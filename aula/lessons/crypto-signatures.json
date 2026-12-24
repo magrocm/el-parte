@@ -3,28 +3,74 @@
  "track": "crypto",
  "title": "Proof it was you",
  "hook": "How you spend a bitcoin without showing the key that owns it.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Spend it without showing it",
-   "md": "To spend a bitcoin you must prove you hold the private key. Show it, and whoever sees it can take everything. Hide it, and why would anyone believe you?\n\nThe way out is a pair of numbers that only the key's owner could have made, that anyone can check, and that works for *one message only*. That's a **digital signature**."
+   "h": "The order for 10 sacks",
+   "md": "Every week Ana sends her supplier Bo a message: *Send 10 sacks of flour.* One day a joker changes it to 90, and Ana gets a mountain of flour and a huge bill.\n\nShe needs a way to sign, so that Bo can tell two things: that the message is hers, and that nobody has touched it."
   },
   {
-   "t": "play",
-   "h": "Try to forge one",
-   "md": "Ana signed *Pay Bo 10*. Her signature is a number, $s$, and a point, $R$. The network turns $s$ into one point, and turns the message plus her public key $P$ into another. If they're equal, the payment is good.\n\nChange the message and see. Then try to fool the check.",
-   "viz": "sign-lab",
-   "goal": "Get a changed message accepted.",
-   "hint": "Pick another message, then slide s until both sides agree. Notice how you found it."
+   "t": "ask",
+   "id": "scan",
+   "q": "Ana's first idea is to add a photo of her handwritten signature to each message. What goes wrong?",
+   "options": [
+    {
+     "t": "Bo can't be sure that a photo shows her real handwriting",
+     "why": "Even if he knew it perfectly, there's a bigger problem: the picture is the same on every message."
+    },
+    {
+     "t": "Anyone can copy the photo and paste it under another message",
+     "why": "A picture doesn't depend on what it signs. A good digital signature must *change with every message*.",
+     "ok": true
+    },
+    {
+     "t": "The photo makes the message too large to send every week",
+     "why": "Size isn't the trouble. The joker could copy even a tiny picture."
+    }
+   ]
   },
   {
    "t": "say",
-   "h": "How the check works",
-   "md": "Ana's private key is $d$ and her public point is $P=dG$. To sign, she also picks a fresh random number $k$, for one use only, and publishes $R=kG$. A hash of $R$ and the message gives $e$. Then she works out\n\n$$s=k+e\\,d$$\n\nThe signature is $R$ and $s$. Anyone can test that\n\n$$sG=R+eP$$\n\nThe network never sees $d$ or $k$. In $s$ each one hides the other.",
-   "deep": "Why does it work? Multiply the recipe for $s$ by $G$:\n\n$$sG=(k+ed)G=kG+e(dG)$$\n\nand that is $R+eP$.\n\nThis is a **Schnorr signature**, which Bitcoin has accepted since 2021 in Taproot addresses. Older addresses use ECDSA, a cousin with the same ingredients in a clumsier formula. In the real one, the public key is hashed into $e$ too, and all sums are remainders after dividing by the number of points."
+   "h": "A seal that depends on the words",
+   "md": "Imagine a wax seal whose pattern changes with every word of the letter. Change *10* to *90* and the seal no longer fits. And only Ana's ring can make the right pattern.\n\nWe can build that from numbers. We need two ingredients: Ana's private key, and a way to *use* it without giving it away. Start with the second."
+  },
+  {
+   "t": "play",
+   "h": "Hiding a number in plain sight",
+   "md": "Ana has a secret number. She adds a random number to it and shows only the total: 63. What can you say about her secret?",
+   "viz": "mask-sum",
+   "goal": "Test at least six different possibilities.",
+   "hint": "Move the slider and see which secret each random number would mean."
+  },
+  {
+   "t": "say",
+   "h": "Ana's recipe, with small numbers",
+   "md": "Ana's private key is 6. To sign she does this:\n\n1. She picks a fresh random number, say 5, and notes the *place* where 5 steps on the curve lead. Call it $R$.\n2. She hashes the message together with $R$ into a number, say 2.\n3. She works out $5+2\\times6=17$.\n\nShe sends the message, $R$ and the 17. The message is mixed in through the 2, and her key through the 6. In letters:\n\n$$s=k+e\\,d$$\n\n$k$ is the random number, $e$ the hash and $d$ her key."
+  },
+  {
+   "t": "num",
+   "id": "sign",
+   "q": "A signature is made with $s=k+e\\,d$. Ana's key is $d=6$. This time her random number is $k=9$ and the message gives $e=4$. What is $s$?",
+   "answer": 33,
+   "why": "$9+4\\times6=9+24=33$. Another message, or another random number, and the signature is different.",
+   "hint": "Multiply first, then add."
+  },
+  {
+   "t": "say",
+   "h": "How Bo checks it",
+   "md": "Bo must check the 17 without knowing the 5 or the 6. Think of the ring road with its houses. Walk 17 steps, or walk 5, then 6, then 6 again. You end at the *same house*, because $5+6+6=17$.\n\nNow do that on the shuffled road, the curve. Ana tells everyone where 6 steps lead (her public key, $P$) and where 5 steps lead ($R$), but not the numbers of steps. Bo compares two places:\n\n- 17 steps from the start\n- $R$, plus $P$ twice\n\nThe same place? On a full-size curve, only someone who knew the 6 could have made that 17. (The hash includes $R$, so a cheat can't choose $R$ afterwards to make things fit.)",
+   "deep": "In letters the check is $sG=R+eP$. It works because\n\n$$sG=(k+ed)G=kG+e(dG)$$\n\nand $kG$ is $R$, while $dG$ is $P$.\n\nThis is a **Schnorr signature**, which Bitcoin has accepted since 2021 in Taproot addresses. Older addresses use ECDSA, a cousin with the same ingredients in a clumsier formula. In the real one, $R$ and the public key are hashed into $e$ too, and all sums are remainders after dividing by the number of points."
+  },
+  {
+   "t": "play",
+   "h": "Be the joker",
+   "md": "Here's a signed payment on a tiny curve. The two boxes are the two places that Bo compares, each written (across, up). $e$ is the message's number: this time it isn't 2. Change the message and see what happens. Then try to find a number $s$ that fools him.",
+   "viz": "sign-lab",
+   "goal": "Get a changed message accepted.",
+   "hint": "Pick another message, then slide $s$ until both sides agree. Notice that you had to try them one by one."
   },
   {
    "t": "ask",
@@ -47,12 +93,17 @@
    ]
   },
   {
+   "t": "say",
+   "h": "One slip is enough",
+   "md": "The random number must be *fresh every time*. Suppose Ana is lazy and uses the same $k$ for two messages:\n\n$$17=k+2d$$\n\n$$29=k+4d$$\n\nThe $k$ is identical in both. A thief who sees the two signatures can make it disappear."
+  },
+  {
    "t": "num",
    "id": "reuse",
    "q": "A signature is a number $s=k+e\\,d$, where $d$ is the private key and $k$ should be a fresh random number each time. A lazy signer uses the *same* $k$ twice. The first signature has $e=2$ and $s=17$. The second has $e=4$ and $s=29$. What is the private key $d$?",
    "answer": 6,
    "why": "Subtract one from the other and $k$ vanishes: $29-17=(4-2)\\,d$, so $12=2d$ and $d=6$. Two signatures, and the key is gone.",
-   "hint": "Write both equations, then subtract."
+   "hint": "Take the first line from the second. The $k$ vanishes, and only $d$ is left."
   },
   {
    "t": "say",
@@ -62,7 +113,7 @@
   {
    "t": "ask",
    "id": "lost",
-   "q": "You lose the only copy of your private key, but you still have your public key and all your old signatures. What can you do?",
+   "q": "You lose the only copy of your private key, but you still have your public key and all your old signatures, each made with a fresh random number. What can you do?",
    "options": [
     {
      "t": "Rebuild it from the old signatures, if there are enough",
@@ -81,10 +132,10 @@
   }
  ],
  "recap": [
-  "A signature proves you hold the key without showing it, for one message only.",
-  "Sign: $s=k+ed$. Check: $sG=R+eP$.",
-  "Change the message and $e$ changes, so the old signature fails.",
-  "Reuse the random $k$ once and anyone can work out your key."
+  "A signature must change with every message, or it could be copied.",
+  "Sign: $s=k+ed$, a random number plus the message's number times the key.",
+  "Anyone can check it on the curve, using only public places.",
+  "Use the random number twice and anyone can work out your key."
  ],
  "sources": [
   {
@@ -104,6 +155,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Rebuilt around a story, with small numbers before any formula. You now make a signature by hand before you try to forge one."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

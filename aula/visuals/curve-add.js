@@ -3,7 +3,7 @@ const {C, el} = K, s = K.svg(300, "A curve with two points you can drag and thei
 el(g, "line", {x1:2, x2:338, y1:150, y2:150, stroke:C.grid}); { let d = ""; for (let y = -12; y <= 12.01; y += .1) d += (d ? "L" : "M") + X(xo(y)).toFixed(1) + "," + Y(y).toFixed(1); el(g, "path", {d, fill:"none", stroke:C.ink2, "stroke-width":2.2}); }
 const line = el(g, "line", {stroke:C.dim, "stroke-width":2}), drop = el(g, "line", {stroke:C.s3, "stroke-width":2, "stroke-dasharray":"4 4"}), third = el(g, "circle", {r:5, fill:C.card, stroke:C.dim, "stroke-width":2.5});
 const T = 4.4, ring = el(g, "circle", {cx:X(xo(T)), cy:Y(T), r:12, fill:"none", stroke:C.s3, "stroke-width":2.5, "stroke-dasharray":"5 3"}), sum = el(g, "circle", {r:8, fill:C.s3, stroke:C.card, "stroke-width":2});
-const lab = (t, c) => el(g, "text", {"font-size":15, "font-weight":700, fill:C.ink, stroke:C.card, "stroke-width":4, "paint-order":"stroke"}, t), ls = lab("P + Q"), P = [{y:-7.2, n:"P", c:C.s1}, {y:2.9, n:"Q", c:C.s2}]; let moved = false;
+const lab = (t, c) => el(g, "text", {"font-size":15, "font-weight":700, fill:C.ink, stroke:C.card, "stroke-width":4, "paint-order":"stroke"}, t), ls = lab("P + Q"), P = [{y:-3.2, n:"P", c:C.s1}, {y:2, n:"Q", c:C.s2}]; let moved = false;
 for (const p of P) { p.k = el(g, "circle", {r:9, fill:p.c, stroke:C.card, "stroke-width":2.5}); p.t = lab(p.n); p.h = el(g, "circle", {r:27, fill:"transparent"}); }
 const r = K.read();
 function draw() {

@@ -3,14 +3,27 @@
  "track": "physics",
  "title": "One electron, two paths",
  "hook": "The experiment that ordinary logic can't survive.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Open a door, and fewer get through",
-   "md": "Fire electrons at a wall with one narrow slit. Some land at a certain spot on the screen behind it. Now open a *second* slit, so there are two ways to get there.\n\nCommon sense says that more electrons should land on that spot, or at least as many. Instead, **none** do.\n\nIt works even if you send the electrons one at a time, with nobody else to bump into."
+   "h": "Two stones in a pond",
+   "md": "Throw a stone into a still pond and rings spread out. Throw two, and the rings cross.\n\nWhere two *crests* meet, the water rises twice as high. Where a crest meets a *trough*, they cancel and the water lies flat.\n\nSo there are places where two waves together do *less* than one alone. Keep that picture in mind. We're about to need it for something that isn't a wave at all, or so everyone thought."
+  },
+  {
+   "t": "num",
+   "id": "pond",
+   "q": "At one spot in a pond, the first wave lifts the water by 3 cm. At the same moment the second wave pushes it *down* by 3 cm. How high is the water there, in cm?",
+   "answer": 0,
+   "why": "$3-3=0$. Two waves, and still water. That's **interference**.",
+   "hint": "Add them, with a minus sign for down."
+  },
+  {
+   "t": "say",
+   "h": "Now with electrons",
+   "md": "An electron is a tiny particle. Fire electrons at a wall with one narrow slit, and some land at a certain spot on the screen behind. Now open a *second* slit, so that there are two ways to get there.\n\nWith marbles, opening a second hole can only bring *more* marbles to a spot. With electrons there are spots where **none** arrive any more.\n\nAnd it happens even if you send them one at a time, with nobody else to bump into."
   },
   {
    "t": "play",
@@ -42,23 +55,28 @@
    "review": false
   },
   {
+   "t": "say",
+   "h": "An arrow for each path",
+   "md": "So what cancels, if there's only one electron? Not the electron, but its *possibilities*.\n\nQuantum theory gives each path a small arrow, like the hand of a stopwatch that turns along the way. Say it makes one full turn for every step of the path:\n\n- A path of 10 steps: 10 full turns, and the hand points **up** again\n- A path of 10 and a half steps: it points **down**\n\nUp and down cancel, and no electron lands there. A little further along the screen both hands point the same way, and many do.\n\nThe numbers are invented, but that's the idea."
+  },
+  {
    "t": "play",
    "h": "Add two arrows",
-   "md": "Quantum theory gives each path not a chance but an **arrow**. The longer the path, the more its arrow has turned. Put the two arrows end to end and *square* the length of the result: that's the chance.",
+   "md": "Two paths, two arrows. Put them end to end and see how far you get. The longer the result, the bigger the chance, shown by the green bar. Move along the screen.",
    "viz": "add-arrows",
    "goal": "Find a dark place, where the arrows cancel.",
    "hint": "Move slowly away from the middle until the arrows point in opposite directions."
   },
   {
    "t": "say",
-   "h": "Chances don't add. Arrows do.",
-   "md": "These arrows are called **amplitudes**. For two paths:\n\n$$P=|a_1+a_2|^2$$\n\nTwo chances can never cancel, because they're never negative. Two arrows can, and they can also reinforce each other more than you'd expect. The next question shows by how much.\n\nIf anything in the world records which way the electron went, the rule changes to $|a_1|^2+|a_2|^2$, and the stripes are gone.",
-   "deep": "Expand the square, with $\\theta$ as the angle between the arrows:\n\n$$|a_1+a_2|^2=|a_1|^2+|a_2|^2+2|a_1||a_2|\\cos\\theta$$\n\nThe last term makes the stripes. It's the same cosine as in the dot product. When the path is recorded, that term vanishes.\n\nNobody has to be looking. A stray molecule that bounces off and carries away the information is enough. This leak, called **decoherence**, is a big part of why we don't see footballs interfere, and why quantum computers are so hard to build."
+   "h": "The rule",
+   "md": "The arrows are called **amplitudes**. To get the chance:\n\n1. Add the arrows.\n2. Measure the length of the result.\n3. Square it.\n\nChances are never negative, so two chances can't cancel. Arrows can. That's what makes the dark stripes possible.\n\nIf anything records which way the electron went, you square each arrow *first* and then add. Nothing cancels, and the stripes are gone.",
+   "deep": "With $a_1$ and $a_2$ for the arrows and bars for their length, the rule is $P=|a_1+a_2|^2$. Expand the square, with $\\theta$ as the angle between the arrows:\n\n$$|a_1+a_2|^2=|a_1|^2+|a_2|^2+2|a_1||a_2|\\cos\\theta$$\n\nThe last term makes the stripes. It's the same cosine as in the dot product. When the path is recorded, that term vanishes.\n\nNobody has to be looking. A stray molecule that bounces off and carries away the information is enough. This leak, called **decoherence**, is a big part of why we don't see footballs interfere, and why quantum computers are so hard to build."
   },
   {
    "t": "num",
    "id": "four",
-   "q": "Each of two paths alone would give a chance of 1% at some spot. At that spot their amplitudes line up perfectly. What is the chance with both paths open, in percent?",
+   "q": "Each of two paths alone would give a chance of 1% at some spot. Their arrows are equally long and point exactly the same way. The chance is the *square* of the total length. What is it with both paths open, in percent?",
    "answer": 4,
    "why": "Two equal arrows in line are twice as long, and the chance is the square: $2^2=4$ times 1%. That's 2 points more than the plain sum. Nothing is created: elsewhere the pattern falls short of the sum, by the same amount in total.",
    "hint": "The arrow is twice as long. Then square."
@@ -103,6 +121,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Starts with two stones in a pond. The arrows now come as stopwatch hands, and the rule is three plain steps before any formula."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

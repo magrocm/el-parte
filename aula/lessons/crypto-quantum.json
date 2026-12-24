@@ -3,28 +3,35 @@
  "track": "crypto",
  "title": "Locks for the quantum age",
  "hook": "Lattices: hiding a secret in a forest of points that even a quantum computer gets lost in.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Hiding a secret in plain noise",
-   "md": "Quantum computers are superb at finding hidden *patterns*, and that breaks today's public keys. So the new locks avoid tidy patterns.\n\nThey take a problem you could solve at school, two equations with two unknowns, $a$ and $b$, and ruin it with a little **noise**: every answer may be off by one.\n\nCan being slightly wrong keep a secret from the best computers on Earth?"
+   "h": "The bill at the café",
+   "md": "Ana's café doesn't show its prices. On Monday, 1 coffee and 1 croissant cost 3 euros. On Tuesday, 2 coffees and 1 croissant cost 5.\n\nThe only difference is one more coffee, and 2 more euros. So a coffee costs 2 and a croissant costs 1. Two bills, two secrets, solved.\n\nThe locks of the quantum age are built from this puzzle, with one nasty twist."
+  },
+  {
+   "t": "num",
+   "id": "cafe",
+   "q": "In another café, 1 tea and 1 cake cost 7 euros, and 1 tea and 2 cakes cost 11. How much is a cake?",
+   "answer": 4,
+   "why": "One more cake adds 4 euros. Then a tea is 3. Two exact bills are enough, as long as one isn't just a multiple of the other.",
+   "hint": "Compare the two bills. What's the only difference?"
+  },
+  {
+   "t": "say",
+   "h": "The sloppy waiter",
+   "md": "Now the twist. The waiter is careless, and every bill may be *one euro too high or too low*.\n\nMonday's 3 may really be 2 or 4, and Tuesday's 5 may be 4 or 6. So one coffee, the difference, could cost anything from 0 to 4. The two errors have *added up*.\n\nWith more bills you can still find the prices that fit *all* the bills, give or take one euro. With two secret prices, that's easy.\n\nAnd with ordinary sums, enough bills would average the errors away.\n\nSo the real locks add one more twist: the sums go round a *clock*. With 500 secrets on a clock, nobody knows a practical way."
   },
   {
    "t": "play",
    "h": "Find the secret pair",
-   "md": "The secret is two whole numbers from 0 to 16. Each equation you add rules out the pairs that don't fit. Blue squares are still possible.",
+   "md": "The secret is two numbers, $a$ and $b$, from 0 to 16. Each square is one possible pair. Every bill you add rules out the pairs that don't fit.\n\nSums run on a 17-hour clock: past 16, they start again at 0.",
    "viz": "lwe-noise",
-   "goal": "Find the secret with exact equations, then with noisy ones.",
-   "hint": "Keep adding equations. With noise it takes about four, not two."
-  },
-  {
-   "t": "say",
-   "h": "Small is easy, big is hopeless",
-   "md": "Exact equations fall to school algebra at any size. With noise, algebra backfires: each time you combine equations their errors add up, until nothing is left but noise.\n\nYou escaped by checking all $17^2=289$ pairs. Real keys hide more than 500 numbers. Checking isn't an option, and nobody knows a quick way round.\n\nThis is **learning with errors**, the idea under ML-KEM, which already protects most of the human web traffic that Cloudflare, a large network, sees.",
-   "deep": "Your phone gets round the noise because it *knows* the secret. It puts the secret into the equation, sees that the answer is off by a small amount, and drops the difference. Without the secret, the small error can't be told from any other number.\n\nTo send a bit, add half the clock (about 8 out of 17) to a noisy answer for a 1, and nothing for a 0. The owner subtracts their part and sees whether what's left is near 0 or near 8."
+   "goal": "Find the secret with exact bills, then with sloppy ones.",
+   "hint": "Keep adding equations. With exact bills it takes two. With sloppy ones it takes about four."
   },
   {
    "t": "num",
@@ -32,12 +39,23 @@
    "q": "A secret is $n$ numbers, each from 0 to 16. For $n=2$ there are $17^2=289$ possible secrets. How many are there for $n=3$?",
    "answer": 4913,
    "why": "$17\\times17\\times17=4{,}913$. Each extra number multiplies the search by 17. With 500 numbers the count has over 600 digits.",
-   "hint": "$17\\times289$"
+   "hint": "Take the 289 pairs. For each one, the third number can take 17 values."
+  },
+  {
+   "t": "say",
+   "h": "Small is easy, big is hopeless",
+   "md": "You won by checking all 289 pairs. Real keys hide more than 500 numbers, and then the count of possible secrets has hundreds of digits.\n\nChecking is out. Algebra is out too, because on a clock the errors pile up and can't be averaged away. This puzzle is called **learning with errors**.\n\nIt's the idea under ML-KEM, which already protects most of the human web traffic that Cloudflare, a large network, sees.",
+   "deep": "Your phone gets round the noise because it *knows* the secret. It puts the secret into the equation, sees that the answer is off by a small amount, and drops the difference. Without the secret, the small error can't be told from any other number.\n\nTo send a bit, add half the clock (about 8 out of 17) to a noisy answer for a 1, and nothing for a 0. The owner subtracts their part and sees whether what's left is near 0 or near 8."
+  },
+  {
+   "t": "say",
+   "h": "The same puzzle, as a map",
+   "md": "The café again, with bigger orders and exact bills. Monday: 4 coffees and 1 croissant. Tuesday: 1 coffee and 4 croissants.\n\nPut a dot on a map for every possible pair of prices, Monday's bill across and Tuesday's bill up. Coffee 2 and croissant 1 give bills of 9 and 6, so the dot is at $(9,6)$. One euro more on coffee moves it 4 across and 1 up. One more on the croissant moves it 1 across and 4 up.\n\nAll the dots form a *slanted grid*, a **lattice**. The sloppy waiter pushes you a little off a dot. Finding the prices means asking: which dot is the *nearest*?"
   },
   {
    "t": "play",
-   "h": "The same problem, as a picture",
-   "md": "Take every answer the exact equations could give. Those points form a slanted grid, a **lattice**. Noise pushes the real answer slightly *off* the grid. So finding the secret means asking: which grid point is closest?\n\nTwo short arrows build this lattice. So do two long ones.",
+   "h": "Good directions and bad ones",
+   "md": "The short green arrows and the long orange ones lead to exactly the same corners. Use each pair to find the corner nearest to the cross.",
    "viz": "lattice-round",
    "goal": "Drop the cross in five different places and compare the two guesses.",
    "hint": "Drag the cross somewhere new and let go, five times. Watch how far off the orange ring lands."
@@ -90,7 +108,7 @@
   }
  ],
  "recap": [
-  "Two equations with two unknowns are easy. Add noise and hundreds of unknowns, and nobody knows how to solve them.",
+  "Two equations with two unknowns are easy. Add noise, a clock and hundreds of unknowns, and nobody knows how to solve them.",
   "The same problem as a picture: find the nearest point of a slanted grid in hundreds of dimensions.",
   "Short arrows make it easy, long ones hopeless. The short ones are the secret.",
   "No proof, but years of attacks. The move has begun because recorded traffic can wait."
@@ -118,6 +136,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "It now starts with a café bill that you can solve in your head, then spoils it with a sloppy waiter. The lattice became a city map."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

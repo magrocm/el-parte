@@ -1,0 +1,109 @@
+{
+ "id": "math-powers",
+ "track": "math",
+ "title": "Small numbers, giant numbers",
+ "hook": "Powers, roots and logarithms: the shorthand behind most lessons here, from a chessboard full of wheat.",
+ "minutes": 8,
+ "version": 1,
+ "updated": "2026-12-24T15:56:26Z",
+ "steps": [
+  {
+   "t": "say",
+   "h": "The clever servant",
+   "md": "An old legend. A king loves the new game of chess so much that he offers its inventor any reward. The man asks for wheat: *one* grain on the first square of the board, *two* on the second, *four* on the third, and so on, doubling every time.\n\nThe king laughs at such a modest wish. His treasurer comes back pale. What did he find?"
+  },
+  {
+   "t": "play",
+   "h": "Fill the board",
+   "md": "Move from square to square and watch the pile grow.",
+   "viz": "doubling-board",
+   "goal": "Find the first square with more than a million grains.",
+   "hint": "It comes much sooner than the middle of the board."
+  },
+  {
+   "t": "say",
+   "h": "A short way to write it",
+   "md": "Nobody wants to write $2\\times2\\times2\\times2\\times2$. So we write\n\n$$2^5$$\n\nand say \"two to the five\". The small number, the **exponent**, counts how many 2s are multiplied.\n\nThree landmarks from the king's board will serve you well:\n\n- Square 11 holds $2^{10}$ grains, about a thousand\n- Square 21 holds $2^{20}$, about a million\n- Square 31 holds $2^{30}$, about a billion"
+  },
+  {
+   "t": "num",
+   "id": "five",
+   "q": "What is $2^5$?",
+   "answer": 32,
+   "why": "$2\\times2=4$, then 8, 16, 32.",
+   "hint": "Start at 2 and keep doubling until you've used five 2s."
+  },
+  {
+   "t": "say",
+   "h": "Multiplying is adding",
+   "md": "Take $2^3\\times2^4$ and write it out:\n\n$$(2\\cdot2\\cdot2)\\times(2\\cdot2\\cdot2\\cdot2)$$\n\nThat's seven 2s in a row, so it's $2^7$. You just *add* the exponents, $3+4=7$.\n\nDividing takes some away again: $2^7$ divided by $2^4$ is $2^3$."
+  },
+  {
+   "t": "num",
+   "id": "add",
+   "q": "$2^{10}\\times2^{10}=2^n$. What is $n$?",
+   "answer": 20,
+   "why": "Ten 2s and ten more make twenty: $10+10=20$. In words: a thousand thousands is a million.",
+   "hint": "Count the 2s."
+  },
+  {
+   "t": "say",
+   "h": "The square root cuts it in half",
+   "md": "Set out 16 grains in a neat square: 4 rows of 4. The side of the square is 4. That's the **square root** of 16, the number that gives 16 when multiplied *by itself*.\n\nNow look at the 2s. 16 is $2\\times2\\times2\\times2$, four of them. The side, 4, is $2\\times2$, just *two* of them. Half.\n\nIt always works: a square root *halves the exponent*. So $\\sqrt{2^{20}}=2^{10}$: from a million down to a thousand."
+  },
+  {
+   "t": "num",
+   "id": "root",
+   "q": "$\\sqrt{2^{40}}=2^n$. What is $n$?",
+   "answer": 20,
+   "why": "Half of 40. So the square root of about a trillion is about a million.",
+   "hint": "Split forty 2s into two equal groups."
+  },
+  {
+   "t": "say",
+   "h": "The same question, backwards",
+   "md": "\"I doubled 1 a few times and got 8. How many times?\" Three. That count has a name, the **logarithm**:\n\n$$\\log_2 8=3$$\n\nRead it as a question: *how many 2s must I multiply to reach 8?*\n\nA logarithm shrinks giant numbers to a size you can handle. A billion becomes about 30."
+  },
+  {
+   "t": "num",
+   "id": "log",
+   "q": "What is $\\log_2 32$?",
+   "answer": 5,
+   "why": "$2^5=32$, so it takes five doublings. You worked this out a moment ago, the other way round.",
+   "hint": "How many times do you double 1 to reach 32?"
+  },
+  {
+   "t": "ask",
+   "id": "hour",
+   "q": "A safe has $2^{40}$ possible combinations, and a machine needs one hour to try them all. How long does it need for a safe with $2^{41}$?",
+   "options": [
+    {
+     "t": "About one hour and 90 seconds",
+     "why": "That would be right if you were adding one more combination for every forty. But you're adding one more *doubling*."
+    },
+    {
+     "t": "Two hours, twice as long as before",
+     "why": "One more in the exponent is one more doubling. For $2^{50}$ it would need a thousand hours, about six weeks, and for $2^{64}$ nearly two thousand years.",
+     "ok": true
+    },
+    {
+     "t": "About 41 hours, one for each doubling",
+     "why": "The exponent isn't a number of hours. Each step up doubles the *whole* job."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "$2^5$ means five 2s multiplied. $2^{10}$ is about a thousand, $2^{20}$ a million, $2^{30}$ a billion.",
+  "Multiply powers by adding the exponents.",
+  "A square root halves the exponent.",
+  "A logarithm asks: how many doublings?"
+ ],
+ "sources": [],
+ "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "First version"
+  }
+ ]
+}

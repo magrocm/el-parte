@@ -3,10 +3,15 @@
  "track": "crypto",
  "title": "Bitcoin meets the quantum computer",
  "hook": "Mining survives and something else doesn't. Which coins are exposed, and what's the plan?",
- "minutes": 8,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
+  {
+   "t": "say",
+   "h": "Ana reads the news",
+   "md": "Ana keeps some savings in bitcoin. Over breakfast she reads: *Quantum computers will break Bitcoin.*\n\nHer coins are guarded by two different things. **Hashes** hold the chain of blocks together, and **signatures** prove that a coin is hers.\n\nShe wonders which of the two would break, and whether her own coins are in danger. Let's find out in that order."
+  },
   {
    "t": "ask",
    "id": "what",
@@ -29,36 +34,46 @@
   },
   {
    "t": "say",
-   "h": "Two attacks, two fates",
-   "md": "**Shor's method** finds hidden repeating patterns. It turns a public key back into the private one.\n\n**Grover's method** speeds up blind search, but only to the *square root* of the steps. For a 256-bit hash, $2^{256}$ becomes $2^{128}$, still hopeless. (A 256-bit curve key starts at $2^{128}$, thanks to that smart search.)",
+   "h": "Two tools for a quantum thief",
+   "md": "A quantum computer isn't a faster computer. It's good at a few special jobs. Two of them matter here:\n\n**The key copier.** From a picture of a lock (a public key) it works out the key (the private one). This is *Shor's method*, from 1994.\n\n**The fast searcher.** It looks for one thing among many in far fewer steps than usual, but not in an instant. This is *Grover's method*."
+  },
+  {
+   "t": "num",
+   "id": "doors",
+   "q": "Grover's method searches $N$ possibilities in about $\\sqrt N$ steps, the square root. Among a million doors, how many steps is that?",
+   "answer": 1000,
+   "why": "$1{,}000\\times1{,}000=1{,}000{,}000$. A huge saving. But hashes hide things among far more than a million doors.",
+   "hint": "What number times itself makes a million?"
+  },
+  {
+   "t": "say",
+   "h": "Why hashes survive",
+   "md": "The square root of $10\\times10\\times10\\times10$ is $10\\times10$: half as many tens. In the same way, a hash with $2^{256}$ doors takes the fast searcher $2^{128}$ steps. That's still hopeless, for anyone.\n\nThe key copier is another story: it takes about 90 million steps, by Google's 2026 estimate. Press the button and compare the two.",
    "viz": "quantum-bars",
    "deep": "A square root sounds huge, and on paper it is. But Grover's steps must run one after another, so a thousand machines don't make it a thousand times faster, only about thirty times. Each quantum step is also far slower than a step in a mining chip.\n\nHow big a machine does Shor need for Bitcoin's curve? Google's 2026 estimate is at most 1,200 *logical* (error-free) qubits and 90 million basic operations, about $2^{26}$. That might take fewer than 500,000 *physical* (real, error-prone) qubits and a matter of minutes. Other designs need fewer qubits but far longer. For comparison, Google's Willow chip has 105 physical qubits. Estimates have been falling, and nobody knows when such a machine will exist."
   },
   {
-   "t": "num",
-   "id": "grover",
-   "q": "Grover's method cuts a search of $N$ possibilities to about $\\sqrt N$ steps. Some Bitcoin addresses use a hash with $2^{160}$ possibilities. That leaves about $2^n$ steps. What is $n$?",
-   "answer": 80,
-   "why": "A square root halves the exponent: $\\sqrt{2^{160}}=2^{80}$. For ordinary machines $2^{80}$ isn't safe: all of Bitcoin's miners together do that many hashes in under an hour. For quantum steps, which are far slower, it's still a very long way.",
-   "hint": "What number times itself gives $2^{160}$? Think about how exponents add."
+   "t": "say",
+   "h": "The key inside the envelope",
+   "md": "So the danger is to *public keys*. But most Bitcoin addresses don't show one. They show only a hash of it, like a picture of a lock in a sealed envelope.\n\nThe envelope is opened when you *spend*: to check your signature, everyone must see the public key. From then on, anything left at that address is guarded by a lock that the thief can study."
   },
   {
    "t": "play",
    "h": "Which coins could be taken?",
-   "md": "The attack starts from a **public key**. Many addresses show only a *hash* of it, and keep the key itself out of sight until the first payment.",
+   "md": "Ana looks through five kinds of coins. First she imagines a thief whose machine needs *days* to copy a key. Then one who needs only *minutes*.",
    "viz": "coin-exposure",
    "goal": "Pick the coins at risk from a slow thief, then from a fast one.",
    "hint": "For each coin ask: has the key itself, not its hash, been visible for longer than the thief needs?"
   },
   {
    "t": "say",
-   "h": "How much is exposed",
-   "md": "About **1.7 million** bitcoin sit in very old payments that show their public key, many of them probably lost. With reused and Taproot addresses, estimates run to six or seven million, roughly a third of all coins. No quantum thief can take them today.\n\n**Your own coins:** look at the start of the address. *bc1q*, *1* and *3* show only a hash until the first payment out. *bc1p* shows the key at once. Not reusing addresses is good practice anyway, and there's no rush. A block explorer tells you whether an address has ever paid. On an exchange, the exchange decides, so ask what it plans."
+   "h": "Ana checks her own coins",
+   "md": "Ana looks at how her address starts:\n\n- ***bc1q***, ***1*** or ***3***: only a hash shows, until the first payment out\n- ***bc1p***: the key shows from the start\n\nHers is *bc1q* and has never paid anyone. She's in the better group. Her cousin keeps his on an exchange, so the exchange decides, and he should ask what it plans.\n\nOverall, about **1.7 million** bitcoin sit in very old payments with a visible key. With reused and *bc1p* addresses, estimates run to six or seven million, about a third of all coins. No quantum thief can take them today."
   },
   {
    "t": "say",
    "h": "The repair, and why it's slow",
-   "md": "Signatures that resist quantum computers exist. The US standards body published three standards in 2024, two of them for signatures.\n\nA draft for Bitcoin, **BIP 360**, adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures. In December 2026 it's still a draft, and no new signature has been chosen, though several developers have made that their priority.\n\nThen comes the hard part: every owner has to *move their own coins*.",
+   "md": "Can Ana just change the lock? Signatures that resist quantum computers do exist. The US standards body published three standards in 2024, two of them for signatures.\n\nA draft for Bitcoin, **BIP 360**, adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures. In December 2026 it's still a draft, and no new signature has been chosen, though several developers have made that their priority.\n\nThen comes the hard part: every owner has to *move their own coins*.",
    "deep": "Size is another cost. A Schnorr signature takes 64 bytes. ML-DSA, one of the new standards, needs at least 2,420, about 38 times more, and block space is scarce. SLH-DSA, which relies only on hashes, is larger still.\n\nThen there's a question that maths can't settle: what about coins whose owners have died or lost the key? Freeze them and you break the promise that nobody can touch your coins. Leave them and they may go to whoever builds the machine first."
   },
   {
@@ -111,6 +126,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Follows Ana from a scary headline to her own coins, one idea at a time. The two quantum tools now come with an easy example each."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

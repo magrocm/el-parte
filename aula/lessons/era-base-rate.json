@@ -3,14 +3,19 @@
  "track": "era",
  "title": "The 99% detector whose flags are usually wrong",
  "hook": "The calculation that shows what an AI's accuracy claim really means.",
- "minutes": 6,
- "version": 2,
- "updated": "2026-12-24T02:30:50Z",
+ "minutes": 7,
+ "version": 3,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
+  {
+   "t": "say",
+   "h": "Marta and the flagged essay",
+   "md": "Marta teaches 1,000 students. A program checks every essay for AI writing, and it's proud of its record: it catches 99% of the cheats.\n\nToday it flags Diego's essay. He swears he wrote it himself.\n\nMarta is about to fail him. With a program that good, how sure can she be?"
+  },
   {
    "t": "ask",
    "id": "guess",
-   "q": "A tool catches 99% of AI-written essays and wrongly flags 5% of honest ones. Suppose 1% of all essays are AI-written. One gets flagged. How likely is it to be AI-written?",
+   "q": "A program catches 99% of AI-written essays, and wrongly flags 5% of honest ones. Suppose 1% of all essays are AI-written. One essay gets flagged. How likely is it to be AI-written?",
    "options": [
     {
      "t": "About 99%",
@@ -26,6 +31,11 @@
      "why": "Take 1,000 essays. About 10 are cheats, and nearly all get flagged. But 5% of the 990 honest ones is about 50 more flags. So 10 of 60 flags are right: about one in six."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Marta's two piles",
+   "md": "Count it with Marta's 1,000 students.\n\n- **10** cheated (1%). The program flags nearly all of them: 10 flags.\n- **990** were honest. It wrongly flags 5% of them: about 50 flags.\n\nOn her desk lie 60 flagged essays, and 50 of those students did nothing wrong. Diego is probably one of them.\n\nThe program is good. But honest students are so *many* that a small mistake rate makes a big pile."
   },
   {
    "t": "play",
@@ -131,6 +141,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now told through a teacher and an accused student, with the two piles of essays counted out before the general rule."
+  },
   {
    "d": "2026-12-24",
    "t": "The opening puzzle now leads to a rule of thumb you find yourself, and to choosing two upgrades that rescue a bad detector. With a real AI-text detector that its own maker withdrew."

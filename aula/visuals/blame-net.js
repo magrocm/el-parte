@@ -6,11 +6,11 @@ const nodes = P.map(([x, y], i) => [el(s, "circle", {cx:x, cy:y, r:23, fill:C.ca
 el(s, "text", {x:30, y:162, "font-size":12, "text-anchor":"middle", fill:C.muted}, "input"); el(s, "text", {x:306, y:162, "font-size":12, "text-anchor":"middle", fill:C.muted}, "answer");
 K.legend([[C.s1, "Values, going forwards", true], [C.s2, "Blame, coming back"]]);
 const r = K.read(); let q = 0, streak = 0, open = true;
-const work = () => { const [x, a, b, c, d] = G[q], h = a * x, k = b * x; return {v:[x, h, k, c * h + d * k], w:[a, b, c, d], n:[null, 2 * c, 2 * d, 2], b:[2 * c * x, 2 * d * x, 2 * h, 2 * k], src:[x, x, h, k], dn:[2 * c, 2 * d, 2, 2]}; };
+const work = () => { const [x, a, b, c, d] = G[q], h = a * x, k = b * x; return {v:[x, h, k, c * h + d * k], w:[a, b, c, d], n:[null, c, d, 1], b:[c * x, d * x, h, k], src:[x, x, h, k], dn:[c, d, 1, 1]}; };
 function draw(sel = -1) {
   const o = work(), best = o.b.reduce((m, v, i) => Math.abs(v) > Math.abs(o.b[m]) ? i : m, 0);
   nodes.forEach(([, t, b], i) => { t.textContent = f(o.v[i]); b.textContent = !open && o.n[i] != null ? "blame " + f(o.n[i]) : ""; });
-  edges.forEach((e, i) => { const big = !open && i === best; e.t.textContent = "×" + f(o.w[i]); K.set(e.l, {stroke:open ? C.dim : C.s2, "stroke-width":open ? 2 : 1 + Math.abs(o.b[i]) / 2, "stroke-opacity":open ? 1 : .55}); K.set(e.box, {stroke:big ? C.s2 : i === sel ? C.ink : C.dim, "stroke-width":big ? 3.5 : 2}); e.bl.textContent = open ? "" : f(o.b[i]); });
+  edges.forEach((e, i) => { const big = !open && i === best; e.t.textContent = "×" + f(o.w[i]); K.set(e.l, {stroke:open ? C.dim : C.s2, "stroke-width":open ? 2 : 1 + Math.abs(o.b[i]), "stroke-opacity":open ? 1 : .55}); K.set(e.box, {stroke:big ? C.s2 : i === sel ? C.ink : C.dim, "stroke-width":big ? 3.5 : 2}); e.bl.textContent = open ? "" : f(o.b[i]); });
   return {o, best};
 }
 function tap(i) { if (!open) return; open = false; const {o, best} = draw(i), ok = i === best; streak = ok ? streak + 1 : 0;

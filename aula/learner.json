@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T13:55:40Z",
+ "updated": "2026-12-24T15:56:26Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": null,
- "note": "You asked for more, so there are now 24 lessons, about 3 hours in all. Two routes run from start to finish.\n\n**Bitcoin, from the clock to the quantum age:** *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**AI, from a hill to a language model:** *Learning is rolling downhill*, *The slope of everything*, *Blame, sent backwards*, *Machines that move space*, *Folding paper to draw lines*, *Which words matter now*, *Surprise, measured*, *A language model, end to end*.\n\nThree or four in a day is plenty: they come back later as short reviews, and that's when they stick.",
+ "note": "You said some lessons were too advanced and that you like learning through stories. So nearly all of them are rewritten: smaller steps, easy numbers before any symbol, and people to follow. Ana the baker is in many of them.\n\n**If powers and roots feel rusty,** start with *Small numbers, giant numbers*.\n\n**Bitcoin:** *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**AI:** *Learning is rolling downhill*, *The slope of everything*, *Blame, sent backwards*, *Machines that move space*, *Folding paper to draw lines*, *Which words matter now*, *Surprise, measured*, *A language model, end to end*.\n\nThe extra maths is still there, folded under **Go deeper**. If a screen loses you, write below which one it was, and I'll redo it.",
  "next": [
   {
-   "id": "crypto-clock",
-   "why": "The start of the Bitcoin route you asked for. Eight lessons later you'll know how a payment is signed, and what could break it."
+   "id": "math-powers",
+   "why": "New. A king, a chessboard and a lot of wheat. It explains the shorthand that made other lessons hard."
   },
   {
-   "id": "nn-descent",
-   "why": "The start of the AI route, with a new opening: find the bottom of a valley in thick fog."
+   "id": "crypto-dh",
+   "why": "Rewritten as a story: two strangers, an eavesdropper and a trick with paint."
   },
   {
-   "id": "crypto-ai",
-   "why": "Your question about AI and hashes, answered with what was public on 24 December. Best after the lessons on hashes and signatures."
+   "id": "nn-backprop",
+   "why": "Rewritten in a bakery with two cooks. You work out the blame in your head first."
   }
  ],
  "lessons": {},
@@ -26,6 +26,10 @@
   }
  ],
  "log": [
+  {
+   "d": "2026-12-24",
+   "t": "He said some lessons were too advanced and need more explanation, and that he likes Brilliant's style, with stories. Keep to this from now on: one idea per screen, a story with people, small numbers before symbols, a worked example before each challenge, a question right after each idea, formulas and proofs in Go deeper. Added math-powers and rewrote 22 lessons that way, with 8 starter visuals. Two beginner pupils (last maths at sixteen) named the exact screens where they got lost; a checker caught a signature recipe that had been simplified until it could be forged. No Aula signals yet. For the architect: this style is worth adding to agents/teacher.md."
+  },
   {
    "d": "2026-12-24",
    "t": "He asked for more lessons and better old ones, and for post-quantum Bitcoin and AI against hashes. Wrote 13: five on Bitcoin (curves, signatures, AI and the locks, quantum, lattices), six that finish the AI route up to a language model, quantum physics and causality. Reworked nn-descent, math-vectors, phys-entropy and crypto-dh, each with a new puzzle. The premise about hashes was half right: checking it turned up the December warning about cryptography in use, now in crypto-ai. That lesson and crypto-bitcoin-pq depend on news: re-check them every few nights. For the architect: the lesson check could measure display formulas against a 350-unit column."

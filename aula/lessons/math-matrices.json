@@ -3,14 +3,19 @@
  "track": "math",
  "title": "Machines that move space",
  "hook": "A grid of numbers is a movement: it turns, stretches and leans everything at once.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 8,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
    "h": "Four numbers that move everything",
    "md": "Turn a photo. Lean a word into italics. Mirror a selfie. Your phone does all three with the same tool: a small grid of numbers called a **matrix**.\n\nIt has to move every point of the picture, and there are millions. Yet four numbers are enough. How can four numbers know where a million points should go?"
+  },
+  {
+   "t": "say",
+   "h": "Directions to a point",
+   "md": "Tell a friend how to reach a café: *3 blocks east, 2 blocks north*. Two numbers, and they'll find it.\n\nNow suppose the city is redrawn overnight. One block east now takes you somewhere else, and so does one block north, all over the city in the same way. Your directions still work! Your friend takes 3 of the *new* east steps and 2 of the *new* north ones.\n\nSo to move the whole city you only need to say where *two* steps go."
   },
   {
    "t": "play",
@@ -23,8 +28,13 @@
   {
    "t": "say",
    "h": "Why two arrows are enough",
-   "md": "Any point is so many steps right and so many up. Decide where *one* step right and *one* step up land, and every other point follows.\n\nWrite those two landing places as columns and you have the matrix. The match for the dashed F sends right to $(0,1)$ and up to $(-1,\\frac12)$:\n\n$$\\begin{pmatrix}0&-1\\\\1&\\frac12\\end{pmatrix}$$\n\nThe grid lines stay straight and evenly spaced. That's what makes this a **linear** movement.",
+   "md": "Every place is so many steps right and so many up. So once you know where *one* step right and *one* step up land, you know everything.\n\nWe write a place as (across, up). In the puzzle, one step right had to land on $(0,1)$: nothing across, one up. One step up had to land on $(-1,\\frac12)$: one to the left, half a step up. Write each landing place as a *column*, and that's the matrix:\n\n$$\\begin{pmatrix}0&-1\\\\1&\\frac12\\end{pmatrix}$$\n\nThe grid lines stay straight and evenly spaced. That's what makes this a **linear** movement.",
    "deep": "To move the point $(x,y)$, take $x$ copies of the first column and $y$ copies of the second:\n\n$$\\begin{pmatrix}a&c\\\\b&d\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}ax+cy\\\\bx+dy\\end{pmatrix}$$\n\nEach row of the answer is a dot product: a row of the matrix with the point. The number that multiplies every area (the one under the drawing) is the **determinant**, $ad-bc$. If it's 0, the whole plane is squashed onto a line, and nothing can undo that."
+  },
+  {
+   "t": "say",
+   "h": "One worked example",
+   "md": "A matrix sends *one step right* to $(1,2)$ and *one step up* to $(3,0)$. Where does the point $(2,1)$ go?\n\nThat point is 2 steps right and 1 step up. So:\n\n- twice $(1,2)$ is $(2,4)$\n- once $(3,0)$ is $(3,0)$\n- together: $(5,4)$\n\nThat's all there is to \"multiplying a matrix by a vector\". Your turn."
   },
   {
    "t": "num",
@@ -107,6 +117,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now with city blocks as directions, and one example worked out before you do your own."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

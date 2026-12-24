@@ -3,28 +3,58 @@
  "track": "neural",
  "title": "Blame, sent backwards",
  "hook": "One sweep tells a billion weights how much each of them was at fault.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T08:56:50Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "A billion suspects",
-   "md": "A model has a billion adjustable numbers, its **weights**. It gives one wrong answer. Which weights were at fault, and by how much?\n\nYou could nudge each one, rerun the model and see whether the error moves. That's a billion reruns to learn from one mistake.\n\nReal training gets all billion answers from *one* sweep. You can work out how by finding the guilty weight in a very small network."
+   "h": "Too many rolls",
+   "md": "An order for 3 trays comes into the bakery. Ana doubles it, to be safe. Bo turns each tray into 4 rolls. Out come $3\\times2\\times4=24$ rolls, and the customer wanted fewer.\n\nWho should change what they do? Shouting at both of them equally would be unfair, because one of the two has more influence on the result.\n\nTraining a neural network is this problem, with a billion cooks."
+  },
+  {
+   "t": "play",
+   "h": "Nudge one cook at a time",
+   "md": "Raise Ana's number by 1 and see how many more rolls come out. Then do the same with Bo.",
+   "viz": "two-cooks",
+   "goal": "Find out who has more influence."
+  },
+  {
+   "t": "say",
+   "h": "Why Ana counts for more",
+   "md": "When Ana's 2 becomes a 3, what comes *in* to her, the 3, counts once more. Then Bo multiplies it by 4. So the change is $3\\times4=12$.\n\nWhen Bo's 4 becomes a 5, what comes in to *him*, the 6, counts once more. Nobody comes after him. So the change is 6.\n\nInfluence = what comes **in** × everything that comes **after**."
+  },
+  {
+   "t": "num",
+   "id": "cooks",
+   "q": "An order of 5 goes through two cooks. The first multiplies by 3, the second by 2. If the first cook's number goes up by 1, how much does the final result go up?",
+   "answer": 10,
+   "why": "What comes in is 5, and what comes after multiplies by 2: $5\\times2=10$. Check: $5\\times4\\times2=40$, against $5\\times3\\times2=30$.",
+   "hint": "What comes in, times what comes after."
+  },
+  {
+   "t": "say",
+   "h": "From cooks to weights",
+   "md": "In a neural network the cooks are called **weights**. A model multiplies numbers by its weights, passes them on, and gives an answer. If the answer is too high or too low, each weight gets its share of **blame**: how much a small nudge to it would change the result.\n\nReal networks have many paths that split and join. Take the smallest one."
+  },
+  {
+   "t": "say",
+   "h": "A kitchen with two paths",
+   "md": "An order of 1 goes to *two* kitchens at once.\n\n- Top: ×2, then ×3, which gives 6\n- Bottom: ×1, then ×1, which gives 1\n\nTogether, 7. But 6 was wanted: 1 too many. Who has the most influence?\n\nThe first cook at the top: 1 comes in, and ×3 comes after. Influence $1\\times3=3$. The second cook at the top: 2 come in, and nobody comes after. Influence 2. Both cooks at the bottom: 1.\n\nSo it's the first cook at the top."
   },
   {
    "t": "play",
    "h": "Find the culprit",
-   "md": "Follow the numbers from left to right. Each line multiplies by its weight, and the last circle adds up what arrives. The answer came out 1 too high.\n\nWhich weight, nudged a little, would change that error most?",
+   "md": "Now you. The first network is the kitchen you've just seen, and then come new ones. Each line multiplies by its weight, and the last circle adds up what arrives. The answer is always 1 too high.\n\nTap the weight with the most influence. Watch out for minus signs: they change the direction, not the size.",
    "viz": "blame-net",
    "goal": "Name the most guilty weight in two networks in a row.",
-   "hint": "Two things make a weight powerful: a big number coming into it, and big weights between it and the answer. A minus sign doesn't make a weight small."
+   "hint": "For each weight: what comes in, times what comes after it. A minus sign doesn't make a number small."
   },
   {
    "t": "say",
-   "h": "Blame has a simple rule",
-   "md": "A weight's blame is what came **in** times the blame of what it **leads to**:\n\n$$\\text{blame}=\\text{input}\\times\\text{blame at its output}$$\n\nIt's the slope of the error with respect to that weight, and the rule is the chain rule. Start at the end, where the error is, and walk back. (Errors are squared here, so a miss of 1 starts the blame at 2.) This is **backpropagation**.\n\nA positive blame means \"turn me down\". A negative one means \"turn me up\".",
-   "deep": "The error in your game was the squared miss, $L=(y-t)^2$, where $y$ is the answer and $t$ the right one. Its slope is $\\frac{dL}{dy}=2(y-t)$. With a miss of 1, blame starts at 2.\n\nIf $y=w_3h_1+w_4h_2$, then $\\frac{dL}{dw_3}=2h_1$, and the blame passed on to $h_1$ is $2w_3$. If $h_1=w_1x$, then\n\n$$\\frac{dL}{dw_1}=2w_3\\times x$$\n\nWhen something feeds several places, add up the blame that comes back from each."
+   "h": "The trick: start at the end",
+   "md": "For the *last* weights, nothing comes after, so their blame is easy. For the ones before them, \"everything after\" has *just been worked out*. So go backwards and reuse it:\n\n$$\\text{blame}=\\text{input}\\times\\text{blame at its output}$$\n\nThis is **backpropagation**. One sweep, from the end to the start, gives every weight its blame, even if there are a billion.",
+   "deep": "In your game the error was simply the miss, so blame started at 1. Real training usually *squares* the miss: $L=(y-t)^2$, where $y$ is the answer and $t$ the right one. Then the slope at the end is $\\frac{dL}{dy}=2(y-t)$, and a miss of 1 starts the blame at 2.\n\nIf $y=w_3h_1+w_4h_2$, then $\\frac{dL}{dw_3}=2h_1$, and the blame passed on to $h_1$ is $2w_3$. If $h_1=w_1x$, then\n\n$$\\frac{dL}{dw_1}=2w_3\\times x$$\n\nWhen something feeds several places, add up the blame that comes back from each."
   },
   {
    "t": "num",
@@ -57,7 +87,7 @@
   {
    "t": "play",
    "h": "Send it back fifty layers",
-   "md": "Deep networks stack their units in many **layers**, each feeding the next. Blame gets multiplied at every layer on its way back. Suppose the factor is the same each time. The scale is steep: every grid line is a thousand times the one before.",
+   "md": "Whisper a story through fifty people. If each one tells a little less of it, nothing arrives. If each one exaggerates a little, a monster arrives.\n\nBlame travels the same way through the **layers** of a deep network, multiplied at each one. Here the factor is the same each time. Each grid line is a thousand times the one below.",
    "viz": "blame-chain",
    "goal": "With all 50 layers, find a factor below 1 and one above 1 that still bring usable blame (0.1 to 10) to the first layer.",
    "hint": "Set the layers to 50 first. Then see how far from 1.00 the factor can go."
@@ -90,9 +120,9 @@
   }
  ],
  "recap": [
-  "A weight's blame is the slope of the error: how much a small nudge would change it.",
-  "Blame = what came in × the blame at its output. That's the chain rule.",
-  "Going backwards reuses every result, so one sweep serves all the weights.",
+  "Influence = what comes in × everything that comes after.",
+  "For a weight, that influence on the error is its blame, or gradient.",
+  "Work from the end to the start and reuse each result: one sweep serves every weight.",
   "Many factors in a row can vanish or explode. Shortcuts give blame a path with a factor of 1."
  ],
  "sources": [
@@ -103,6 +133,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Starts in a bakery with two cooks, where you can work out the blame in your head. The rule comes from there."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

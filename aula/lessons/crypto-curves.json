@@ -3,70 +3,86 @@
  "track": "crypto",
  "title": "Adding points on a curve",
  "hook": "A strange way to add that gives stronger locks with much smaller keys.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Better locks from a strange sum",
-   "md": "A lock like the one in *A secret agreed in public* needs numbers of about 617 digits. Bitcoin gets the same kind of lock from numbers of 77 digits. They're smaller and faster, for a similar strength.\n\nThe trick is to stop multiplying numbers and start **adding points on a curve**. But what could it mean to add two points?"
+   "h": "Ana needs a better lock",
+   "md": "Ana runs a bakery and is paid in bitcoin. She needs two numbers that belong together:\n\n- a **private key**, known only to her\n- a **public key**, which anyone may see\n\nGoing from private to public must be easy. Going back must be hopeless. Let's look for a machine that does that, starting with one that fails."
   },
   {
    "t": "play",
-   "h": "Add two points",
-   "md": "This is the curve $y^2=x^3+7$, the one Bitcoin uses. Drag $P$ and $Q$. The green point is their sum.",
-   "viz": "curve-add",
-   "goal": "Make P + Q land on the green ring.",
-   "hint": "The sum is the mirror image of the third crossing. So first send the line to the ring's mirror image, below. The points move as you drag up and down."
+   "h": "First try: a ring road",
+   "md": "There are 31 houses around a ring road, numbered in order. Ana's private key is the number of steps she walks. Her public key is the house where she stops, marked in blue.",
+   "viz": "ring-road",
+   "goal": "Work out how many steps she took.",
+   "hint": "The houses are numbered in order. Just look."
   },
   {
    "t": "say",
-   "h": "It behaves like a sum",
-   "md": "Draw a line through $P$ and $Q$. It crosses the curve once more. Flip that point over the axis: that's $P+Q$.\n\nIt looks made up, yet it follows the rules of adding: the order doesn't matter, and neither does the grouping. To add $P$ to *itself*, use the line that just touches the curve there.\n\nSo you can start at a point $G$ and take steps: $G$, $2G$, $3G$, and on.",
-   "deep": "With $m$ as the slope of the line, the sum has coordinates\n\n$$x_3=m^2-x_1-x_2$$\n\n$$y_3=m(x_1-x_3)-y_1$$\n\nFor two different points $m=\\frac{y_2-y_1}{x_2-x_1}$. For doubling, $m=\\frac{3x_1^2}{2y_1}$, the curve's own slope. Two mirror points give a vertical line with no third crossing. Their sum is defined as a *zero* that sits \"at infinity\". Proving that the grouping never matters is the hard part."
+   "h": "Too easy to undo",
+   "md": "The road fails because its houses are *in order*. See where Ana stands and you know how far she walked.\n\nWhat if the same walk took you through the houses in a wild order, with each step landing somewhere unexpected? Then the final house would give no clue how far she walked, and you'd have to retrace the walk step by step.\n\nThe curve that Bitcoin uses is a road like that."
   },
   {
    "t": "play",
-   "h": "Now walk it on a clock",
-   "md": "Computers use the same rule on a clock: they divide by a fixed number, here 43, and keep the remainder. The smooth curve turns into scattered points, and each step of adding $G$ jumps somewhere new.\n\nYour number of steps, $d$, is the **private key**. Where you land, $dG$, is the **public key**.",
-   "viz": "curve-walk",
-   "goal": "Find how many steps it takes to land on the blue ring.",
-   "hint": "Nothing tells you if you're close, so there's no clever way. Try every number of steps."
-  },
-  {
-   "t": "num",
-   "id": "mirror",
-   "q": "A curve is made of the points where $y^2$ and $x^3+7$ leave the same remainder when divided by 43. The point $(2,12)$ is on it. There's one more point with $x=2$. What is its $y$, between 0 and 42?",
-   "answer": 31,
-   "why": "If 12 works, so does $-12$, which is $43-12=31$ on this clock. Check: $31^2=961$, and $961-22\\times43=15$, the same as $2^3+7$.",
-   "hint": "$y$ and $-y$ have the same square. What is $-12$ on a 43-hour clock?"
+   "h": "How to take a step",
+   "md": "Here a step is \"adding\" two points. There are three moves:\n\n1. Draw a line through $P$ and $Q$.\n2. Find where it crosses the curve again.\n3. Jump straight across to the mirror side. That's $P+Q$.\n\nDrag $P$ and $Q$ up and down and watch.",
+   "viz": "curve-add",
+   "goal": "Make P + Q land on the green ring.",
+   "hint": "Work backwards. The ring is the mirror of the third crossing, so aim the line at the spot straight below the ring."
   },
   {
    "t": "ask",
-   "id": "oneway",
-   "q": "A private key is a number $d$ about 77 digits long. The public key is the point $dG$: $G$ added to itself $d$ times on Bitcoin's curve. How can your phone get there in a blink?",
+   "id": "flip",
+   "q": "You add two points on the curve. The line through them crosses the curve again at a point 3 units *above* the middle line. Where is the sum?",
    "options": [
     {
-     "t": "It takes all d steps, but modern chips are fast enough",
-     "why": "A number of steps with 77 digits is out of reach of every computer on Earth put together."
+     "t": "At that same crossing point, 3 above",
+     "why": "That's the second move. There's still one to go."
     },
     {
-     "t": "It doubles: G, 2G, 4G, 8G, and adds up the ones it needs",
-     "why": "That takes about 256 doublings and up to 256 additions. Someone who sees only the end point can't retrace this, because they don't know which ones you added.",
+     "t": "Straight below it, 3 under the line",
+     "why": "Line, crossing, mirror. The sum is the mirror image of the crossing.",
      "ok": true
     },
     {
-     "t": "It looks up the answer in a table that wallets all share",
-     "why": "No table could hold $10^{77}$ points. That's within a factor of a thousand or so of the number of atoms in the visible universe."
+     "t": "Halfway between the two first points",
+     "why": "It feels natural for a sum, but it isn't the rule, and that spot isn't even on the curve."
     }
    ]
   },
   {
    "t": "say",
-   "h": "Why smaller keys are enough",
-   "md": "On the old multiplying clock, clever shortcuts exist, so its numbers must be huge. On a well-chosen curve the best published attack at Bitcoin's size is a smart search of about $2^{128}$ steps. The key has 256 binary digits, which is the same as those 77 ordinary ones.\n\nThat's why a 256-bit curve key is rated about as strong as a 3,072-bit key of the older RSA kind.\n\n\"Best published\" is doing real work here: nobody has *proved* there's no shortcut. A large quantum computer would have one, and in December 2026 warnings appeared that ordinary ones might do better too. See *Is AI breaking Bitcoin's locks?*",
-   "deep": "Bitcoin's curve is called **secp256k1**. It divides by the prime $2^{256}-2^{32}-977$ and has just under $2^{256}$ points. That number of points is itself prime, so there's no smaller loop to get trapped in, just as your 31-point curve has none.\n\nWhy $2^{128}$ and not $2^{256}$? Two random walks among $n$ points tend to meet after about $\\sqrt n$ steps, and a meeting reveals the key. It's the birthday effect again."
+   "h": "Walking on the curve",
+   "md": "Pick a starting point and call it $G$. Everyone uses the same one.\n\nAdd $G$ to itself and you're at $2G$. (With a single point, use the line that just *touches* the curve there, then cross and mirror as before.) Add $G$ again and you're at $3G$. After 5 steps you're at $5G$.\n\nThat's a walk, like Ana's on the ring road. Computers do it with remainders, as on a clock, so the smooth curve turns into scattered points. Try it."
+  },
+  {
+   "t": "play",
+   "h": "The shuffled road",
+   "md": "The same game as before, with 31 stops again. But now watch where each step takes you. A place is written (across, up), so $(2,12)$ means 2 across and 12 up.",
+   "viz": "curve-walk",
+   "goal": "Find how many steps it takes to land on the blue ring.",
+   "hint": "There's no clever way. Nothing tells you whether you're near, so try every number of steps."
+  },
+  {
+   "t": "say",
+   "h": "Ana's two keys",
+   "md": "On this road:\n\n- Ana's **private key** is a number of steps. Call it $d$.\n- Her **public key** is the place where she ends up, written $dG$.\n\nWith 31 stops you found $d$ in seconds. Bitcoin's road has about $10^{77}$ stops, a 1 with 77 zeros. Nobody can walk it.\n\nBut then how does *Ana* get to her own public key?"
+  },
+  {
+   "t": "say",
+   "h": "The shortcut for those who know",
+   "md": "Say $d=13$. Ana doesn't take 13 steps. She *doubles*:\n\n$$G\\to2G\\to4G\\to8G$$\n\nThen she adds the pieces she needs: $8+4+1=13$. That's 3 doublings and 2 additions, 5 moves in all.\n\nA number that size is about $2^{256}$, so it takes about 256 doublings, and her phone does it at once. A thief can't use the shortcut, because he doesn't know which pieces to add."
+  },
+  {
+   "t": "num",
+   "id": "dbl",
+   "q": "Starting from $G$, how many doublings does it take to reach $16G$?",
+   "answer": 4,
+   "why": "$G\\to2G\\to4G\\to8G\\to16G$. Four moves instead of fifteen steps.",
+   "hint": "Write down the doublings: 2G, 4G…"
   },
   {
    "t": "ask",
@@ -87,13 +103,19 @@
      "why": "The link is exact: one $d$, one point. It's just very hard to follow backwards."
     }
    ]
+  },
+  {
+   "t": "say",
+   "h": "Why smaller keys are enough",
+   "md": "Ana could also have used the clock from *A secret agreed in public*. But clever shortcuts exist there, so its numbers must be huge. On a well-chosen curve the best published attack at Bitcoin's size is a smart search of about $2^{128}$ steps. The key has 256 binary digits, which is the same as those 77 ordinary ones.\n\nThat's why a curve key of 256 bits is rated about as strong as one of 3,072 bits in RSA, an older kind of lock.\n\n\"Best published\" is doing real work here: nobody has *proved* there's no shortcut. A large quantum computer would have one, and in December 2026 warnings appeared that ordinary ones might do better too. See *Is AI breaking Bitcoin's locks?*",
+   "deep": "Bitcoin's curve is called **secp256k1**. It divides by the prime $2^{256}-2^{32}-977$ and has just under $2^{256}$ points. That number of points is itself prime, so there's no smaller loop to get trapped in, just as your 31-point curve has none.\n\nWhy $2^{128}$ and not $2^{256}$? Two random walks among $n$ points tend to meet after about $\\sqrt n$ steps, and a meeting reveals the key. It's the birthday effect again."
   }
  ],
  "recap": [
-  "Adding points: draw the line, take the third crossing, flip it.",
-  "Private key: a number of steps $d$. Public key: the point $dG$.",
-  "Forwards is fast by doubling. Backwards, no practical method has been published for ordinary computers at Bitcoin's size.",
-  "A 256-bit curve key is rated like a 3,072-bit RSA key."
+  "Adding points: draw the line, take the crossing, jump to the mirror side.",
+  "Private key: a number of steps $d$. Public key: the place you reach, $dG$.",
+  "If you know $d$, doubling gets you there fast. If you don't, no practical way back has been published at Bitcoin's size.",
+  "A ring road fails as a lock because its houses are in order."
  ],
  "sources": [
   {
@@ -108,6 +130,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now a story, in smaller steps. You first try a lock that fails, see why, and then build the real one."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

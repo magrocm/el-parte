@@ -3,14 +3,27 @@
  "track": "math",
  "title": "The shape of chance",
  "hook": "Why so many different things end up following the same bell curve.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Where do the odd shapes go?",
-   "md": "Take a badly loaded die that lands on 1 half the time. Nothing about it looks like a smooth, symmetric bell.\n\nNow throw it 40 times and add up the results. Do that again and again, and draw how often each total appears. The strange die is gone. You get the same bell as for heights, for measurement errors, and for the votes in an opinion poll.\n\nWho told the die about the bell?"
+   "h": "Why seven?",
+   "md": "Throw two dice and add them up. If you had to bet on a total, which would you choose?\n\nOld hands choose 7. Not because the dice prefer it, but because of *counting*. There's only one way to get 2: a one and a one. There are several ways to get 7."
+  },
+  {
+   "t": "num",
+   "id": "seven",
+   "q": "You throw two dice, a red one and a blue one. In how many ways can they add up to 7? (Red 1 and blue 6 is one way, red 6 and blue 1 is another.)",
+   "answer": 6,
+   "why": "1+6, 2+5, 3+4, 4+3, 5+2, 6+1. Six ways, out of 36. There's only one way to get 2.",
+   "hint": "Go through the red die: 1, 2, 3… What must the blue one be?"
+  },
+  {
+   "t": "say",
+   "h": "The middle always wins",
+   "md": "So middling totals are common and extreme ones are rare, because more combinations lead to the middle.\n\nWith more dice, this effect gets stronger. To get the highest total with ten dice you need ten sixes, a single combination. A middling total has *millions*.\n\nDoes this still happen if the dice are badly loaded? Make a strange one and find out."
   },
   {
    "t": "play",
@@ -89,6 +102,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Starts with two dice and a bet, so you see why the middle wins before the bell curve appears."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

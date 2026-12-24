@@ -3,19 +3,19 @@
  "track": "neural",
  "title": "Folding paper to draw lines",
  "hook": "Why stacking simple layers can separate what no single line can.",
- "minutes": 6,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 7,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "One cut is not enough",
-   "md": "A strip of paper has orange dots at both ends and blue dots in the middle. You may cut it once, straight across, and each piece must hold a single colour.\n\nImpossible. Wherever you cut, one side is mixed.\n\nThe simplest network has the same problem: a single layer can draw only one straight cut. In 1969 this looked like bad news for the whole field. The way out is something you can do with paper."
+   "h": "The ribbon problem",
+   "md": "Ana has a ribbon with orange dots at both ends and blue dots in the middle. She may cut it once, straight across, and each piece must hold a single colour.\n\nImpossible. Wherever she cuts, one side is mixed.\n\nThen her daughter picks it up and folds it."
   },
   {
    "t": "play",
    "h": "Fold it first",
-   "md": "You can't move the dots, but you can fold the strip. Dots that land on top of each other get cut together.",
+   "md": "You can't move the dots, but you can fold the ribbon. Dots that land on top of each other get cut together.",
    "viz": "fold-strip",
    "goal": "Separate the colours with one fold and one cut.",
    "opts": {
@@ -25,13 +25,40 @@
   },
   {
    "t": "say",
-   "h": "A fold is a piece of a network",
-   "md": "In numbers, folding at 5 means taking the *distance* to 5. So 3 and 7 both become 2, and land on top of each other.\n\nA network builds that from two small units. One keeps how far you are *above* 5, the other how far *below*, and each gives 0 on its wrong side:\n\n$$\\max(0,\\,x-5)\\;+\\;\\max(0,\\,5-x)$$\n\nFor $x=7$ that's $2+0$. For $x=3$ it's $0+2$. The function $\\max(0,z)$ is called **ReLU**. It lets positive numbers through and turns negative ones into 0. That small kink is what lets a network bend things."
+   "h": "Why this is about AI",
+   "md": "The simplest neural network has Ana's problem. A single layer can only make *one straight cut*: spam on this side, not spam on that side. If the examples are mixed like the ribbon, one cut fails.\n\nSo networks learned to fold. Each layer bends the space a little, until in the end a straight cut is enough."
+  },
+  {
+   "t": "say",
+   "h": "Folding with numbers",
+   "md": "To a computer the ribbon is a line of numbers from 0 to 10. Folding it at 5 means keeping only the *distance to 5*.\n\n- 7 is 2 away from 5\n- 3 is also 2 away\n\nSo 3 and 7 land on the same spot, just as on the ribbon."
+  },
+  {
+   "t": "num",
+   "id": "dist",
+   "q": "You fold a number line at 5, so that every number becomes its distance to 5. Where does 9 land?",
+   "answer": 4,
+   "why": "9 is 4 away from 5. The number 1 lands there too.",
+   "hint": "How far is it from 5 to 9?"
+  },
+  {
+   "t": "say",
+   "h": "The part that bends",
+   "md": "A network makes that fold with two small helpers. One measures how far you are *above* 5, and says 0 if you're below. The other measures how far *below*, and says 0 if you're above. Add the two:\n\n- For 7: above **2**, below **0**, total 2\n- For 3: above **0**, below **2**, total 2\n\nThe rule \"if it's negative, say 0\" has a name, **ReLU**, and a short form, $\\max(0,z)$: the larger of 0 and $z$. That sharp corner at 0 is what lets a network bend.",
+   "deep": "Written out, the fold at 5 is $\\max(0,x-5)+\\max(0,5-x)$. For $x=7$ that's $2+0$, and for $x=3$ it's $0+2$."
+  },
+  {
+   "t": "num",
+   "id": "relu",
+   "q": "ReLU gives back the larger of 0 and the number you put in: $\\max(0,z)$. What does it give for $z=-3$?",
+   "answer": 0,
+   "why": "0 is larger than −3. For $z=3$ it would give 3.",
+   "hint": "Which is larger, 0 or −3?"
   },
   {
    "t": "play",
    "h": "Now five stripes",
-   "md": "Orange, blue, orange, blue, orange. This time you get two folds, one after the other, and still a single cut.",
+   "md": "Ana's daughter gets a harder ribbon: orange, blue, orange, blue, orange. This time you get two folds, one after the other, and still a single cut.",
    "viz": "fold-strip",
    "goal": "Separate five stripes with two folds and one cut.",
    "opts": {
@@ -50,7 +77,7 @@
   {
    "t": "ask",
    "id": "linear",
-   "q": "Someone builds a network with 50 layers, but leaves out the kink, so each layer only multiplies by a matrix. What can it do?",
+   "q": "Someone builds a network with 50 layers, but leaves out ReLU, the part that bends. Each layer can then only turn, stretch or lean the space. What can it do?",
    "options": [
     {
      "t": "About 50 times as much as a network with a single layer",
@@ -58,7 +85,7 @@
     },
     {
      "t": "Exactly what a single layer can do, and nothing more",
-     "why": "Movements in a row make one movement: 50 matrices multiply into one. Without a kink nothing ever folds, so you're back to a single straight cut.",
+     "why": "Fifty turns and stretches in a row are just one bigger turn and stretch. Without a bend nothing ever folds, so you're back to a single straight cut.",
      "ok": true
     },
     {
@@ -88,6 +115,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Told with a ribbon, and the ReLU function now arrives in three small steps with easy numbers."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

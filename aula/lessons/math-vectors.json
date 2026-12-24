@@ -3,14 +3,32 @@
  "track": "math",
  "title": "Meaning is a direction",
  "hook": "How a list of numbers can know that a puppy is closer to a dog than to a bank.",
- "minutes": 7,
- "version": 2,
- "updated": "2026-12-24T13:53:43Z",
+ "minutes": 9,
+ "version": 3,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "How does it know a puppy is a dog?",
-   "md": "Type *puppy* into a good search engine and it finds pages that only say *dog*. Nobody gave it a list of synonyms. How does it know?\n\nIt turned every word into a list of numbers, like $(4, 1)$. Such a list is a **vector**. Draw it, 4 to the right and 1 up, and it's an *arrow*. Words that mean similar things get arrows that point the same way.\n\nSo \"how similar?\" becomes \"how close in direction?\". One small calculation answers that, and it runs trillions of times inside AI answers."
+   "h": "A map of coffees",
+   "md": "Ana rates every coffee she tastes with two numbers: how *bitter* and how *fruity* it is. One gets $(4,1)$, very bitter and hardly fruity. Another gets $(1,4)$.\n\nNow she can draw them: 4 steps right and 1 up for the first. Coffees that taste alike end up in the same direction.\n\nTwo numbers have become a *place on a map*. A list of numbers used like this is called a **vector**, and we draw it as an arrow."
+  },
+  {
+   "t": "say",
+   "h": "The same for words",
+   "md": "Computers do this with words. *Puppy* gets a list of numbers, and so does *dog*, and the two arrows point almost the same way. *Bank* points somewhere else.\n\nThat's how a search for *puppy* can find a page that only says *dog*.\n\nSo we need a sum that answers one question: **do these two arrows point the same way?**"
+  },
+  {
+   "t": "say",
+   "h": "The sum",
+   "md": "Take two arrows, say $(4,1)$ and $(2,3)$. Multiply the first numbers, multiply the second numbers, and add:\n\n$$(4,1)\\cdot(2,3)=4\\times2+1\\times3=11$$\n\nThat's the **dot product**. The next puzzle shows what it tells you."
+  },
+  {
+   "t": "num",
+   "id": "dot1",
+   "q": "What is the dot product $(2, 3)\\cdot(4, -1)$?",
+   "answer": 5,
+   "why": "$2\\times4 + 3\\times(-1) = 8-3 = 5$. It's positive, so the arrows lean the same way.",
+   "hint": "First times first, second times second, then add."
   },
   {
    "t": "play",
@@ -26,21 +44,13 @@
   {
    "t": "say",
    "h": "What you just found",
-   "md": "Zero means a right angle: neither arrow says anything about the other's direction. The full rule ties the arithmetic to the geometry:\n\n$$a\\cdot b = a_1b_1+a_2b_2 = |a|\\,|b|\\cos\\theta$$\n\n$|a|$ is the arrow's length and $\\theta$ is the angle between them. The left side is cheap for a computer. The right side is what we care about.",
+   "md": "What did you see?\n\n- Pointing roughly the same way: a *positive* number\n- Pointing roughly opposite ways: a *negative* one\n- At a right angle: exactly **zero**\n\nIn a formula, with $|a|$ for the length of an arrow and $\\theta$ for the angle between them:\n\n$$a\\cdot b=|a|\\,|b|\\cos\\theta$$\n\nThe $\\cos\\theta$, the **cosine**, is the part about direction: 1 for the same way, 0 for a right angle, −1 for opposite.",
    "deep": "Why are the two sides equal? Apply the law of cosines to the triangle made by $a$, $b$ and $a-b$:\n\n$$|a-b|^2=|a|^2+|b|^2-2|a||b|\\cos\\theta$$\n\nNow expand the left side by coordinates: $|a-b|^2=|a|^2+|b|^2-2(a_1b_1+a_2b_2)$. Compare the two lines and the rule drops out. The same argument works in any number of dimensions."
-  },
-  {
-   "t": "num",
-   "id": "dot1",
-   "q": "What is $(2, 3)\\cdot(4, -1)$?",
-   "answer": 5,
-   "why": "$2\\times4 + 3\\times(-1) = 8-3 = 5$. It's positive, so the arrows lean the same way.",
-   "hint": "First times first, second times second, then add."
   },
   {
    "t": "ask",
    "id": "cos1",
-   "q": "You double the length of $a$ without turning it. What happens to $a\\cdot b$ and to the angle?",
+   "q": "Two arrows $a$ and $b$ have a dot product $a\\cdot b$ and an angle between them. You double the length of $a$ without turning it. What happens to the dot product and to the angle?",
    "options": [
     {
      "t": "Both double",
@@ -119,6 +129,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now starts with a map of coffees. The dot product is one easy sum before you play with it."
+  },
   {
    "d": "2026-12-24",
    "t": "A new visual shows the strangest fact in the lesson: in many dimensions, random arrows are nearly always at right angles. It also opens with a better question."

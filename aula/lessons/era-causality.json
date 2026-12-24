@@ -3,10 +3,35 @@
  "track": "era",
  "title": "Did it cause it, or just come first?",
  "hook": "How to tell what works when all you have is data.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 8,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
+  {
+   "t": "say",
+   "h": "Ice cream and sharks",
+   "md": "In months when more ice cream is sold, more people are attacked by sharks. Should we ban ice cream?\n\nOf course not. Hot weather sends people to the ice cream stand *and* into the sea. The two things rise together because something else pushes both.\n\nThat hidden third thing is called a **confounder**. With ice cream it's obvious. The trouble begins when it isn't."
+  },
+  {
+   "t": "ask",
+   "id": "fire",
+   "q": "The more firefighters are sent to a fire, the greater the damage usually is. What's the most likely explanation?",
+   "options": [
+    {
+     "t": "Firefighters cause a good part of the damage themselves",
+     "why": "The numbers alone would fit that story. But think about what decides how many are sent."
+    },
+    {
+     "t": "Big fires need more firefighters, and also do more damage",
+     "why": "The size of the fire drives both. That's the confounder.",
+     "ok": true
+    },
+    {
+     "t": "It's a coincidence that would vanish with enough data",
+     "why": "With more data it would only become clearer. The link is real. It just isn't a cause."
+    }
+   ]
+  },
   {
    "t": "play",
    "h": "Which treatment do you want?",
@@ -18,7 +43,7 @@
   {
    "t": "say",
    "h": "Better in both, worse in total",
-   "md": "Treatment A wins with small stones *and* with large ones. Put everyone together, and B wins. Nobody made a mistake with the sums.\n\nDoctors gave A to most of the *hard* cases. So A's total carries their low success rate. This reversal is called **Simpson's paradox**.\n\nThe size of the stone affects both the choice of treatment and the result. Something that does that is a **confounder**.",
+   "md": "Treatment A wins with small stones *and* with large ones. Put everyone together, and B wins. Nobody made a mistake with the sums.\n\nDoctors gave A to most of the *hard* cases, so A's total carries their low success rate. This reversal is called **Simpson's paradox**.\n\nThe size of the stone is the confounder here: it affected which treatment people got, *and* how well they did.",
    "deep": "The counts: A cured 81 of 87 small stones and 192 of 263 large ones. B cured 234 of 270 small and 55 of 80 large. In total, 273 of 350 against 289 of 350.\n\nA was open surgery and B a newer keyhole method, used in different years, and the gaps inside each group are small enough to be partly luck. So the figures teach the paradox better than they teach surgery. Should you always split the data? No, and the numbers alone won't tell you when. You have to think about what causes what."
   },
   {
@@ -102,6 +127,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Opens with ice cream and sharks, so the idea of a hidden third thing is clear before the harder cases."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

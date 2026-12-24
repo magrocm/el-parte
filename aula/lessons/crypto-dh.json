@@ -3,19 +3,49 @@
  "track": "crypto",
  "title": "A secret agreed in public",
  "hook": "Two strangers shout numbers across a crowded room and end up sharing a secret nobody else has.",
- "minutes": 8,
- "version": 2,
- "updated": "2026-12-24T13:53:43Z",
+ "minutes": 9,
+ "version": 3,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "The problem that looked impossible",
-   "md": "To send you a secret message, I need a key we both know. To give you the key, I need a secure way to send it. For centuries the answer was a courier.\n\nIn 1976 Whitfield Diffie and Martin Hellman published a way out: agree on the key **in the open**, with everyone listening. All it takes is the clock that only runs forwards."
+   "h": "Two strangers and an eavesdropper",
+   "md": "Ana and Bo have never met. They want to send each other secret messages, so they need a key that only they know. But Eve hears *every word* they say.\n\nIf Ana says the key aloud, Eve has it too. For centuries the only answer was to meet in person or to trust a courier.\n\nIn 1976 Whitfield Diffie and Martin Hellman published a way out: agree on the key **in the open**, with Eve listening."
+  },
+  {
+   "t": "say",
+   "h": "The trick with paint",
+   "md": "Imagine it with paint. Everyone knows the starting colour: yellow.\n\n1. Ana secretly picks red, mixes it with yellow and shows the *mixture*: orange.\n2. Bo secretly picks blue and shows his mixture: green.\n3. They swap. Ana adds her red to Bo's green. Bo adds his blue to Ana's orange.\n\nBoth now have yellow + red + blue: the same brown. Eve has seen yellow, orange and green, but she can't *unmix* paint."
+  },
+  {
+   "t": "ask",
+   "id": "paint",
+   "q": "In the paint trick, Eve has seen yellow, orange (yellow and red) and green (yellow and blue). She mixes the orange with the green. Does she get the secret colour?",
+   "options": [
+    {
+     "t": "Yes: it contains yellow, red and blue, just like theirs",
+     "why": "It has *two* parts of yellow, and theirs has one. The shade comes out different."
+    },
+    {
+     "t": "No: there's too much yellow in it, so the shade is wrong",
+     "why": "She'd need red or blue on its own, and for that she'd have to unmix a paint. With numbers, the same thing happens to her.",
+     "ok": true
+    },
+    {
+     "t": "No: she can't mix anything without having a secret colour",
+     "why": "She can mix all she likes. It just doesn't give her the right shade."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Now with numbers",
+   "md": "Numbers are better than paint, because they can be sent. We need a mixture that's easy to make and hopeless to undo: **powers on a clock**.\n\nEveryone knows the number 5 and a clock with 23 hours. Ana's secret is 6. She works out $5^6$ on the clock, gets 8, and shouts \"8!\" Finding the 6 from the 8 is the hard part."
   },
   {
    "t": "say",
    "h": "Watch it happen",
-   "md": "Everyone knows $g=5$ and the clock $p=23$. Alice and Bob each pick a secret exponent and shout only the result. Then each raises *the other's* number to their *own* secret. Move the sliders: the two bottom corners always agree.",
+   "md": "Alice and Bob do what Ana and Bo did with paint. Each picks a secret and shouts only the result. Then each takes *the other's* number and multiplies it by itself, on the clock, as many times as their *own* secret says. Move the sliders: the two bottom corners always agree.\n\nIn the picture, $g$ is the 5, $p$ the 23 hours, $a$ and $b$ are the secrets, and $A$ and $B$ the numbers they shout.",
    "viz": "dh-exchange",
    "opts": {
     "mode": "swap"
@@ -32,12 +62,12 @@
   {
    "t": "say",
    "h": "Why they always match",
-   "md": "Alice computes $B^a$ and Bob computes $A^b$. Unfold both:\n\n$$B^a=(g^b)^a=g^{ab}=(g^a)^b=A^b$$\n\nThe order of the exponents doesn't matter, so they meet at the same place. They never sent $a$, $b$ or the shared secret."
+   "md": "Say the secrets are 2 and 3. Alice's number is $5^2$, and Bob raises it to 3:\n\n$$(5^2)^3=5\\cdot5\\;\\times\\;5\\cdot5\\;\\times\\;5\\cdot5=5^6$$\n\nBob's is $5^3$, and Alice raises it to 2: that's two groups of three 5s. Also $5^6$.\n\nThe order doesn't matter, because $2\\times3=3\\times2$. With letters: both get $g^{ab}$, and neither ever said $a$, $b$ or the result."
   },
   {
    "t": "num",
    "id": "dhnum",
-   "q": "Now you're Alice, with $p=23$. Your secret is $a=2$ and Bob shouts $B=7$. What is your shared secret, $7^2 \\bmod 23$?",
+   "q": "You're sharing a secret by powers on a clock with $p=23$ hours. Your secret is $a=2$ and Bob shouts $B=7$. What is your shared secret, $7^2 \\bmod 23$?",
    "answer": 3,
    "why": "$7^2=49$ and $49-46=3$. Bob gets the same 3 from his side without ever learning your 2.",
    "hint": "How many times does 23 fit into 49?"
@@ -45,7 +75,7 @@
   {
    "t": "ask",
    "id": "eve",
-   "q": "Eve hears everything: $g$, $p$, $A$ and $B$. She multiplies $A\\times B$. What does she get?",
+   "q": "Two people share a secret by shouting $A=g^a$ and $B=g^b$ on a clock. The secret is $g^{ab}$. Eve hears both and multiplies them, $A\\times B$. What does she get?",
    "options": [
     {
      "t": "The shared secret $g^{ab}$",
@@ -65,13 +95,18 @@
   {
    "t": "play",
    "h": "Be Eve",
-   "md": "Eve's simplest attack is to try every exponent. Start with 2 digits and work up to a real key.",
+   "md": "Alice shouted a number. Eve wants the secret behind it, so she tries 1, 2, 3 and so on, until one gives the same number. Start with 2 digits and work up to a real key.",
    "viz": "dh-exchange",
    "goal": "Attack the real 617-digit key and read the estimate.",
    "opts": {
     "mode": "attack"
    },
    "deep": "Trying everything isn't the best attack. A method called the *number field sieve* is far quicker, which is why real keys of this kind need 2,048 bits (617 digits) or more. Most connections today use the same exchange on an **elliptic curve**, where no practical shortcut has been published at 256 bits. In December 2026 AI labs warned of weaknesses in some cryptography in use, one more reason why curves are now being replaced. *Is AI breaking Bitcoin's locks?* has the story."
+  },
+  {
+   "t": "say",
+   "h": "The flaw",
+   "md": "There's one thing the trick doesn't do. Ana knows that she shares a secret with *someone*. She doesn't know with whom.\n\nSuppose a woman called Mallory sits in the middle and can change the messages. She answers Ana pretending to be Bo, and answers Bo pretending to be Ana."
   },
   {
    "t": "ask",
@@ -118,6 +153,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Now starts with the paint trick, so you see the whole idea in colours before any number appears."
+  },
   {
    "d": "2026-12-24",
    "t": "You now play Alice yourself, with Eve listening, and have to choose the calculation that makes the secret. The old slider puzzle could be won without thinking."

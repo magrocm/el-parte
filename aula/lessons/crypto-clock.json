@@ -3,36 +3,59 @@
  "track": "crypto",
  "title": "The clock that keeps secrets",
  "hook": "Easy to run forwards, and nobody knows a fast way back. The internet's keys grew out of it.",
- "minutes": 7,
- "version": 2,
- "updated": "2026-12-23T02:29:30Z",
+ "minutes": 9,
+ "version": 3,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Nothing is hidden, and you still can't find it",
-   "md": "Think of a secret number hundreds of digits long. Multiply 5 by itself that many times, divide by a well-chosen 617-digit prime, and keep only the remainder.\n\nA laptop does this in a blink. Now publish everything: the 5, the prime, the remainder. Only the secret number stays with you.\n\nNobody knows how to work it out, even with every computer on Earth. The answer is fully determined by what you published. So what is stopping them?"
+   "h": "Easy one way, hopeless the other",
+   "md": "Break an egg into a bowl: one second. Put it back together: never.\n\nMost things in arithmetic aren't like that. Whatever you add, you can take away. Whatever you multiply, you can divide again.\n\nTo keep a secret, though, we need a sum that behaves like the egg. Everyone should be able to do it, and nobody to undo it. It turns out that an ordinary *clock* is enough."
   },
   {
    "t": "say",
-   "h": "Numbers that wrap around",
-   "md": "At 10 o'clock, add 5 hours and you get 3, not 15. Only the **remainder** matters: $15 \\bmod 12 = 3$.\n\nThis clock has 23 hours. Start at 1 and keep multiplying by 5: each line is one more multiplication. Slide the exponent $x$ to see where $5^x \\bmod 23$ lands.",
+   "h": "Sums on a clock",
+   "md": "It's 10 o'clock. In 5 hours it will be 3, not 15. On a clock you go round, and only what's left over counts.\n\nMathematicians write it like this:\n\n$$15 \\bmod 12 = 3$$\n\nRead it as \"15, on a clock of 12, is 3\". Divide 15 by 12 and keep the **remainder**. A clock may have any number of hours: 7, 23, a million."
+  },
+  {
+   "t": "num",
+   "id": "mod1",
+   "q": "On a clock with 10 hours, where does $7\\times8$ land? (What is the remainder when you divide 56 by 10?)",
+   "answer": 6,
+   "why": "$7\\times8=56$, and 56 leaves 6 when divided by 10. You can also take remainders halfway through a calculation, so the numbers never grow large.",
+   "hint": "Divide 56 by 10. What's left over?"
+  },
+  {
+   "t": "say",
+   "h": "Powers on a clock",
+   "md": "Take a clock with 23 hours. Start at 5 and keep multiplying by 5:\n\n- $5$\n- $5\\times5=25$, which is $2$ on this clock\n- $2\\times5=10$\n\nNotice that you may go round *after every step*. You never need the giant number. So $5^3$, which is 125, lands on 10."
+  },
+  {
+   "t": "num",
+   "id": "next",
+   "q": "On a clock with 23 hours, a hand stands at 10. Multiply by 5. Where does it land?",
+   "answer": 4,
+   "why": "$10\\times5=50$. Take away 46, which is twice round the clock, and 4 is left.",
+   "hint": "How many times does 23 fit into 50?"
+  },
+  {
+   "t": "say",
+   "h": "Watch it jump",
+   "md": "Here are the powers of 5 on the 23-hour clock. Slide $x$, the number of 5s you multiply, and watch where the hand goes.",
    "viz": "clock-powers",
    "opts": {
     "plain": true
    }
   },
   {
-   "t": "num",
-   "id": "mod1",
-   "q": "What is $7\\times 8 \\bmod 10$, the remainder when you divide by 10?",
-   "answer": 6,
-   "why": "$7\\times8=56$, and 56 leaves 6 when divided by 10. You can also take remainders halfway through a calculation, so the numbers never grow large.",
-   "hint": "Divide 56 by 10. What's left over?"
+   "t": "say",
+   "h": "A game with two rounds",
+   "md": "I've chosen a secret exponent. You see only where the hand ended up. Can you find how many 5s I multiplied?\n\nFirst you'll play with ordinary powers, where 5, 25, 125 just keep growing. Then on a clock."
   },
   {
    "t": "play",
    "h": "Seven tries",
-   "md": "A hidden exponent between 1 and 96. First with ordinary powers, then on a clock with 97 hours. The blue strip shows what is still possible.",
+   "md": "The secret is between 1 and 96. The blue strip shows which exponents are still possible.",
    "viz": "power-hunt",
    "goal": "Win round 1, then use your seven tries on the clock.",
    "hint": "In round 1, always try the middle of the blue strip. In round 2, see whether that still helps."
@@ -61,7 +84,7 @@
   {
    "t": "play",
    "h": "Now go forwards, fast",
-   "md": "Whoever knows the exponent has it easy. You start with 5 and have two moves: **square** what you have, which doubles the exponent, or multiply it by 5, which adds one.",
+   "md": "You've seen that going back is hard. Now check that going forwards is easy, even for a big exponent.\n\nYou start with one 5. You have two moves: **square** what you have, which *doubles* the exponent, or multiply by 5, which adds *one*.\n\nFor $5^6$ you'd go from 1 to 2 to 3 (two multiplications), then square: 6. Three moves. Now a bigger one.",
    "viz": "power-build",
    "opts": {
     "target": 90,
@@ -83,6 +106,11 @@
    "answer": 10,
    "why": "$1024 = 2^{10}$, so ten doublings do the work of a thousand single steps. For an exponent of 600 digits it takes about 2,000 squarings. Going one step at a time would outlast the universe.",
    "hint": "How many times do you double 1 to reach 1,024?"
+  },
+  {
+   "t": "say",
+   "h": "Now with real sizes",
+   "md": "Your toy clock had 97 hours. A real one has a number of hours with 617 digits, and the secret exponent can be hundreds of digits long.\n\nForwards, a laptop needs a moment. Backwards, everything is public, the 5, the clock and the place where the hand stopped, and still nobody knows a practical way.\n\nYou've found your egg."
   },
   {
    "t": "ask",
@@ -129,6 +157,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Slower and friendlier: it starts from a broken egg and an ordinary clock, and you do the first powers by hand."
+  },
   {
    "d": "2026-12-23",
    "t": "You now feel the one-way trick yourself: seven tries that work on ordinary powers and fail on the clock, then a puzzle to climb to a huge power in nine moves."

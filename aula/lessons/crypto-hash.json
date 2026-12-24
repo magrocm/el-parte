@@ -3,21 +3,54 @@
  "track": "crypto",
  "title": "Fingerprints for anything",
  "hook": "Change one comma and half the output flips. Why Bitcoin mining is a lottery made of these.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T08:56:50Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "64 characters that stand for anything",
-   "md": "Take a film of 100 billion bits, or the word *hi*. A **hash function** turns either into a fingerprint of exactly 256 **bits** (zeros and ones). It's usually written as 64 characters, each a digit or a letter from a to f.\n\nThere are endless files and only so many fingerprints, so countless files must share fingerprints. Yet nobody has ever found two files with the same fingerprint under **SHA-256**, the one Bitcoin uses.\n\nHow can something that must happen never be seen?"
+   "h": "Did anyone change it?",
+   "md": "Bo sends Ana a contract of 200 pages. Did it arrive exactly as he wrote it? She could compare it with his copy, page by page, on the phone.\n\nOr each of them could boil the whole contract down to one short code and read that aloud. Same code, same contract.\n\nSuch a code is called a **hash**, a fingerprint of the document. Making one is easy. Making a *good* one isn't."
+  },
+  {
+   "t": "num",
+   "id": "toy",
+   "q": "Here's a homemade hash: add up the digits of a number and keep only the last digit of the total. What is the hash of 472?",
+   "answer": 3,
+   "why": "$4+7+2=13$, and the last digit is 3.",
+   "hint": "4 + 7 + 2, then drop the ten."
+  },
+  {
+   "t": "ask",
+   "id": "bad",
+   "q": "Hash a number by adding its digits and keeping the last digit of the total. So 472 has the hash 3. Why is this a poor fingerprint?",
+   "options": [
+    {
+     "t": "Because one digit is too short to be written in a contract",
+     "why": "A short code is what we want. The trouble is how easy it is to cheat."
+    },
+    {
+     "t": "Because it's easy to find another number with the same hash",
+     "why": "Swap two digits and you have 274, also with hash 3. A cheat can change the document and keep the code. A good hash must make that hopeless.",
+     "ok": true
+    },
+    {
+     "t": "Because you can't work out the number again from its hash",
+     "why": "That's fine, and even useful. A fingerprint isn't meant to contain the person."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "The real thing",
+   "md": "The hash that Bitcoin uses is called **SHA-256**. Give it a word or a whole film, and out come 256 **bits**, zeros and ones, always the same number of them.\n\nThey're usually written as 64 characters, each a digit or a letter from a to f.\n\nThe same input always gives the same hash. But what happens if you change one comma?"
   },
   {
    "t": "play",
    "h": "Try to fool it a little",
-   "md": "This is the real SHA-256, running on your phone. Change one character and look at the 256 bits. Can a small enough edit leave most of them alone?",
+   "md": "This is the real SHA-256, running on your phone. The 256 squares are the bits of the fingerprint. Change one character and see how many of them flip.\n\nCould a tiny edit slip through almost unnoticed? Try, but don't expect to win.",
    "viz": "hash-lab",
-   "goal": "Try five different edits and get as few changed bits as you can.",
+   "goal": "Try five different edits and look at how many bits change.",
    "opts": {
     "mode": "avalanche"
    },
@@ -46,15 +79,20 @@
   {
    "t": "say",
    "h": "Why nobody has seen a repeat",
-   "md": "There are $2^{256}$ fingerprints, about $10^{77}$. To forge a file with *one given* fingerprint, the only known way is to keep guessing, about $2^{256}$ times.\n\nFinding *any* two files that match is easier, but still takes about $2^{128}$ tries. Repeats exist. They're just hidden in a space too large to search.\n\nThis isn't proved. An older hash, SHA-1, was broken in 2017 when researchers built two different PDFs with the same fingerprint.",
+   "md": "There are endless documents and only so many fingerprints, so some documents *must* share one. Yet nobody has ever found such a pair for SHA-256.\n\nThere are $2^{256}$ fingerprints, about a 1 with 77 zeros. Matches turn up sooner than you'd think: among only 23 people, two are likely to share a birthday. Even so, finding *any* two documents that match would take about $2^{128}$ tries. All of Bitcoin's miners together would need about ten billion years.\n\nIt isn't proved, though. An older hash, SHA-1, was broken in 2017.",
    "deep": "Why $2^{128}$ and not $2^{256}$? With $n$ files you have $\\frac{n(n-1)}{2}\\approx\\frac{n^2}{2}$ pairs, and any pair could match. So a match becomes likely when $n^2$ is about $2^{256}$, which means $n\\approx2^{128}$. The same count explains why 23 people are enough for an even chance of a shared birthday.\n\nThe SHA-1 attack took about 9 quintillion computations, far fewer than the $2^{80}$ that guessing would need. That gap is what \"broken\" means."
+  },
+  {
+   "t": "say",
+   "h": "Turn it into a lottery",
+   "md": "Because nobody can steer a hash, a *rare* one is like a winning ticket: you only get it by trying many times.\n\nAnd here's the lovely part. Finding it takes thousands of tries, but *checking* it takes one. So a rare hash is proof that somebody did a lot of work.\n\nEach character of a hash is one of 16 symbols. So one hash in 16 starts with a zero, and one in $16\\times16=256$ starts with two."
   },
   {
    "t": "play",
    "h": "Mine something",
-   "md": "Nobody can choose a fingerprint, so a rare one proves you did the work. Here the message has a spare number that you can change freely. Hunt for a hash that starts with zeros.",
+   "md": "The message ends in a number that you may change freely. Each change gives a completely new hash. Hunt for one that starts with zeros.",
    "viz": "hash-lab",
-   "goal": "Find one zero, let the computer find two, then buy the right batch for three.",
+   "goal": "Find one zero, watch the computer find two, then work out how many tries three zeros need.",
    "opts": {
     "mode": "mine"
    },
@@ -66,12 +104,12 @@
    "q": "Each character of a hash is one of 16 symbols, all equally likely. On average, how many tries does it take to find a hash that starts with 4 zeros?",
    "answer": 65536,
    "why": "$16^4=65{,}536$. Each extra zero makes the search 16 times longer, but *checking* the result still takes a single hash. Hard to make, instant to check.",
-   "hint": "$16\\times16\\times16\\times16$"
+   "hint": "One zero takes 16 tries on average, two take $16\\times16$…"
   },
   {
    "t": "say",
    "h": "That lottery is Bitcoin mining",
-   "md": "A miner takes a block of payments, adds a spare number and hashes, over and over, until the result falls below a target. That's much like demanding many zeros at the front.\n\nEvery 2,016 blocks the network adjusts the target so that blocks keep taking about ten minutes in the long run, however many machines join.\n\nEach block also contains the hash of the one before. Change an old payment and its block's fingerprint changes, so the next block no longer points to it.",
+   "md": "Think of a notebook of payments, with a seal at the bottom of every page. A miner takes a page, or **block**, of payments, adds a spare number and hashes, over and over, until the result falls below a target. That's much like demanding many zeros at the front.\n\nEvery 2,016 blocks the network adjusts the target so that blocks keep taking about ten minutes in the long run, however many machines join.\n\nEach block also contains the hash of the one before. Change an old payment and its block's fingerprint changes, so the next block no longer points to it.",
    "deep": "Bitcoin hashes each block's 80-byte header with SHA-256 *twice*. The header holds the previous block's hash, a single hash that sums up all the payments, a time, the target and the spare number, called the **nonce**. Because the header sums up the payments, miners hash only 80 bytes however many payments there are."
   },
   {
@@ -139,6 +177,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Starts with a contract and a homemade hash that you break yourself. The real SHA-256 comes after you know what it has to resist."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

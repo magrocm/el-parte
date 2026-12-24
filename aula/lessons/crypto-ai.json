@@ -3,9 +3,9 @@
  "track": "crypto",
  "title": "Is AI breaking Bitcoin's locks?",
  "hook": "AI cracked part of a shortened hash, then two labs warned of something bigger. What's known, and what isn't.",
- "minutes": 8,
- "version": 1,
- "updated": "2026-12-24T13:55:40Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
@@ -13,9 +13,14 @@
    "md": "**November 2026.** A paper gives two messages with the same fingerprint under a *shortened* SHA-256, the hash Bitcoin uses. By its own account, AI agents did most of the work.\n\n**December 2026.** Anthropic and OpenAI say their unreleased models found weaknesses \"in some of the cryptography that protects the internet\". Reports point to elliptic curves, the kind of maths Bitcoin *signs* with.\n\nWhich one matters more to someone who owns bitcoin? Start with the hash."
   },
   {
+   "t": "say",
+   "h": "What a step does",
+   "md": "Pour milk into coffee and stir once: you can still see the streaks. Stir ten times and it looks even.\n\nSHA-256 does this with a message. It mixes the bits, then mixes the result, 64 times over. After enough steps, no trace of the message can be seen in the fingerprint.\n\nBut how many steps are enough? Watch it happen."
+  },
+  {
    "t": "play",
    "h": "Stir it one step at a time",
-   "md": "SHA-256 stirs a message 64 times. Here are the insides of two runs whose messages differ in one character. Orange marks the bits that differ.",
+   "md": "Two messages go in, *Pay Ana 10 euros* and *Pay Ana 11 euros*. The squares show the insides of the mixer. Orange marks where the two runs differ.",
    "viz": "sha-rounds",
    "goal": "Find the first step where the difference looks random.",
    "opts": {
@@ -26,7 +31,7 @@
   {
    "t": "say",
    "h": "Looking random isn't enough",
-   "md": "To your eye, the stirring is done in about ten steps. Attackers do better: they pick pairs of messages whose differences *cancel out* on the way through.\n\nSo cryptographers attack shortened versions on purpose, to measure the **safety margin**. A **collision** is a pair of messages with the same hash.",
+   "md": "To your eye, the stirring is done in about ten steps. Attackers do better: they pick pairs of messages whose differences *cancel out* on the way through, like two people pushing a door from opposite sides.\n\nSo cryptographers attack shortened versions on purpose, to measure the **safety margin**. A **collision** is a pair of messages with the same hash.",
    "viz": "sha-rounds",
    "opts": {
     "mode": "record"
@@ -36,10 +41,16 @@
   {
    "t": "num",
    "id": "jump",
-   "q": "One attack on a 38-step hash costs about $2^{55}$ operations. One published plan for 39 steps costs about $2^{99}$. The second is $2^n$ times harder. What is $n$?",
+   "q": "One attack on a 38-step hash costs about $2^{55}$ operations. One published plan for 39 steps costs about $2^{99}$. The second is $2^n$ times harder. What is $n$? (For instance, $2^5$ is $2^2$ times as much as $2^3$: five doublings against three.)",
    "answer": 44,
    "why": "$2^{99}/2^{55}=2^{99-55}=2^{44}$, about 18 million million times harder, for *one* more step. That's how margins work: costs multiply. These figures date from November 2026 and are already being pushed down.",
    "hint": "Dividing powers subtracts the exponents."
+  },
+  {
+   "t": "say",
+   "h": "Any two, or this one?",
+   "md": "A room holds 23 people. The chance that *some two* of them share a birthday is about one half. The chance that somebody shares *yours* is only about 6%.\n\nForging works the same way. Making *any* two messages with the same hash is much easier than matching *one given* hash. November's paper did the easy kind, on a shortened version.\n\nOpening your address would need the hard kind.",
+   "deep": "With 23 people there are $23\\times22/2=253$ pairs, and each pair has a chance of 1 in 365. That's why pairs turn up so soon. Against *your* birthday there are only 22 comparisons.\n\nFor a 256-bit hash, *any pair* takes about $2^{128}$ tries and *one given* hash about $2^{256}$."
   },
   {
    "t": "ask",
@@ -64,7 +75,12 @@
   {
    "t": "say",
    "h": "The bigger alarm: signatures",
-   "md": "On 2 December the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. Three days later the two labs confirmed they'd found weaknesses \"in the underlying mathematics\", with no immediate threat to the public. They haven't said what is weak.\n\nThe NSA's advice, as reported, tells organisations to find where they use most elliptic curves. Some experts read that as a hint that curves are what's weak, and *without a quantum computer*. Others don't.\n\nBitcoin's curve hasn't been named, and there's *no public practical attack* on it.",
+   "md": "On 2 December the US government urged a faster move to new cryptography, citing discoveries made with AI. Three days later Anthropic and OpenAI confirmed that their models had found weaknesses \"in the underlying mathematics\" of some systems in use. They said there was no immediate threat to the public, and gave no details."
+  },
+  {
+   "t": "say",
+   "h": "What we don't know",
+   "md": "The NSA's advice, as reported, tells organisations to find where they use most elliptic curves, the maths behind Bitcoin's signatures. Some experts read that as a hint that curves are what's weak, and *without a quantum computer*. Others don't.\n\nBitcoin's curve hasn't been named, and there's *no public practical attack* on it.",
    "deep": "Two papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Until then, reports about Bitcoin's curve are inference, not evidence."
   },
   {
@@ -132,6 +148,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "More gradual: what a hash step does, why \"any two\" is easier than \"this one\", and the December news in two short screens."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"

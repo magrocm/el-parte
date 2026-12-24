@@ -3,14 +3,31 @@
  "track": "physics",
  "title": "Everything is a sum of waves",
  "hook": "Any sound, picture or price chart can be rebuilt from pure tones.",
- "minutes": 7,
- "version": 1,
- "updated": "2026-12-24T08:56:50Z",
+ "minutes": 9,
+ "version": 2,
+ "updated": "2026-12-24T15:56:26Z",
  "steps": [
   {
    "t": "say",
-   "h": "Corners made of curves",
-   "md": "The purest sound is a **sine wave**: a smooth, endless swell. No corner anywhere.\n\nNow the claim. Take any shape you like, even one with sheer cliffs. You can build it by *adding up* smooth waves and nothing else.\n\nJoseph Fourier was behind this idea two hundred years ago. It sounds false. See if you can do it."
+   "h": "What the ear can do",
+   "md": "Someone plays three piano keys at once. What reaches your ear is *one* wobble of the air, a single messy line. Yet you hear three notes.\n\nSomewhere between your ear and your brain, the mess gets taken apart into pure tones. This lesson is about how that can be done, and about a claim that sounds false: *any* shape can be built from pure tones, even one with sharp corners."
+  },
+  {
+   "t": "play",
+   "h": "Adding waves is just adding",
+   "md": "A pure tone is a **sine wave**, an even swell. We write $\\sin x$ for a wave that goes up and down once, and $\\sin3x$ for one that does it three times in the same stretch.\n\nTo add two waves, go along the line and add their *heights* at each point. Watch what a small, fast wave does to a big one.",
+   "viz": "wave-sum",
+   "goal": "Stop where the small wave flattens the top of the big one.",
+   "hint": "Go to the highest point of the big wave."
+  },
+  {
+   "t": "num",
+   "id": "heights",
+   "q": "At a certain point, one wave has height 1.0, a second has height −0.3 and a third has height 0.2. How high is their sum there?",
+   "answer": 0.9,
+   "why": "$1.0-0.3+0.2=0.9$. Do this at every point and you've added the waves.",
+   "tol": 0.001,
+   "hint": "Just add the three numbers."
   },
   {
    "t": "play",
@@ -23,7 +40,7 @@
   {
    "t": "say",
    "h": "The recipe you found",
-   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\cdots$$\n\nWith five waves you have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
+   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\cdots$$\n\nWith these three waves you still have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
    "deep": "Does it ever become perfect? Almost. At any point away from the jump, the sum gets as close as you like. But right beside the jump there's always a small overshoot, about 9% of the jump's height. Adding waves makes it *narrower*, but it never drops below that 9%. It's called the **Gibbs phenomenon**.\n\nAlso, \"any shape\" has small print: mathematicians needed over a century to settle exactly which shapes work, and in what sense. Anything you could draw or record is fine."
   },
   {
@@ -39,7 +56,7 @@
   {
    "t": "play",
    "h": "Now run it backwards",
-   "md": "Here is a signal with three pure tones mixed inside. How do you get them back out? Lay a **probe** wave over it and multiply the two, point by point. Then see whether the result leans up or cancels out.",
+   "md": "Now do what your ear does. This signal has three pure tones hidden in it. How do you get them out?\n\nLay a **probe** wave over it and multiply the two, point by point. If the tone is inside, the two rise and fall together and the result leans *upwards*. If not, it cancels out.",
    "viz": "wave-probe",
    "goal": "Find and mark the three hidden tones.",
    "hint": "Try every probe from 1 to 12. Most cancel to exactly zero. Three don't."
@@ -47,8 +64,8 @@
   {
    "t": "say",
    "h": "Why the probe works",
-   "md": "A tone multiplied by itself is never negative, so its average can't cancel. For a wave of height 1 that average is $\\frac12$, so double it to get the amount:\n\n$$a_n = 2\\times\\text{average of }\\big(s(x)\\,\\sin nx\\big)$$\n\nHere $s(x)$ is the signal and $a_n$ is how much of wave $n$ it holds.\n\nTwo *different* waves are above and below zero in equal measure once multiplied, so they average to exactly zero. Each probe hears its own tone and is deaf to the rest.\n\nIf you've done *Meaning is a direction*, this is its dot product, with waves in place of arrows.",
-   "deep": "Why zero? A product of two sines is a difference of two cosines:\n\n$$2\\sin ax\\,\\sin bx=\\cos(a-b)x-\\cos(a+b)x$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$. That happens only when $a=b$, and it leaves an average of $\\tfrac12$ for the product. Hence the 2 in the formula.\n\nReal signals also use cosines, because a tone may start at any point of its swing."
+   "md": "Take four moments of a wave: up, down, up, down. In numbers: $1,-1,1,-1$.\n\n**The same wave as probe.** Multiply each number by itself: $1,1,1,1$. The average is 1. It leans up.\n\n**A slower probe**, $1,1,-1,-1$. Multiply in pairs: $1,-1,-1,1$. The average is **0**. It cancels.\n\nThat's the whole trick. A tone always agrees with itself, and two different ones agree exactly as often as they disagree. So each probe hears its own tone and is deaf to the rest.",
+   "deep": "With real sine waves of height 1, a tone times itself averages $\\frac12$, so you double it to get the amount:\n\n$$a_n = 2\\times\\text{average of }\\big(s(x)\\,\\sin nx\\big)$$\n\nHere $s(x)$ is the signal and $a_n$ is how much of wave $n$ it holds. This is the dot product from *Meaning is a direction*, with waves in place of arrows.\n\nWhy exactly zero for different tones? A product of two sines is a difference of two cosines:\n\n$$2\\sin ax\\,\\sin bx=\\cos(a-b)x-\\cos(a+b)x$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$, which appears only when $a=b$. Real signals also need cosines, because a tone may start at any point of its swing."
   },
   {
    "t": "ask",
@@ -94,7 +111,7 @@
  "recap": [
   "Almost any shape is a sum of pure waves. The list of amounts is its spectrum.",
   "A square wave is $\\sin x+\\frac13\\sin3x+\\frac15\\sin5x+\\cdots$",
-  "To find how much of a wave is inside: multiply by it and average. It's a dot product.",
+  "To find how much of a wave is inside: multiply by it and average.",
   "A perfect fit to the past is guaranteed, so it proves nothing about the future."
  ],
  "sources": [
@@ -115,6 +132,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-24",
+   "t": "Begins with a piano chord, and with adding waves point by point using easy numbers, before you build a cliff out of them."
+  },
   {
    "d": "2026-12-24",
    "t": "First version"
