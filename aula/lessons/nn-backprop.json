@@ -23,7 +23,7 @@
   {
    "t": "say",
    "h": "Blame has a simple rule",
-   "md": "A weight's blame is what came **in** times the blame of what it **leads to**:\n\n$$\\text{blame}(w)=\\text{input}\\times\\text{blame at its output}$$\n\nIt's the slope of the error with respect to that weight, and the rule is the chain rule. Start at the end, where the error is, and walk back. (Errors are squared here, so a miss of 1 starts the blame at 2.) This is **backpropagation**.\n\nA positive blame means \"turn me down\". A negative one means \"turn me up\".",
+   "md": "A weight's blame is what came **in** times the blame of what it **leads to**:\n\n$$\\text{blame}=\\text{input}\\times\\text{blame at its output}$$\n\nIt's the slope of the error with respect to that weight, and the rule is the chain rule. Start at the end, where the error is, and walk back. (Errors are squared here, so a miss of 1 starts the blame at 2.) This is **backpropagation**.\n\nA positive blame means \"turn me down\". A negative one means \"turn me up\".",
    "deep": "The error in your game was the squared miss, $L=(y-t)^2$, where $y$ is the answer and $t$ the right one. Its slope is $\\frac{dL}{dy}=2(y-t)$. With a miss of 1, blame starts at 2.\n\nIf $y=w_3h_1+w_4h_2$, then $\\frac{dL}{dw_3}=2h_1$, and the blame passed on to $h_1$ is $2w_3$. If $h_1=w_1x$, then\n\n$$\\frac{dL}{dw_1}=2w_3\\times x$$\n\nWhen something feeds several places, add up the blame that comes back from each."
   },
   {

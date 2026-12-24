@@ -23,7 +23,7 @@
   {
    "t": "say",
    "h": "The recipe you found",
-   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\tfrac17\\sin7x+\\cdots$$\n\nWith five waves you have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
+   "md": "Only the odd waves help, and each one less than the last:\n\n$$\\sin x+\\tfrac13\\sin3x+\\tfrac15\\sin5x+\\cdots$$\n\nWith five waves you have ripples. With hundreds, it looks like a cliff. The list of amounts, $1,0,\\tfrac13,0,\\tfrac15,\\dots$, is the shape's **spectrum**. It holds the same information as the drawing.",
    "deep": "Does it ever become perfect? Almost. At any point away from the jump, the sum gets as close as you like. But right beside the jump there's always a small overshoot, about 9% of the jump's height. Adding waves makes it *narrower*, but it never drops below that 9%. It's called the **Gibbs phenomenon**.\n\nAlso, \"any shape\" has small print: mathematicians needed over a century to settle exactly which shapes work, and in what sense. Anything you could draw or record is fine."
   },
   {
@@ -48,7 +48,7 @@
    "t": "say",
    "h": "Why the probe works",
    "md": "A tone multiplied by itself is never negative, so its average can't cancel. For a wave of height 1 that average is $\\frac12$, so double it to get the amount:\n\n$$a_n = 2\\times\\text{average of }\\big(s(x)\\,\\sin nx\\big)$$\n\nHere $s(x)$ is the signal and $a_n$ is how much of wave $n$ it holds.\n\nTwo *different* waves are above and below zero in equal measure once multiplied, so they average to exactly zero. Each probe hears its own tone and is deaf to the rest.\n\nIf you've done *Meaning is a direction*, this is its dot product, with waves in place of arrows.",
-   "deep": "Why zero? A product of two sines is a difference of two cosines:\n\n$$\\sin ax\\,\\sin bx=\\tfrac12\\big[\\cos(a-b)x-\\cos(a+b)x\\big]$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$. That happens only when $a=b$, and it leaves $\\tfrac12$. Hence the 2 in the formula.\n\nReal signals also use cosines, because a tone may start at any point of its swing."
+   "deep": "Why zero? A product of two sines is a difference of two cosines:\n\n$$2\\sin ax\\,\\sin bx=\\cos(a-b)x-\\cos(a+b)x$$\n\nOver a full repeat, every cosine averages to zero, except $\\cos0=1$. That happens only when $a=b$, and it leaves an average of $\\tfrac12$ for the product. Hence the 2 in the formula.\n\nReal signals also use cosines, because a tone may start at any point of its swing."
   },
   {
    "t": "ask",
