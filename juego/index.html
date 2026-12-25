@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El Agujero</title>
+<meta name="claude:search" content="A 3D arcade game for one thumb. You steer a hole through toy versions of four Madrid neighbourhoods and swallow benches, taxis, buildings and monuments, growing as you eat. Coins buy upgrades, and everything swallowed builds a city underground. In the style of hole.io, in Spanish.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1c4c9c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f6b91f'/%3E%3Cellipse cx='16' cy='18' rx='12' ry='8' fill='%23fbfaf3'/%3E%3Cellipse cx='16' cy='19' rx='10' ry='6' fill='%23170f1c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--tile:#fbfaf3;--blue:#1c4c9c;--ink:#16264a;--soft:#53618a;--red:#e4432c;--gold:#f6b91f;--line:#d5dcea;
+  --big:"Lilita One",ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",sans-serif;--ui:ui-rounded,"SF Pro Rounded",-apple-system,system-ui,"Segoe UI",sans-serif;--news:Newsreader,Charter,Georgia,serif;
+  --t:max(12px,env(safe-area-inset-top));--b:max(14px,env(safe-area-inset-bottom))}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#9fd6e8;color:var(--ink);font:600 15px/1.35 var(--ui);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-text-size-adjust:100%;touch-action:manipulation}
+[hidden]{display:none!important}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.screen{position:fixed;inset:0;display:none;pointer-events:none}.screen.on{display:flex;flex-direction:column}
+.screen button,.screen a,.panel{pointer-events:auto}
+.scroll{overflow:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior:contain;pointer-events:auto}.scroll::-webkit-scrollbar{display:none}
+#mute[aria-pressed=true]{opacity:.8}#mute[aria-pressed=true] small{text-decoration:line-through 2px var(--red)}
+.top{display:flex;align-items:center;gap:8px;padding:var(--t) 14px 0}.top .sp{flex:1}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:14px;background:var(--tile);color:var(--ink);text-decoration:none;font:400 19px/1 var(--big);box-shadow:0 2px 0 #16264a33}
+.chip small{font:700 14px/1 var(--ui)}
+u.coin,.ups u,.chip u{display:inline-block;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#ffe08a 0 32%,var(--gold) 34% 62%,#d18f0c 64%);text-decoration:none;flex:none}
+/* the title, like a Madrid street plate */
+.plate{align-self:center;margin:14px 0 0;padding:4px;background:var(--tile);border-radius:10px;box-shadow:0 5px 0 #0d2c62,0 14px 26px #0d2c6240;transform:rotate(-1.6deg)}
+.plate h1{margin:0;padding:9px 22px 11px;border:4px solid var(--blue);border-radius:7px;color:var(--blue);font:400 clamp(38px,11.5vw,54px)/.95 var(--big);text-align:center}
+.panel{margin-top:auto;background:var(--tile);border-radius:24px 24px 0 0;padding:14px 0 var(--b);box-shadow:0 -8px 30px #0d2c6226;width:100%;max-width:560px;align-self:center}
+.pad{padding:0 14px}
+#cities{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 14px 2px}
+#cities button{flex:0 0 78%;scroll-snap-align:center;border-radius:16px;padding:10px 14px 11px;background:#e8eefa;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;align-content:start}
+#cities button[aria-pressed=true]{background:var(--blue);color:#fff}
+#cities b{font:400 23px/1.1 var(--big);grid-row:1}#cities strong{font:400 20px/1.2 var(--big);grid-row:1;grid-column:2}
+#cities small,#cities em{grid-column:1/-1;font:600 13px/1.3 var(--ui);font-style:normal;opacity:.86}#cities em{font-weight:750;opacity:1}
+#cities .locked{background:#eceef2;color:#6a7186}
+.meter{grid-column:1/-1;height:7px;border-radius:9px;background:#16264a26;overflow:hidden;margin:6px 0 4px}.meter i{display:block;height:100%;border-radius:9px;background:var(--gold)}[aria-pressed=true] .meter{background:#ffffff38}.locked .meter{visibility:hidden}
+#errand{margin:9px 14px 9px;font-size:13.5px;color:var(--soft)}#errand b{color:var(--ink)}#errand span{white-space:nowrap;color:var(--red);font-weight:750}
+.ups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ups button{border-radius:14px;padding:8px 9px;background:#eef1f7;display:flex;flex-direction:column;min-height:98px;color:#5d6785}
+.ups b{font:400 17px/1.1 var(--big)}.ups small{font:600 13px/1.15 var(--ui);flex:1;margin-top:2px}.ups i{font:750 13px/1.2 var(--ui)}.ups em{font-style:normal;opacity:.75}
+.ups span{display:flex;align-items:center;gap:5px;margin-top:4px;font:400 17px/1 var(--big)}.ups u{width:14px;height:14px}
+.ups .can{background:#ffeab8;color:#4a3405;box-shadow:inset 0 0 0 2px var(--gold)}.ups .full{background:#dff0de;color:#2d5d34}
+.ups .got{animation:got .35s}.ups .nope{animation:nope .3s}@keyframes got{40%{transform:scale(1.07)}}@keyframes nope{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.acts{display:flex;gap:9px;margin-top:11px}
+.go{flex:1;min-height:60px;border-radius:18px;background:var(--red);color:#fff;font:400 27px/1 var(--big);text-align:center;box-shadow:0 5px 0 #a82a18}.go:active{transform:translateY(4px);box-shadow:0 1px 0 #a82a18}
+.go:disabled{background:#93a0b8;box-shadow:0 5px 0 #6b7892}
+.alt{min-height:60px;padding:0 14px;border-radius:18px;background:#123d47;color:#fff;font:400 16px/1.05 var(--big);text-align:center;box-shadow:0 5px 0 #071f26}.alt small{display:none;font:750 13px/1.2 var(--ui);color:#ffd873;margin-top:3px}.alt.ready small{display:block}
+/* playing */
+#play{align-items:center}#play .top{width:100%;align-items:flex-start}
+#time{font:400 54px/.9 var(--big);color:#fff;text-shadow:0 3px 0 #16264a,0 0 12px #16264a80;min-width:92px;text-align:center}#time.low{color:#ffd23f;animation:beat 1s infinite}@keyframes beat{0%{transform:scale(1.22)}35%{transform:none}}
+.l,.r{flex:1;display:flex}.r{justify-content:flex-end}
+.grow{width:min(310px,80vw);margin-top:8px;text-align:center;color:#fff;font-weight:700;font-size:14px;line-height:1.3;background:#16264ab8;border-radius:14px;padding:8px 10px 7px}
+.grow div{height:11px;border-radius:9px;background:#0c1633;overflow:hidden;margin-bottom:5px}#bar{display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(0)}
+#goal{opacity:.95;font-weight:650}
+#combo{margin-top:10px;color:#fff;text-align:center;opacity:0;transform:scale(.7);transition:.15s;font:400 24px/1 var(--big);text-shadow:0 2px 0 #16264a}#combo.on{opacity:1;transform:none}#cx{color:#ffd23f}#combo div{height:4px;width:96px;margin:5px auto 0;background:#16264a80;border-radius:4px;overflow:hidden}#cb{display:block;height:100%;background:#ffd23f;transform-origin:0 0}
+#floats b{position:fixed;left:0;top:0;opacity:0;pointer-events:none;font:400 21px/1.1 var(--big);color:#fff;text-shadow:0 2px 0 #16264a,0 0 5px #16264a99;white-space:nowrap;margin-left:-60px;width:120px;text-align:center}
+#floats .go{all:unset;position:fixed;pointer-events:none;width:200px;margin-left:-100px;text-align:center;color:#fff;font:400 21px/1.1 var(--big);text-shadow:0 2px 0 #16264a,0 0 5px #16264a99;animation:up .9s ease-out forwards}
+#floats .huge{font-size:32px;color:#ffd23f}#floats .clock{font-size:34px;color:#ffd23f}
+#floats .say{color:var(--ink);text-shadow:none;animation:say 1.7s forwards;font:750 15px/1.2 var(--ui);background:var(--tile);width:max-content;max-width:190px;margin-left:-60px;padding:6px 11px;border-radius:13px 13px 13px 3px}
+@keyframes up{0%{opacity:0;transform:translateY(8px) scale(.6)}15%{opacity:1;transform:translateY(-8px) scale(1.1)}100%{opacity:0;transform:translateY(-64px)}}
+@keyframes say{0%{opacity:0;transform:translateY(0) scale(.6)}10%,75%{opacity:1;transform:translateY(-44px)}100%{opacity:0;transform:translateY(-54px)}}
+#banner{position:fixed;left:50%;top:30%;width:min(340px,86vw);margin-left:max(-170px,-43vw);text-align:center;pointer-events:none;opacity:0;color:#fff;text-shadow:0 2px 0 #16264a,0 0 14px #16264ab3;font-weight:750}
+#banner b{display:block;font:400 34px/1 var(--big);margin-bottom:4px}#banner.on{animation:ban 2.2s forwards}#banner.hot b{color:#ffd23f;font-size:40px}
+@keyframes ban{0%{opacity:0;transform:scale(.5)}10%{opacity:1;transform:scale(1.08)}16%,78%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-20px)}}
+#arrow{position:fixed;left:-22px;top:-22px;width:44px;height:44px;opacity:0;pointer-events:none}#arrow.on{opacity:1}#arrow svg{width:100%;filter:drop-shadow(0 2px 0 #16264a);animation:nud .6s infinite alternate}@keyframes nud{to{transform:translateX(7px)}}
+#stick{position:fixed;left:-52px;top:-52px;width:104px;height:104px;border-radius:50%;border:3px solid #ffffff80;opacity:0;pointer-events:none}#stick.on{opacity:1}#stick i{position:absolute;left:29px;top:29px;width:40px;height:40px;border-radius:50%;background:#ffffffb3}
+#teach{position:fixed;left:0;right:0;bottom:17%;text-align:center;color:#fff;font:400 25px/1.15 var(--big);text-shadow:0 2px 0 #16264a,0 0 12px #16264acc;opacity:0;pointer-events:none}#teach.on{opacity:1}#teach span{display:block;font:700 15px/1.3 var(--ui);margin-top:4px}
+#teach i{display:block;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:#ffffffd9;border:4px solid var(--blue);animation:sw 2s ease-in-out infinite}@keyframes sw{0%,100%{transform:translateX(-46px)}50%{transform:translateX(46px)}}
+#paused{position:fixed;inset:0;display:none;place-content:center;gap:14px;background:#0f1c3dbf;text-align:center;color:#fff;padding:30px}#paused.on{display:grid}#paused h2{font:400 44px/1 var(--big);margin:0 0 8px}#paused button{min-width:240px}#paused .alt{background:#ffffff2b;box-shadow:none}
+/* the front page */
+#end{background:#1c4c9c}#end .scroll{flex:1;padding:calc(var(--t) + 4px) 14px 14px}#end .in{max-width:480px;margin:0 auto}
+#front{background:#f7f2e6;color:#1c1a17;padding:10px 15px 14px;box-shadow:0 12px 34px #04143a80;font-family:var(--news)}#front.in{animation:press .6s cubic-bezier(.2,.9,.3,1.1)}@keyframes press{0%{transform:rotate(-620deg) scale(.05)}100%{transform:none}}
+#front header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:3px double #1c1a17;padding-bottom:5px;font:500 13px/1.2 var(--news)}#front header *{white-space:nowrap}#front header b{font:700 24px/1 var(--news);letter-spacing:-.02em}
+#front h1{font:700 clamp(26px,7.6vw,34px)/1.04 var(--news);letter-spacing:-.022em;margin:10px 0 6px;text-wrap:balance}#front .sub{font:500 16px/1.3 var(--news);margin:0 0 10px;color:#4a443a}
+.photo canvas{display:block;width:100%;height:auto;aspect-ratio:720/350;object-fit:cover}.photo::after{content:attr(data-cap);display:block;font:500 13px/1.3 var(--news);color:#6f675a;margin-top:5px}
+#stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:14px 0 8px;color:#fff;text-align:center}#stats b{display:block;font:400 25px/1.05 var(--big)}#stats div:first-child b{color:#ffd23f}#stats small{font:650 13px/1.15 var(--ui);display:block;opacity:.9}
+#news p{margin:6px 0;background:#ffd23f;color:#3a2a02;border-radius:12px;padding:9px 13px;font-size:14.5px}#news b{font:400 17px/1.2 var(--big);margin-right:4px}
+#end h2{color:#fff;font:400 20px/1 var(--big);margin:14px 0 8px;display:flex;justify-content:space-between}#end h2 span{display:flex;gap:6px;align-items:center}
+#end .foot{padding:10px 14px var(--b);background:#163e82;pointer-events:auto}#end .foot div{max-width:480px;margin:0 auto;display:flex;gap:9px}#end .alt{background:#ffffff26;box-shadow:none}
+/* below */
+#below .top h1{margin:0;font:400 25px/1 var(--big);color:#fff}#below .top p{margin:3px 0 0;color:#b9d8dc;font-size:14px}
+#below .panel{background:#123640;color:#fff;box-shadow:none}#below .panel p{margin:0 0 9px;color:#cfe3e4;font-size:14.5px}#below .acts{margin-top:0}
+#shelf{display:flex;gap:8px;overflow-x:auto;padding:12px 14px 4px}#shelf figure{flex:0 0 92px;margin:0;text-align:center;background:#1d4a55;border-radius:14px;padding:6px 6px 8px;font-size:13px;line-height:1.15}#shelf img{width:66px;height:66px;display:block;margin:0 auto 3px}#shelf b{display:block;color:#ffd873;margin-top:2px}#shelf .no img{filter:brightness(0);opacity:.35}#shelf .no{color:#8fb0b5}
+#load,.fail{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#1c4c9c;color:#fff;font:400 27px/1.2 var(--big);padding:30px}.ready #load{display:none}.fail{display:none}.nogl .fail{display:grid}.nogl #load{display:none}.fail a{color:#ffd23f}
+@media(max-height:760px){.plate{margin-top:4px}.plate h1{font-size:34px;padding:6px 18px 8px}#cities small{display:none}.ups button{min-height:84px;padding:7px 8px}.go,.alt{min-height:54px}}
+@media(min-width:700px){.panel{border-radius:24px;margin-bottom:20px}#cities button{flex-basis:62%}}
+@media(prefers-reduced-motion:reduce){#front.in,#teach i,#arrow svg,#time.low{animation:none}}
+</style>
+</head>
+<body data-mode="home">
+<canvas id="c" aria-label="El barrio en 3D"></canvas>
+
+<section class="screen" id="home">
+  <div class="top"><a class="chip" id="exit" href="../#buzon"><small>‹ El Parte</small></a><button class="chip" id="mute" aria-pressed="false" aria-label="Quitar el sonido"><small>Sonido</small></button><span class="sp"></span><span class="chip"><u></u><span data-wallet>0</span></span></div>
+  <div class="plate"><h1>El Agujero</h1></div>
+  <div class="panel">
+    <div class="scroll" id="cities"></div>
+    <p id="errand"></p>
+    <div class="pad"><div class="ups"></div>
+    <div class="acts"><button class="alt" id="belowbtn">Madrid<br>de Abajo<small>Cobra <span data-rent>0</span></small></button><button class="go" id="go">Jugar</button></div></div>
+  </div>
+</section>
+
+<section class="screen" id="play">
+  <div class="top"><div class="l"><span class="chip"><u></u><span id="coins">0</span></span></div><div id="time" role="timer">60</div><div class="r"><button class="chip" id="pausebtn" aria-label="Pausa"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor"><rect x="1" width="5" height="18" rx="2"/><rect x="10" width="5" height="18" rx="2"/></svg></button></div></div>
+  <div class="grow"><div><i id="bar"></i></div>Siguiente: <span id="next"></span> · <span id="pct">0 %</span><br><span id="goal"></span></div>
+  <div id="combo"><span id="cn">0</span> seguidas <span id="cx">×1</span><div><i id="cb"></i></div></div>
+  <div id="floats" aria-hidden="true"></div><div id="banner" role="status"></div>
+  <div id="arrow"><svg viewBox="0 0 44 44"><path d="M6 14h16V5l18 17-18 17v-9H6z" fill="#ffd23f" stroke="#16264a" stroke-width="3" stroke-linejoin="round"/></svg></div>
+  <div id="stick"><i></i></div>
+  <div id="teach"><i></i>Arrastra el dedo para moverte<span>El reloj empieza cuando te muevas</span></div>
+  <div id="paused"><h2>Pausa</h2><button class="go" id="resume">Seguir</button><button class="alt" id="quit">Terminar partida</button></div>
+</section>
+
+<section class="screen" id="end">
+  <div class="scroll"><div class="in">
+    <article id="front"><header><b>El Parte</b><span>Edición extra</span><time></time></header><h1></h1><p class="sub"></p><div class="photo"></div></article>
+    <div id="stats"></div><div id="news"></div>
+    <h2>Mejoras<span><u class="coin"></u><span data-wallet>0</span></span></h2><div class="ups"></div>
+  </div></div>
+  <div class="foot"><div><button class="alt" id="tohome">Inicio</button><button class="go" id="again">Otra vez</button></div></div>
+</section>
+
+<section class="screen" id="below">
+  <div class="top"><button class="chip" id="belowback" aria-label="Volver"><small>‹ Arriba</small></button><div><h1>Madrid de Abajo</h1><p id="people"></p></div></div>
+  <div class="panel"><div class="pad"><p id="rentline"></p><div class="acts"><button class="go" id="collect">Cobrar</button></div></div><div class="scroll" id="shelf"></div></div>
+</section>
+
+<div id="load">Levantando la calle…</div>
+<div class="fail"><p>Este navegador no puede dibujar en 3D.<br><a href="../">Volver a El Parte</a></p></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

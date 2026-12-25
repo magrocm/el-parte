@@ -398,9 +398,34 @@ async function render() {
     const shotTeam = opt("--shot-team");
     if (shotTeam) { await page.waitForTimeout(600); await page.screenshot({ path: shotTeam, fullPage: true }); }
     await aula(page, base);
+    await game(browser, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();
+}
+
+/* the game: every barrio builds, the bot plays a round, and the end screen and the city below open */
+async function game(browser, base) {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } }), bad = [];
+  p.on("pageerror", e => bad.push(e.message));
+  try {
+    await p.goto(new URL("juego/", base).href, { waitUntil: "domcontentloaded" });
+    await p.waitForSelector("body.ready, body.nogl", { state: "attached", timeout: 30000 });
+    if (await p.$("body.nogl")) warns.push("juego: no WebGL here, so the game wasn't tested");
+    else {
+      const r = await p.evaluate(() => {
+        const A = Agujero, out = []; A.manual(true); A.hooks.quiet = true;
+        for (let i = 0; i < A.CITIES.length; i++) { A.setup(i, false); if (!A.G.goal) out.push(A.CITIES[i].id + " has no monument to swallow"); }
+        A.play(); A.begin(); for (let i = 0; i < 3000 && !A.G.over; i++) { A.bot(1 / 30); A.step(1 / 30); }
+        const n = A.G.n; if (!A.G.over || n < 30) out.push(`a round ended with only ${n} things swallowed`);
+        A.draw(.03); A.finish(); if (!document.querySelector("#front h1").textContent) out.push("the front page has no headline");
+        if (!(A.save.coins > 0)) out.push("a round paid nothing"); A.below(); return out;
+      });
+      bad.push(...r); if (await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) > 1) bad.push("wider than the screen");
+    }
+  } catch (e) { bad.push(e.message.split("\n")[0]); }
+  for (const b of bad) errors.push("juego: " + b);
+  await p.close();
 }
 
 async function aula(page, base) {

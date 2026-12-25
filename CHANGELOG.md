@@ -1,5 +1,13 @@
 # Novedades de El Parte
 
+## 25 Dec 2026 · El Agujero, a game
+
+- **A 3D game inside El Parte.** You're a hole in the street. Drag your thumb, swallow pigeons and bollards, then benches, taxis, whole buildings. Each round is about a minute. It's in *Buzón y más*.
+- **It builds up.** Coins buy six upgrades. Four barrios (Sol, El Retiro, Gran Vía, La Castellana) open one after another when you swallow each one's monument, ending with the Bernabéu.
+- **Madrid de Abajo:** everything you swallow goes to live in a city underground, which pays you rent while you're away, up to 8 hours.
+- **Every round ends on the front page** of an extra edition, with a photo of your biggest catch.
+- Your progress stays on your phone. Nothing loads until you open it.
+
 ## 24 Dec 2026 · The Aula tells stories
 
 - **26 lessons, all rewritten to your taste.** Hard ideas, told as stories, without school sums.

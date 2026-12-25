@@ -1167,6 +1167,7 @@ function showMailbox(arg) {
     <li><a href="#archivo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="4.5" rx="1"/><path d="M5 9v10.5h14V9M10 13h4"/></svg><span><b>Archivo</b><small>Las ediciones anteriores</small></span></a></li>
     <li><a href="#radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg><span><b>Radar</b><small>Lo que sigue, y si acierta</small></span></a></li>
     <li><a href="#redaccion"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.3"/><circle cx="5.2" cy="18.5" r="2.3"/><circle cx="18.8" cy="18.5" r="2.3"/><path d="M11 7l-4.8 9.3M13 7l4.8 9.3M7.6 18.5h8.8"/></svg><span><b>Redacción</b><small>Who makes your paper, when and how</small></span></a></li>
+    <li><a href="juego/" data-game><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="9" ry="5"/><path d="M8.5 11V4.5h7V11M10.8 7.5h2.4"/></svg><span><b>El Agujero</b><small>Un juego: trágate Madrid en un minuto</small></span></a></li>
   </ul></section>
   <section class="block" lang="en"><h2 class="kicker rule">Settings</h2>
     <div class="set">Text size${seg("size", "Text size", LS.get("size", 1), [[1, "Normal"], [1.12, "Large"], [1.25, "Larger"]])}</div>
@@ -2044,6 +2045,7 @@ document.addEventListener("click", e => {
     Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
     return;
   }
+  if (e.target.closest("[data-game]")) Sig.add("tab", {v:"juego"}); // the page unloads next, which sends it
   if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.market = null; freshAula(); route(true); dots(); }
 });
 document.addEventListener("submit", e => {
