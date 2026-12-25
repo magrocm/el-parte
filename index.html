@@ -569,7 +569,7 @@ const GHT = {
     const t = this.token(); if (t) headers.Authorization = "Bearer " + t;
     if (opts.body) headers["Content-Type"] = "application/json";
     const r = await fetch(GH + path, {...opts, headers});
-    if (!r.ok) throw new Error("GitHub " + r.status);
+    if (!r.ok) throw Object.assign(new Error("GitHub " + r.status), {status:r.status});
     return r.status === 204 ? null : r.json();
   },
   async signalsIssue() {
@@ -589,27 +589,46 @@ const GHT = {
 /* ---------- Signals ---------- */
 const Sig = {
   q: LS.get("q", []),
-  busy: false,
+  busy: 0,
   add(e, data = {}) {
     this.q.push({t:new Date().toISOString(), e, ...data});
     if (this.q.length > 3000) this.q.splice(0, this.q.length - 3000);
     LS.set("q", this.q);
   },
+  // What stops his signals from arriving: "off" (no key here), "key" (GitHub refuses it), "stuck" (failing for a day), or "".
+  trouble() {
+    if (this.q.length <= 5) return "";
+    if (!GHT.token()) return "off";
+    const f = LS.get("syncErr", null);
+    return !f ? "" : [401, 403, 404].includes(f.status) ? "key" : Date.now() - new Date(f.since) > 864e5 ? "stuck" : "";
+  },
   async flush(keepalive = false) {
-    if (this.busy || !this.q.length || !GHT.token()) return;
-    this.busy = true;
-    const batch = this.q.slice(0, 350);
+    if (!this.q.length || !GHT.token() || Date.now() - this.busy < 30000) return; // a send frozen in the background doesn't block the next one for ever
+    const mine = this.busy = Date.now();
+    let batch = this.q.slice(0, 350);
+    while (batch.length > 1 && JSON.stringify(batch).length > 50000) batch = batch.slice(0, batch.length >> 1); // GitHub takes 65,536 characters
     try {
       const n = await GHT.signalsIssue();
       const body = `Señales de El Parte · ${batch.length} eventos\n\n\`\`\`json\n${JSON.stringify(batch)}\n\`\`\``;
       await GHT.api(`/issues/${n}/comments`, {method:"POST", body:JSON.stringify({body}), keepalive});
-      this.q.splice(0, batch.length); LS.set("q", this.q); LS.set("lastSync", new Date().toISOString());
+      const sent = new Set(batch); this.q = this.q.filter(x => !sent.has(x));
+      LS.set("q", this.q); LS.set("lastSync", new Date().toISOString()); LS.del("syncErr");
     } catch (e) {
+      LS.set("syncErr", {status:e.status || 0, since:LS.get("syncErr", null)?.since || new Date().toISOString()});
       if (String(e).includes("404") || String(e).includes("410")) LS.del("sigIssue");
       console.warn("signals:", e.message);
-    } finally { this.busy = false; }
+    } finally { if (this.busy === mine) this.busy = 0; }
   },
 };
+const TROUBLE = {
+  off:["Not connected", "The team isn't receiving what you read or answer. It's safe on this phone; reconnecting takes a minute ›"],
+  key:["GitHub refused your key", "What you read and answer isn't reaching the team. It's safe on this phone; a new key takes a minute ›"],
+  stuck:["Signals not arriving", "They've been failing for more than a day. They're safe on this phone. See why ›"],
+};
+function troubleHTML() {
+  const t = TROUBLE[Sig.trouble()];
+  return t ? `<a class="warn" href="#buzon/conectar" lang="en"><b>${t[0]}</b>${t[1]}</a>` : "";
+}
 
 /* Dwell time: how long each item is actually on screen */
 const Dwell = {
@@ -1070,7 +1089,7 @@ async function dots() {
 async function fastStrip() {
   const [n, au, M] = await Promise.all([latestNote().catch(() => null), latestAula().catch(() => null), loadMarket()]), el = $("#fast"); if (!el) return;
   const rows = [], fresh = n && n.date === madrid().date;
-  if (!GHT.token() && Sig.q.length > 5) rows.push(`<a class="warn" href="#buzon/conectar" lang="en"><b>Not connected</b>The editor isn't receiving your reactions. They're safe on this phone; reconnecting takes a minute ›</a>`);
+  const w = troubleHTML(); if (w) rows.push(w);
   if (fresh || M) rows.push(`<a href="#cartera"><b>Cartera${M ? " · " + esc(asofES(M)) : ""}</b>${fresh ? `<span class="clip">${inline(esc(n.headline))}</span>` : ""}${M ? colsSVG(M, "d1") : ""}</a>`);
   if (au) { // questions due today, or else a lesson written in the last day
     const st = LS.get("aula", {}), due = Object.values(st.cards || {}).filter(c => c.due <= madrid().date).length;
@@ -1217,12 +1236,12 @@ function showMailbox(arg) {
 }
 function renderConn() {
   const c = $("#conn"); if (!c) return;
-  const t = GHT.token(), pend = Sig.q.length, last = LS.get("lastSync", "");
+  const t = GHT.token(), pend = Sig.q.length, last = LS.get("lastSync", ""), err = pend ? LS.get("syncErr", null) : null;
   if (t) {
-    c.innerHTML = `<p class="hint"><span class="ok">Connected.</span> What you read and how you react reaches the editor.
+    c.innerHTML = `<p class="hint">${err ? `<b>The last send failed</b> (${err.status ? "GitHub answered " + esc(err.status) : "no answer from GitHub"}). ${[401, 403, 404].includes(err.status) ? "The key has probably expired or lost its permission: tap Disconnect, then create a new one. Nothing is lost." : "It tries again each time you open the app."}` : `<span class="ok">Connected.</span> What you read and how you react reaches the editor.`}
       ${pend ? `${pend} signals waiting to be sent.` : "Everything sent."}${last ? ` Last sent: ${esc(dRel(last))}.` : ""}</p>
       <div class="row"><button class="btn ghost" id="sync">Send now</button><button class="btn ghost" id="disc">Disconnect</button></div>`;
-    $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(Sig.q.length ? "Couldn't send" : "Sent"); };
+    $("#sync").onclick = async () => { await Sig.flush(); renderConn(); toast(LS.get("syncErr", null) ? "Couldn't send" : "Sent"); };
     $("#disc").onclick = () => { LS.del("token"); LS.del("sigIssue"); renderConn(); };
   } else {
     const link = "https://github.com/settings/personal-access-tokens/new?name=El+Parte&description=" + encodeURIComponent("The El Parte app posts your signals and messages to the editor as issues in el-parte.") + "&expires_in=366&issues=write";
@@ -1321,14 +1340,14 @@ function chartHTML(c) {
     axis = "y";
     const rowH = 30, bh = 16; H = n * rowH;
     const lw = Math.min(132, Math.max(...data.map(d => Math.min(20, d[0].length))) * 6.4 + 10);
-    const lo = Math.min(0, ...vals), hi = Math.max(0, ...vals), x0 = lw, x1 = W - 58;
+    const lo = Math.min(0, ...vals), hi = Math.max(0, ...vals), x0 = lw, x1 = W - Math.min(130, Math.max(58, ...vals.map(v => NUM(v, u).length * 7 + 10)));
     const X = v => x0 + (v - lo) / ((hi - lo) || 1) * (x1 - x0);
     data.forEach(([l, v], i) => {
       const y = i * rowH + (rowH - bh) / 2, on = !hl || l === hl;
       svg += `<text x="0" y="${f1(y + bh / 2 + 4)}" font-size="12" fill="var(--ink2)"${hl && l === hl ? ' font-weight="700"' : ""}>${esc(trunc(l, 20))}</text>`;
       svg += `<path d="${hbarP(X(0), X(v), y, bh)}" fill="${on ? "var(--mark)" : "var(--dim)"}"/>`;
-      const tx = v >= 0 ? X(v) + 6 : X(v) - 6;
-      svg += `<text x="${f1(tx)}" y="${f1(y + bh / 2 + 4)}" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="${v >= 0 ? "start" : "end"}">${esc(NUM(v, u))}</text>`;
+      // a fall's number goes across the zero line, where there's room: beside its bar it ran over the name
+      svg += `<text x="${f1(Math.max(X(v), X(0)) + 6)}" y="${f1(y + bh / 2 + 4)}" font-size="12" font-weight="600" fill="var(--ink)">${esc(NUM(v, u))}</text>`;
       pts.push({x:X(v), y:y + bh / 2, ty:y, t:NUM(v, u), s:l});
     });
     if (lo < 0) svg = `<line x1="${f1(X(0))}" x2="${f1(X(0))}" y1="0" y2="${H}" stroke="var(--muted)" stroke-opacity=".6"/>` + svg;
@@ -2106,6 +2125,7 @@ function onHide() { Dwell.pause(); Sig.flush(true); }
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") onHide();
   else {
+    Sig.flush().then(() => { if (S.view === "hoy") fastStrip(); }); // what couldn't leave when he closed the app
     if (Date.now() - S.loadedAt > 30 * 60 * 1000 && !document.body.classList.contains("inlesson")) { freshAula(); S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.market = null; S.loadedAt = Date.now(); route(false); dots(); Sig.add("open", {ed:S.ed?.date}); markOpen(); }
     else if (["hoy", "radar", "cartera"].includes(S.view)) Dwell.observe($$(`#v-${S.view} .item${S.view === "cartera" ? ".open" : ""}`));
   }
@@ -2120,7 +2140,7 @@ addEventListener("pagehide", onHide);
   dots();
   Sig.add("open", {ed:S.ed?.date || null});
   markOpen();
-  Sig.flush();
+  Sig.flush().then(() => { if (S.view === "hoy") fastStrip(); });
 })();
 </script>
 </body>

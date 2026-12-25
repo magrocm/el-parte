@@ -37,7 +37,7 @@
           "name": "Ideas desk",
           "model": "Opus",
           "file": "agents/ideas.md",
-          "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different."
+          "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different. Only one a night while three or more wait for your rating."
         }
       ],
       "paused": false
@@ -107,7 +107,7 @@
         "days": "mon,tue,wed,thu,fri",
         "time": "05:52"
       },
-      "role": "Turns the macro picture, the edition and the radar into an honest opinion on each of your holdings, like a friend would. Keeps score of its own calls.",
+      "role": "Turns the macro picture, the edition and the radar into an honest opinion on each of your holdings, like a friend would. Keeps score of its own calls. Short notes on quiet days.",
       "file": "agents/adviser.md",
       "paused": false,
       "helpers": [

@@ -369,6 +369,9 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `theme` | switched light/dark mode | `v` (`light` / `dark` / `auto`) |
 | `unfold` | reopened a story he had already swiped (folded as read) | `id` |
 
+Signals wait on his phone until GitHub accepts them. If they can't leave (no key, a key GitHub refuses, a day of failures), Hoy and
+the Aula tell him, and Buzón y más says why. So no signals means "we don't know", never "he didn't read".
+
 Messages from Carlos arrive as issues labelled **`buzon`** (mailbox).
 
 ```bash

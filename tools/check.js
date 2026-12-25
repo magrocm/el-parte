@@ -12,6 +12,7 @@
  *   node tools/check.js --lesson crypto-dh --shot-lesson dir   open every step of one Aula lesson and
  *     save screenshots there (--dark for dark mode). Without --lesson, the 3 newest are opened;
  *     --all-lessons opens all. --shot-aula a.png saves the Aula's front page.
+ *   --shot-sync s.png saves Hoy when GitHub refuses the key.
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
  */
@@ -356,7 +357,7 @@ async function render() {
   const local = u => !u || u.startsWith(base);
   page.on("pageerror", e => errors.push(`app: ${e.message}`));
   page.on("console", m => { if (m.type() === "error" && local(m.location().url) && !/Failed to load resource/.test(m.text())) errors.push(`app console: ${m.text()}`); });
-  page.on("response", r => { if (local(r.url()) && r.status() >= 400 && !/cartera\/market\.json/.test(r.url())) errors.push(`app: ${r.status()} for ${r.url().replace(base, "")}`); });
+  page.on("response", r => { if (local(r.url()) && r.status() >= 400 && !/cartera\/market\.json|\/reviews\//.test(r.url())) errors.push(`app: ${r.status()} for ${r.url().replace(base, "")}`); });
   try {
     const q = new URLSearchParams();
     if (src) q.set("src", src);
@@ -398,10 +399,52 @@ async function render() {
     const shotTeam = opt("--shot-team");
     if (shotTeam) { await page.waitForTimeout(600); await page.screenshot({ path: shotTeam, fullPage: true }); }
     await aula(page, base);
+    await charts(page);
+    await signals(browser, base);
     await game(browser, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();
+}
+
+/* bar charts: no number runs over another text, in any edition */
+async function charts(page) {
+  const all = edFiles.flatMap(f => (readJSON("editions/" + f)?.sections || []).flatMap(s => s.items || [])).filter(i => i.chart?.type === "hbar").map(i => [i.id, i.chart]);
+  const bad = await page.evaluate(all => {
+    const d = document.createElement("div"); d.style.cssText = "position:absolute;left:0;top:0;width:350px"; document.body.appendChild(d);
+    const out = all.filter(([, c]) => {
+      d.innerHTML = chartHTML(c);
+      const t = [...d.querySelectorAll("svg text")].map(x => x.getBoundingClientRect()), s = d.querySelector("svg").getBoundingClientRect();
+      return t.some((a, i) => a.right > s.right + 1 || t.some((b, j) => j > i && a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 4 && b.top < a.bottom - 4));
+    }).map(x => x[0]);
+    d.remove(); return out;
+  }, all);
+  for (const id of bad) errors.push(`app: the chart of ${id} has texts on top of each other or cut off`);
+}
+
+/* his signals: a refused key is announced in Hoy, nothing is lost, and they leave once GitHub accepts them (GitHub is faked here) */
+async function signals(browser, base) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage();
+  let ok = false; const got = [];
+  await ctx.route("https://api.github.com/**", (r, q) => {
+    if (q.method() === "OPTIONS") return r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" } });
+    if (q.method() === "POST" && ok) got.push(...JSON.parse(JSON.parse(q.postData()).body.match(/```json\n([\s\S]+)\n```/)[1]));
+    const st = q.method() !== "POST" ? 200 : ok ? 201 : 401;
+    return r.fulfill({ status: st, headers: { "access-control-allow-origin": "*" }, contentType: "application/json", body: q.method() === "POST" ? "{}" : "[]" });
+  });
+  await ctx.addInitScript(() => { if (localStorage.getItem("ep.token")) return; localStorage.setItem("ep.token", '"test"'); localStorage.setItem("ep.sigIssue", "1"); localStorage.setItem("ep.q", JSON.stringify([...Array(900)].map((_, i) => ({ t: "2026-01-01T00:00:00Z", e: "view", id: "x".repeat(200) + i, ms: 1 })))); });
+  try {
+    await p.goto(base, { waitUntil: "domcontentloaded" });
+    await p.waitForSelector("#fast .warn", { timeout: 8000 }).catch(() => errors.push("app: Hoy doesn't say when GitHub refuses the key"));
+    if (await p.evaluate(() => JSON.parse(localStorage.getItem("ep.q")).length) < 900) errors.push("app: a refused send lost signals");
+    const sh = opt("--shot-sync"); if (sh) await p.screenshot({ path: sh });
+    ok = true;
+    for (let i = 0; i < 9 && got.filter(x => x.e === "view").length < 900; i++) await p.evaluate(() => Sig.flush());
+    const n = got.filter(x => x.id?.startsWith("xxx")).map(x => x.id);
+    if (n.length !== 900 || new Set(n).size !== 900) errors.push(`app: sent ${n.length} of 900 waiting signals`);
+    if (await p.evaluate(() => Sig.trouble())) errors.push("app: the warning stays after a good send");
+  } catch (e) { errors.push("app signals: " + e.message.split("\n")[0]); }
+  await ctx.close();
 }
 
 /* the game: every barrio builds, the bot plays a round, and the end screen and the city below open */

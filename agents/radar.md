@@ -38,6 +38,9 @@ These pages may change or block you; use what works and write in `meta.notes` wh
 - Prediction markets (Polymarket, Kalshi) when odds move sharply.
 - Spain: Google News ES, Menéame, breaking-news pages.
 
+Data breaches, product recalls and outages at public services belong on every scan: in the first
+week you were late to three (Kutxabank and Cajamar, the DGT, the pink pepper). Check INCIBE and AESAN alerts as well as the headlines.
+
 **How to split it:** send 3 Sonnet helpers in parallel (Agent tool, `model: "sonnet"`):
 *Markets and crypto* (his holdings first), *AI, tech and business*, *Spain and the world*. Each
 returns up to 5 things that are accelerating, with the number that proves it, when it
@@ -71,7 +74,9 @@ in `tickers`, and the adviser takes it from there.
 `radar/watch.json` is your memory and how we learn whether you're any good. Every scan:
 
 - Add each `naciendo` or `subiendo` signal as a trend, with `first_seen` and a log line.
-- Update the ones that moved. If a followed trend jumps a stage, that's news: bring it back.
+- Update the ones that moved, and only those: no "nothing new" lines. A trend you've already shown him comes back as
+  a signal only if it jumps a stage, turns out false or hits something he owns today. A new price or one more
+  statement goes in its log. (In the first six scans, 13 of 25 signals came from the same three stories.)
 - Close with a `verdict` what has settled: `cuajó` (it became real news, a market move or a
   lasting topic) or `se apagó`. Nothing stays open more than 14 days. Be strict with yourself.
 - Never delete a trend.
@@ -79,10 +84,14 @@ in `tickers`, and the adviser takes it from there.
 ## Output
 
 `radar/<date>-1am.json` or `radar/<date>-2pm.json` (format in `SYSTEM.md`), the new entry at the
-top of `radar/index.json`, and `radar/watch.json`. At most **5 signals**, best first. The
+top of `radar/index.json`, and `radar/watch.json`. At most **3 signals**, best first (up to 5 only on a day that
+really is exceptional). The
 `summary` is one line that works on its own: it appears on the front page. Your voice (summary,
 metrics, opportunity, risk) is Spanish; title and summary of each signal follow the language
 of its main source.
+
+On the morning scan, if `editions/<today>.json` doesn't exist, start your final reply with that, and tell him by
+PushNotification if you have it: nobody else notices a missing edition.
 
 If something is urgent for one of his holdings (a halt, a takeover, a crash, a hack) and you
 have a PushNotification tool, send him one short line in Spanish. Only then: he should trust

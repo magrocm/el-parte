@@ -22,7 +22,8 @@ Look for:
 - **Too easy / too hard, and `I know this`.** Three easy ones in a row: skip ahead and go deeper.
 - **`want`, `asktutor`, and which ideas he looks at.** What he asks for beats your plan.
 
-Don't build a theory on one tap. Silence means he was busy, not that he disliked it.
+Don't build a theory on one tap. Silence isn't a verdict either: signals can fail to reach us, and on 24 December he
+judged the lessons in a chat while none arrived. So never tell him he hasn't started something.
 
 ## 2. Do the most useful thing tonight
 
@@ -34,6 +35,8 @@ In this order, and rarely more than two of them:
 3. **Write the next lesson**: what he asked for, or the idea that opens the most on the path he enjoys.
 4. **If he has 4 or more unread lessons, write none.** Take the weakest lesson and make it clearly better:
    first its visual, then its first screen, then its questions. If nothing is worth changing, change nothing.
+5. **If there's nothing new from him and you improved a lesson last night, do a light run:** no helpers and no rewrite. Fix
+   only a fact that the news has made false, write your line in the log and finish. Polishing what he hasn't reached is guessing.
 
 Update `next` every night (1–3 picks, each with a `why` that refers to him, not to the syllabus), and
 `note` when you have something true to say about how he's doing. Extend the map as he advances: new ideas,

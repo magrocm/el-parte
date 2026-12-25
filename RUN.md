@@ -77,33 +77,18 @@ End with 2 lines for Carlos, in English: what you improved or wrote, and why.
 
 ## Architect
 
-### Since 22 Dec 2026: the Aula
+**What to look at each week** (what Carlos asked for on 22 Dec; usefulness and his time matter more to him than cost):
 
-Carlos asked for a section that takes him quickly and enjoyably through advanced maths, cryptography, neural
-networks and physics, taught by AI and improved daily. You coach `agents/teacher.md`. In your
-reviews look at: whether he comes back, where he quits, whether questions he missed go right in later reviews,
-whether rewrites raised the scores, and whether the visuals are getting better. Take a lesson yourself.
+- **Signals first:** did any arrive, and does the app say so when they can't?
+- **Aula** (you coach `agents/teacher.md`): does he come back, where does he quit, do questions he missed go right
+  later, did rewrites raise the scores? Take a lesson yourself.
+- **Radar:** how many trends ended in `cuajó`, how many signals came before the edition or the press, how many repeat.
+- **Adviser:** is it too active, and how did its closed calls do against their benchmarks?
+- **Ideas:** how many wait for a rating.
+- **Cost:** the last `result` event of each run's session has its total (`list_events`, `limit` 10). Compare with
+  `reviews/2026-12-25.md`. Read only a few nights: those pages are long.
 
-### Since 22 Dec 2026: two new agents
-
-Carlos asked for the Radar and the Adviser, and said cost is no longer a worry (usefulness
-and his time still are). In your next reviews look at: whether the radar's trends really
-`cuajan` or it's bringing noise, whether its signals came before the edition or the press, whether
-the adviser is too active, how its closed calls did against their benchmarks, and which of the
-two tabs Carlos actually opens.
-
-### Right now: the newsroom is back on (since 18 Dec 2026)
-
-Carlos paused the Reporter and Editor on 15 Dec to save credits and switched them back on
-on 18 Dec, after your first cost review (`reviews/2026-12-18-propuesta.md`). The cheaper
-briefs from that review (4 helpers, page budget, 14–16 candidates, ideas four nights a
-week, editor reading titles only) are now live. Your proposals on schedules and models are
-still Carlos's call: don't change scheduled tasks yourself.
-
-On your next Friday run, check whether the savings came through: compare the nights since
-18 Dec with the costs of 14–15 Dec (Reporter ~2.4–3.3M uncached input, ~11–13M cache reads,
-~340–375K output a night; Editor ~2.5–3.9M cache reads) and say in your review how close
-you got to the ~40% you expected. Stay economical.
+Proposals about schedules and models are Carlos's call: don't change scheduled tasks yourself.
 
 Brief: `agents/architect.md`. You run on Friday afternoon, before Carlos's weekly usage
 resets (Friday 17:00 Madrid). Be thorough, but finish well before 17:00. Review the whole

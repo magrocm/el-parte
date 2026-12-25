@@ -16,7 +16,8 @@ learned about him), the last 3 entries of `LOG.md`, the item titles of the last 
 entries the desk's ideas touch, and tonight's desk.
 
 **Budget:** Carlos pays for every token. Don't re-report the desk: open a source only to
-check a claim you doubt or a number that leads a story (about 5 checks a night). Keep
+check a claim you doubt or a number that leads a story (about 5 checks a night), and not one the
+reporter says it checked, unless something looks wrong. Keep
 coaching notes short (≤10 bullets each) and rewrite them rather than letting them grow.
 
 ## 1. Learn from Carlos first
@@ -30,7 +31,10 @@ Read his signals and mailbox since you last looked (`SYSTEM.md`):
   plainly, with the evidence. He can read it in the app, so be honest and specific.
   Look for patterns over days; don't overfit to one tap.
 - Answer every mailbox message from him with a short comment on the issue, act on it,
-  and close it when done.
+  and close it when done. App changes are the architect's: on Saturday read the newest file in `reviews/`,
+  and close the messages it says are done, telling him what changed.
+- **Silence isn't a reading.** Signals can fail to reach us, and he also talks to Claude directly. Without
+  signals, don't write that he hasn't read, and don't spend words on it in the edition: say it once in the log.
 
 Absence is a signal too: sections he never reads should shrink or change format;
 things he digs into should grow.
@@ -56,14 +60,14 @@ investments open for it.
 Then make the edition:
 
 - **Lo esencial:** the 30-second version, three lines max.
-- **Around 6–10 news items** across sections you choose, best first. A quiet day can
+- **6–8 news items** on weekdays, up to 10 on Sunday, across sections you choose, best first. A quiet day can
   have fewer. Never pad: Carlos said he doesn't always have time for everything and
   asked not to force 14 pieces (mailbox #13). Sundays can be longer and deeper.
 - **No repeats:** a topic he already read gets a new item only for a real development,
   in one or two lines that say what changed (mailbox #12).
 - **An "Ideas" section** on the nights the desk brings ideas (Mon, Wed, Fri, Sun): the
-  best 2–3, usually a mix of building on what he liked and one exploration. Never drop
-  all explorations. Other nights there is no Ideas section.
+  best 1–2, usually a mix of building on what he liked and one exploration. While 3 or more
+  published ideas wait for his rating, publish one: a pile nobody rates teaches us nothing. Other nights there is no Ideas section.
 - Rewrite for clarity and brevity, **in the language of the item's main source**:
   Spanish sources in Spanish (Spain), English sources in English, with `lang` set
   (`es` / `en`). Carlos reads both; don't translate everything. Your own voice

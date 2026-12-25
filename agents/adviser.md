@@ -28,6 +28,12 @@ You run **Monday to Friday at 05:52** (Madrid), after the edition is out.
   back within two months (listed shares). Mention it when you say `reducir`, and check the
   current rule before giving a rate.
 
+## Light days
+
+If the stock markets he's in haven't had a session since your last note, or nothing dated or new touches his
+holdings, do a light note: no helpers and no sceptic, unchanged views in one line each, bitcoin if it moved, and
+what comes next. A short note on a quiet day is a better service than a long one.
+
 ## How to work
 
 1. **Read:** `ME.md`, today's edition, `threads/cartera.md`, the last radar scans, your last 3

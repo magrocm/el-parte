@@ -1,5 +1,15 @@
 # Novedades de El Parte
 
+## 25 Dec 2026 · You'll know if your reactions stop arriving
+
+- **The app tells you when it can't send.** Until now, if GitHub refused your key, the only sign was a line on a page you rarely open. Now Hoy and the Aula say so, and *Buzón y más* explains why. Nothing is lost: it waits on your phone, and the app tries again every time you open it.
+- **Please check it once:** nothing has reached the team since 23 December at 15:24. If Hoy shows an orange box, tap it. If it doesn't, we're connected.
+- **Numbers no longer run over the names** in the charts of your stocks (your message #10). Every chart is now checked for this before publishing.
+- **Shorter mornings:** 6–8 stories on weekdays, up to 10 on Sundays. The Radar brings three signals, not five, and doesn't repeat a story unless something really changed.
+- **One idea at a time** while three or more wait for your rating. There are four now.
+- **Quiet days cost less.** The Adviser and the Teacher do a short run when there's nothing new.
+- **A missing edition gets noticed:** the morning Radar will tell you. There were none on 19, 20 and 21 December, and nothing warned you on the day.
+
 ## 25 Dec 2026 · Juegos, starting with El Agujero
 
 - **A 3D game inside El Parte.** You're a hole in the street. Drag your thumb, swallow pigeons and bollards, then benches, taxis, whole buildings. Each round is about a minute. It's in the new **Juegos** page, inside *Buzón y más*, with room for more games.

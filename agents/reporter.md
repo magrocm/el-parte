@@ -23,12 +23,17 @@ El Parte costs too much when it reads the world twice. Tonight's limits:
 - **Each helper opens at most ~10 pages** and returns **3–5 candidates**. Search results
   and snippets first; open a page only to confirm a fact, a number or a date you will use.
   Never open the same page twice. Skip paywalled and blocked sites instead of retrying.
+- **Feeds before search:** web search barely finds the last 24 hours. Give each helper the feeds for its beat:
+  Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera
+  (`https://www.aljazeera.com/xml/rss/all.xml`), the Guardian's topic feeds, NBC business, and
+  `https://www.bing.com/news/search?q=<terms>&format=rss`, which gives the real address of each story.
 - **Helper reports are short:** one compact JSON list, no preamble, no body unless
   importance is 5 or Carlos asked for more. Summaries 2–4 sentences.
 - **You verify, you don't re-report.** Open a source yourself only for a claim you doubt
-  or a number that will lead a story (about 5 checks a night).
+  or a number that will lead a story: at most ~10 pages a night, on what is likeliest to be published.
+  In `notes_for_editor`, say in one line which items you checked yourself: the editor won't open those again.
 - **Ideas desk on Monday, Wednesday, Friday and Sunday only** (Madrid date), 2 ideas
-  (1 build, 1 explore), unless Carlos's mailbox or a `love` rating asks for more. Other
+  (1 build, 1 explore), or only 1 while 3 or more published ideas wait for his rating, unless Carlos's mailbox or a `love` rating asks for more. Other
   nights: no ideas subagent.
 - **Thread research on Monday and Thursday only**, folded into the business beat, two
   lines unless something changed.

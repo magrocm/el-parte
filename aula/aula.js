@@ -110,6 +110,7 @@ const Aula = (() => {
     sel = sel && node(sel) ? sel : nx?.n.id || map.nodes[0].id;
     v.lang = "en";
     v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Aula</h1><p>The ideas under the age of AI, five minutes at a time. An AI writes each lesson and reworks it from your answers.</p></header>
+      ${(w => w && `<div class="fast">${w}</div>`)(troubleHTML())}
       ${st.level ? "" : `<section class="a-lvl"><p>How is your maths today? The teacher pitches lessons to this, then to how you do.</p><div class="opts">${[["rusty", "Rusty"], ["school", "Fine with school maths"], ["uni", "University level"]].map(([k, l]) => `<button data-lvl="${k}">${l}</button>`).join("")}</div></section>`}
       ${nx ? `<a class="a-next" href="#aula/${esc(nx.n.id)}">${emblem(nx.n.track)}${tkHTML(nx.n, ` · ${esc(nx.n.min)} min`)}<h2>${esc(nx.n.title)}</h2><p class="hk">${esc(nx.n.hook)}</p>${nx.why ? `<p class="wy">${esc(nx.why)}</p>` : ""}<span class="btn">${st.pos[nx.n.id] ? "Continue" : "Start"}</span></a>`
         : `<p class="empty">You've finished every lesson there is. Pick what comes next on the map below.</p>`}
