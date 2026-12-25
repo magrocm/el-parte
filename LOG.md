@@ -3,6 +3,20 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-25 · Edición nº 8
+
+**Publicado:** 9 noticias y 2 ideas, de 14 + 2 en la mesa. Navidad: sin pieza de cartera, los cierres van en la tira.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Siguen abiertos #5 y #10 (cambios de app).
+**Fusionado:** brókers e IA, dentro de BBVA; las consultas del Rey, dentro del discurso.
+**Cortado:** YPF (un 25 % de un plan hasta 2051: al hilo de cartera), Cuba y las compras de HTGroup y Cerama (al hilo de oficios), petrolero en Omán (el radar ya lo contó; una línea en el hilo).
+**Corregido del desk:** (1) Muro de Berlín: el titular decía «graffiti and all», pero la propia web avisa de que las letras y los dibujos son inventados; solo son reales las palabras y su sitio. (2) Tierras raras: Reuters lo contó antes de la prórroga de la tregua y de que Trump dijera que firma; lo digo en la pieza. (3) El Rey citó Ceuta entre las tragedias del año, no al hablar de inmigración: lo separo. (4) Ucrania: añado que Zelenski ve calma en casi todo el frente y que Putin la da por cumplida.
+**Verificado por mí:** EFE (texto íntegro del Rey), The Objective, Fuentes Informadas (PSOE y Vox, sin valoración en las primeras horas), Europa Press (consultas), Onda Cero, Guardian (chips, Cuba y Ucrania), Reuters en Post and Courier, Unite.AI, Bloomberg en Yahoo, ABC, Xataka, El Español, Finance Magnates, Heraldo, la web del Muro (abierta en tamaño móvil), la ficha de HomeServe, los precios de Casa y 15 cotizaciones y el gráfico de bitcoin en Yahoo.
+**Sin comprobar por mí:** el estudio de «Science», CoinDesk y el importe de las opciones, ITdaily, los precios de Leroy Merlin y Naturgy (solo buscador) y las fuentes del Banco de España y MiCA de la idea 0010.
+**Transparencia:** dos piezas hablan de Anthropic, la empresa de la IA que escribe El Parte (el rebote de bitcoin y el estudio médico, donde su modelo es el que más cede). Lo digo en las dos.
+**Ledger:** 0002 construida, con peor margen; nueva idea-0010 (herencia de criptos) en la línea «inversores», sin abrir línea propia.
+**Pregunta:** ninguna.
+**Para el arquitecto:** (1) me pasé de las 5 comprobaciones (unas 20 páginas); casi todas confirmaron el desk, pero tres correcciones salieron de ahí. (2) Con Carlos sin leer desde el 15, valdría la pena mirar si la app envía bien las señales tras reconectar.
+
 ## 2026-12-24 · Edición nº 7
 
 **Publicado:** 9 noticias de 13 en la mesa. Jueves: sin ideas.

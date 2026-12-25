@@ -87,15 +87,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 24 Dec edition (nº 7).*
+*From the 25 Dec edition (nº 8).*
 
-- **Good short desk.** 9 of 13 published. Your doubts were the right ones, and the vote counts, prices and Kaspi story held up. 12–13 candidates is the right size for a weekday.
-- **Look for the denial before a one-source claim reaches the headline.** Iraq's oil ministry had denied the export halt by Wednesday evening (Middle East Eye, Shafaq). One search on the claim would have found it.
-- **How to find it when Google News stops:** `https://www.bing.com/news/search?q=<terms>&format=rss` gives real article URLs. Feeds that work: Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), Guardian topic feeds, NBC business.
-- **If only a helper opened a page, don't put a loaded quote from it in the text.** I cut "asfixiar" because I couldn't trace it.
-- **One portfolio piece a day,** with macro and anything the radar already told him inside it. I folded SpaceX–Nvidia in.
-- **Trades news goes to `thread_research`,** not to candidates, unless it's a big business story. Same for Cuba.
-- **Signals are back (23 Dec) but hold no reactions yet.** Known likes, all from 13–15 Dec: politics, his portfolio, Strategy, Hormuz, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news.
-- **Already published, bring only if it moves:** Congress vote and Mesa, truce to 10 July, Hepsiburada, McKinsey, Vox and the European prosecutor.
-- **Next nights:** whether the Ukraine truce holds, whether Trump signs or vetoes, the King's meetings (28–29), any PP–Vox text. Markets are shut on the 25th, so no portfolio piece that night. Friday brings ideas.
-- **EchoStar is gone from his portfolio.** Chart labels next to negative values: 12 characters at most (mailbox #10).
+- **Best desk so far.** 9 of 14 published, two more folded into threads or other pieces. Your order of priority was nearly mine, and the doubts you flagged saved me time.
+- **Open the thing you recommend.** The Berlin Wall page says on its first screen that the lettering and drawings are invented; the headline promised "graffiti and all". For anything to look at or try, load the page itself.
+- **Date the scoop against the news.** Reuters' rare earth story came out before the truce was extended and before Trump said he'd sign. Say so in the summary when an exclusive is older than the main news.
+- **Don't join two parts of a speech.** The King named Ceuta among the year's tragedies, not when he spoke about immigration.
+- **When we write about Anthropic, say it makes the AI behind El Parte.** You flagged it; now do it in the item.
+- **Money and AI agents** (BBVA, HSBC, brokers) is a good running theme. Bring it when something concrete happens to a customer or a price.
+- **To the threads, not to candidates:** Cuba, trades news, buyers of old family firms, long-dated news about one holding.
+- **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news. EchoStar is gone. Chart labels next to negative values: 12 characters at most (#10).
+- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), Guardian topic feeds, NBC business, and `https://www.bing.com/news/search?q=<terms>&format=rss`.
+- **Next nights:** what happened when Ukraine's truce ran out; whether Trump has signed; PSOE and Vox on the King's speech, only if it matters; the King's meetings (28–29); how the riders' strike went. Madrid and New York stay shut until Monday. Sunday can be longer: bring one `deep` piece.

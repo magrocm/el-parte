@@ -4,13 +4,13 @@
  "title": "Bitcoin meets the quantum computer",
  "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
  "minutes": 8,
- "version": 3,
- "updated": "2026-12-24T16:57:58Z",
+ "version": 4,
+ "updated": "2026-12-25T02:29:23Z",
  "steps": [
   {
    "t": "say",
    "h": "Brasa's cousin",
-   "md": "Brasa has a cousin made of glass. She's still small, and nobody knows when she'll be fully grown. She has one terrible gift: *show her a lock and she knows its key*.\n\nShe can't smash walls any faster than Brasa. She can't read minds. But one look at a public key, and she has the private one.\n\nHer real name is **quantum computer**. What should worry a dragon who keeps bitcoin?",
+   "md": "Brasa has a cousin made of glass. She's still small, and nobody knows when she'll be fully grown. She has one terrible gift: *show her a lock and she knows its key*.\n\nShe can hardly smash walls any faster than Brasa. She can't read minds. But one look at a public key, and she has the private one.\n\nHer real name is **quantum computer**. What should worry a dragon who keeps bitcoin?",
    "viz": "saga",
    "opts": {
     "scene": "twin"
@@ -59,13 +59,13 @@
   {
    "t": "say",
    "h": "Now look at your own",
-   "md": "Look at how your address starts:\n\n- ***bc1q***, ***1*** or ***3***: only the envelope shows, until your first payment out\n- ***bc1p***: the lock shows from the start\n- **On an exchange**: the exchange decides, so ask what it plans\n\nThere's no rush. She'd need about half a million physical qubits, by Google's 2026 estimate, and Google's own Willow chip has 105. Estimates have been falling, and nobody knows when she'll grow up.",
-   "deep": "How much is exposed? About 1.7 million bitcoin sit in very old payments with a visible key, many of them probably lost. With reused and *bc1p* addresses, estimates run to six or seven million, about a third of all coins."
+   "md": "Look at how your address starts:\n\n- ***bc1q***, ***1*** or ***3***: only the envelope shows, until your first payment out\n- ***bc1p***: the lock shows from the start\n- **On an exchange**: the exchange decides, so ask what it plans\n\nThe glass dragon isn't at the gate. Google's 2026 estimate is that she'd need nearly half a million physical qubits, and its own Willow chip has 105. Estimates have been falling, and nobody knows when she'll grow up.",
+   "deep": "How much is exposed? About 1.7 million bitcoin sit in very old payments with a visible key, many of them probably lost. With reused and *bc1p* addresses, one count (Glassnode's, as reported in late December 2026) finds about 5.6 million, 28% of all coins. A month earlier it was over seven million. Nobody has shown who moved the rest, or why."
   },
   {
    "t": "play",
    "h": "Freeze or leave?",
-   "md": "The repair exists on paper. New addresses, new signatures, and then the hard part: every owner has to *move their own coins*. In December 2026 it's still a draft, called BIP 360, and no new signature has been chosen.\n\nBut some owners never will move. They're dead, or they've lost the key. You have a vote.",
+   "md": "The repair exists on paper. New addresses, new signatures, and then the hard part: every owner has to *move their own coins*. In December 2026 the new address is a draft, BIP 360, and no new signature has been chosen. Nine developers have promised proposals by the end of January 2027.\n\nBut some owners never will move. They're dead, or they've lost the key. Freeze their coins for ever, or leave them for the first thief who can open them? You have a vote.",
    "viz": "freeze-vote",
    "goal": "Hear the best argument against both sides.",
    "hint": "Vote once, then vote the other way.",
@@ -105,7 +105,7 @@
  "recap": [
   "The quantum danger is to signatures, not to mining: Shor breaks public keys, Grover only halves a hash's exponent.",
   "Coins are exposed when their public key is visible for longer than the thief needs.",
-  "About 1.7 million bitcoin have been exposed from the start. Reused addresses add millions more.",
+  "About 1.7 million bitcoin sit in very old payments that show the key. Reused and *bc1p* addresses add millions more.",
   "The repair needs new addresses, new signatures, and every owner to move. In December 2026 it's still a draft."
  ],
  "sources": [
@@ -128,9 +128,23 @@
    "name": "NIST: Post-Quantum Cryptography",
    "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
    "what": "The new standards"
+  },
+  {
+   "name": "Bitcoin Magazine: Developers make post-quantum signatures top priority",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+   "what": "The December pledge, and its deadline"
+  },
+  {
+   "name": "shattered.io: Bitcoin quantum exposure falls",
+   "url": "https://shattered.io/bitcoin-quantum-exposed-supply-drops-1-73m-btc-record-glassnode-dec-24/",
+   "what": "How many coins show their key, late December 2026"
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-25",
+   "t": "Fresh numbers: far fewer coins now show their key, and nine developers have set themselves a deadline for the repair."
+  },
   {
    "d": "2026-12-24",
    "t": "Chapter seven: a heist. You play the glass dragon first and learn the rules by failing. It ends with a vote that has no right answer."

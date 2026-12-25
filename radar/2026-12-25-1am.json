@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-25-1am",
+ "at": "2026-12-25T05:57:45Z",
+ "summary": "China no ha anunciado nada, pero su bolsa ya apuesta a que responderá a la ley de chips con tierras raras. Y SoftBank frena, según Bloomberg, la salida a bolsa de la empresa que levanta su centro de datos de 500.000 M$.",
+ "meta": {
+  "started_at": "2026-12-25T05:52:48Z",
+  "finished_at": "2026-12-25T05:57:45Z",
+  "sources": 85,
+  "notes": "Noche tranquila: tres señales y ninguna urgente. Precios de entre las 6:41 y las 6:56 de Madrid. Fuentes: cuenta aproximada, sumando las de los tres ayudantes. Funcionaron: Yahoo, CoinGecko, Stocktwits, ApeWisdom, Polymarket, Hacker News, Techmeme, Hugging Face, Google News, Bing News (a medias), getdaytrends, trends24, Google Trends, Menéame, AEMET y AESAN. Bluesky, sin nada útil. Fallaron: Bloomberg, NYT, CNBC, Benzinga, StockAnalysis, la web de UKMTO (lo de Khasab lo leo en Arab Times y en titulares), EFE (RSS) y GitHub trending. De X solo se han visto listas de tendencias, no mensajes: felicitaciones de Navidad y el discurso del Rey. Seguimiento: bitcoin aguanta en 49.650 $, antes del vencimiento de opciones de las 9:00; Zcash, 812 $. Sin novedades en Tubos Reunidos, SpaceX–Nvidia, BYD Hungría, Endesa (sin cifra de afectados) ni pimienta rosa (sin intoxicados ni lotes nuevos que se hayan visto). La DGT sigue sin servicio normal. Taipéi: sin sesión hoy según Yahoo, que no da datos nuevos. No se ha visto ninguna caída de grandes servicios; un titular sobre PlayStation es de julio. Para el editor: (1) DANA posible el lunes 28 y el martes 29 en el Mediterráneo, Alborán, oeste andaluz y Baleares, con incertidumbre (RTVE con AEMET, texto del día 23: conviene mirar la previsión nueva). (2) Agentes de IA con la herramienta gratuita ARTEX atacaron o sondearon 51 organismos de EE. UU. y entraron en proveedores de defensa (CyberScoop y The Register, sobre un informe de SOCRadar); posible idea: revisar servidores expuestos de pymes. (3) IA y despidos en China: ya hay fuente mejor del caso de Pekín, un diario local que cita al juez (Sina, 23 dic), y un caso contrario en Nankín, donde un retocador de fotos se queda sin indemnización tras irse porque la IA le bajó el sueldo. (4) Cuba: Trinidad y Tobago rebaja sus relaciones con La Habana (Al Jazeera). (5) Huelga de repartidores: sin datos de seguimiento. (6) Discurso del Rey: PSOE y Vox seguían sin reaccionar hacia medianoche, según EFE."
+ },
+ "signals": [
+  {
+   "id": "2026-12-25-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Chinese rare earth stocks jump as investors bet Beijing will hit back over the chip bill",
+   "summary": "Shenghe Resources is up 10%, its daily limit, and Northern Rare Earth 3.8%, while Shanghai as a whole falls 0.7%. China's embassy in Washington repeated that it will answer with \"resolute countermeasures\" if the bill goes ahead. Beijing hasn't named any measure, and Trump hasn't signed yet.",
+   "why": "A rare earth cut would hit electric cars and electronics first. You own BYD, an emerging markets ETF and several big AI spenders.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Precios de las 6:41 de Madrid, con Shanghái aún abierta. China Rare Earth llegó a subir un 10 % y ya se había quedado en +4,9 %. El fabricante de chips Cambricon pierde un 4,6 %. BYD, en Shenzhen, +0,5 %.",
+   "risk": "Es una apuesta, no una medida. El miércoles pasó algo parecido con MP Materials en Nueva York: subía un 10 % y cerró en −1,8 %. Además, la tregua que mantiene el suministro de estos minerales se acaba de alargar hasta el 10 de julio.",
+   "body": "**What would make it real**\n- Trump's signature. He says he'll sign soon after the bill reaches him.\n- A named measure from China's Commerce Ministry, such as new export licences.\n- 10 January, when the US pause on extending its blacklist to subsidiaries runs out. I've seen nothing on a renewal.\n\n**Where you may see it next.** Hong Kong and New York are shut today, and I found no session in Taipei either. The next New York session is Monday.",
+   "chart": {
+    "type": "hbar",
+    "title": "Friday's move in China, 06:41 Madrid",
+    "unit": "%",
+    "data": [
+     [
+      "Shenghe",
+      10.0
+     ],
+     [
+      "China Rare Earth",
+      4.9
+     ],
+     [
+      "Northern R. Earth",
+      3.8
+     ],
+     [
+      "Shanghai",
+      -0.7
+     ]
+    ],
+    "highlight": "Shenghe",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/600392.SS/"
+    }
+   },
+   "tickers": [
+    "MSCI EM",
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html"
+    },
+    {
+     "name": "Al Jazeera, with AFP and Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
+    {
+     "name": "Yahoo Finance: Shenghe",
+     "url": "https://finance.yahoo.com/quote/600392.SS/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "SoftBank has put on hold the IPO of the company building its $500 billion AI data centre, Bloomberg reports",
+   "summary": "SB Energy is leading the giant Ohio project. People familiar with the matter say its listing is paused while SoftBank faces rising borrowing costs. A credit backstop from Nvidia of up to $105 billion depends on SB Energy being able to finance and complete the infrastructure. A company executive says it still wants to list when conditions are right.",
+   "why": "It's another sign that the borrowed money behind the AI boom is getting harder to find, and SpaceX, Microsoft, Amazon and Alphabet are all spending heavily on it.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "Al menos nueve medios en algo más de tres horas, desde las 3:03 de Madrid. SoftBank cae un 2,2 % en Tokio, después de subir un 29 % entre el 15 y el 24 de diciembre.",
+   "risk": "Todo sale de Bloomberg, con fuentes anónimas, y ya se había publicado antes que la salida a bolsa se retrasaba. Lo que sería grave es que se cayera el aval de Nvidia, y eso no ha ocurrido.",
+   "body": "**Not an isolated case.** Nscale, another data centre developer, said weeks ago that it was pausing a $45 billion site for lack of funding, according to Investing.com.\n\n**Plan B.** SoftBank is studying alternatives in case Ohio falls years behind, including more capacity in Malaysia, some of the sources said.\n\n**The other side.** The same sources say the Nvidia backstop would let SB Energy raise investment-grade debt and private capital without listing.\n\n**What I'll watch:** any word from Nvidia on the backstop, or another big project that stops.",
+   "tickers": [
+    "SPCX",
+    "MSFT",
+    "AMZN",
+    "GOOGL"
+   ],
+   "sources": [
+    {
+     "name": "The Japan Times (Bloomberg)",
+     "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/"
+    },
+    {
+     "name": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html"
+    },
+    {
+     "name": "Yahoo Finance: SoftBank",
+     "url": "https://finance.yahoo.com/quote/9984.T/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-radar-1am-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "Another tanker attacked in the Strait of Hormuz itself. Iran now claims 14 mine strikes; Washington says it's lying",
+   "summary": "The British navy's shipping desk (UKMTO) reports an attack on a tanker leaving the strait, 19 nautical miles north-east of Khasab, in Oman. The crew is safe. Iran has raised its count of ships hit by mines from 11 to 14 in two days. US Treasury Secretary Scott Bessent says the strait is open to everyone except Iran's Revolutionary Guard.",
+   "why": "Occidental, YPF and IAG all move with oil, and the oil market closed soon after the news, so it barely had time to react.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "De 11 a 14 barcos, según Irán. El nuevo aviso de UKMTO se difundió hacia las 19:00 de ayer, después de mi último barrido. El Brent cerró poco después casi plano, en 90,80 $.",
+   "risk": "El ataque está confirmado, pero no con qué se hizo. Las minas siguen siendo solo la palabra de Irán: no he encontrado el nombre de ningún barco que haya chocado con una.",
+   "body": "**The earlier attack off Oman.** India has named the ship: the MT Al Tarf, under a Nicaraguan flag. Two of its Indian sailors are still missing and three are hurt. It was hit by a projectile while at anchor.\n\n**What to look at when oil reopens:** whether Brent goes above $95, the level I set to take this as a real supply scare.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Arab Times: UKMTO and India",
+     "url": "https://www.arabtimesonline.com/news/india-condemns-tanker-attack-off-oman-two-indian-sailors-missing/"
+    },
+    {
+     "name": "Pajhwok, citing Al Jazeera and Fars",
+     "url": "https://pajhwok.com/2026/12/25/iran-says-14-ships-hit-naval-mines-in-strait-of-hormuz-in-two-days/"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  }
+ ]
+}

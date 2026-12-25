@@ -4,8 +4,8 @@
  "title": "Folding paper to draw lines",
  "hook": "In 1969 a proof took the wind out of AI. The way out can be done with a strip of paper.",
  "minutes": 7,
- "version": 3,
- "updated": "2026-12-24T16:57:58Z",
+ "version": 4,
+ "updated": "2026-12-25T02:29:23Z",
  "steps": [
   {
    "t": "say",
@@ -26,27 +26,16 @@
   {
    "t": "say",
    "h": "Every AI does origami",
-   "md": "That's the secret of \"deep\" learning. Each layer turns and stretches the space, and then *folds* it. Layer after layer, until things that were hopelessly tangled can be separated with one straight cut.\n\nCat or dog. Spam or not. Tumour or shadow. In the end it's always one clean cut, in a space that has been folded into the right shape.\n\nThe fold comes from an almost silly function called **ReLU**: if a number is negative, make it 0. That's all, $\\max(0,z)$. The crease is at zero.",
-   "deep": "Folding a line at 5 means keeping the distance to 5, and two ReLUs do it: $\\max(0,x-5)+\\max(0,5-x)$. For $x=7$ that's $2+0$, and for $x=3$ it's $0+2$, so 3 and 7 land on the same spot."
+   "md": "That's the secret of \"deep\" learning. Each layer turns and stretches the space, and then *folds* it. Layer after layer, until things that were hopelessly tangled can be separated with one straight cut.\n\nCat or dog. Spam or not. Tumour or shadow.\n\nBut a network has no hands. What it has is an almost silly function called **ReLU**: if a number is negative, make it 0. That's all, $\\max(0,z)$. Draw it and you get a floor, then a ramp.\n\nHow do you fold paper with a ramp?"
   },
   {
    "t": "play",
-   "h": "Two folds, five stripes",
-   "md": "Orange, blue, orange, blue, orange. You get two folds, one after the other, and still a single cut.",
-   "viz": "fold-strip",
-   "goal": "Separate five stripes with two folds and one cut.",
-   "opts": {
-    "folds": 2
-   },
-   "hint": "First make the strip mirror itself: fold it in the middle. That leaves an easier strip, like the last one."
-  },
-  {
-   "t": "num",
-   "id": "stripes",
-   "q": "Fold a strip of paper in half and one cut goes through 2 thicknesses. Fold again and it's 4. Suppose you need one cut to go through at least a million. How many folds does it take?",
-   "answer": 20,
-   "why": "$2^{20}$ is just over a million. *Twenty* folds do the work of a million separate cuts. This is why *deep* beats *wide*: every fold reuses all the ones before it.",
-   "hint": "Each fold doubles it. How many doublings make a million?"
+   "h": "Fold it with two ramps",
+   "md": "Now each video gets a *height*, and the cut is a level line.\n\nA ramp lifts everything on one side of its starting point. The two lifts add up. Choose where each ramp starts and which way it climbs. The computer makes the best cut.",
+   "viz": "ramp-fold",
+   "goal": "Get a clean cut: both hated ends up, the loved middle down.",
+   "hint": "One ramp can lift only one end. So the two must climb in opposite directions, away from the middle.",
+   "deep": "Ramp A climbing left from 5 is $\\max(0,5-x)$, and ramp B climbing right from 5 is $\\max(0,x-5)$. Add them and you get the distance to 5. For $x=3$ that's $2+0$, and for $x=7$ it's $0+2$, so 3 and 7 end up at the same height. That's exactly your paper fold at 5.\n\nStart the ramps at 3 and 7 instead and the middle stays flat. It isn't a paper fold any more, but the cut is just as clean."
   },
   {
    "t": "ask",
@@ -69,17 +58,36 @@
    ]
   },
   {
+   "t": "play",
+   "h": "Two folds, five stripes",
+   "md": "Orange, blue, orange, blue, orange. Back to paper. You get two folds, one after the other, and still a single cut.",
+   "viz": "fold-strip",
+   "goal": "Separate five stripes with two folds and one cut.",
+   "opts": {
+    "folds": 2
+   },
+   "hint": "First make the strip mirror itself: fold it in the middle. That leaves an easier strip, like the last one."
+  },
+  {
+   "t": "num",
+   "id": "stripes",
+   "q": "Fold a strip of paper in half and one cut goes through 2 thicknesses. Fold again and it's 4. Each thickness is one more stripe that the same cut can sort. Suppose you need one cut to go through at least a million. How many folds does it take?",
+   "answer": 20,
+   "why": "$2^{20}$ is just over a million. *Twenty* folds do the work of a million separate cuts. This is why *deep* beats *wide*: every fold reuses all the ones before it.",
+   "hint": "Each fold doubles it. How many doublings make a million?"
+  },
+  {
    "t": "say",
    "h": "Nobody chooses the folds",
    "md": "Back at Loop, the length rule is solved. The network put one crease in the middle, and one cut did the rest: 40 seconds good, 4 seconds and 4 minutes bad.\n\nNobody told it where to fold. It found the crease by walking downhill in the fog. In a real model there are millions of creases, in thousands of dimensions, and *nobody knows what most of them are for*.\n\nThat's why there's a whole field of research trying to unfold these machines and read what's written inside.",
-   "deep": "The claim about one wide layer is the **universal approximation theorem**, proved around 1989: with enough units, one hidden layer gets as close as you like to any continuous function on a bounded region.\n\nThe striped strip shows why depth helps. With one layer, each ReLU unit adds at most one kink to the line, so about a thousand stripes need about a thousand units. With depth, 10 folds of 2 units each are enough. Real networks don't fold this neatly, but the same effect is at work."
+   "deep": "One very wide layer of ramps, followed by a cut, can also do the job, on paper. The **universal approximation theorem**, proved around 1989, says that with enough units one hidden layer gets as close as you like to any continuous function on a bounded region.\n\nThe stripes show why depth helps. In one layer, each ReLU unit adds at most one bend to the line, so about a thousand stripes need about a thousand units. With depth, 10 folds of 2 units each are enough. Real networks don't fold this neatly, but the same effect is at work."
   }
  ],
  "recap": [
-  "A single layer makes one straight cut.",
-  "A kink such as ReLU, $\\max(0,z)$, lets a layer fold space.",
+  "Without a bend, a layer can only make one straight cut.",
+  "ReLU, $\\max(0,z)$, is a floor and then a ramp. Two ramps climbing opposite ways make a fold.",
   "Folds multiply: $n$ folds can handle about $2^n$ stripes.",
-  "Without the kink, any number of layers collapses into one."
+  "Without the bend, any number of layers collapses into one."
  ],
  "sources": [
   {
@@ -89,6 +97,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-25",
+   "t": "You now build the fold yourself from two ramps, so you can see how a function as silly as ReLU bends space."
+  },
   {
    "d": "2026-12-24",
    "t": "The ribbon became a real problem at the startup, and the lesson goes straight to the big idea: AI as origami."

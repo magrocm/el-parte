@@ -94,7 +94,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-13",
-   "updated": "2026-12-15",
+   "updated": "2026-12-25",
    "log": [
     {
      "d": "2026-12-13",
@@ -107,6 +107,10 @@
     {
      "d": "2026-12-15",
      "t": "Edición nº 3 (2026-12-15-ideas-1): plan de prueba de 90 días con una agencia (30–80 pisos), catálogo de 10 trabajos a precio cerrado (precio medio 91,5 € sin IVA, margen ≈36 €), técnico propio rentable a ≈2,2 trabajos/día (≈3 agencias). Primer paso: fontanero autónomo al 60 % y contrato piloto a 5 gestoras que subcontratan (tipo Engel & Völkers). Ojo: cotizaciones ≈13 % sin verificar en fuente primaria; horas y averías por piso son hipótesis."
+    },
+    {
+     "d": "2026-12-25",
+     "t": "Construida (2026-12-25-ideas-1): el hueco son grifos, cisternas y termos; la ficha de HomeServe (nov 2021) excluye grifos y cisternas (comprobado por el editor). Corrige las cuentas con el precio público de Leroy Merlin (89 € grifo, 155 € termo; solo vistos en el buscador): 73,6 € sin IVA, margen de 29 € y no 36 €, 2,7 trabajos al día para un técnico propio, unos 300 pisos (hipótesis: 2 averías por piso). Fuera la cuota mensual: Naturgy cobra 5,71 €. Prueba de enero: 12 facturas de 10 agencias y 10 trabajos. Parar si el 31 de enero menos de 3 agencias enseñan facturas o quedan menos de 25 € por trabajo."
     }
    ],
    "sources": [
@@ -189,6 +193,30 @@
     {
      "name": "OCU: el alquiler en Madrid (mayo 2026)",
      "url": "https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/2026/05/alquiler-madrid"
+    },
+    {
+     "name": "HomeServe / GES: ficha del seguro Home Fontanería Plus (PDF de nov. 2021)",
+     "url": "https://www.homeserve.es/-/media/homeservespain/files/ipid/ipid_9f_ges.pdf?la=es-es"
+    },
+    {
+     "name": "Vivara: gestión integral del alquiler, precios",
+     "url": "https://www.vivara.io/gestion-integral-alquiler"
+    },
+    {
+     "name": "Leroy Merlin: instalación de grifo (visto en el buscador)",
+     "url": "https://www.leroymerlin.es/servicios/instalacion-griferia/instalacion-de-grifo.html"
+    },
+    {
+     "name": "Leroy Merlin: instalación de termo de hasta 100 litros (visto en el buscador)",
+     "url": "https://www.leroymerlin.es/servicios/instalacion-termos-electricos/instalacion-de-termo-electrico-de-hasta-100-litros-vendido-por-leroy-merlin.html"
+    },
+    {
+     "name": "Rastreator: servicio de mantenimiento de Naturgy (visto en el buscador)",
+     "url": "https://www.rastreator.com/tarifas-energia/companias-electricas/naturgy/servicio-mantenimiento"
+    },
+    {
+     "name": "Expansión: el Racc compra Marthe Asistencia (del hilo de oficios)",
+     "url": "https://www.expansion.com/catalunya/2026/12/22/racc-refuerza-asistencia-carretera-compra-marthe.html"
     }
    ]
   },
@@ -633,6 +661,58 @@
     {
      "name": "Comunidad de Madrid, suelo no urbanizable",
      "url": "https://sede.comunidad.madrid/autorizaciones-licencias-permisos-carnes/proyectos-actuacion-especial"
+    }
+   ]
+  },
+  {
+   "id": "idea-0010",
+   "title": "Simulacro de herencia para quien guarda sus propios bitcoins",
+   "pitch": "Un kit digital en español para que tu familia pueda recuperar tus criptomonedas si mañana faltas, con un ensayo real usando 20 €. Incluye inventario sin claves, carta para los herederos, lista para el notario y un aviso anual de repaso. Nunca pedimos ni guardamos una clave. Los servicios con precio público que hemos encontrado son extranjeros, y el de Casa empieza en 250 dólares al año.",
+   "line": "inversores",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-25",
+   "updated": "2026-12-25",
+   "log": [
+    {
+     "d": "2026-12-25",
+     "t": "Primera exploración (2026-12-25-ideas-2). Casa cobra desde 250 $ al año con herencia incluida (comprobado). Mercado: el 0,6 % de los hogares tiene una parte sustancial de su patrimonio en cripto (Banco de España), unos 114.000 si hay 19 millones de hogares (hipótesis). Cuentas hipotéticas: 100 kits a 79 € y 25 llamadas a 149 € = 11.625 € al año. Límite: sin claves y sin recomendar carteras concretas (MiCA; lectura nuestra, que lo mire un abogado). Parar con menos de 5 preventas a desconocidos el 28 de febrero."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Casa: precios",
+     "url": "https://casa.io/pricing"
+    },
+    {
+     "name": "Banco de España: la tenencia de criptoactivos entre los hogares (sept. 2025)",
+     "url": "https://www.bde.es/wbe/es/publicaciones/analisis-economico-investigacion/boletin-economico/2025t3-articulo-06-la-tenencia-de-criptoactivos-entre-los-hogares-espanoles.html"
+    },
+    {
+     "name": "BOE / DOUE: Reglamento (UE) 2023/1114, MiCA, art. 3",
+     "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80808"
+    },
+    {
+     "name": "Material Bitcoin: plan de herencia Bitcoin en España",
+     "url": "https://materialbitcoin.com/blog/plan-herencia-bitcoin-espana"
+    },
+    {
+     "name": "KuCoin News: Kresus, 99,99 dólares al año (visto en el buscador)",
+     "url": "https://www.kucoin.com/news/flash/kresus-launches-99-99-year-inheritance-service-for-self-custody-wallets"
+    },
+    {
+     "name": "CB Insights: Mi Legado Digital (visto en el buscador)",
+     "url": "https://www.cbinsights.com/company/mi-legado-digital/alternatives-competitors"
+    },
+    {
+     "name": "El Referente: ficha de Heritae (visto en el buscador)",
+     "url": "https://elreferente.es/directorio/heritae"
+    },
+    {
+     "name": "Cuánto me cuesta: precio de un testamento (visto en el buscador)",
+     "url": "https://cuantomecuesta.com/es/testamento/"
     }
    ]
   }
