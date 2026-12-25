@@ -62,6 +62,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Aguanta: bitcoin en 49.650 $ y Zcash en 812 $ (793 ayer por la tarde). Sin propuesta formal nueva. Falta ver qué hace tras el vencimiento de opciones de hoy a las 9:00."
+    },
+    {
+     "at": "2026-12-25T17:42:46Z",
+     "t": "Pasa el vencimiento sin aguantar los 50.000 $: bitcoin tocó 50.650 $ hacia las 11:30 y vuelve a 49.340 $. Zcash baja a unos 798 $ (812 esta mañana). Sin propuesta formal nueva."
     }
    ],
    "verdict": null
@@ -95,6 +99,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Salta a la bolsa china: Shenghe +10 %, su tope diario; Northern Rare Earth +3,8 %, con Shanghái en −0,7 %. Pekín repite la amenaza sin concretar y Trump aún no ha firmado. Sigue siendo una apuesta: no la doy por cuajada hasta que haya una medida."
+    },
+    {
+     "at": "2026-12-25T17:42:46Z",
+     "t": "El Ministerio de Comercio chino se suma a la amenaza, sin nombrar medidas ni tierras raras. Las acciones aguantaron hasta el cierre: Shenghe +10 %, Northern Rare Earth +3,7 %, con Shanghái en −0,7 %. No he visto que Trump haya firmado."
     }
    ],
    "verdict": null
@@ -279,6 +287,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Irán sube la cuenta de 11 a 14 barcos y EE. UU. dice que miente. UKMTO confirma otro ataque a un petrolero, ahora dentro del estrecho, a 19 millas de Khasab, sin heridos y sin decir con qué. Minas, sin confirmar. El Brent, 90,80 $, no abre hoy."
+    },
+    {
+     "at": "2026-12-25T17:42:46Z",
+     "t": "Los ataques llegan al lado saudí: un proyectil incendia un petrolero a 66 millas de Jubail, según UKMTO, sin heridos ni autor conocido. Minas, sin confirmar. El Brent (90,80 $) no abre hoy: la prueba de los 95 $ queda para la próxima sesión."
     }
    ],
    "verdict": null
@@ -292,6 +304,36 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Solo Bloomberg, con fuentes anónimas; SoftBank, −2,2 % en Tokio. Cuaja si Nvidia retira o recorta su aval de 105.000 M$ o si se para otro gran proyecto; se apaga si SB Energy cierra financiación. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "iberia-ikea-datos",
+   "title": "Iberia e Ikea: datos de clientes robados",
+   "stage": "masivo",
+   "first_seen": "2026-12-25T17:42:46Z",
+   "log": [
+    {
+     "at": "2026-12-25T17:42:46Z",
+     "t": "Iberia, por su sistema de equipaje extraviado; Ikea, por su proveedor Yotpo. Sin cifra de afectados en España. Mirar si la dan, si aparecen estafas con esos datos y si IAG lo nota el lunes. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "pimienta-rosa-abrus",
+   "title": "Pimienta rosa: semillas tóxicas en decenas de productos",
+   "stage": "masivo",
+   "first_seen": "2026-12-24T17:45:18Z",
+   "log": [
+    {
+     "at": "2026-12-24T17:45:18Z",
+     "t": "Más de 80 productos retirados y ningún intoxicado conocido. Lo conté ayer, pero no abrí seguimiento."
+    },
+    {
+     "at": "2026-12-25T17:42:46Z",
+     "t": "Seis posibles afectados leves en Cataluña, sin confirmar, y una marca nueva de aceite picante. Cuaja si las pruebas los confirman; se apaga si salen negativas y no hay más casos. Cierre del seguimiento: 7 ene."
     }
    ],
    "verdict": null

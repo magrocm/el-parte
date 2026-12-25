@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-25-2pm",
+ "at": "2026-12-25T17:42:46Z",
+ "summary": "Si has perdido una maleta con Iberia o comprado en Ikea, desconfía de los mensajes que pidan pagos o datos: las dos avisan de robos de información. Y atacan otro petrolero en el Golfo, ahora frente a Arabia Saudí.",
+ "meta": {
+  "started_at": "2026-12-25T17:38:26Z",
+  "finished_at": "2026-12-25T17:42:46Z",
+  "sources": 95,
+  "notes": "Tres señales, ninguna urgente para la cartera; bolsas de Madrid y Nueva York cerradas. Precios de cripto de hacia las 18:40 de Madrid. Fuentes: cuenta aproximada, sumando las de los tres ayudantes. Funcionaron: Yahoo, Tencent y Sina, CoinGecko, Stocktwits, ApeWisdom, Polymarket, Hacker News, Techmeme, Hugging Face, Google News, Google Trends, Menéame, getdaytrends, trends24, AESAN y Meteoalarm. Bing News, a medias. Fallaron: INCIBE (página de error: sus alertas quedan sin mirar), los avisos de AEMET, CoinDesk, Hungary Today y Ainvest. GitHub trending, sin mirar. De X solo se han visto listas de tendencias, no mensajes. Seguimiento sin novedades: SpaceX–Nvidia, Endesa (sin cifra), Tubos Reunidos y DGT, que sigue sin servicio normal. No se ha confirmado ninguna caída de grandes servicios. Para el editor: (1) Finlandia dice que el objeto que derribó el miércoles era «muy probablemente» un misil de crucero ruso Kh-101 con explosivos; no ve ataque deliberado y ha convocado al embajador ruso (Yle; EFE en Infobae). Ya está en todos los grandes medios, por eso no es señal, pero es candidata clara para mañana. (2) Coinbase confirma que le robaron dinero propio por un fallo al procesar depósitos y que los fondos de clientes no están afectados; no da cifra, y analistas de la cadena calculan entre 80 y 86 M$ (The Hacker News, Cointelegraph). Interesa si Carlos usa Coinbase. (3) Amazon negocia dejar comprar en su tienda a los agentes de IA de Meta y OpenAI, según el FT con fuentes anónimas (leído en medios que lo citan). Posible idea: fichas de producto para vendedores españoles que un agente entienda. (4) Tregua en Ucrania: acaba hoy hacia las 22:01, sin prórroga anunciada (NBC). (5) DANA del 28 y 29: sigue siendo solo posible, según prensa que cita a AEMET. (6) Huelga de repartidores: CCOO habla de seguimiento amplio, sin cifra general (The Objective). (7) Titulares sin abrir: archivan la causa contra Barrabés en el caso Begoña Gómez. (8) Aduanas de Corea del Sur: datos de unos 860.000 viajeros expuestos, y sospecha de un ataque hecho con IA (TNW)."
+ },
+ "signals": [
+  {
+   "id": "2026-12-25-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Iberia e Ikea avisan de robos de datos de clientes: cuidado con los mensajes sobre maletas, pedidos o reembolsos",
+   "summary": "En Iberia entraron en el sistema de equipaje extraviado: nombres, teléfonos, correos, billetes y direcciones de entrega, pero no contraseñas ni tarjetas, según la aerolínea. En Ikea el fallo fue de Yotpo, el proveedor que gestiona las opiniones de productos, y afecta a pedidos de 2024 o anteriores. Ninguna da la cifra de afectados en España.",
+   "why": "Puedes ser cliente de las dos, y además tienes IAG, la dueña de Iberia.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Dos avisos en un día, tras los 83 avisos e informaciones de incidentes que Vozpópuli contó entre el 1 de noviembre y el 22 de diciembre. Lo de Iberia salta hacia las 16:00 y a las 18:30 ya lo llevaba más de una docena de medios. En Bélgica, la fuga de Ikea alcanza a unas 935.000 personas.",
+   "risk": "Iberia habla de un número «muy limitado» de clientes, así que para IAG parece más un golpe de imagen que de cuentas. Es su segunda filtración en 13 meses, y este año Protección de Datos ya la multó con 650.000 €. La bolsa de Madrid no abre hoy.",
+   "body": "**El engaño que hay que esperar.** Con el número de vuelo y el de la etiqueta de la maleta, alguien puede hacerse pasar por Iberia y pedirte un pago por la entrega, o tu tarjeta para «indemnizarte». Entra tú en la web oficial y no uses el enlace del mensaje.\n\n**Cuánto tardaron en avisar.** El ataque a Iberia fue el sábado 19 y los correos empezaron a salir en Nochebuena, según El Diario Vasco. Ikea supo lo suyo el 10 de diciembre.",
+   "chart": {
+    "type": "hbar",
+    "title": "Avisos de incidentes por sector, 1 nov – 22 dic",
+    "unit": "",
+    "data": [
+     [
+      "Administración",
+      13
+     ],
+     [
+      "Turismo",
+      11
+     ],
+     [
+      "Comercio",
+      10
+     ],
+     [
+      "Transporte",
+      8
+     ],
+     [
+      "Sanidad",
+      7
+     ],
+     [
+      "Finanzas",
+      6
+     ]
+    ],
+    "highlight": "Turismo",
+    "source": {
+     "name": "Vozpópuli, recuento propio",
+     "url": "https://www.vozpopuli.com/economia/mas-de-80-avisos-de-ciberataques-en-menos-de-dos-meses-exponen-las-grietas-digitales-de-espana.html"
+    }
+   },
+   "tickers": [
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "El Español: Iberia",
+     "url": "https://www.elespanol.com/invertia/empresas/turismo/20261225/iberia-sufre-ciberataque-sistema-gestion-equipaje-extraviado-comprometidos-datos-personales-clientes/1003744507477_0.html"
+    },
+    {
+     "name": "El Diario Vasco: fechas y multa",
+     "url": "https://www.diariovasco.com/economia/empresas/iberia-sufre-nuevo-ciberataque-admite-robo-datos-20261225162939-ntrc.html"
+    },
+    {
+     "name": "RTVE: Ikea",
+     "url": "https://www.rtve.es/noticias/20261225/ikea-ciberataque-datos-clientes/17374357.shtml"
+    },
+    {
+     "name": "El Nacional: Yotpo y Bélgica",
+     "url": "https://www.elnacional.cat/es/sociedad/ikea-alerta-ciberataque-expone-datos-sus-clientes-en-estado-a-quien-afecta-hay-hacer_1745169_102.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "The tanker attacks reach the Saudi side of the Gulf: a projectile sets one on fire off Jubail",
+   "summary": "The British navy's shipping desk (UKMTO) says an unknown projectile hit a tanker 66 nautical miles north-east of Jubail, a major Saudi industrial port. The fire is out and the crew is safe. The ship hasn't been named and nobody has claimed the attack.",
+   "why": "Occidental, YPF and IAG all move with oil, and today's news lands with the oil market shut, so any reaction is still to come.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Tercer día seguido con petroleros atacados: Irak el miércoles, Omán y Ormuz el jueves, y hoy cerca de Arabia Saudí (aviso recibido a las 13:30 de Madrid). El Brent cerró ayer en 90,80 $ y hoy no abre.",
+   "risk": "El ataque lo confirma UKMTO, que cita a un tercero; quién lo hizo, no se sabe. El petróleo apenas se movió con los ataques anteriores.",
+   "body": "**This week, according to Türkiye Today**\n- Wednesday: drones hit three tankers south of Basra and disrupted Iraq's oil exports.\n- Thursday: a tanker at anchor off Sohar, Oman, with two sailors missing.\n- Also this week: two gas carriers, one near Fujairah and one from Qatar.\n\n**Iran's threat.** Several headlines today, which I haven't opened, say Iran warns it could paralyse the region's oil and gas output for years if it is attacked again. Its claim that ships are hitting mines still has no independent confirmation.\n\n**What I'll watch:** whether Brent passes $95 when trading resumes.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Middle East Eye: UKMTO warning",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says"
+    },
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/unidentified-projectile-sets-tanker-ablaze-off-saudi-arabias-jubail-coast-3235250"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-radar-2pm-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "Pimienta rosa: seis posibles afectados leves en Cataluña, y otra marca de aceite picante retirada",
+   "summary": "El secretario de Salud Pública catalán dice que al menos seis personas tienen síntomas intestinales muy leves compatibles con las semillas tóxicas de Abrus. Falta confirmarlo con pruebas. La agencia de seguridad alimentaria (AESAN) añade a la lista el aceite «picantona» de Doña Tomasa.",
+   "why": "Ayer te avisé de mirar el lote y no constaba ningún intoxicado. Si te regalaron una cesta, repasa también los aceites picantes.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "De ningún caso conocido a seis posibles en dos días. La alerta va ya por más de 200 lotes de 79 productos, según El Nacional.",
+   "risk": "Los seis casos son provisionales y solo los he encontrado en El Nacional, que cita una entrevista en Catalunya Informació. La nueva marca sí la confirma AESAN.",
+   "body": "**Si ya lo has comido.** Los síntomas suelen tardar de uno a tres días: dolor de barriga, vómitos o diarrea. Con cualquiera de ellos, AESAN recomienda ir a un centro de salud.\n\n**Cómo es la semilla.** Dura, lisa, de 5 a 7 mm, rojo muy brillante y con una mancha negra en la base.",
+   "sources": [
+    {
+     "name": "AESAN: ampliación de la alerta",
+     "url": "https://www.aesan.gob.es/alertas/2026_97_amp"
+    },
+    {
+     "name": "El Nacional: los seis casos",
+     "url": "https://www.elnacional.cat/es/sociedad/semillas-abrus-ya-habrian-afectado-seis-personas-en-catalunya-todos-productos-senalados_1745151_102.html"
+    }
+   ]
+  }
+ ]
+}
