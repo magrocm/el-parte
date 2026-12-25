@@ -4,8 +4,8 @@
  "title": "Is AI breaking Bitcoin's locks?",
  "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
  "minutes": 8,
- "version": 3,
- "updated": "2026-12-24T16:57:58Z",
+ "version": 4,
+ "updated": "2026-12-25T02:29:23Z",
  "steps": [
   {
    "t": "say",
@@ -19,7 +19,7 @@
   {
    "t": "say",
    "h": "64 layers of armour",
-   "md": "SHA-256 is a mixer. It stirs your message 64 times, and each stir smears every change over all the bits.\n\nCryptographers attack it with fewer stirs on purpose: 20, 30, 38. It tells them how thick the armour is. So first: after how many stirs does it *look* perfect?"
+   "md": "SHA-256 turns any message into a short fingerprint, its *hash*. Inside, it's a mixer. It stirs your message 64 times, and each stir smears every change over all the bits.\n\nCryptographers attack it with fewer stirs on purpose: 20, 30, 38. It tells them how thick the armour is. So first: after how many stirs does it *look* perfect?"
   },
   {
    "t": "play",
@@ -35,17 +35,17 @@
   {
    "t": "say",
    "h": "Your eye gives up at 7. The apprentice doesn't.",
-   "md": "Attackers look for pairs of messages whose differences *cancel out* on the way through, like two people pushing a door from opposite sides. A pair with the same hash is called a **collision**.\n\nThey practise on thinner armour: the same mixer with fewer layers. After 12 years stuck at 31, the record jumped twice in 2026. The first real pair at 38 layers came in November, in work done mostly by AI agents.",
+   "md": "Attackers look for pairs of messages whose differences *cancel out* on the way through, like two people pushing a door from opposite sides. A pair with the same hash is called a **collision**.\n\nThey practise on thinner armour: the same mixer with fewer layers. After more than a decade stuck at 31, the record jumped twice in 2026. The first real pair at 38 layers, with the hash's normal starting point, came in November, in work done mostly by AI agents.",
    "viz": "sha-rounds",
    "opts": {
     "mode": "record"
    },
-   "deep": "The 31-step attack of 2013 held the record for over a decade. In 2026 a university team described one for 37 steps, and others followed with 38 on paper. November's paper is the first with a real pair at 38, which anyone can check on a laptop. It's a preprint, so experts haven't formally reviewed it. According to one careful reader, its first page calls the work \"predominantly AI-generated\", by Claude agents under the author's direction.\n\nFor honesty's sake: Claude, made by Anthropic, also writes these lessons."
+   "deep": "The 31-step attack of 2013 held the record for over a decade, and nobody produced a real pair for it until 2024. In 2026 a university team described one for 37 steps, and others followed with 38 on paper. November's paper is the first with a real pair at 38, which anyone can check on a laptop. It's a preprint, so experts haven't formally reviewed it. According to one careful reader, its first page calls the work \"predominantly AI-generated\", by Claude agents under the author's direction.\n\nFor honesty's sake: Claude, made by Anthropic, also writes these lessons."
   },
   {
    "t": "say",
    "h": "The wall at 39",
-   "md": "38 of 64. More than half. Is it nearly over?\n\nThe 38-layer attack costs about $2^{55}$ operations, a job for a few graphics cards. One estimate for 39 layers: about $2^{99}$. That's 18 million million times more, for *one* extra layer.\n\nThat's how armour works from the inside. It doesn't get a bit harder with each layer. It explodes.\n\n(These figures are from November 2026, and people are already pushing them down.)"
+   "md": "38 of 64. More than half. Is it nearly over?\n\nThe 38-layer attack costs about $2^{55}$ operations, a job for a few graphics cards. The best estimate for 39 layers is about $2^{99}$, and nobody has run it. That's more than ten million million times more, for *one* extra layer.\n\nThat's how armour works from the inside. It doesn't always get just a bit harder with the next layer. Here it exploded.\n\n(These figures are from November 2026, and people are already pushing them down.)"
   },
   {
    "t": "ask",
@@ -57,7 +57,7 @@
      "why": "For that they'd have to match a hash that *already exists*, made by someone else. That takes at least $2^{160}$ tries, one address at a time, and a pair of their own doesn't help."
     },
     {
-     "t": "Cheat a partner they build something with, but not take others' coins",
+     "t": "Swap a document they prepared in two versions, but not take others' coins",
      "why": "A pair helps only when the attacker prepares both messages in advance, for instance in a contract agreed between several people. Coins already in place and blocks already mined don't fall to it.",
      "ok": true
     },
@@ -70,8 +70,8 @@
   {
    "t": "say",
    "h": "The scale that may really be loose",
-   "md": "The apprentice taps once more, somewhere else, and it *does* sound different.\n\nIn December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet. No immediate danger, they said, and *no details*. Hints point to elliptic curves. That's the cave, the maths that Bitcoin signs with.\n\nSome experts believe the hint. Others don't. No practical attack on Bitcoin's curve is public.",
-   "deep": "On 2 December 2026 the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. On 5 December the two labs confirmed weaknesses \"in the underlying mathematics\" of some systems in use. The NSA's advice, as reported, tells organisations to find where they use most elliptic curves. Some read it as a hint that curves are weak *without a quantum computer*.\n\nTwo papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Until then, reports about Bitcoin's curve are inference, not evidence."
+   "md": "The apprentice taps once more, somewhere else, and it *does* sound different.\n\nIn December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet. No immediate threat, they said, and *no details*.\n\nThe *New York Times* then reported that it's elliptic curves. That's the cave, the kind of maths that Bitcoin signs with. Its sources put the price of an attack at hundreds of millions to billions of dollars, with no quantum computer.\n\nWhich curves? Nobody has said. No attack on Bitcoin's is public.",
+   "deep": "On 2 December 2026 the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. On 5 December the two labs confirmed weaknesses \"in the underlying mathematics\" of some systems in use. The NSA's advice, as reported, asks organisations to find where they use elliptic curves, or most of them. Some read it as a hint that curves are weak *without a quantum computer*.\n\nOn 7 and 9 December the *New York Times*, citing people who knew of a closed meeting, named elliptic curves and gave the price. I read this in other outlets' reports, not in the *Times* itself. They don't say whether the price is per key or paid once, and the labs haven't confirmed it in public.\n\nTwo papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Or a lab saying which curves it means. Until then, claims about Bitcoin's own curve are inference, not evidence."
   },
   {
    "t": "play",
@@ -84,7 +84,7 @@
   {
    "t": "say",
    "h": "Why the apprentice is good at this",
-   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. Bitcoin's developers are drafting some that rest on hashes alone."
+   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. In December nine Bitcoin developers made that their top priority, with drafts due by the end of January 2027."
   },
   {
    "t": "say",
@@ -100,7 +100,7 @@
  "recap": [
   "The full 64-step SHA-256 is unbroken. The record for a real pair is 38 steps.",
   "Making a pair is far easier than matching a hash that already exists, and only the second would open addresses.",
-  "In December 2026 two AI labs reported weaknesses in cryptography in use, without details. Reports point to elliptic curves, which Bitcoin signs with.",
+  "In December 2026 two AI labs reported weaknesses in cryptography in use, without details. The press says elliptic curves, the family Bitcoin signs with, at a cost of up to billions.",
   "No practical attack on Bitcoin's curve is public. Ask: real size, full version, actually run?"
  ],
  "sources": [
@@ -108,6 +108,11 @@
    "name": "Joint statement from Anthropic and OpenAI (5 December 2026)",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "what": "The announcement itself, in a few paragraphs"
+  },
+  {
+   "name": "Cointelegraph: Anthropic estimates cost of breaking elliptic curves",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+   "what": "What the New York Times reported, and what nobody has confirmed"
   },
   {
    "name": "Symbolic Software: The Post-Quantum Transition Is Now an Operational Priority",
@@ -133,9 +138,18 @@
    "name": "808bits: How close the new SHA-256 collision gets to breaking Bitcoin",
    "url": "https://808bits.com/articles/sha-256-38-step-collision-bitcoin/",
    "what": "A careful walk through what is at risk"
+  },
+  {
+   "name": "Porechna and others: A Collision Attack on 39-Step SHA-256 (preprint, 2026)",
+   "url": "https://arxiv.org/abs/2611.38903",
+   "what": "Where the 2^99 comes from. No collision has been found"
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-25",
+   "t": "The news moved: it now says what the press reported about elliptic curves, the price tag on an attack, and what nobody has confirmed."
+  },
   {
    "d": "2026-12-24",
    "t": "Chapter six: you're the armourer, and you stamp each headline harmless, watch or panic. The dates and agencies are folded away."

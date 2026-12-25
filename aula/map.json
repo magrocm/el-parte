@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:57:58Z",
+ "updated": "2026-12-25T02:29:23Z",
  "tracks": [
   {
    "id": "math",
@@ -210,9 +210,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 3,
-   "updated": "2026-12-24T16:57:58Z",
-   "change": "Chapter six: you're the armourer, and you stamp each headline harmless, watch or panic. The dates and agencies are folded away."
+   "version": 4,
+   "updated": "2026-12-25T02:29:23Z",
+   "change": "The news moved: it now says what the press reported about elliptic curves, the price tag on an attack, and what nobody has confirmed."
   },
   {
    "id": "crypto-bitcoin-pq",
@@ -225,9 +225,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 3,
-   "updated": "2026-12-24T16:57:58Z",
-   "change": "Chapter seven: a heist. You play the glass dragon first and learn the rules by failing. It ends with a vote that has no right answer."
+   "version": 4,
+   "updated": "2026-12-25T02:29:23Z",
+   "change": "Fresh numbers: far fewer coins now show their key, and nine developers have set themselves a deadline for the repair."
   },
   {
    "id": "crypto-zero",
@@ -305,9 +305,9 @@
    ],
    "lesson": true,
    "min": 7,
-   "version": 3,
-   "updated": "2026-12-24T16:57:58Z",
-   "change": "The ribbon became a real problem at the startup, and the lesson goes straight to the big idea: AI as origami."
+   "version": 4,
+   "updated": "2026-12-25T02:29:23Z",
+   "change": "You now build the fold yourself from two ramps, so you can see how a function as silly as ReLU bends space."
   },
   {
    "id": "nn-attention",
