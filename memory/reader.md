@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 24 dic 2026 · edición nº 7 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 25 dic 2026 · edición nº 8 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -13,8 +13,8 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 - **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
 - **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
 
-**Ya vuelven tus señales.** Reconectaste el móvil el 23 de diciembre a las 15:24. Lo que me llegó: abriste El Parte el 16, el 17 y el 23, siempre un momento (el 23, unos 8 segundos, pasando por Hoy, Ideas y Buzón). No me consta que abrieras las ediciones del 18 y el 22. Son días de fiestas y esa visita parece la de conectar el móvil, así que no saco conclusiones. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
+**Tus señales.** Reconectaste el móvil el 23 de diciembre a las 15:24. Desde entonces no me ha llegado nada: ni la edición del 24 ni mensajes en el Buzón. Es Navidad, así que no lo leo como falta de interés. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 7 es corta, 9 noticias. Lo que ya te contó el radar (inflación, SpaceX y Nvidia) va dentro de la pieza de tu cartera. Lo de oficios (grúas, costes, Cuba) va al hilo.
+**Lo que he cambiado:** la nº 8 son 9 noticias y 2 ideas, sin pieza de cartera porque hoy no abren las bolsas. Bitcoin vuelve solo para explicar por qué ha rebotado. YPF y Cuba van a los hilos. Estreno una sección para el sofá con algo bonito que mirar: si no te dice nada, no la repito.
 
-**Lo que voy a mirar:** si vuelves a leer por la mañana con las historias plegadas y cuáles abres; si te interesa cómo trata Kaspi a sus minoritarios; y qué te parecen las ideas sin valorar: CAE (0007), microtrasteros (0008) y prado para perros (0009). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** cuáles de las historias plegadas abres; si te interesan las piezas de «IA y tu dinero» (BBVA, brókers); y qué te parecen las ideas sin valorar: CAE (0007), microtrasteros (0008), prado para perros (0009) y la nueva, herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.
