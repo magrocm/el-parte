@@ -112,7 +112,13 @@ a line in `GAMES`, a check in `tools/check.js`.
   grids of letters. `game.js`: rules, upgrades (`UPS`), growth per barrio (`GROW`), camera, sound, screens, the bot.
 - Progress is only on Carlos's phone (`localStorage` `ep.agujero`). Keep the ids of things, upgrades and barrios, or he loses it.
 - `three.min.js` is three.js 0.187.0 (MIT), cut down with esbuild to the parts `game.js`, `things.js` and `city.js` import.
+- `things.js` and `three.min.js` are also used by Lombrices.
 - `tools/check.js` opens it, plays a round with the bot and checks the end screen. Opening it sends `tab` with `v: "juegos/agujero"`.
+
+`juegos/lombrices/` is **Lombrices**: a slither.io-style arena against bots. A worm that hits another's body bursts into
+matter that anyone can eat. `sim.js` has the rules, bots, skins (`SKINS`) and layers (`LAYERS`) and runs in node with no
+screen; `game.js` has the drawing, control, upgrades (`UPS`) and screens. Progress: `localStorage` `ep.lombrices`; keep
+the ids. In both games the thumb control's centre stays where he first touches: he asked for that.
 
 ## Formats
 

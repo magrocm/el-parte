@@ -1,5 +1,13 @@
 # Novedades de El Parte
 
+## 25 Dec 2026 · Lombrices, the second game
+
+- **A worm arena in the style of Slither.io**, against bots with names like «Hacienda» or «El Cuñado». Make them crash into your body: they burst into matter, and you grow by eating it.
+- **Four layers under the city**, from the garden to the rock. Being number 1 for ten seconds opens the next, with more, longer and smarter worms.
+- **Coins buy six upgrades and sixteen skins**, and there's an errand every day.
+- **When you die, El Parte publishes your death notice.** Or retire from the pause menu and keep your dignity.
+- It's in *Buzón y más* → *Juegos*, with the same control that stays where you touch.
+
 ## 25 Dec 2026 · You'll know if your reactions stop arriving
 
 - **The app tells you when it can't send.** Until now, if GitHub refused your key, the only sign was a line on a page you rarely open. Now Hoy and the Aula say so, and *Buzón y más* explains why. Nothing is lost: it waits on your phone, and the app tries again every time you open it.

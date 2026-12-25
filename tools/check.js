@@ -402,6 +402,7 @@ async function render() {
     await charts(page);
     await signals(browser, base);
     await game(browser, base);
+    await worms(browser, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
   await browser.close(); server.close();
@@ -445,6 +446,33 @@ async function signals(browser, base) {
     if (await p.evaluate(() => Sig.trouble())) errors.push("app: the warning stays after a good send");
   } catch (e) { errors.push("app signals: " + e.message.split("\n")[0]); }
   await ctx.close();
+}
+
+/* Lombrices: every layer runs, the control works, a crash leaves matter that feeds others, and the death notice opens */
+async function worms(browser, base) {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } }), bad = [];
+  if (!fs.existsSync(path.join(root, "juegos/lombrices/cover.jpg"))) bad.push("no cover.jpg");
+  p.on("pageerror", e => bad.push(e.message));
+  try {
+    await p.goto(new URL("juegos/lombrices/", base).href, { waitUntil: "domcontentloaded" });
+    await p.waitForSelector("body.ready, body.nogl", { state: "attached", timeout: 30000 });
+    if (await p.$("body.nogl")) warns.push("juegos/lombrices: no WebGL here, so the game wasn't tested");
+    else {
+      bad.push(...await p.evaluate(() => {
+        const A = Lombrices, out = []; A.manual(true);
+        for (let i = 0; i < A.LAYERS.length; i++) { A.begin(i, false); for (let k = 0; k < 200; k++) A.W.step(1 / 30); if (A.W.rank.length < A.LAYERS[i].bots / 2 || !(A.W.rank[0].m > 10)) out.push(A.LAYERS[i].id + ": the bots don't survive"); }
+        A.play(); const c = document.querySelector("#c"), ev = (t, x, y) => c.dispatchEvent(new PointerEvent(t, {pointerId: 1, pointerType: "touch", clientX: x, clientY: y}));
+        ev("pointerdown", 200, 600); ev("pointermove", 390, 600); const r = Math.cos(A.W.p.want); ev("pointermove", 170, 600); const l = Math.cos(A.W.p.want); ev("pointerup", 170, 600);
+        if (!(r > .99 && l < -.99)) out.push("the thumb control is off");
+        const w = A.W, me = w.p; me.m = 200; me.len = 80; A.step(.01); const n = w.fn; w.die(me, w.rank.find(x => x !== me)); if (w.fn < n + 20) out.push("a dead worm leaves no matter");
+        for (let k = 0; k < 120 && A.mode === "play"; k++) A.step(1 / 30); if (A.mode !== "end" || !document.querySelector("#card h1").textContent) out.push("the death notice didn't open");
+        A.draw(.03); if (!(A.save.coins > 0)) out.push("a round paid nothing"); return out;
+      }));
+      if (await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) > 1) bad.push("wider than the screen");
+    }
+  } catch (e) { bad.push(e.message.split("\n")[0]); }
+  for (const b of bad) errors.push("juegos/lombrices: " + b);
+  await p.close();
 }
 
 /* the game: every barrio builds, the bot plays a round, and the end screen and the city below open */

@@ -1179,6 +1179,8 @@ async function showArchive() {
 const GAMES = [
   {id:"agujero", name:"El Agujero", line:"Eres un agujero en la Puerta del Sol. Trágate Madrid, de las palomas al Bernabéu.", time:"Un minuto por partida",
    progress: () => { const s = LS.get("agujero", null); if (!s?.runs) return ""; const n = Object.values(s.best || {}).filter(b => b.goal).length; return `${s.runs} ${s.runs === 1 ? "partida" : "partidas"} · ${n} de 4 barrios conquistados`; }},
+  {id:"lombrices", name:"Lombrices", line:"Crece, corta el paso a los demás y cómete lo que quede de ellos. Hasta 27 rivales con muy malas ideas.", time:"De uno a cinco minutos por partida",
+   progress: () => { const s = LS.get("lombrices", null); if (!s?.runs) return ""; return `${s.runs} ${s.runs === 1 ? "partida" : "partidas"} · récord de ${Math.max(0, ...Object.values(s.best || {}).map(b => b.peak || 0)).toLocaleString("es-ES")} cm`; }},
 ];
 function showGames() {
   $("#v-juegos").innerHTML = `<a class="back" href="#buzon">‹ Buzón y más</a><header class="page-h" style="padding-top:8px"><h1>Juegos</h1><p>Para un minuto libre. Tu progreso se guarda en este móvil.</p></header>
