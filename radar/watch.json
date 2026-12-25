@@ -25,6 +25,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Nada nuevo para los accionistas. Titulares de hoy, sin abrir, dicen que el administrador aún ve posibles compradores para Amurrio. Siguen las fechas del 30 dic y el 7 ene."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin novedades esta noche. Siguen las fechas del 30 dic y el 7 ene."
     }
    ],
    "verdict": null
@@ -54,6 +58,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Vuelve a acelerar: bitcoin a 49.830 $ (47.760 esta mañana) y Zcash a 793 $ (724). Strategy, +7,5 %. Sin propuesta formal nueva ni causa clara. Mirar si aguanta los 50.000 $ tras el vencimiento de opciones de mañana a las 9:00."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Aguanta: bitcoin en 49.650 $ y Zcash en 812 $ (793 ayer por la tarde). Sin propuesta formal nueva. Falta ver qué hace tras el vencimiento de opciones de hoy a las 9:00."
     }
    ],
    "verdict": null
@@ -83,6 +91,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Trump dice a NBC que firmará la ley, y Pekín había prometido horas antes «contramedidas firmes». MP Materials, +2 %. Cuaja si China concreta una medida; mirar también si se renuevan los avisos que caducan hasta el 10 ene, aún sin publicar."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Salta a la bolsa china: Shenghe +10 %, su tope diario; Northern Rare Earth +3,8 %, con Shanghái en −0,7 %. Pekín repite la amenaza sin concretar y Trump aún no ha firmado. Sigue siendo una apuesta: no la doy por cuajada hasta que haya una medida."
     }
    ],
    "verdict": null
@@ -129,6 +141,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Taipéi cerró en 38.040 antes de que Trump dijera que firmará. TSMC en Nueva York, −0,3 %: sin susto por ahora. La prueba es la próxima sesión de Taipéi."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin sesión en Taipéi hoy, según Yahoo. La prueba pasa a la próxima."
     }
    ],
    "verdict": null
@@ -150,6 +166,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "La DGT amplía todos sus plazos desde el 22 dic hasta que vuelva el servicio: resuelto lo del descuento de multas. Siguen paradas matriculaciones y bajas, sin fecha. Robo de datos, sin confirmar. Cierre del seguimiento: 6 ene."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin novedades: sigue sin servicio normal y sin fecha. Robo de datos, sin confirmar."
     }
    ],
    "verdict": null
@@ -171,6 +191,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Ni confirmado ni desmentido. La acción, 155,18 $, +0,2 %."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Ni confirmado ni desmentido. Bolsa de EE. UU. cerrada."
     }
    ],
    "verdict": null
@@ -188,6 +212,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Más medios internacionales, sin hechos nuevos ni declaración de BYD que yo haya encontrado. La acción, +2,4 % en EE. UU."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin declaración de BYD que yo haya encontrado. La acción, +0,5 % en Shenzhen."
     }
    ],
    "verdict": null
@@ -205,6 +233,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Sin dato nuevo de Ornn: 2,58 $ la hora. No he visto a ninguna gran nube recortar precios. En contra: según un titular que cita a Stifel, algunos alquileres de chips Hopper se renuevan más caros."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin dato nuevo. En contra: otro índice, el de Silicon Data, seguía en 3,19 $ la hora el 18 dic, así que la bajada no se ve en todas las mediciones."
     }
    ],
    "verdict": null
@@ -222,6 +254,10 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Lo recogen muchos más medios. Endesa lo ha notificado a la AEPD; sigue sin cifra de afectados y sin estafas conocidas."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Sin novedades: ni cifra de afectados ni estafas conocidas."
     }
    ],
    "verdict": null
@@ -239,6 +275,23 @@
     {
      "at": "2026-12-24T17:45:18Z",
      "t": "Las minas siguen sin confirmar. Lo que sí confirma UKMTO es un petrolero alcanzado por un proyectil al norte de Sohar (Omán), con víctimas; India habla de dos desaparecidos. Brent, 90,73 $."
+    },
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Irán sube la cuenta de 11 a 14 barcos y EE. UU. dice que miente. UKMTO confirma otro ataque a un petrolero, ahora dentro del estrecho, a 19 millas de Khasab, sin heridos y sin decir con qué. Minas, sin confirmar. El Brent, 90,80 $, no abre hoy."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "softbank-dinero-ia",
+   "title": "SoftBank frena la salida a bolsa de SB Energy: el dinero para la IA se encarece",
+   "stage": "subiendo",
+   "first_seen": "2026-12-25T05:57:45Z",
+   "log": [
+    {
+     "at": "2026-12-25T05:57:45Z",
+     "t": "Solo Bloomberg, con fuentes anónimas; SoftBank, −2,2 % en Tokio. Cuaja si Nvidia retira o recorta su aval de 105.000 M$ o si se para otro gran proyecto; se apaga si SB Energy cierra financiación. Cierre del seguimiento: 8 ene."
     }
    ],
    "verdict": null
