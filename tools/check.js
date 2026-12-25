@@ -376,7 +376,7 @@ async function render() {
     if ((await page.$$(".tabbar a")).length > 5) errors.push("app: more than 5 tabs at the bottom");
     const brief = await page.$("#v-hoy .item.brief:not(.done)"); // a folded story opens and closes
     if (brief) { await brief.$eval(".tog", b => b.click()); if (!(await brief.evaluate(e => e.classList.contains("open")))) errors.push("app: a folded story doesn't open"); await brief.$eval(".tog", b => b.click()); }
-    for (const h of ["#ideas", "#hilos", "#archivo", "#buzon"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); await over(h); const sh = opt("--shot-" + h.slice(1)); if (sh) await page.screenshot({ path: sh, fullPage: true }); }
+    for (const h of ["#ideas", "#hilos", "#archivo", "#buzon", "#juegos"]) { await page.evaluate(x => location.hash = x, h); await page.waitForTimeout(300); await over(h); const sh = opt("--shot-" + h.slice(1)); if (sh) await page.screenshot({ path: sh, fullPage: true }); }
     for (const [k, idx, key] of [["radar", "radar/index.json", "scans"], ["cartera", "cartera/index.json", "notes"]]) {
       await page.evaluate(x => location.hash = x, "#" + k);
       await page.waitForFunction(x => document.querySelector(`#v-${x} .lede, #v-${x} .empty`), k, { timeout: 15000 });
@@ -407,14 +407,19 @@ async function render() {
 /* the game: every barrio builds, the bot plays a round, and the end screen and the city below open */
 async function game(browser, base) {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } }), bad = [];
+  if (!fs.existsSync(path.join(root, "juegos/agujero/cover.jpg"))) bad.push("no cover.jpg");
   p.on("pageerror", e => bad.push(e.message));
   try {
-    await p.goto(new URL("juego/", base).href, { waitUntil: "domcontentloaded" });
+    await p.goto(new URL("juegos/agujero/", base).href, { waitUntil: "domcontentloaded" });
     await p.waitForSelector("body.ready, body.nogl", { state: "attached", timeout: 30000 });
-    if (await p.$("body.nogl")) warns.push("juego: no WebGL here, so the game wasn't tested");
+    if (await p.$("body.nogl")) warns.push("juegos/agujero: no WebGL here, so the game wasn't tested");
     else {
       const r = await p.evaluate(() => {
         const A = Agujero, out = []; A.manual(true); A.hooks.quiet = true;
+        // the stick: its centre stays put, so after drifting far right, a finger just left of the start goes left
+        A.play(); const c = document.querySelector("#c"), ev = (t, x, y) => c.dispatchEvent(new PointerEvent(t, {pointerId: 1, clientX: x, clientY: y}));
+        ev("pointerdown", 200, 600); ev("pointermove", 380, 600); const right = A.input.x; ev("pointermove", 150, 600); const left = A.input.x; ev("pointerup", 150, 600);
+        if (!(right > .9 && left < -.9 && A.input.x === 0)) out.push("the thumb control is off");
         for (let i = 0; i < A.CITIES.length; i++) { A.setup(i, false); if (!A.G.goal) out.push(A.CITIES[i].id + " has no monument to swallow"); }
         A.play(); A.begin(); for (let i = 0; i < 3000 && !A.G.over; i++) { A.bot(1 / 30); A.step(1 / 30); }
         const n = A.G.n; if (!A.G.over || n < 30) out.push(`a round ended with only ${n} things swallowed`);
@@ -424,7 +429,7 @@ async function game(browser, base) {
       bad.push(...r); if (await p.evaluate(() => document.documentElement.scrollWidth - innerWidth) > 1) bad.push("wider than the screen");
     }
   } catch (e) { bad.push(e.message.split("\n")[0]); }
-  for (const b of bad) errors.push("juego: " + b);
+  for (const b of bad) errors.push("juegos/agujero: " + b);
   await p.close();
 }
 

@@ -174,7 +174,7 @@ function step(dt) {
   if (G.frenzy > 0) G.frenzy -= dt;
   if (G.comboT > 0 && G.slow <= 0) { G.comboT -= dt; if (G.comboT <= 0) { G.combo = 0; G.next = 50; } }
   // move and grow
-  const sp = (8.5 + 1.3 * G.R) * G.sp * (G.frenzy > 0 ? 1.3 : 1) * (G.attract ? .45 : 1), k = 1 - Math.exp(-11 * dt), go = G.over ? 0 : 1;
+  const sp = (8.5 + 1.3 * G.R) * G.sp * (G.frenzy > 0 ? 1.3 : 1) * (G.attract ? .45 : 1), k = 1 - Math.exp(-(G.attract ? 11 : input.x || input.z ? 24 : 34) * dt), go = G.over ? 0 : 1;
   G.vx += (input.x * sp * go - G.vx) * k; G.vz += (input.z * sp * go - G.vz) * k;
   const lx = G.W + 3 - G.R * .55, lz = G.D + 3 - G.R * .55; G.x = clamp(G.x + G.vx * dt, -lx, lx); G.z = clamp(G.z + G.vz * dt, -lz, lz);
   G.rt = Math.sqrt(G.R0 ** 2 + G.m); if (G.attract) G.rt = Math.min(G.rt, 6.6);
@@ -240,11 +240,11 @@ addEventListener("resize", resize);
 const camAt = new T.Vector3(); let camD = 40;
 function view(dt) {
   const half = G.attract ? 24 : 5.2 + G.R * 2.55, th = Math.tan(cam.fov * Math.PI / 360), want = Math.max(half / (th * Math.min(cam.aspect, 1)), half * 1.15 / th) * (cam.aspect > 1 ? .8 : 1) ;
-  const k = dt ? 1 - Math.exp(-3 * dt) : 1, f = dt ? 1 - Math.exp(-9 * dt) : 1; camD += (want - camD) * k;
+  const k = dt ? 1 - Math.exp(-3 * dt) : 1, f = dt ? 1 - Math.exp(-16 * dt) : 1; camD += (want - camD) * k;
   const lift = G.attract && cam.aspect < 1 ? camD * .3 : camD * .03;
-  camAt.x += (G.x + G.vx * .12 - camAt.x) * f; camAt.z += (G.z + G.vz * .12 - camAt.z) * f;
+  camAt.x += (G.x - camAt.x) * f; camAt.z += (G.z - camAt.z) * f;
   const sh = calm ? 0 : G.shake, t = G.t * 60, sx = Math.sin(t * .9) * sh * G.R * .07, sy = Math.cos(t * 1.3) * sh * G.R * .07; G.shake = Math.max(0, G.shake - dt * 2.6);
-  const a = 1.02; // how steeply we look down
+  const a = 1.02; // how steeply we look down (UPDOWN depends on it)
   cam.position.set(camAt.x + sx, camD * Math.sin(a), camAt.z + camD * Math.cos(a) + lift + sy); cam.lookAt(camAt.x + sx, 0, camAt.z + lift + sy);
   // sunlight follows, in steps, so shadows don't shimmer
   const S = 2 ** (Math.ceil(Math.log2(camD * .72) * 2) / 2), px = S * 2 / 2048 * 8, d = G.c.pal.dir, L = 140, c = sun.shadow.camera, tz = camAt.z - camD * .06;
@@ -290,21 +290,22 @@ function hud() {
   A.classList.toggle("on", show);
 }
 
-/* ---------- thumb control: drag anywhere ---------- */
-let anchor = null; const stick = $("#stick"), REACH = 52;
+/* ---------- thumb control: the centre stays where you first touch, however far the finger drifts ---------- */
+let anchor = null; const stick = $("#stick"), REACH = 46, DEAD = 5;
+const UPDOWN = 1 / Math.sin(1.02); // the camera looks down at an angle, which shortens up and down: this evens it out, so the hole goes exactly where the finger points
 function aim(x, y) {
-  let dx = x - anchor.x, dy = y - anchor.y; const d = Math.hypot(dx, dy); if (d > REACH) { anchor.x = x - dx / d * REACH; anchor.y = y - dy / d * REACH; dx = x - anchor.x; dy = y - anchor.y; }
-  const m = Math.min(1, d / REACH) ** .7, l = d || 1; if (d < 5) { input.x = input.z = 0; } else { input.x = dx / Math.min(l, REACH) * m; input.z = dy / Math.min(l, REACH) * m; const h = Math.hypot(input.x, input.z); if (h > 1) { input.x /= h; input.z /= h; } begin(); }
-  stick.style.transform = `translate(${anchor.x}px,${anchor.y}px)`; stick.firstElementChild.style.transform = `translate(${dx}px,${dy}px)`;
+  const dx = x - anchor.x, dy = y - anchor.y, d = Math.hypot(dx, dy), m = d < DEAD ? 0 : Math.min(1, (d - DEAD) / (REACH - DEAD)) ** .8, ux = d ? dx / d : 0, uy = d ? dy / d : 0, show = Math.min(d, REACH);
+  input.x = ux * m; input.z = uy * m * UPDOWN; if (m) begin();
+  stick.style.transform = `translate(${anchor.x}px,${anchor.y}px)`; stick.firstElementChild.style.transform = `translate(${ux * show}px,${uy * show}px)`;
 }
-canvas.addEventListener("pointerdown", e => { wakeAudio(); if (mode !== "play" || paused) return; anchor = {x: e.clientX, y: e.clientY, id: e.pointerId}; try { canvas.setPointerCapture(e.pointerId); } catch {} stick.classList.add("on"); aim(e.clientX, e.clientY); });
+canvas.addEventListener("pointerdown", e => { wakeAudio(); if (mode !== "play" || paused || anchor) return; anchor = {x: e.clientX, y: e.clientY, id: e.pointerId}; try { canvas.setPointerCapture(e.pointerId); } catch {} stick.classList.add("on"); aim(e.clientX, e.clientY); });
 canvas.addEventListener("pointermove", e => { if (mode === "below") return; if (anchor && anchor.id === e.pointerId) aim(e.clientX, e.clientY); });
 const lift = e => { if (anchor && (!e || anchor.id === e.pointerId)) { anchor = null; input.x = input.z = 0; stick.classList.remove("on"); } };
 canvas.addEventListener("pointerup", lift); canvas.addEventListener("pointercancel", lift);
 document.addEventListener("touchmove", e => { if (!e.target.closest(".scroll")) e.preventDefault(); }, {passive: false});
 document.addEventListener("gesturestart", e => e.preventDefault()); document.addEventListener("dblclick", e => e.preventDefault());
 const keys = {}; const KEYS = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1], a: [-1, 0], d: [1, 0], w: [0, -1], s: [0, 1]};
-function keyAim() { let x = 0, z = 0; for (const k in keys) if (keys[k]) { x += KEYS[k][0]; z += KEYS[k][1]; } const l = Math.hypot(x, z) || 1; input.x = x / l; input.z = z / l; if (x || z) begin(); }
+function keyAim() { let x = 0, z = 0; for (const k in keys) if (keys[k]) { x += KEYS[k][0]; z += KEYS[k][1]; } const l = Math.hypot(x, z) || 1; input.x = x / l; input.z = z / l * UPDOWN; if (x || z) begin(); }
 addEventListener("keydown", e => { if (e.key === "Escape" && mode === "play") return pause(!paused); if (mode !== "play" || !KEYS[e.key]) return; e.preventDefault(); keys[e.key] = 1; wakeAudio(); keyAim(); });
 addEventListener("keyup", e => { if (KEYS[e.key]) { keys[e.key] = 0; if (mode === "play") keyAim(); } });
 function begin() { if (!G.on && !G.attract) { G.on = true; $("#teach").classList.remove("on"); } }

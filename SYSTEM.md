@@ -76,7 +76,7 @@ aula/lessons/<id>.json   one lesson
 aula/visuals/<name>.js   interactive visuals, each run in a sandbox with aula/kit.js
 aula/learner.json        the teacher's model of Carlos as a learner, its picks and its log
 aula/aula.js, aula.css   the lesson player (katex/ draws the maths)
-juego/                   El Agujero, a 3D game on its own page (linked from Buzón y más). See "The game"
+juegos/<id>/             one game, on its own page (the app's Juegos page lists them). See "Games"
 threads/index.json       list of threads (long-running research on one topic)
 threads/<id>.md          one thread
 memory/reader.md         the editor's model of Carlos as a reader (shown in the app)
@@ -96,20 +96,23 @@ Five at most, and Carlos mostly reads **Hoy**, so what matters reaches him there
 - **Hoy**: the edition, plus the latest radar scan if it's newer than the edition, and one card from Cartera and Aula.
   Stories arrive folded (headline and two lines), except the first. So the title and the first sentence must work alone.
 - **Cartera**: the adviser's note over live charts. **Ideas**: the notebook and the threads. **Aula**.
-- **Buzón y más**: writing to the editor, the Archivo, Radar and Redacción pages, settings, connection, how it works.
+- **Buzón y más**: writing to the editor, the Archivo, Radar, Redacción and Juegos pages, settings, connection, how it works.
 
 New features go inside one of these, not in a new tab.
 
-## The game
+## Games
 
-`juego/` is **El Agujero**: you're a hole that swallows Madrid in rounds of a minute or so. It's a separate page, so
-nothing of it loads with the app, and it uses none of El Parte's data.
+**Juegos** (in Buzón y más) lists the games in `GAMES` in `index.html`. Each is a separate page in `juegos/<id>/` with a
+`cover.jpg` (1000×600), so nothing of it loads with the app, and it uses none of El Parte's data. To add one: its folder,
+a line in `GAMES`, a check in `tools/check.js`.
+
+`juegos/agujero/` is **El Agujero**: you're a hole that swallows Madrid in rounds of a minute or so.
 
 - `things.js`: the models, with how big the hole must be (`need`) and what each pays. `city.js`: the four barrios as
   grids of letters. `game.js`: rules, upgrades (`UPS`), growth per barrio (`GROW`), camera, sound, screens, the bot.
 - Progress is only on Carlos's phone (`localStorage` `ep.agujero`). Keep the ids of things, upgrades and barrios, or he loses it.
 - `three.min.js` is three.js 0.187.0 (MIT), cut down with esbuild to the parts `game.js`, `things.js` and `city.js` import.
-- `tools/check.js` opens it, plays a round with the bot and checks the end screen. Opening it sends `tab` with `v: "juego"`.
+- `tools/check.js` opens it, plays a round with the bot and checks the end screen. Opening it sends `tab` with `v: "juegos/agujero"`.
 
 ## Formats
 

@@ -281,6 +281,8 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 .fold[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
 .fold>summary small{display:block;font:500 13px/1.35 var(--sans);color:var(--muted);margin-top:2px}
 .fold>div{padding:2px 0 18px}
+.games{list-style:none;margin-top:18px;display:grid;gap:26px} .games a{display:block;text-decoration:none} .games img{display:block;width:100%;height:auto;border-radius:14px}
+.games h2{font-size:27px;line-height:1.1;font-weight:600;letter-spacing:-.02em;margin-top:13px} .games p{font-size:17px;line-height:1.4;color:var(--ink2);margin-top:5px} .games small{display:block;font:500 13px/1.35 var(--sans);color:var(--muted);margin:7px 0 13px} .games .btn{display:inline-block}
 .menu{list-style:none;margin-top:4px} .menu a{display:grid;grid-template-columns:24px 1fr auto;gap:14px;align-items:center;min-height:60px;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 .menu svg{width:23px;height:23px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .menu b{display:block;font-weight:600;font-size:18px;line-height:1.2} .menu small{display:block;font:500 13px/1.35 var(--sans);color:var(--muted);margin-top:2px} .menu a::after{content:'›';color:var(--muted);font-size:20px}
@@ -477,6 +479,7 @@ main{zoom:var(--zoom,1)}
   <section class="view" id="v-hilos" aria-label="Hilos"></section>
   <section class="view" id="v-redaccion" aria-label="Redacción"></section>
   <section class="view" id="v-archivo" aria-label="Archivo"></section>
+  <section class="view" id="v-juegos" aria-label="Juegos"></section>
   <section class="view" id="v-buzon" aria-label="Buzón"></section>
 </main>
 
@@ -1153,6 +1156,16 @@ async function showArchive() {
   } catch (e) { v.innerHTML = `<p class="empty">No se ha podido cargar el archivo.</p>`; }
 }
 
+/* ---------- Juegos: each game is its own page in juegos/<id>/, with a cover.jpg ---------- */
+const GAMES = [
+  {id:"agujero", name:"El Agujero", line:"Eres un agujero en la Puerta del Sol. Trágate Madrid, de las palomas al Bernabéu.", time:"Un minuto por partida",
+   progress: () => { const s = LS.get("agujero", null); if (!s?.runs) return ""; const n = Object.values(s.best || {}).filter(b => b.goal).length; return `${s.runs} ${s.runs === 1 ? "partida" : "partidas"} · ${n} de 4 barrios conquistados`; }},
+];
+function showGames() {
+  $("#v-juegos").innerHTML = `<a class="back" href="#buzon">‹ Buzón y más</a><header class="page-h" style="padding-top:8px"><h1>Juegos</h1><p>Para un minuto libre. Tu progreso se guarda en este móvil.</p></header>
+  <ul class="games">${GAMES.map(g => `<li><a href="juegos/${g.id}/" data-game="${g.id}"><img src="juegos/${g.id}/cover.jpg" alt="" width="1000" height="600"><h2>${esc(g.name)}</h2><p>${esc(g.line)}</p><small>${esc(g.progress() || g.time)}</small><span class="btn">${g.progress() ? "Seguir jugando" : "Jugar"}</span></a></li>`).join("")}</ul>`;
+}
+
 /* ---------- Buzón ---------- */
 const mailForm = () => `<form class="mail"><textarea placeholder="Una idea, un tema nuevo, «menos de esto», una pregunta…" aria-label="Mensaje al editor"></textarea>
     <div class="row"><button class="btn" type="submit">Enviar al editor</button><span class="hint">${GHT.token() ? "Se envía directamente." : "Se abrirá GitHub para enviarlo."}</span></div></form>`;
@@ -1167,7 +1180,7 @@ function showMailbox(arg) {
     <li><a href="#archivo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="4.5" rx="1"/><path d="M5 9v10.5h14V9M10 13h4"/></svg><span><b>Archivo</b><small>Las ediciones anteriores</small></span></a></li>
     <li><a href="#radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg><span><b>Radar</b><small>Lo que sigue, y si acierta</small></span></a></li>
     <li><a href="#redaccion"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.3"/><circle cx="5.2" cy="18.5" r="2.3"/><circle cx="18.8" cy="18.5" r="2.3"/><path d="M11 7l-4.8 9.3M13 7l4.8 9.3M7.6 18.5h8.8"/></svg><span><b>Redacción</b><small>Who makes your paper, when and how</small></span></a></li>
-    <li><a href="juego/" data-game><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="9" ry="5"/><path d="M8.5 11V4.5h7V11M10.8 7.5h2.4"/></svg><span><b>El Agujero</b><small>Un juego: trágate Madrid en un minuto</small></span></a></li>
+    <li><a href="#juegos"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11.5" rx="5.5"/><path d="M8 10.5v4.5M5.8 12.7h4.5"/><circle cx="15.2" cy="14" r=".9"/><circle cx="17.8" cy="11.5" r=".9"/></svg><span><b>Juegos</b><small>Para un minuto libre</small></span></a></li>
   </ul></section>
   <section class="block" lang="en"><h2 class="kicker rule">Settings</h2>
     <div class="set">Text size${seg("size", "Text size", LS.get("size", 1), [[1, "Normal"], [1.12, "Large"], [1.25, "Larger"]])}</div>
@@ -2045,7 +2058,7 @@ document.addEventListener("click", e => {
     Sig.add("answer", {id, v}); toast("Gracias. El editor lo verá esta noche.");
     return;
   }
-  if (e.target.closest("[data-game]")) Sig.add("tab", {v:"juego"}); // the page unloads next, which sends it
+  if (e.target.closest("[data-game]")) Sig.add("tab", {v:"juegos/" + e.target.closest("[data-game]").dataset.game}); // the page unloads next, which sends it
   if (e.target.id === "nameplate") { S.index = null; S.threads = null; S.ledger = null; S.radarIdx = null; S.notesIdx = null; S.market = null; freshAula(); route(true); dots(); }
 });
 document.addEventListener("submit", e => {
@@ -2071,8 +2084,8 @@ async function route(force) {
   const [v, arg] = h.split("/");
   if (S.at) (S.scroll ||= {})[S.at] = scrollY; // each tab remembers where he was
   document.body.classList.remove("inlesson");
-  const view = {hoy:"hoy", ed:"hoy", radar:"radar", cartera:"cartera", ideas:"ideas", aula:"aula", hilos:"hilos", redaccion:"redaccion", archivo:"archivo", buzon:"buzon"}[v] || "hoy";
-  const tab = v === "ed" || view === "radar" ? "hoy" : view === "hilos" ? "ideas" : view === "archivo" || view === "redaccion" ? "buzon" : view;
+  const view = {hoy:"hoy", ed:"hoy", radar:"radar", cartera:"cartera", ideas:"ideas", aula:"aula", hilos:"hilos", redaccion:"redaccion", archivo:"archivo", juegos:"juegos", buzon:"buzon"}[v] || "hoy";
+  const tab = v === "ed" || view === "radar" ? "hoy" : view === "hilos" ? "ideas" : view === "archivo" || view === "redaccion" || view === "juegos" ? "buzon" : view;
   Dwell.pause();
   $$(".view").forEach(x => x.classList.toggle("on", x.id === "v-" + view));
   $$(".tabbar a").forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
@@ -2082,7 +2095,7 @@ async function route(force) {
   scrollTo(0, y);
   await ({
     hoy: () => showEdition(v === "ed" ? arg : null, force !== undefined), radar: () => showRadar(arg), cartera: () => showCartera(arg), aula: () => showAula(arg),
-    ideas: showIdeas, hilos: () => showThreads(arg), archivo: showArchive, redaccion: showTeam, buzon: () => showMailbox(arg),
+    ideas: showIdeas, hilos: () => showThreads(arg), archivo: showArchive, juegos: showGames, redaccion: showTeam, buzon: () => showMailbox(arg),
   })[view]();
   if (y && S.at === h) scrollTo(0, y); // the page is as tall as it was only now
 }
