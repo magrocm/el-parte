@@ -299,6 +299,10 @@
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Irán suma cuatro petroleros solo el viernes, dos de ellos al oeste del estrecho, y avisa de que no se limitará a Ormuz. Sigue siendo solo su palabra. No he encontrado un ataque confirmado más reciente que el de Jubail."
+    },
+    {
+     "at": "2026-12-26T17:42:40Z",
+     "t": "Irán dice que arde otro petrolero tras chocar con una mina, el quinto en dos días según su cuenta. Sigue siendo solo su palabra: no he encontrado un ataque confirmado por UKMTO posterior al de Jubail, del viernes."
     }
    ],
    "verdict": null
@@ -357,12 +361,16 @@
   {
    "id": "huties-taiz-yanbu",
    "title": "Hutíes: cerco a Taiz y ataques a Yanbu, la salida saudí que evita Ormuz",
-   "stage": "subiendo",
+   "stage": "masivo",
    "first_seen": "2026-12-26T05:58:26Z",
    "log": [
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Toman la cumbre que domina Taiz (confirmado) y dicen haber alcanzado la refinería de Yanbu (sin confirmar). Brent, 90,80 $, sin reaccionar. Cuaja si cae Taiz, si Arabia Saudí confirma daños en Yanbu o si el Brent pasa de 95 $ por esto; se apaga si nada de eso ocurre. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2026-12-26T17:42:40Z",
+     "t": "Dos muertas y 24 heridos en Riad por los restos de un misil hutí (confirmado por Arabia Saudí). Medios afines a los hutíes dicen que rodean la ciudadela de Taiz, sin confirmar; Polymarket da un 92 % a que la ciudad caiga antes del 31 dic. Yanbu, sin confirmación saudí. Falta ver el Brent el lunes."
     }
    ],
    "verdict": null
@@ -379,6 +387,18 @@
     }
    ],
    "verdict": null
+  },
+  {
+   "id": "blackboard-apagado",
+   "title": "Blackboard: campus virtuales apagados en todo el mundo",
+   "stage": "subiendo",
+   "first_seen": "2026-12-26T17:42:40Z",
+   "log": [
+    {
+     "at": "2026-12-26T17:42:40Z",
+     "t": "Apagado por un incidente de seguridad desde las 10:47 de Madrid, sin fecha de vuelta. Los campus de Sevilla, Pablo de Olavide y Nebrija no abren. Cuaja si confirman robo de datos o sigue caído el lunes 28; se apaga si vuelve antes sin datos robados. Cierre del seguimiento: 2 ene."
+    }
+   ]
   }
  ]
 }

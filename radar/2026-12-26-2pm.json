@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-2pm",
+ "at": "2026-12-26T17:42:40Z",
+ "summary": "Blackboard, el campus virtual de cientos de universidades, está apagado en todo el mundo por un incidente de seguridad; en España no abren los de Sevilla, la Pablo de Olavide y Nebrija. Y la guerra de Yemen llega a Riad: dos muertas al caer los restos de un misil.",
+ "meta": {
+  "started_at": "2026-12-26T17:38:29Z",
+  "finished_at": "2026-12-26T17:42:40Z",
+  "sources": 110,
+  "notes": "Dos señales, ninguna urgente para la cartera; bolsas y petróleo cerrados hasta el lunes. Fuentes: cuenta aproximada, sumando las páginas y consultas de los tres ayudantes. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Menéame, Bluesky, Stocktwits, ApeWisdom, Polymarket, CoinGecko, Yahoo, Hacker News, Techmeme, Hugging Face, AESAN y Meteoalarm. Fallaron: INCIBE (rechaza la petición: sus alertas quedan sin mirar), la web de UKMTO (sin avisos legibles), GitHub trending (vacío) y, con error 403, SecurityWeek, Gulf News y The Hill. De X solo se han visto listas de tendencias, no mensajes. Corrección de esta mañana: en Menorca el aviso de Meteoalarm para el domingo es amarillo, no naranja; siguen en naranja el interior norte de Castellón, el prelitoral sur de Tarragona y el Ampurdán. Para el editor: (1) Cuba, ya en la edición de hoy. Lo nuevo: la FAA desvía por mar, hasta las 3:00 de Madrid, las llegadas internacionales a Miami por «operaciones especiales» sin explicar; sus avisos no mencionan Cuba (Latin Times). En Polymarket, un ataque de EE. UU. antes del 31 dic está en torno al 18 %, igual que esta mañana, tras rozar el 21 % de madrugada. Conviene mirar si se amplía el desvío. (2) Bagdad: la milicia proiraní Kataib Hezbolá avisa a los vecinos de que se alejen 250 metros de la embajada de EE. UU., e Irak despliega fuerzas (Al Jazeera). No he visto que haya habido ataque. (3) Yazio, la app de contar calorías: la prensa española recoge hoy la filtración de datos de 26,5 millones de usuarios, con peso, altura y facturas. No es nueva: avisó desde el 2 de diciembre y la cifra es del 18 (Tecnología Geek, Applicantes). (4) Zelenski advierte de un ataque ruso masivo inminente (Europa Press). (5) Repartidores: segunda huelga el 1 de enero, solo en titulares. (6) PP y Vox: el PSOE exige a Feijóo que aclare qué significa «remigración» (20 Minutos). (7) Posible tema de IA: un estudio en Science dice que los chatbots suelen abandonar un consejo médico seguro si el paciente insiste; visto en Techmeme y buscador, sin abrir el estudio. (8) Tubos Reunidos: un titular de hoy dice «sin oferta por Amurrio y Trapagaran», pero otras informaciones mantienen dos ofertas por Trapagaran; no lo doy por cambio. (9) El token MOVE sube un 35 % con un volumen disparado y sin noticia que lo explique: tiene pinta de subida inflada."
+ },
+ "signals": [
+  {
+   "id": "2026-12-26-radar-2pm-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Blackboard, the online campus used by hundreds of universities, is switched off worldwide over a security incident",
+   "summary": "The company took its learning platform offline this morning as a precaution and gives no return time. It hasn't said what happened or whether any data was taken. In Spain, the online campuses of the University of Seville, Pablo de Olavide and Nebrija weren't loading when I tried them at about 18:40.",
+   "why": "If you or someone at home studies or teaches on it, coursework and exam notes are out of reach just before January exams. Fake \"reset your password\" emails usually follow.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "De cero a caída mundial en un día: primer aviso a las 10:47 de Madrid. TechBag probó los campus de 33 universidades, de Perú a Australia, y no abría ninguno. Blackboard dice tener más de 980 instituciones clientes.",
+   "risk": "Que esté apagada no prueba que hayan robado datos: la apagó la propia empresa. A las 18:00 decía haber avanzado en la solución y prometía otra novedad antes de las 20:00, así que puede cambiar esta misma noche.",
+   "body": "**What to do.** Email any work that is due to your lecturer from your university account, and keep the message as proof of the time. Don't sign in or change your password from a link in an email: go through your university's own website.\n\n**How I checked Spain.** I opened the public address of the three campuses. All three run on Blackboard's servers and returned the same \"service unavailable\" error. I haven't found a statement from any of the three, and other Spanish universities may be affected.\n\n**What I'll watch:** whether Blackboard confirms stolen data, and when the campuses come back.",
+   "sources": [
+    {
+     "name": "Blackboard: status page",
+     "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+    },
+    {
+     "name": "TechBag: 33 universities checked",
+     "url": "https://www.thetechbag.com/blog/blackboard-offline-worldwide-security-incident"
+    },
+    {
+     "name": "RTBF: University of Liège",
+     "url": "https://www.rtbf.be/article/un-incident-de-securite-sur-la-plateforme-blackboard-impacte-les-etudiants-de-l-uliege-11834897"
+    },
+    {
+     "name": "Universidad de Sevilla: online campus",
+     "url": "https://ev.us.es"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Yemen's war reaches Riyadh: debris from a Houthi missile kills two women, and bets on Taiz falling jump",
+   "summary": "Saudi Arabia says it shot down a cruise missile over the capital region; the debris killed two women and injured 24 people. They are the first deaths in Riyadh from this conflict since October. In Yemen, pro-Houthi media say their fighters have surrounded the citadel in central Taiz, which nobody independent has confirmed.",
+   "why": "This morning it was a siege and an unproven claim. Now there are confirmed deaths in the Saudi capital, and oil, which moves Occidental, YPF and IAG, can't react until Monday.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "En Polymarket, que Taiz caiga antes del 31 de diciembre pasa del 38 % a las 13:00 de Madrid al 92 % a las 18:40. Es un mercado pequeño, con unos 95.000 $ negociados en un día.",
+   "risk": "Lo de Riad está confirmado; la caída de Taiz, no. Sigo sin ver confirmación saudí de daños en el puerto petrolero de Yanbu. El Brent cerró el jueves en 90,80 $.",
+   "body": "**Also today.** A drone hit a school sheltering displaced families in Taiz, killing seven civilians and wounding 60, according to the Yemeni government's military spokesman. Two medical workers confirmed the deaths to Reuters. The Houthis had not commented.\n\n**The Houthi version.** They say they were aiming at two power stations in Riyadh, according to The Jerusalem Post.\n\n**What I'll watch:** Brent when trading resumes, with $95 as the line that would tell me the market is worried.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "The National: Riyadh and Taiz",
+     "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/article-919401"
+    },
+    {
+     "name": "The Guardian: Taiz",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    },
+    {
+     "name": "Al-Khabar al-Yemeni (pro-Houthi)",
+     "url": "https://alkhabaralyemeni.net/2026/12/26/369089/"
+    },
+    {
+     "name": "Polymarket",
+     "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle"
+    }
+   ]
+  }
+ ]
+}
