@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:29:23Z",
+ "updated": "2026-12-26T02:27:58Z",
  "tracks": [
   {
    "id": "math",
@@ -210,9 +210,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 4,
-   "updated": "2026-12-25T02:29:23Z",
-   "change": "The news moved: it now says what the press reported about elliptic curves, the price tag on an attack, and what nobody has confirmed."
+   "version": 5,
+   "updated": "2026-12-26T02:27:58Z",
+   "change": "One line put right: the labs haven't named the curves, but a respected cryptographer passed on a name. Go deeper now has the case for Bitcoin moving fast."
   },
   {
    "id": "crypto-bitcoin-pq",

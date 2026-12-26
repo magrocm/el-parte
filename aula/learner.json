@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T02:29:23Z",
+ "updated": "2026-12-26T02:27:58Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": "rusty",
- "note": "Nothing new to read tonight: there are 26 lessons, and as far as I can see you haven't started one yet, so I worked on the ones you have.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news, and I've brought them up to date. *Folding paper to draw lines* has a new puzzle.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
+ "note": "No new lesson tonight: there are 26 to choose from. No Aula activity has reached me, so I can't tell which ones worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news. I checked both again tonight and put one line right in *Is AI breaking Bitcoin's locks?*\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
  "next": [
   {
    "id": "crypto-clock",
@@ -14,7 +14,7 @@
   },
   {
    "id": "crypto-ai",
-   "why": "You asked whether AI is breaking Bitcoin's hashes. The December news is now in. Tougher going if you skip the earlier chapters."
+   "why": "You asked whether AI is breaking Bitcoin's hashes. Checked against the news tonight. Tougher going if you skip the earlier chapters."
   }
  ],
  "lessons": {},
@@ -22,10 +22,14 @@
  "answers": [
   {
    "q": "Post-quantum security for Bitcoin, and how AI is breaking current hashes",
-   "a": "The full SHA-256 hash that Bitcoin uses is **unbroken**. What fell in November 2026 is a version cut to 38 of its 64 steps, in work done mostly by AI agents.\n\nThe bigger news is about *signatures*. In December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet, without saying which. The *New York Times* then reported that it's elliptic curves, the kind of maths Bitcoin signs with, and that an attack would cost hundreds of millions to billions of dollars. Nobody has said which curves, and no attack on Bitcoin's is public.\n\nQuantum computers threaten signatures too, not mining. Bitcoin's upgrade is still a draft, and nine developers have promised proposals by the end of January 2027. *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer* and *Locks for the quantum age* go through it step by step. This subject moves fast, so I'll keep them up to date."
+   "a": "The full SHA-256 hash that Bitcoin uses is **unbroken**. What fell in November 2026 is a version cut to 38 of its 64 steps, in work done mostly by AI agents.\n\nThe bigger news is about *signatures*. In December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet, without saying which. The *New York Times* then reported that it's elliptic curves, the kind of maths Bitcoin signs with, and that an attack would cost hundreds of millions to billions of dollars. The labs haven't said which curves. Bruce Schneier, a respected cryptographer, heard it was P-256, which is the same size as Bitcoin's. No attack on Bitcoin's own curve is public, but one of the people who maintain its signature code wants to leave it quickly.\n\nQuantum computers threaten signatures too, not mining. Bitcoin's upgrade is still a draft, and nine developers have promised proposals by the end of January 2027. *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer* and *Locks for the quantum age* go through it step by step. This subject moves fast, so I'll keep them up to date."
   }
  ],
  "log": [
+  {
+   "d": "2026-12-26",
+   "t": "Light run: no Aula signals since the 23rd, and nn-layers was improved last night, so no helpers and no rewrite. Checked the news behind crypto-ai and crypto-bitcoin-pq. One line in crypto-ai was wrong: it said nobody had named the curves, but Schneier wrote on 3 December that a source told him P-256. Fixed there and in the answer, with Ruffing's call to leave Bitcoin's curve added in Go deeper. Found no pair beyond 38 steps, and no public attack on Bitcoin's curve; crypto-bitcoin-pq is unchanged. The note no longer says he hasn't started, which we can't know. Next check: the end of January, or sooner if a lab names the curves."
+  },
   {
    "d": "2026-12-25",
    "t": "No Aula signals and all 26 lessons unread, so I wrote none. Rebuilt nn-layers: it claimed that ReLU folds space but never showed it, so there's a new visual, ramp-fold, where he makes the fold from two ramps (all 1,764 states checked by script). Re-checked the two lessons that follow the news: crypto-ai now has the reported price of an attack on elliptic curves and what nobody has confirmed; crypto-bitcoin-pq has the new count of exposed coins and the developers' January deadline. A checker found older slips in both, now fixed (the 31-step record, what was new about the 38-step pair, a rounded-up factor). The Times story is cited through other outlets: I couldn't open the original. Removed seven Python packages that an earlier run had left in aula/ by mistake. Next check of the news: the end of January, or sooner if a lab names the curves."
