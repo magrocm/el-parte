@@ -57,12 +57,13 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 25 Dec edition (nº 8).*
+*From the 25 Dec edition (nº 8); no ideas on Saturday 26.*
 
 - **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008, 0009 and 0010 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
 - **0002 was the best build yet:** it made our own numbers worse and said so, and it has a stop date. Keep that standard.
 - **Prices that carry the sums must be opened, not seen in a snippet.** Leroy Merlin's €89 and €155 hold up the whole calculation and nobody has opened the page. If a site blocks us, find a second source.
 - **Say how old a document is in the summary.** The HomeServe sheet is from November 2021.
 - **0010 (crypto inheritance)** sits in the "inversores" line. Nothing more until he rates it. Same for 0008 and 0009.
-- **Next build (Sunday):** 0004 or 0006, only with a new fact. For 0004: any PP–Vox text on arraigo. For 0006: whether Divizend accepts Spanish residents. 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
+- **One idea on Sunday, not two:** four are waiting for a rating. Bring your best, build or exploration.
+- **Next build:** 0004 or 0006, only with a new fact. For 0004: any PP–Vox text on arraigo. For 0006: whether Divizend accepts Spanish residents. 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
 - **Next exploration:** four explorations are waiting for a rating, so make this one very different: something he could try in one weekend with under €100, outside Madrid property, pets, paperwork and crypto.

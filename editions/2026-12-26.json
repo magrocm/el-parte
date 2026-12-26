@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-26",
+ "number": 9,
+ "meta": {
+  "started_at": "2026-12-26T03:44:44Z",
+  "finished_at": "2026-12-26T03:47:42Z",
+  "desk_candidates": 14,
+  "published": 8
+ },
+ "essential": [
+  "Tu cartera en 2026, contada en euros: Coca-Cola sube un 48 % y Strategy cae un 52 %. El dólar ha hecho buena parte del trabajo.",
+  "Rusia ataca Kiev con misiles una hora después de acabar la tregua, y Finlandia cree que derribó un misil de crucero ruso.",
+  "Si tu coche es de gasolina, llénalo antes del jueves por la noche: el día 1 sube unos 6 céntimos por litro."
+ ],
+ "editor_note": "Las bolsas vuelven el lunes, así que hoy toca balance: tu cartera del año, pasada a euros. Y al final, una cosa de dos minutos para probar en el móvil.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "49.470 $",
+   "change": "+0,6 % desde el jueves",
+   "asof": "sáb 26 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.574 $",
+   "change": "+0,9 % desde el jueves",
+   "asof": "sáb 26 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,556 $",
+   "change": "−0,6 % desde el jueves",
+   "asof": "sáb 26 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/DOT-USD/"
+  },
+  {
+   "label": "Strategy",
+   "value": "65,90 $",
+   "change": "+7,3 %",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/MSTR/"
+  },
+  {
+   "label": "BYD",
+   "value": "7,33 $",
+   "change": "+2,2 %",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/BYDDF/"
+  },
+  {
+   "label": "Domino's",
+   "value": "378,61 $",
+   "change": "+1,7 %",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/DPZ/"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.532,3",
+   "change": "+12,9 % en 2026",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.431",
+   "change": "+8,6 % en 2026",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "mercados",
+   "title": "Tu cartera",
+   "items": [
+    {
+     "id": "2026-12-26-mercados-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Your portfolio's 2026 in euros: Coca-Cola up 48%, Strategy down 52%, and the dollar did much of the work",
+     "summary": "The dollar gained about 10% against the euro this year, so your US shares did better for you than their charts show. In euros, Coca-Cola (+48%), Occidental (+41%) and Amazon (+31%) lead. Alphabet and Microsoft fell in dollars but end up +3% and +6%. Strategy (−52%), bitcoin (−38%) and BYD (−34%) trail. For comparison, the S&P 500 is up about 20% in euros and the IBEX 13%.",
+     "why": "Part of your year came from the currency, not the companies. If the dollar slips back, that part goes with it.",
+     "tags": [
+      "portfolio",
+      "2026",
+      "dollar"
+     ],
+     "sources": [
+      {
+       "name": "Yahoo Finance (closing prices, our calculation)",
+       "url": "https://finance.yahoo.com/quote/KO/history/"
+      },
+      {
+       "name": "Yahoo Finance: Strategy",
+       "url": "https://finance.yahoo.com/quote/MSTR/history/"
+      },
+      {
+       "name": "Yahoo Finance: euro/dollar",
+       "url": "https://finance.yahoo.com/quote/EURUSD=X/history/"
+      }
+     ],
+     "body": "**The same year, with and without the dollar**\n\n| | Own currency | In euros |\n|---|---|---|\n| Coca-Cola | +34.6% | +48% |\n| Occidental | +27.8% | +41% |\n| Amazon | +18.8% | +31% |\n| Kaspi | +14.9% | +26% |\n| IAG | +16.4% | +16% |\n| YPF | +4.5% | +15% |\n| Emerging markets (EEM) | +4.4% | +15% |\n| OHLA | +11.3% | +11% |\n| Microsoft | −3.5% | +6% |\n| Alphabet | −6.4% | +3% |\n| Howard Hughes | −7.3% | +2% |\n| Domino's | −9.2% | 0% |\n| Novo Nordisk | −22.2% | −14% |\n| Uber | −24.5% | −17% |\n| BYD | −39.9% | −34% |\n| Bitcoin | −43.5% | −38% |\n| Ethereum | −46.9% | −42% |\n| Strategy | −56.6% | −52% |\n| Polkadot | −68.9% | −66% |\n\n**How we did it.** Our own sums with Yahoo prices: last close of 2025 to 24 December (crypto, this morning), without dividends. The euro went from $1.175 to $1.067.\n\n**What it isn't.** We don't know when you bought or how much, so this is the shares' year, not your profit. EEM stands in for your emerging markets fund. SpaceX only listed in June, and Tubos Reunidos no longer trades.",
+     "chart": {
+      "type": "hbar",
+      "title": "Change in 2026, in euros",
+      "unit": "%",
+      "data": [
+       [
+        "Coca-Cola",
+        48.1
+       ],
+       [
+        "Occidental",
+        40.6
+       ],
+       [
+        "Amazon",
+        30.7
+       ],
+       [
+        "Kaspi",
+        26.4
+       ],
+       [
+        "IAG",
+        16.4
+       ],
+       [
+        "Microsoft",
+        6.2
+       ],
+       [
+        "Alphabet",
+        3.0
+       ],
+       [
+        "Novo",
+        -14.3
+       ],
+       [
+        "Uber",
+        -16.9
+       ],
+       [
+        "BYD",
+        -33.9
+       ],
+       [
+        "Bitcoin",
+        -38.0
+       ],
+       [
+        "Strategy",
+        -52.3
+       ]
+      ],
+      "source": {
+       "name": "Yahoo Finance prices, our calculation",
+       "url": "https://finance.yahoo.com/quote/KO/history/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "id": "2026-12-26-mundo-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Russia hits Kyiv with missiles about an hour after the Christmas truce runs out; at least 11 hurt",
+     "summary": "The 48-hour truce ended at 22:01 Madrid time last night. Explosions began in Kyiv about an hour later, with a second round at 01:15. A five-storey residential building was damaged, and a strike on infrastructure disrupted water supplies on the city's left bank and part of the right. Moscow had refused to extend the pause. Two more 48-hour truces are due to start on 30 December and 5 January.",
+     "why": "Large-scale attacks did drop for two days, though each side accused the other of violations. It worked as a pause, not as a step towards peace.",
+     "tags": [
+      "Ukraine",
+      "Russia"
+     ],
+     "sources": [
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+      },
+      {
+       "name": "ABC News (Australia)",
+       "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      }
+     ],
+     "body": "**Still developing.** The injury count is from Kyiv's military administration, as of 03:39 Madrid time, and may have changed since."
+    },
+    {
+     "id": "2026-12-26-mundo-2",
+     "lang": "en",
+     "kind": "news",
+     "title": "Finland says it probably shot down an armed Russian cruise missile, then reports another airspace violation",
+     "summary": "President Alexander Stubb said on Friday that the object Finnish jets brought down on Wednesday was \"highly likely\" a Kh-101, which can carry a 450 kg warhead. It spent about 35 minutes in Finnish airspace; nobody was hurt. Hours after he spoke, Finland reported a suspected violation by a Russian military plane over the Gulf of Finland. Stubb sees no sign of a deliberate attack, but says \"the risk of unintended escalation is real\". NATO says it will keep strengthening its eastern defences.",
+     "why": "Finland is in NATO and the EU. If confirmed, it would be the first Russian cruise missile shot down in the Nordic-Baltic region during this war.",
+     "tags": [
+      "Finland",
+      "NATO",
+      "Russia"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+      },
+      {
+       "name": "The Guardian: NATO's reaction",
+       "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+      },
+      {
+       "name": "The Guardian: the second violation",
+       "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-mundo-4",
+     "lang": "en",
+     "kind": "news",
+     "title": "Cuba: a US Navy ship is filmed 12 km off the coast, and Trinidad and Tobago pulls out its diplomats",
+     "summary": "Reuters verified a video, shot on Thursday from a cruise ship, of the USS Hershel \"Woody\" Williams, a floating base for helicopters and special operations. That night Trinidad and Tobago withdrew its diplomats from Havana, though it keeps consular relations. Trump says he will decide in the \"next couple of weeks\" whether military action is needed. Cuba's UN ambassador told CBS the country is prepared and that an attack would break international law.",
+     "why": "If it happens it will be one of the big stories of the winter, and it touches your idea of bringing tradespeople from Cuba.",
+     "tags": [
+      "Cuba",
+      "United States",
+      "oficios"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera, with Reuters",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "2026-12-26-espana-1",
+     "lang": "es",
+     "kind": "news",
+     "title": "Antes de fin de año, llena el depósito: la gasolina sube unos 6 céntimos el día 1, y el billete de Metro será siempre de 1,50 €",
+     "summary": "La rebaja de la gasolina baja de 20 a 15 céntimos por litro: con el IVA, unos 6 céntimos más. La del gasóleo sigue en 20. Las dos acaban el 31 de enero, y lo que venga después lo decidirá el próximo Gobierno. En el Metro de Madrid, el billete sencillo de la zona A deja de encarecerse con la distancia: 1,50 € para cualquier trayecto, cuando hoy llega a 2 €. El abono de esa zona sigue en 32,70 €.",
+     "why": "Si tu coche es de gasolina, llenarlo antes del jueves por la noche te ahorra unos 3 €. Y está en su precio más bajo de 2026.",
+     "tags": [
+      "bolsillo",
+      "1 de enero",
+      "Madrid"
+     ],
+     "sources": [
+      {
+       "name": "El Independiente: gasolina",
+       "url": "https://www.elindependiente.com/economia/2026/12/24/gasolina-precio-mas-bajo-navidad-subira-enero/"
+      },
+      {
+       "name": "Madrid Secreto: transporte",
+       "url": "https://madridsecreto.co/precios-abono-metro-madrid-2027/"
+      },
+      {
+       "name": "Europa Press: carburantes",
+       "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
+      }
+     ],
+     "body": "**Pagando con tarjeta o móvil en el torno,** el viaje suelto ya cuesta 1,50 € desde junio.\n\n**El ahorro** es cálculo nuestro: 6 céntimos por un depósito de 55 litros.\n\n**Lo demás del 1 de enero** (pensiones, salario mínimo, autónomos) te lo contamos el martes 22 y no ha cambiado."
+    },
+    {
+     "id": "2026-12-26-espana-2",
+     "lang": "es",
+     "kind": "news",
+     "title": "El Rey recibe a los partidos el lunes y el martes: Abascal, Armengol por el PSOE y, al final, Feijóo",
+     "summary": "El lunes 28 pasan por la Zarzuela UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. El martes 29 van Santiago Abascal (10:00), Francina Armengol (11:00), que dirige la gestora del PSOE y acude porque Pedro Sánchez no tiene escaño, y Alberto Núñez Feijóo (12:00). Después, el Rey propondrá candidato. Feijóo sitúa el debate en la semana del 11 de enero.",
+     "why": "Feijóo cuenta con el apoyo de Vox, pero no hemos encontrado un programa común publicado: ahí está lo que te afectará en vivienda, impuestos e inmigración.",
+     "tags": [
+      "política",
+      "investidura",
+      "Rey"
+     ],
+     "sources": [
+      {
+       "name": "20minutos",
+       "url": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html"
+      },
+      {
+       "name": "Europa Press: quién no va",
+       "url": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA y cosas que probar",
+   "items": [
+    {
+     "id": "2026-12-26-ia-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Amazon lets an outside AI assistant recommend its products, but you still have to pay on Amazon",
+     "summary": "Since 21 December, Instinct, a start-up's assistant, can suggest Amazon products to US users in a chat; they finish the purchase on Amazon. The Financial Times, as cited by other outlets, says Amazon is also talking to Meta and OpenAI, with no deal yet. What it is protecting is advertising: $78 billion in the twelve months to September. Walmart has gone further and lets Meta's agent complete the purchase inside the chat.",
+     "why": "If an assistant chooses for the buyer, nobody sees the sponsored results, and that is a big business for Amazon and for Alphabet, both in your portfolio.",
+     "tags": [
+      "AI agents",
+      "Amazon",
+      "advertising"
+     ],
+     "sources": [
+      {
+       "name": "CTOL Digital",
+       "url": "https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+      },
+      {
+       "name": "Digital Trends",
+       "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+      }
+     ],
+     "body": "**It's early.** Dagens, citing Bain, puts purchases made by AI agents at 0.4% of online transactions. We haven't seen Bain's own figure.\n\n**What we couldn't read.** The Financial Times story is behind a paywall, so this comes from outlets that cite it.",
+     "chart": {
+      "type": "bar",
+      "title": "Amazon's advertising revenue, $ billion",
+      "unit": "",
+      "data": [
+       [
+        "2023",
+        46.9
+       ],
+       [
+        "2024",
+        56.2
+       ],
+       [
+        "2025",
+        68.6
+       ],
+       [
+        "To Sep 26",
+        78
+       ]
+      ],
+      "highlight": "To Sep 26",
+      "source": {
+       "name": "CTOL Digital",
+       "url": "https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+      }
+     }
+    },
+    {
+     "id": "2026-12-26-ia-2",
+     "lang": "en",
+     "kind": "news",
+     "title": "A free font that shows you how English is pronounced as you type",
+     "summary": "Say Sans adds small hints above the letters: red for the sound, grey for silent letters, bold for the stress. Type a sentence on its page and it works at once; try \"Though the choir thought Wednesday was tough\". It covers American English only, and leaves a word plain when it can't tell which pronunciation is right. You can also install it on a computer, though its author hasn't tested it on Windows or in Word.",
+     "why": "It takes two minutes on your phone, and it helps with the words that trip up Spanish speakers.",
+     "tags": [
+      "English",
+      "to try"
+     ],
+     "sources": [
+      {
+       "name": "Say Sans",
+       "url": "https://adam.am/saysans/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Tubos Reunidos: el juez pone los 150 M€ que debe al Estado casi al final de la cola, solo por delante de los accionistas. Irán amenaza los centros de datos del Golfo, y el euríbor cierra el año en torno al 3,33 %."
+  },
+  {
+   "id": "oficios-madrid",
+   "title": "Oficios en Madrid: falta de mano de obra",
+   "update": "Cuba se complica más: un buque de EE. UU. cerca de la costa y un país vecino que retira a sus diplomáticos."
+  }
+ ]
+}

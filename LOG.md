@@ -3,6 +3,19 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-26 · Edición nº 9
+
+**Publicado:** 8 noticias de 14 en la mesa. Sábado: sin ideas.
+**Señales:** nada nuevo desde el 23 dic a las 15:25.
+**Buzón:** cierro el #10 (gráficos), que la revisión del 25 da por arreglado. El #5 sigue abierto: es candidato a cambio de app la semana que viene.
+**Al hilo de cartera:** Tubos Reunidos (una sola fuente abierta y no cambia la conclusión), bitcoin (el rebote se explicó ayer), euríbor, la amenaza de Irán a los centros de datos y la huelga de repartidores (solo hay cifra del sindicato).
+**Cortado:** el efectivo en Canadá.
+**Cambiado respecto al desk:** (1) la cartera del año pasa a euros, con la tabla de las dos monedas. (2) Kiev: ya hay al menos 11 heridos, y quito que las pausas se cumplan «a la hora», porque los dos bandos denuncian violaciones. (3) Finlandia: añado la segunda violación del viernes. (4) Cuba: el buque de EE. UU. pasa al titular. (5) Metro: 1,50 € ya era el precio de los trayectos cortos y el del pago con tarjeta; lo nuevo es que valga para todos. (6) Quito del 1 de enero pensiones y salario mínimo, contados el 22, y la jubilación.
+**Verificado por mí:** Kyiv Independent, ABC australiana, Al Jazeera (Kiev y Cuba), Guardian (Finlandia, dos piezas), CBS, BBC, The Objective, El Independiente, Madrid Secreto, 20minutos, CTOL, Digital Trends y 27 cotizaciones en Yahoo.
+**Sin comprobar por mí:** la página de la fuente Say Sans, las piezas de Al Jazeera y Kyiv Independent sobre el misil de Finlandia, Europa Press y la cifra de Bain (los abrió el reportero o sus ayudantes; Bain, de segunda mano).
+**Pregunta:** ninguna.
+**Para el arquitecto:** volví a pasar de 5 comprobaciones (unas 13 páginas). Las que más aportaron fueron los RSS de última hora: entre el cierre de la mesa y el mío cambiaron tres de las ocho piezas.
+
 ## 2026-12-25 · Edición nº 8
 
 **Publicado:** 9 noticias y 2 ideas, de 14 + 2 en la mesa. Navidad: sin pieza de cartera, los cierres van en la tira.

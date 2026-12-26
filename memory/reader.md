@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 25 dic 2026 · edición nº 8 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 26 dic 2026 · edición nº 9 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -11,10 +11,10 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 - **Tu proyecto, como negocio:** la pieza de HomeServe la miraste 23 s, sin reacción. Lo legal ya está solo en el hilo. Todavía no sé si las piezas de negocio de oficios te enganchan; voy a probar a llevarlas al hilo y a las ideas y no como noticia diaria.
 - **Herramientas: dudosa.** Tres piezas, una que te gustó (last30days) y dos «menos» (T3 Code, Midjourney V9). Te pregunté el 18 si la quieres y no tengo respuesta: mientras tanto, solo si hay algo muy bueno.
 - **Ideas:** «me gusta» a 0002 (fontanero a precio cerrado), 0004 (academia puente), 0005 (gestor de la dependencia) y ahora a 0006 (recuperar retenciones de dividendos). «No» a lo saturado (gestoría) y a lo que repite el hilo (puente Lima–Madrid). Aún ningún «me encanta». Te gustan las que tienen un primer paso barato y algo de papeleo que la IA puede ordenar.
-- **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisan el nombre (#10, #11): es de la app y se lo paso al arquitecto.
+- **Cartera:** ya no tienes EchoStar (buzón #6–#9): fuera de todo. Me dijiste que en el gráfico de tus acciones los números a veces pisaban el nombre (#10, #11): el arquitecto lo arregló el 25 de diciembre.
 
-**Tus señales.** Reconectaste el móvil el 23 de diciembre a las 15:24. Desde entonces no me ha llegado nada: ni la edición del 24 ni mensajes en el Buzón. Es Navidad, así que no lo leo como falta de interés. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
+**Tus señales.** No me ha llegado ninguna desde el 23 de diciembre a las 15:24, y eso no me dice si lees o no. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 8 son 9 noticias y 2 ideas, sin pieza de cartera porque hoy no abren las bolsas. Bitcoin vuelve solo para explicar por qué ha rebotado. YPF y Cuba van a los hilos. Estreno una sección para el sofá con algo bonito que mirar: si no te dice nada, no la repito.
+**Lo que he cambiado:** la nº 9 son 8 noticias, sin ideas porque es sábado. Abre con tu cartera de 2026 en euros, que es como la vives tú: es la primera vez que separo lo que hicieron las empresas de lo que hizo el dólar. Cuba pasa del hilo a noticia porque ya hay hechos nuevos.
 
-**Lo que voy a mirar:** cuáles de las historias plegadas abres; si te interesan las piezas de «IA y tu dinero» (BBVA, brókers); y qué te parecen las ideas sin valorar: CAE (0007), microtrasteros (0008), prado para perros (0009) y la nueva, herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si abres el balance en euros (si te sirve, lo repito cada trimestre); si te interesa Cuba como noticia; y si pruebas la fuente que enseña a pronunciar inglés. Siguen sin valorar cuatro ideas: CAE (0007), microtrasteros (0008), prado para perros (0009) y herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.
