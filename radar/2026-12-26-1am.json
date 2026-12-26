@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-1am",
+ "at": "2026-12-26T05:58:26Z",
+ "summary": "Los hutíes estrechan el cerco a Taiz, en Yemen, y dicen haber atacado Yanbu, el puerto con el que Arabia Saudí esquiva Ormuz: el petróleo aún no lo nota. Y si tienes un duende navideño de JYSK, mira la etiqueta: retiran uno con amianto.",
+ "meta": {
+  "started_at": "2026-12-26T05:52:50Z",
+  "finished_at": "2026-12-26T05:58:26Z",
+  "sources": 70,
+  "notes": "Noche tranquila: dos señales, ninguna urgente para la cartera. Bolsas y petróleo cerrados hasta el lunes. Fuentes: cuenta aproximada, sumando las de los tres ayudantes. Funcionaron: getdaytrends, trends24, Google Trends, Bluesky, Stocktwits, ApeWisdom, Polymarket (sin histórico: los cambios son los de 24 horas que da la propia web), Hacker News, Techmeme, Hugging Face, Google News, Menéame, AESAN, Meteoalarm, AEMET y Yahoo. Fallaron: INCIBE (rechaza la petición: sus alertas quedan sin mirar), UKMTO (403; sus avisos, por la prensa) y GitHub trending. Ojo con EnergyNow en Google News: salen con fecha de esta semana artículos sobre los hutíes que son de julio; no los he usado. De X solo se han visto listas de tendencias, no mensajes. No se ha encontrado ninguna caída de grandes servicios. Para el editor: (1) Cuba ya va en la edición de hoy. Lo nuevo: el WSJ, citado por otros medios, dice que Rubio advierte en privado de que falta un objetivo claro y una salida, y en Polymarket un ataque antes del 31 dic pasa de cerca del 10 al 18 %. (2) Nexi, el grupo italiano de pagos, confirma el robo de datos de tarjetas de unas 42.000 transacciones, con algunos CVV; dice que ya ha avisado a los afectados (Open). No he visto bancos españoles afectados. (3) Tiempo: avisos naranjas de viento y mar para el domingo 27 en Castellón, Tarragona, Ampurdán y Menorca; la DANA del 28 y 29 sigue siendo solo posible. (4) Más clientes de Yotpo, el proveedor del robo de Ikea: Casio habla de hasta 1,35 millones de registros, visto solo en buscador. (5) Posible idea: Meta paga más de 100 M$ al año por usar noticias en su IA, según un documento judicial (Business Insider). (6) Reparto: un titular sin abrir habla de huelga también en Nochevieja."
+ },
+ "signals": [
+  {
+   "id": "2026-12-26-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Yemen's Houthis close in on Taiz and say they hit Yanbu, the port Saudi Arabia uses to get oil out without Hormuz",
+   "summary": "The Iran-backed Houthis have taken the highest peak above Taiz, a government-held city where the UN says a million people are trapped. They also say they struck a refinery at Yanbu, on the Red Sea, and started a fire. That claim is theirs alone: Saudi Arabia has only confirmed shooting down a missile and drones elsewhere.",
+   "why": "You follow Hormuz through Occidental, YPF and IAG. This is the other exit for Gulf oil, and El Parte has barely covered it.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "Unas 4.000 familias huyeron de Taiz en 24 horas, y ya son unas 65.000, según un responsable local. En Polymarket, que la ciudad caiga antes del 31 de enero pasa de un 59 a un 83 % en un día, aunque es un mercado con poco dinero.",
+   "risk": "El petróleo no se lo cree por ahora: el Brent cerró el jueves en 90,80 $, casi igual que el miércoles (90,65 $). Los hutíes ya han anunciado otros ataques a Yanbu, y Al Jazeera no ha podido verificar lo que cuentan ambos bandos.",
+   "body": "**What is solid.** Four Yemeni government officials confirmed to AFP that the peak, Al-Arous, has fallen. Government troops still hold other positions on the mountain, and it has changed hands several times this week.\n\n**What happened on Friday.** An air strike hit a vessel trying to unload fuel at Ras Isa, the port that supplies Houthi areas. Houthi television reports two dead and blames Saudi Arabia; the Saudi-led coalition denies targeting civilians.\n\n**Why the map matters.** The Houthis already hold coast along the Bab el-Mandeb strait, at the southern end of the Red Sea, according to AFP and Al Jazeera. With Hormuz under attack too, both of the region's sea exits are under pressure.\n\n**What I'll watch:** any Saudi confirmation of damage at Yanbu, and Brent when trading resumes.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera: Yanbu and Riyadh claims",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "name": "Al Jazeera: Ras Isa and Taiz",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    },
+    {
+     "name": "AFP, in Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/25/yemens-houthis-seize-key-peak-overlooking-besieged-city"
+    },
+    {
+     "name": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth"
+    },
+    {
+     "name": "Polymarket",
+     "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle"
+    },
+    {
+     "name": "Yahoo Finance: Brent, February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-radar-1am-2",
+   "kind": "news",
+   "lang": "es",
+   "title": "JYSK retira un duende de Navidad con posible amianto en la arena del relleno: mira si es el 6112251",
+   "summary": "Es el elfo decorativo LARVIKIT con número de artículo 6112251, vendido entre septiembre de 2024 y noviembre de 2026. La arena puede llevar algo de amianto blanco. Entero no es un riesgo para la salud, según JYSK; el problema es que se rompa.",
+   "why": "Se comprueba en un minuto, y justo ahora está puesto en muchas casas.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 1,
+   "metrics": "JYSK lo anunció el 4 de diciembre, pero la noticia prende ahora: cuatro cabeceras españolas la publicaron ayer entre las 18:11 y las 19:36.",
+   "risk": "Algunos titulares hablan de «riesgo de explosión». No lo he visto ni en el aviso de JYSK ni en el del Gobierno británico: el riesgo es respirar el polvo si se rompe.",
+   "body": "**Qué hacer.** El número está en la etiqueta colgante o en una pegatina en la base. Si coincide, no lo abras: mételo en dos bolsas de plástico, ciérralas con un nudo y llévalo a una tienda JYSK. Devuelven el dinero sin tique, también si ya no se lee el número.\n\n**El que no hay que devolver.** La versión de 2026, con número 6112322, es segura, según la empresa.",
+   "sources": [
+    {
+     "name": "JYSK España: comunicado",
+     "url": "https://www.mynewsdesk.com/es/jysk/pressreleases/jysk-retira-del-mercado-el-elfo-decorativo-larvikit-3486080"
+    },
+    {
+     "name": "JYSK: aviso de retirada",
+     "url": "https://jysk.com/product-recalls"
+    },
+    {
+     "name": "Gobierno británico: alerta",
+     "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-jysk-larvikit-decorative-elf-2612-0098"
+    }
+   ]
+  }
+ ]
+}

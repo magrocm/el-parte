@@ -66,6 +66,10 @@
     {
      "at": "2026-12-25T17:42:46Z",
      "t": "Pasa el vencimiento sin aguantar los 50.000 $: bitcoin tocó 50.650 $ hacia las 11:30 y vuelve a 49.340 $. Zcash baja a unos 798 $ (812 esta mañana). Sin propuesta formal nueva."
+    },
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Bitcoin cede a 48.940 $ (49.340 anoche) y se aleja de los 50.000 $; Zcash, 793 $. Sin propuesta formal nueva."
     }
    ],
    "verdict": null
@@ -291,6 +295,10 @@
     {
      "at": "2026-12-25T17:42:46Z",
      "t": "Los ataques llegan al lado saudí: un proyectil incendia un petrolero a 66 millas de Jubail, según UKMTO, sin heridos ni autor conocido. Minas, sin confirmar. El Brent (90,80 $) no abre hoy: la prueba de los 95 $ queda para la próxima sesión."
+    },
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Irán suma cuatro petroleros solo el viernes, dos de ellos al oeste del estrecho, y avisa de que no se limitará a Ormuz. Sigue siendo solo su palabra. No he encontrado un ataque confirmado más reciente que el de Jubail."
     }
    ],
    "verdict": null
@@ -317,6 +325,10 @@
     {
      "at": "2026-12-25T17:42:46Z",
      "t": "Iberia, por su sistema de equipaje extraviado; Ikea, por su proveedor Yotpo. Sin cifra de afectados en España. Mirar si la dan, si aparecen estafas con esos datos y si IAG lo nota el lunes. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Más clientes de Yotpo, el proveedor de Ikea: Casio habla de hasta 1,35 millones de registros, visto solo en buscador. De Iberia, nada nuevo."
     }
    ],
    "verdict": null
@@ -334,6 +346,36 @@
     {
      "at": "2026-12-25T17:42:46Z",
      "t": "Seis posibles afectados leves en Cataluña, sin confirmar, y una marca nueva de aceite picante. Cuaja si las pruebas los confirman; se apaga si salen negativas y no hay más casos. Cierre del seguimiento: 7 ene."
+    },
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Nació Digital daba el 24 dic siete afectados leves en Cataluña, uno más de los seis que conté ayer, sin ingresos. No he visto pruebas que los confirmen ni casos nuevos."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "huties-taiz-yanbu",
+   "title": "Hutíes: cerco a Taiz y ataques a Yanbu, la salida saudí que evita Ormuz",
+   "stage": "subiendo",
+   "first_seen": "2026-12-26T05:58:26Z",
+   "log": [
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Toman la cumbre que domina Taiz (confirmado) y dicen haber alcanzado la refinería de Yanbu (sin confirmar). Brent, 90,80 $, sin reaccionar. Cuaja si cae Taiz, si Arabia Saudí confirma daños en Yanbu o si el Brent pasa de 95 $ por esto; se apaga si nada de eso ocurre. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "jysk-duende-amianto",
+   "title": "JYSK: duende de Navidad con posible amianto",
+   "stage": "subiendo",
+   "first_seen": "2026-12-26T05:58:26Z",
+   "log": [
+    {
+     "at": "2026-12-26T05:58:26Z",
+     "t": "Retirada del 4 dic que la prensa española recoge ahora. Cuaja si se amplía a más productos o interviene Consumo; se apaga si no hay nada nuevo. Cierre del seguimiento: 2 ene."
     }
    ],
    "verdict": null
