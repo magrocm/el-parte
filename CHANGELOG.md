@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 26 Dec 2026 · Voices: other ways of looking at your portfolio
+
+- **The Adviser can now borrow how other people think.** You choose them. The first is Michael Cembalest, from the interview you sent.
+- **What it takes from him is his questions,** such as whose money is paying for the AI boom. No voice is ever the reason for a call.
+- **His predictions get scored.** Ten are written down with a date to check them, next to where his facts don't hold up.
+- **To add another,** give Claude a transcript or a link. The best next one is someone who disagrees with him.
+
 ## 25 Dec 2026 · You'll know if your reactions stop arriving
 
 - **The app tells you when it can't send.** Until now, if GitHub refused your key, the only sign was a line on a page you rarely open. Now Hoy and the Aula say so, and *Buzón y más* explains why. Nothing is lost: it waits on your phone, and the app tries again every time you open it.

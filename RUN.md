@@ -84,6 +84,7 @@ End with 2 lines for Carlos, in English: what you improved or wrote, and why.
   later, did rewrites raise the scores? Take a lesson yourself.
 - **Radar:** how many trends ended in `cuajó`, how many signals came before the edition or the press, how many repeat.
 - **Adviser:** is it too active, and how did its closed calls do against their benchmarks?
+- **Voices:** score any claim in `voices/` whose check date has passed. Does the adviser use them well, or just drop names?
 - **Ideas:** how many wait for a rating.
 - **Cost:** the last `result` event of each run's session has its total (`list_events`, `limit` 10). Compare with
   `reviews/2026-12-25.md`. Read only a few nights: those pages are long.
