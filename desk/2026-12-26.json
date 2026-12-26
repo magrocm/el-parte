@@ -1,0 +1,563 @@
+{
+ "date": "2026-12-26",
+ "meta": {
+  "started_at": "2026-12-26T01:21:42Z",
+  "finished_at": "2026-12-26T01:26:49Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 2
+   }
+  ],
+  "sources": 48,
+  "notes": "Sábado, sin mesa de ideas ni investigación del hilo de oficios. Cuatro helpers Sonnet trajeron 20 noticias; quedan 14. Páginas abiertas según ellos: España 13, Mercados 17 (muchas fallidas), Mundo 10, IA 8: 48 en total, con dos por encima del límite de 10. Yo abrí otras 21, más de las 10 previstas, varias repetidas de los helpers, y pedí a Yahoo los precios de 24 valores e índices para rehacer el cálculo del año. «sources» es la suma de los helpers, sin feeds ni las mías."
+ },
+ "notes_for_editor": "- **Señales:** nada nuevo desde el 23 dic a las 15:25, ni reacciones ni mensajes en el buzón.\n- **Si solo caben 9:** mercados-1, mundo-1, espana-1, mundo-2, ia-1, mundo-3, mercados-2, espana-2 e ia-2.\n- **Comprobadas por mí:** espana-1 (salvo jubilación, solo en el buscador, con varios medios que coinciden), espana-3 (Público), mercados-1, mercados-2, mercados-3, mercados-4, mundo-1 a mundo-5, ia-1 (salvo Dagens) e ia-2. **Solo helper:** espana-2 (lo de «sin programa común» es que no hemos encontrado ninguno publicado).\n- **1 de enero (espana-1):** los decretos ya se contaron; lo nuevo es la lista práctica. Los 3 € por depósito son cálculo nuestro (6 céntimos por 55 litros). El salario mínimo lo puede cambiar el nuevo Gobierno por decreto. La bajada de peajes y cargos de la luz era una propuesta: no está confirmada y no la incluyo.\n- **Huelga (espana-3):** el 76 % es de CGT, dicho a RTVE y leído en Público. El Comercio titula un 70 % en Asturias según el comité de Glovo (sin abrir). Uber no aparece con datos propios.\n- **Tu cartera en 2026 (mercados-1):** cálculo propio con cierres de Yahoo del 31 dic 2025 al 24 dic 2026 (cripto, al 26 a las 2:30), sin dividendos. Rehíce todas las cifras. El resto: OHLA +11,3 % (Yahoo ya ajusta su agrupación 10 a 1 de diciembre), YPF +4,5 %, HHH −7,3 %, Domino's −9,2 %, ETF de emergentes (EEM) +4,4 %. SpaceX salió a bolsa en junio y Tubos Reunidos no tiene datos en Yahoo. Euro: de 1,1747 a 1,0675 $. En euros, Alphabet pasa de −6,4 % a cerca de +3 %. No sabemos cuándo compró Carlos: es el año de las acciones, no su ganancia.\n- **Tubos (mercados-2):** una sola fuente abierta, The Objective, con fuentes cercanas a la empresa y al PP y tono crítico con el Gobierno saliente. Lo de que al accionista no le quedaría nada es deducción nuestra del orden de cobro. La nota de Cartera del 25 ya la da por perdida y decía que no había novedades: esto lo es, pero no cambia su conclusión. Puede bastar con el hilo.\n- **Bitcoin (mercados-3):** ayer ya explicamos el rebote; si falta sitio, una línea en el pulso. Refresca el precio. Un medio (Cryptopolitan, sin abrir) da 282 M$ de entradas en fondos el 24, que matizarían lo de «sin compradores nuevos».\n- **Euríbor (mercados-4):** diciembre es provisional; el gráfico salta meses porque la página abierta solo daba esos en el texto. No sabemos si Carlos tiene hipoteca variable.\n- **Kyiv (mundo-1):** en desarrollo, mira víctimas antes de cerrar. Las próximas treguas: Kyiv Independent dice 30 dic–1 ene y 5–7 ene; RFE/RL, 31 dic–1 ene y 6–7 ene.\n- **Finlandia (mundo-2):** el misil cayó el miércoles; lo nuevo es la identificación del viernes. Lo de «primer blanco hostil desde la guerra» es de su jefe del aire, vía AP.\n- **Irán (mundo-3):** el radar ya cubrió los petroleros, así que solo traigo lo de los centros de datos. No encontramos el dueño del barco atacado frente a Jubail.\n- **Cuba (mundo-4):** pediste Cuba en el hilo; la traigo porque ya hay un gobierno que actúa. Si no cabe, al hilo. El plazo de «semanas» es de ayer.\n- **Amazon (ia-1):** el FT es de pago y no lo leímos: va citado por CTOL (medio poco conocido) y Digital Trends. Digital Trends da 68.600 M$ de 2025; CTOL, 78.000 M$ de los doce meses hasta septiembre. BrightEdge, que vende servicios de búsqueda con IA, dice que Amazon pasó del 61,7 % al 2,6 % de los enlaces de compras en ChatGPT: no prueba la causa y lo dejo fuera. La cifra de Bain es de segunda mano.\n- **Say Sans (ia-2):** cargué la página en un navegador con pantalla de móvil, escribí la frase del resumen y funciona.\n- **Pieza larga para mañana:** quién se queda con el cliente cuando compra una IA (Amazon, la puerta para agentes de Walmart, la cláusula de BBVA y lo poco que se usa). Casi todo con fuentes abiertas. Alternativa: el año de tu cartera, con más detalle y en euros.\n- **Ley de chips:** sin noticia de que Trump haya firmado. China repitió el viernes que responderá; Shanghái −0,7 % y Nikkei −0,6 % (helper).\n- **PP, Vox y el Rey:** no encontramos reacción de fondo de Vox al discurso; el PSOE lo respalda, según EFE (helper): https://efe.com/espana/2026-12-25/discurso-navidad-rey-reacciones/\n- **Tiempo:** la Aemet espera lluvias fuertes el lunes y el martes en el Mediterráneo y Andalucía occidental, con incertidumbre; en Madrid, domingo cerca de cero grados (solo helper: https://www.merca2.es/2026/12/25/dana-28-diciembre-lluvias-este-sur-2590391/).\n- **Fuera, por si quieres una línea:** un pueblo italiano vota dar derechos a las abejas, el primero de Europa (abierta: https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe). Grupo El Portal, 350.000 cestas de Navidad al año desde Zaragoza (helper: https://www.expansion.com/empresas/distribucion/2026/12/25/grupo-portal-cestas-manas-tercera-generacion.html). Mercerías y ferreterías que viven de Instagram, útil para el hilo de oficios (helper: https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram). Inundaciones en Kinshasa, al menos 115 muertos (titular de la BBC: https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o). BYD presenta su asistente de conducción el domingo (sin abrir: https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/).\n\n**Pulso (Yahoo, ~02:25 del sábado 26):** BTC 49.946 $ (+1,5 % desde el cierre del jueves); ETH 1.589 $ (+1,9 %); DOT 0,560 $ (+0,1 %); EUR/USD 1,0704. Las bolsas no abrieron el viernes: valen los cierres del 24 del desk de ayer. Brent 90,80 $ y oro 3.646,70 $, del jueves. Madrid y Nueva York vuelven el lunes.",
+ "candidates": [
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-25",
+   "id": "2026-12-26-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "Qué cambia el 1 de enero: la gasolina sube unos 6 céntimos, el Metro cuesta 1,50 € y las pensiones suben un 3,5 %",
+   "summary": "La rebaja fiscal de la gasolina baja de 20 a 15 céntimos, unos 6 céntimos más por litro con el IVA; la del gasóleo sigue en 20. Las dos acaban el 31 de enero, y lo que venga después lo decidirá el próximo Gobierno. En Madrid, el billete sencillo de Metro costará 1,50 € en toda la zona A (hoy, hasta 2 €) y el abono de esa zona sigue en 32,70 €. Las pensiones contributivas suben un 3,5 % y el salario mínimo, un 5,3 %, hasta 1.286 € en 14 pagas. La edad de jubilación llega a los 67 años, o a los 65 con 38 años y medio cotizados.",
+   "why": "Si tu coche es de gasolina, llenar el depósito antes del jueves por la noche te ahorra unos 3 €.",
+   "tags": [
+    "bolsillo",
+    "1 de enero",
+    "Madrid"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press: carburantes",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
+    },
+    {
+     "name": "El Independiente: los 6 céntimos",
+     "url": "https://www.elindependiente.com/economia/2026/12/24/gasolina-precio-mas-bajo-navidad-subira-enero/"
+    },
+    {
+     "name": "Madrid Secreto: transporte",
+     "url": "https://madridsecreto.co/precios-abono-metro-madrid-2027/"
+    },
+    {
+     "name": "RTVC: pensiones",
+     "url": "https://rtvc.es/congreso-convalida-cinco-decretos-subida-pensiones-2027-22-diciembre-2026/"
+    },
+    {
+     "name": "Europa Press: salario mínimo",
+     "url": "https://www.europapress.es/economia/laboral-00346/noticia-subida-salario-minimo-2027-asi-queda-nomina-quien-afecta-tributa-compara-otros-paises-20261117102828.html"
+    },
+    {
+     "name": "El Confidencial: jubilación",
+     "url": "https://www.elconfidencial.com/espana/2026-12-17/edad-jubilacion-2027-podra-dejar-trabajar-65-quien-tendra-esperar-67_4486243/"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Precio medio por litro en 2026",
+    "unit": " €",
+    "data": [
+     [
+      "Gasolina, sept.",
+      1.93
+     ],
+     [
+      "Gasolina, dic.",
+      1.45
+     ],
+     [
+      "Gasóleo, sept.",
+      1.92
+     ],
+     [
+      "Gasóleo, dic.",
+      1.66
+     ]
+    ],
+    "highlight": "Gasolina, dic.",
+    "source": {
+     "name": "Europa Press, 21 dic",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-23",
+   "id": "2026-12-26-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "El Rey recibe a los partidos el lunes y el martes; Feijóo cierra la ronda y Armengol va por el PSOE",
+   "summary": "El lunes 28 pasan por la Zarzuela UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. El martes 29 van Santiago Abascal (10:00), Francina Armengol en lugar de Pedro Sánchez, que no tiene escaño (11:00), y Alberto Núñez Feijóo (12:00). ERC, Bildu, Junts, BNG y Adelante Andalucía no irán.",
+   "why": "Es el paso previo a que el Rey proponga candidato, y PP y Vox todavía no han publicado un programa común.",
+   "tags": [
+    "política",
+    "investidura",
+    "Rey"
+   ],
+   "sources": [
+    {
+     "name": "20minutos",
+     "url": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html"
+    },
+    {
+     "name": "Europa Press: quién no va",
+     "url": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-25",
+   "id": "2026-12-26-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "Huelga de repartidores: CGT calcula un 76 % de participación y se repite en Año Nuevo",
+   "summary": "El 76 % es una estimación del sindicato; CCOO habla de seguimiento «amplio», sin dar cifra, y no hemos encontrado un balance de las empresas. Glovo avisó a clientes y locales de posibles incidencias, y en algunas zonas se cerró el servicio, según CCOO, que lo denuncia como una forma de frenar la huelga. El siguiente paro va del 1 de enero a las 9:00 del día 2.",
+   "why": "Uber está en tu cartera, y si pensabas pedir comida a domicilio en Año Nuevo, ten un plan B.",
+   "tags": [
+    "trabajo",
+    "reparto",
+    "Uber"
+   ],
+   "sources": [
+    {
+     "name": "Público",
+     "url": "https://www.publico.es/economia/ccoo-celebra-gran-seguimiento-huelga-riders-primera-jornada.html"
+    },
+    {
+     "name": "CLM24 / Europa Press",
+     "url": "https://www.clm24.es/economia/huelga-riders-navidad-plataformas-avisan-clientes/20261225184903487387.html"
+    }
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-26",
+   "id": "2026-12-26-mercados-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Your portfolio in 2026: Coca-Cola up 35%, Strategy down 57%, and a strong dollar that helps you in euros",
+   "summary": "From the last close of 2025 to 24 December, Coca-Cola (+34.6%), Occidental (+27.8%), Amazon (+18.8%) and IAG (+16.4%) lead. Strategy (−56.6%), BYD (−40%), Uber (−24.5%) and Novo Nordisk (−22.2%) trail. Bitcoin is down 43%, Ethereum 46% and Polkadot 69%. For comparison, the S&P 500 is up 8.6% and the IBEX 12.9%. The dollar has gained about 10% against the euro, so Microsoft, down 3.5% in dollars, is up about 6% in euros.",
+   "why": "It is the year-end scorecard of what you own, with four trading days left in New York.",
+   "tags": [
+    "portfolio",
+    "2026",
+    "dollar"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (closing prices, our calculation)",
+     "url": "https://finance.yahoo.com/quote/KO/history/"
+    },
+    {
+     "name": "Yahoo Finance: Strategy",
+     "url": "https://finance.yahoo.com/quote/MSTR/history/"
+    },
+    {
+     "name": "Yahoo Finance: euro/dollar",
+     "url": "https://finance.yahoo.com/quote/EURUSD=X/history/"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Change in 2026, in each one's own currency",
+    "unit": "%",
+    "data": [
+     [
+      "Coca-Cola",
+      34.6
+     ],
+     [
+      "Occidental",
+      27.8
+     ],
+     [
+      "Amazon",
+      18.8
+     ],
+     [
+      "IAG",
+      16.4
+     ],
+     [
+      "Kaspi",
+      14.9
+     ],
+     [
+      "Microsoft",
+      -3.5
+     ],
+     [
+      "Alphabet",
+      -6.4
+     ],
+     [
+      "Novo",
+      -22.2
+     ],
+     [
+      "Uber",
+      -24.5
+     ],
+     [
+      "BYD",
+      -39.9
+     ],
+     [
+      "Bitcoin",
+      -42.9
+     ],
+     [
+      "Strategy",
+      -56.6
+     ]
+    ],
+    "source": {
+     "name": "Yahoo Finance (closing prices, our calculation)",
+     "url": "https://finance.yahoo.com/quote/KO/history/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-24",
+   "id": "2026-12-26-mercados-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "Tubos Reunidos necesita que el Estado perdone parte de su deuda para vender sus plantas",
+   "summary": "Un juzgado de Vitoria ha puesto los 150 millones que debe a la SEPI entre los últimos en cobrar, solo por delante de los accionistas. Según The Objective, habría compradores para algunas plantas si el Estado acepta una quita. El Gobierno saliente se ha negado, y fuentes cercanas al PP creen que el entrante tampoco podrá, por las normas europeas de ayudas de Estado. El administrador concursal ha pedido a los comités de empresa que presionen por escrito. Están en juego 1.200 empleos.",
+   "why": "Tus acciones ya están fuera de bolsa, y esto refuerza lo que dice la nota de Cartera: si en una liquidación no cobra ni el Estado, que va delante de ti, para el accionista no quedaría nada.",
+   "tags": [
+    "Tubos Reunidos",
+    "cartera",
+    "SEPI"
+   ],
+   "sources": [
+    {
+     "name": "The Objective",
+     "url": "https://theobjective.com/economia/2026-12-24/tubos-reunidos-pp-quiebra-plus-ultra/"
+    },
+    {
+     "name": "El Diario Alerta",
+     "url": "https://www.eldiarioalerta.com/articulo/economia/juzgado-vitoria-clasifica-como-subordinada-deuda-tubos-reunidos-sepi/20261224010354587814.html"
+    }
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Bitcoin gets past the Christmas options expiry and sits just under $50,000",
+   "summary": "About $9.5 billion of options settled on Deribit on Friday morning without a shock. Bitcoin was near $49,950 at 02:25 Madrid, up 1.5% since Thursday. SpazioCrypto puts the latest leg down to traders who had bet on a fall being forced out: $119 million of the $162.6 million in futures liquidated in 24 hours. US bitcoin funds had taken in only $19.8 million on 23 December, after losing $293.9 million in the two sessions before.",
+   "why": "The rebound rests more on closed bets than on new buyers, and Strategy catches up with it when New York opens on Monday.",
+   "tags": [
+    "bitcoin",
+    "Strategy"
+   ],
+   "sources": [
+    {
+     "name": "SpazioCrypto",
+     "url": "https://en.spaziocrypto.com/technical-analysis/bitcoin-christmas-options-expiry-max-pain-short-liquidations/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mercados-4",
+   "lang": "es",
+   "kind": "news",
+   "title": "El euríbor acaba el año en torno al 3,33 %, un punto más que hace un año",
+   "summary": "La media provisional de diciembre es del 3,328 %, frente al 2,267 % de diciembre de 2025, y el último dato, del día 24, fue del 3,369 %. Para una hipoteca de 150.000 € a 25 años con un diferencial del 1 %, revisar ahora supone unos 87 € más al mes. El máximo del año fue el 3,379 % del 25 de septiembre.",
+   "why": "Resume en una cifra cómo ha cambiado el precio del dinero en 2026, que afecta a las hipotecas variables y también a la bolsa.",
+   "tags": [
+    "euríbor",
+    "tipos",
+    "hipotecas"
+   ],
+   "sources": [
+    {
+     "name": "Euribor.com.es",
+     "url": "https://www.euribor.com.es/anuario-euribor-2026/"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Euríbor a 12 meses en 2026, media de cada mes",
+    "unit": " %",
+    "data": [
+     [
+      "Ene",
+      2.245
+     ],
+     [
+      "Mar",
+      2.565
+     ],
+     [
+      "Ago",
+      2.954
+     ],
+     [
+      "Sep",
+      3.247
+     ],
+     [
+      "Nov",
+      3.314
+     ],
+     [
+      "Dic*",
+      3.328
+     ]
+    ],
+    "highlight": "Dic*",
+    "source": {
+     "name": "Euribor.com.es",
+     "url": "https://www.euribor.com.es/anuario-euribor-2026/"
+    }
+   }
+  },
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2026-12-26",
+   "id": "2026-12-26-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Russia fires missiles at Kyiv about an hour after the Christmas truce runs out",
+   "summary": "The 48-hour truce ended at 23:01 in Kyiv (22:01 in Madrid). Explosions began at 00:05 local time and again at 02:15. A five-storey residential building was damaged, and the mayor says critical infrastructure was hit, with power and water cuts. There was no word on casualties when we closed. Two more truces are planned, around New Year and Orthodox Christmas.",
+   "why": "The pauses are being kept to the hour, not turning into the longer ceasefire Kyiv wanted.",
+   "tags": [
+    "Ukraine",
+    "Russia"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Finland says it probably shot down an armed Russian cruise missile over its own territory",
+   "summary": "President Alexander Stubb said on Friday that the object Finnish jets brought down on Wednesday was \"highly likely\" a Kh-101, which can carry a 450 kg warhead. It spent about 35 minutes in Finnish airspace and fell in a forest; nobody was hurt. Finland has summoned the Russian ambassador, but sees no sign that it was the target. The Kremlin says it will wait for the investigation. The air force commander believes it is the first hostile target engaged over Finland since the Second World War.",
+   "why": "Finland is in NATO and the EU, so a stray missile there is a risk for all of Europe, and an argument for more defence spending.",
+   "tags": [
+    "Finland",
+    "NATO",
+    "Russia"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mundo-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Iran threatens to turn US-linked AI data centres in the Gulf \"into ashes\" if the war resumes",
+   "summary": "A Revolutionary Guard spokesman made the threat on Friday without naming targets. There is a precedent: Iranian drones hit two Amazon data centres in the Emirates on 1 March, and in September Amazon said it still couldn't restore some data and services there and in Bahrain. Microsoft plans to invest more than $10 billion in four Gulf countries through 2030. Trump says he has no immediate plan to strike Iran.",
+   "why": "Amazon, Microsoft and Alphabet are in your portfolio, and Iran put Google and Microsoft sites in the region on a published target list in March.",
+   "tags": [
+    "Iran",
+    "data centres",
+    "Amazon",
+    "Microsoft"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+    },
+    {
+     "name": "Al Jazeera: Iran in 2027",
+     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mundo-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Trinidad and Tobago pulls its diplomats out of Cuba as fear of a US attack grows",
+   "summary": "The withdrawal took effect at once on Thursday night. Washington applauded it and Havana called it \"complete submission\" to US policy; Trinidad says consular relations aren't broken. Asked about military action, Trump said: \"We'll see what happens with Cuba.\" Cuba's UN ambassador told CBS the country is prepared.",
+   "why": "Trump said his decision would come within weeks, and this is a neighbouring government acting on it, not just talking.",
+   "tags": [
+    "Cuba",
+    "United States"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-25",
+   "id": "2026-12-26-mundo-5",
+   "lang": "en",
+   "kind": "news",
+   "title": "Canada told people to keep some cash at home in case of a cyberattack, and some branches ran short",
+   "summary": "On 15 December the government's Cyber Centre advised keeping \"a small amount of emergency cash in small bills\". Officials later said that meant enough for 72 hours of essentials. Withdrawals jumped, and one Royal Bank branch in Ottawa ran out. The central bank says it has enough notes, and a cash machine operator calls it \"a logistics issue\", not a bank run.",
+   "why": "It shows how sensible advice can cause the very shortage it warns about, and it is a cheap precaution to copy.",
+   "tags": [
+    "Canada",
+    "cash",
+    "cybersecurity"
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-25",
+   "id": "2026-12-26-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Amazon lets an outside AI assistant recommend its products, but you still have to pay on Amazon",
+   "summary": "Since 21 December, Instinct, a start-up's assistant, can suggest Amazon products to US users in a chat; they finish the purchase on Amazon. The Financial Times, as cited by other outlets, says Amazon is also talking to Meta and OpenAI, with no deal yet. What it is protecting is advertising: $78 billion in the last twelve months. Few people shop this way so far: Bain, cited by Dagens, puts purchases made by AI agents at 0.4% of online transactions.",
+   "why": "If an assistant chooses for the buyer, nobody sees the sponsored results, and that is a big business for Amazon and for Alphabet, both in your portfolio.",
+   "tags": [
+    "AI agents",
+    "Amazon",
+    "advertising"
+   ],
+   "sources": [
+    {
+     "name": "CTOL Digital",
+     "url": "https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+    },
+    {
+     "name": "Dagens",
+     "url": "https://www.dagens.com/consumption/ai-agents-offered-to-do-your-christmas-shopping-so-why-did-shoppers-keep-their-wallets"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Amazon's advertising revenue ($ billion)",
+    "unit": "",
+    "data": [
+     [
+      "2023",
+      46.9
+     ],
+     [
+      "2024",
+      56.2
+     ],
+     [
+      "2025",
+      68.6
+     ],
+     [
+      "Year to Sep 26",
+      78
+     ]
+    ],
+    "highlight": "Year to Sep 26",
+    "source": {
+     "name": "CTOL Digital",
+     "url": "https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+    }
+   }
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-23",
+   "id": "2026-12-26-ia-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "A free font that shows you how English is pronounced as you type",
+   "summary": "Say Sans adds small hints above the letters: red for the sound, grey for silent letters, bold for the stress. Type a sentence on its page and it works at once; try \"Though the choir thought Wednesday was tough\". It covers American English only, and leaves a word plain when it can't tell which pronunciation is right. You can also install it on a computer, though its author hasn't tested it on Windows or in Word.",
+   "why": "It takes two minutes on your phone, and it helps with the words that trip up Spanish speakers.",
+   "tags": [
+    "English",
+    "to try"
+   ],
+   "sources": [
+    {
+     "name": "Say Sans",
+     "url": "https://adam.am/saysans/"
+    }
+   ]
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Una página de «tu año en euros»: cuánto ha puesto el dólar y cuánto las empresas en la cartera de 2026"
+ ]
+}
