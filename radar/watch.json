@@ -74,6 +74,10 @@
     {
      "at": "2026-12-27T05:59:02Z",
      "t": "Bitcoin sube un poco, a 49.230 $ (48.940 ayer por la mañana), aún por debajo de los 50.000 $; Zcash, 808 $ (793). Sin propuesta formal nueva que yo haya visto."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Bitcoin roza otra vez los 50.000 $: 49.912 $ (49.230 esta mañana). Zcash, 810 $. Sin propuesta formal nueva que yo haya visto."
     }
    ],
    "verdict": null
@@ -186,6 +190,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin novedades: sigue sin servicio normal y sin fecha. Robo de datos, sin confirmar."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Sexto día sin servicio normal, según titulares de hoy, y sin fecha de vuelta. Robo de datos, sin confirmar por la DGT."
     }
    ],
    "verdict": null
@@ -253,6 +261,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin dato nuevo. En contra: otro índice, el de Silicon Data, seguía en 3,19 $ la hora el 18 dic, así que la bajada no se ve en todas las mediciones."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Señales contrarias, solo en titulares: uno dice que el H100 cae un 10,3 % en una noche y otro, del 25 dic, que sube un 22 %, a 3,28 $. Son índices distintos o ruido: no doy por cumplido el umbral de 2,50 $ sin ver el dato de Ornn."
     }
    ],
    "verdict": null
@@ -307,6 +319,10 @@
     {
      "at": "2026-12-26T17:42:40Z",
      "t": "Irán dice que arde otro petrolero tras chocar con una mina, el quinto en dos días según su cuenta. Sigue siendo solo su palabra: no he encontrado un ataque confirmado por UKMTO posterior al de Jubail, del viernes."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Segundo petrolero alcanzado cerca de Jubail en dos días: sábado a las 23:45 de Madrid, a 69 millas, con incendio a bordo y la tripulación a salvo, según UKMTO citado por la prensa. Sin autor ni nombre del barco. Las minas de Irán siguen sin confirmar."
     }
    ],
    "verdict": null
@@ -379,6 +395,10 @@
     {
      "at": "2026-12-27T05:59:02Z",
      "t": "Corrección: Polymarket da un 67 % a que Taiz caiga antes del 31 dic, no el 92 % que puse anoche; probablemente leí el contrato de marzo. Aun así sube 27 puntos en un día. Los combates se acercan al castillo de Al-Qahira, según una fuente militar anónima (Xinhua). La ciudad no ha caído. Yanbu, sin novedades."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Polymarket baja al 34 % a que Taiz caiga antes del 31 dic (67 % esta mañana); enero, 82 %. Hay informaciones sin confirmar de que el castillo ha caído. La coalición dice que los hutíes atacaron un transformador en Yeda. Bolsa saudí, −0,7 %; Aramco, −0,8 %. Yanbu, sin confirmación. Falta el Brent del lunes: comparar con el contrato de febrero (90,52 $ en Yahoo el jueves), porque Yahoo ya enseña el de marzo (87,94 $)."
     }
    ],
    "verdict": null
@@ -409,6 +429,10 @@
     {
      "at": "2026-12-27T05:59:02Z",
      "t": "Sigue apagado, y como mínimo hasta las 22:24 de hoy. La empresa cree que los clientes afectados son «un subconjunto aislado»; robo de datos, sin confirmar. Los tres campus españoles siguen dando error y Amberes podría retrasar exámenes."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Sigue apagado a las 18:36, segundo día, y ya no da un plazo de vuelta. Robo de datos, sin confirmar. Los campus de Sevilla y Pablo de Olavide siguen dando error. Mañana, lunes 28, es la prueba que marqué."
     }
    ],
    "verdict": null
@@ -422,6 +446,49 @@
     {
      "at": "2026-12-27T05:59:02Z",
      "t": "Coinbase pierde dinero propio por un fallo ya corregido (80-86 M$ según analistas, sin confirmar) y Lido retira el ether que gestionaba Launchnodes tras un ataque a sus sistemas. Clientes sin tocar, según las dos. Cuaja si Coinbase da una cifra mayor o aparecen clientes afectados; se apaga si el lunes la acción no lo nota y no sale nada nuevo. Cierre del seguimiento: 5 ene."
+    },
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Sin cifra oficial de Coinbase ni clientes afectados. En Lido, un cálculo externo sitúa la pérdida en unos 48 ether hasta el viernes, 19 más por día; Lido no lo confirma. Ether, 1.597 $, +1,3 % en 24 horas. Falta ver la acción de Coinbase el lunes."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "bmw-arranque-incendio",
+   "title": "BMW: motores de arranque que pueden arder",
+   "stage": "masivo",
+   "first_seen": "2026-12-27T17:44:17Z",
+   "log": [
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Unos dos millones de coches en el mundo, sumando campañas desde otoño de 2025; sin cifra para España. Cuaja si BMW España o Consumo dan cifra o aviso propio, o si Alemania prohíbe circular a los no reparados; se apaga si no hay nada nuevo. Cierre del seguimiento: 10 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "byd-ciudad-barata",
+   "title": "BYD: conducción asistida en ciudad para sus coches baratos",
+   "stage": "subiendo",
+   "first_seen": "2026-12-27T17:44:17Z",
+   "log": [
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Actualización gratuita para 3 millones de coches en China, en tres tandas hasta finales de febrero. Cuaja si un rival responde bajando precios o regalando lo suyo, o si la acción se mueve claramente más que la bolsa de Hong Kong; se apaga si nada de eso ocurre. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "adt-claves",
+   "title": "ADT: palabras clave de clientes expuestas por un antiguo proveedor",
+   "stage": "naciendo",
+   "first_seen": "2026-12-27T17:44:17Z",
+   "log": [
+    {
+     "at": "2026-12-27T17:44:17Z",
+     "t": "Aviso de hoy a los clientes, sin cifra de afectados. Cuaja si da una cifra, aparecen estafas con esos datos o lo recogen los grandes medios; se apaga si no hay nada nuevo. Cierre del seguimiento: 8 ene."
     }
    ],
    "verdict": null

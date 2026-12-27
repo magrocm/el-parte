@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-27-2pm",
+ "at": "2026-12-27T17:44:17Z",
+ "summary": "Si tienes un BMW, comprueba el bastidor: unos dos millones tienen llamadas a revisión por un motor de arranque que puede arder, a veces con el coche aparcado. BYD, que tienes en cartera, lleva la conducción asistida en ciudad a sus coches baratos en China. Y si tu alarma es de ADT, cambia la palabra clave.",
+ "meta": {
+  "started_at": "2026-12-27T17:37:58Z",
+  "finished_at": "2026-12-27T17:44:17Z",
+  "sources": 145,
+  "notes": "Tres señales, ninguna urgente para la cartera. Fuentes: cuenta aproximada de peticiones y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Menéame, Bluesky, Stocktwits, ApeWisdom, CoinGecko, Yahoo, Polymarket, Hacker News, Hugging Face, AESAN y la página de estado de Blackboard. Fallaron: INCIBE (sus alertas quedan sin mirar), Techmeme (sin titulares legibles), el histórico de precios de Polymarket, Sabq y CryptoSlate (403). GitHub trending no se miró. De X solo se han visto listas de tendencias, no mensajes. Para el editor y el asesor: (1) OJO con el Brent: Yahoo ya ha pasado al contrato de marzo (87,94 $), y su serie lo pega detrás del de febrero (90,65 $ el día 23). Esa caída del 3 % es un cambio de contrato, no del mercado: el de febrero marcaba 90,52 $ en Yahoo el jueves. La gráfica de cartera/market.json arrastra ese salto. (2) Taiz: el contrato de Polymarket para el 31 de diciembre baja al 34 % (67 % esta mañana); enero, 82 %; marzo, 84 %. Hay informaciones sin confirmar de que el castillo ha caído. (3) Golfo: segundo petrolero alcanzado cerca de Jubail en dos días, el sábado a las 23:45 de Madrid, con incendio a bordo y la tripulación a salvo, según UKMTO citado por la prensa. La coalición saudí dice que los hutíes atacaron un transformador en Yeda. La bolsa saudí cerró con un −0,7 % y Aramco con un −0,8 %: sin pánico. (4) Líbano: el aeropuerto de Beirut ha reabierto; Israel ha bombardeado hoy la Bekaa. Al Jazeera llama Mohammad Ali Sharaf, «Hajj Abu Issa», al jefe militar muerto; la edición lo llamaba Bilal Abu Issa: conviene comprobar el nombre. (5) Ucrania: al menos 12 muertos hoy en varias regiones (Al Jazeera); no he visto el gran ataque del que avisó Zelenski. (6) Cuba: sin acción de EE. UU. que yo haya visto; el ataque antes del 31 dic baja al 9 % en Polymarket. (7) SK Hynix confirma en titulares de varios medios que ya fabrica en serie HBM4E, antes de lo previsto. (8) Vodafone Reino Unido avisa de datos bancarios expuestos de menos de 25.000 clientes (BleepingComputer); no he visto que afecte a España. (9) PP y Vox recortan en la Mesa del Congreso el dinero de los grupos, y el PSOE habla de mordaza: solo titulares, posible pieza. (10) La huelga de repartidores del 1 de enero sigue en pie, según un titular. (11) Posible bombeo: el token CHONK, casi +100 % en un día."
+ },
+ "signals": [
+  {
+   "id": "2026-12-27-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "BMW: si tienes uno, comprueba el bastidor antes de volver a dejarlo en el garaje",
+   "summary": "Unos dos millones de coches en todo el mundo tienen llamadas a revisión porque el motor de arranque puede provocar un incendio, en algunos casos con el coche aparcado y apagado. BMW recomienda dejar los afectados al aire libre y lejos de edificios hasta repararlos. No es un fallo nuevo: suma campañas abiertas desde otoño de 2025, y muchos coches ya están arreglados.",
+   "why": "Sirve si tienes un BMW o si alguien aparca uno en tu garaje. La reparación es gratuita.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "En Alemania hay unos 213.600 coches afectados. Está reparado cerca del 81 % de los de mayor riesgo y el 64 % del resto. En España, la noticia pasó de El Mundo a una decena de medios en un día.",
+   "risk": "No hay cifra de coches afectados en España. Y circulan mezcladas dos averías: esta y la de una bomba de agua, que es otra campaña, con 1,8 millones de coches.",
+   "body": "**Qué hacer.** Busca los 17 caracteres del bastidor en la documentación del coche y consúltalos en el buscador de BMW España o en un concesionario. El teléfono que da El Folio es el 913 350 730, en días laborables de 9:00 a 20:00.\n\n**Qué modelos.** Casi todas las gamas, del Serie 1 al X7, además del Z4 y algunas versiones del i3. Que el modelo esté en la lista no significa que tu coche tenga el fallo: depende de la fecha y de la pieza.\n\n**Por qué sale ahora.** En Alemania vence el 15 de enero un plazo tras el cual las autoridades pueden prohibir circular a los coches sin reparar, y hay talleres que dicen no tener piezas. BMW responde que ese problema está resuelto. El plazo es alemán, no español.",
+   "sources": [
+    {
+     "name": "WinFuture: plazo, piezas y reparaciones",
+     "url": "https://winfuture.de/news,163546.html"
+    },
+    {
+     "name": "El Folio: qué se sabe en España",
+     "url": "https://elfolio.es/bmw-en-revision-por-riesgo-de-incendio/"
+    },
+    {
+     "name": "Motor16",
+     "url": "https://www.motor16.com/tecnologia/bmw-llamada-revision-riesgo-incendio"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "BYD brings city driving assistance to its cheaper cars in China, free for life",
+   "summary": "The hint in this morning's edition is now official. About 3 million cars already on Chinese roads will get city driving assistance through a software update, starting today with models such as the Dolphin. The Seagull, which starts at 65,900 yuan (about $9,800), follows at the end of January. The driver still has to watch the road and be ready to take over.",
+   "why": "You own BYD. This turns a feature rivals use to sell pricier cars into something standard on cheap ones, and Hong Kong hasn't traded on it yet.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "3 millones de coches, frente a los 4,41 millones con asistencia a la conducción que BYD había vendido hasta el 30 de noviembre. La empresa dice que es la mayor actualización de este tipo.",
+   "risk": "BYD cubre durante un año la responsabilidad en ciudad de sus sistemas caros, pero no la de este. También admite que funciona peor con lluvia fuerte o muy poca luz. Y si es gratis para siempre, no trae ingresos por suscripción.",
+   "body": "**What it does.** It handles city streets using cameras and radar, without the laser sensor (LiDAR) fitted to BYD's dearer versions. Until now this tier covered motorways and parking.\n\n**What it isn't.** A self-driving car. BYD expects private buyers in China to get cars that can take over in some conditions in 2028, and says today's models won't be upgradeable to that.\n\n**What I'll watch:** how the shares open in Hong Kong, whether rivals drop their prices, and any word on Europe. Both reports describe the rollout for China only.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/"
+    },
+    {
+     "name": "CarNewsChina",
+     "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-radar-2pm-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "¿Alarma de ADT? Cambia la palabra clave: puede haberla visto quien no debía",
+   "summary": "ADT ha avisado hoy a sus clientes de un posible acceso a sus datos a través de un antiguo proveedor. Incluyen nombre, dirección, contacto y la palabra clave y contraclave con las que cliente y central se identifican por teléfono. Según la empresa, el PIN que desactiva la alarma no está afectado y nadie puede controlar los equipos a distancia.",
+   "why": "Si tienes ADT, en casa o en la de tus padres, con esos datos un estafador puede hacerse pasar por la central. Cambiar la clave cuesta una llamada.",
+   "stage": "naciendo",
+   "check": "parcial",
+   "heat": 1,
+   "metrics": "De cero a tres medios desde las 10:51 de hoy; aún no lo he visto en los grandes generalistas. ADT no dice cuántos clientes hay afectados.",
+   "risk": "Los detalles salen del comunicado de ADT tal como lo cuenta El Español; no he visto el original. La empresa dice que no le consta ningún uso fraudulento.",
+   "body": "**Qué hacer.** Llama tú a ADT, con el número de tu contrato, y cambia la palabra clave y la contraclave. Si te llaman diciendo que son de la central, cuelga y marca tú, aunque se sepan tu clave.\n\n**No lo confundas** con los robos de datos que ADT comunicó en Estados Unidos en 2024 y en abril de este año. Algún medio los está mezclando hoy.\n\n**El contexto.** Se suma a Renfe, Iberia, Ikea y la DGT. En varios casos, como el de Ikea, la puerta de entrada fue un proveedor.",
+   "sources": [
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/invertia/empresas/20261227/adt-sufre-incidente-seguridad-traves-proveedor-externo-compromete-datos-usuarios/1003744508055_0.html"
+    }
+   ]
+  }
+ ]
+}
