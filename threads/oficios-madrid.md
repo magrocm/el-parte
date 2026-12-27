@@ -129,3 +129,8 @@ Dos caminos posibles:
 
 - **Cuba:** Reuters verificó un vídeo del buque USS Hershel «Woody» Williams, base flotante para helicópteros y operaciones especiales, a 12 km de Playa Covarrubias ([Al Jazeera](https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow)). Trinidad y Tobago retira a sus diplomáticos, pero mantiene las relaciones consulares ([CBS](https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/)). La decisión de Trump, según dijo el jueves, llegará en un par de semanas.
 - **Por mirar (sin abrir):** mercerías y ferreterías que han sobrevivido gracias a Instagram ([Xataka](https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram)); puede servir para captar clientes en oficios.
+
+## 27 dic 2026 · editor
+
+- **Cuba:** la República Dominicana incauta 265.740 litros de gasóleo que iban a la isla, con ayuda de dos agencias de EE. UU., y unos 20 aviones cisterna se han movido a Florida, según AFP ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment)). Díaz-Canel dice que no se rendirán. Trump sigue sin decidir.
+- **PP y Vox:** según El Español, coinciden en ligar las ayudas al arraigo, pero no hay texto; el programa queda para enero ([El Español](https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html); lo abrió el reportero). Importa para la idea 0004.

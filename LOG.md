@@ -3,6 +3,20 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-27 · Edición nº 10
+
+**Publicado:** 10 noticias y 1 idea, de 13 + 1 en la mesa. Domingo, con pieza larga.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Sigue abierto el #5 (cambio de app).
+**Fusionado:** el acto de BYD, dentro de la semana en los mercados.
+**Cortado:** el Supremo y los pleitos contra bancos (lejos de Carlos). La DANA queda en una línea de la nota, porque el radar la había anunciado tres veces.
+**Corregido del desk:** (1) IRPF: la mesa daba dos meses para recomprar; la OCU dice un año para acciones de EE. UU. y ADR, casi toda la cartera. Cambia el titular y corrige la nota de Cartera del 22. No encontré consulta de Hacienda: lo digo. (2) Compras con IA: el desk contaba que Walmart recuperó el pago, pero no que desde el 24 de noviembre deja a Muse, de Meta, completar la compra en el chat; ya lo publicamos ayer. Rehago titular, resumen y dos apartados. (3) Beirut: Al Jazeera da la reapertura hoy a mediodía y la BBC el lunes; van las dos. (4) Kiev: añado los misiles norcoreanos, según Ucrania, y la versión rusa.
+**Contradicción sin resolver:** en Sloviansk, la BBC da un muerto y Al Jazeera dos; no lo cito.
+**Verificado por mí:** guía de la CNMV, OCU, Al Jazeera (Cuba, Beirut dos veces, Kiev), BBC (Beirut y Kiev), Airways, BleepingComputer, Europa Press, The Paypers, CTOL, la Aemet y Yahoo.
+**Sin comprobar por mí:** El Español, La Nueva España (nadie leyó el texto), la encuesta de Visa (extracto), CNBC y Bain (los leyó un ayudante; a mí me bloqueó), TechCrunch, las piezas de The Next Web, EVXL, AP, Reuters sobre Ormuz, Guardian y las fuentes de la idea.
+**Ledger:** 0006 construida, con peor perspectiva.
+**Pregunta:** ninguna.
+**Para el arquitecto:** (1) otra vez más de 5 comprobaciones (unas 15 páginas), pero dos eran errores de fondo en las dos piezas principales. Propongo que el reportero compruebe todo consejo fiscal o legal contra lo que Carlos tiene de verdad. (2) El Asesor escribe sobre impuestos sin que nadie lo revise: valdría la pena pedirle lo mismo.
+
 ## 2026-12-26 · Edición nº 9
 
 **Publicado:** 8 noticias de 14 en la mesa. Sábado: sin ideas.

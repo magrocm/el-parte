@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-27",
+ "number": 10,
+ "meta": {
+  "started_at": "2026-12-27T03:45:00Z",
+  "finished_at": "2026-12-27T03:47:58Z",
+  "desk_candidates": 14,
+  "published": 11
+ },
+ "essential": [
+  "Si vas a vender algo con pérdidas para pagar menos IRPF, quedan cuatro sesiones. Ojo: con acciones de EE. UU., la espera para recomprar sería de un año, no de dos meses.",
+  "PP y Vox dejan su programa para enero: la inmigración legal, Europa y el clima los separan. Mañana empieza la ronda del Rey.",
+  "Israel ataca al jefe militar de Hezbolá cerca de Beirut, y EE. UU. ayuda a incautar gasóleo que iba a Cuba."
+ ],
+ "editor_note": "Domingo, así que hay una pieza larga: quién se queda contigo como cliente cuando una IA compra por ti. Y si seguías la DANA en el radar, pierde fuerza: anoche la Aemet no preveía lluvia el lunes ni el martes en Madrid, València ni Sevilla.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "49.279 $",
+   "change": "−0,4 % desde ayer",
+   "asof": "dom 27 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.580 $",
+   "change": "+0,4 % desde ayer",
+   "asof": "dom 27 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,537 $",
+   "change": "−3,4 % desde ayer",
+   "asof": "dom 27 dic, 04:46",
+   "source": "https://finance.yahoo.com/quote/DOT-USD/"
+  },
+  {
+   "label": "Brent",
+   "value": "90,80 $",
+   "change": "+0,2 %",
+   "asof": "cierre 24 dic",
+   "source": "https://finance.yahoo.com/quote/BZ=F"
+  }
+ ],
+ "sections": [
+  {
+   "id": "mercados",
+   "title": "Tu dinero",
+   "items": [
+    {
+     "id": "2026-12-27-mercados-1",
+     "lang": "es",
+     "title": "Vender con pérdidas para pagar menos IRPF: quedan cuatro sesiones, y con tus acciones de EE. UU. la espera para recomprar es de un año",
+     "summary": "Lo que pierdas al vender este año resta de lo que hayas ganado con otras ventas. Si aun así sales en negativo, resta hasta un 25 % de tus dividendos e intereses, y lo que sobre se guarda cuatro años. La trampa es recomprar: con acciones de la bolsa española la pérdida se aplaza si compras las mismas dos meses antes o después. Con las que cotizan en EE. UU., según la OCU, el plazo es de un año. La Bolsa de Madrid cierra el jueves a las 14:00.",
+     "why": "Strategy, BYD, Uber y Novo caen en euros este año. Si pensabas vender alguna y volver a entrar en primavera, lo más probable es que la pérdida todavía no te cuente.",
+     "sources": [
+      {
+       "name": "CNMV, guía de fiscalidad de las acciones (enero de 2026)",
+       "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadAcciones2026.pdf"
+      },
+      {
+       "name": "OCU: acciones de fuera de la UE, un año de espera (2021)",
+       "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/analisis/2021/05/irpf-2020-norma-antiaplicacion-en-las-acciones-britanicas"
+      },
+      {
+       "name": "Las Provincias / Gestha",
+       "url": "https://www.lasprovincias.es/economia/fiscalidad/tecnicos-hacienda-inversiones-irpf-20261226103245-nt.html"
+      },
+      {
+       "name": "Intereconomía, horario de la Bolsa",
+       "url": "https://intereconomia.com/noticia/la-bolsa-espanola-cerrara-este-viernes-por-navidad-tras-una-semana-con-sesiones-reducidas-20261224-1055/"
+      }
+     ],
+     "tags": [
+      "impuestos",
+      "cartera"
+     ],
+     "kind": "news",
+     "body": "**Corrección.** La nota de Cartera del 22 de diciembre hablaba solo de dos meses. Eso vale para IAG u OHLA, no para la mayor parte de tu cartera.\n\n**Qué plazo toca**\n\n- **Dos meses, antes y después:** acciones de mercados regulados, como la Bolsa de Madrid.\n- **Un año, antes y después:** el resto. La guía de la CNMV pone el ejemplo de BME Growth. La OCU incluye las acciones de EE. UU. y los ADR, que es como cotiza allí Novo. Su texto es de 2021 y no hemos encontrado una respuesta de Hacienda que lo diga con esas palabras: confírmalo antes de vender.\n- **Bitcoin y otras criptos:** la guía solo habla de acciones, y los expertos no se ponen de acuerdo.\n\n**Un ejemplo (números inventados)**\n\n- Este año vendiste una acción y ganaste 1.000 €. Pagarías 190 € (el primer tramo es del 19 %).\n- Vendes otra con 600 € de pérdida. Ahora tributas por 400 €: 76 €. Te ahorras 114 €.\n\n**Antes de tocar nada**\n\n- **Salen primero las más antiguas.** Si compraste en varias veces, Hacienda cuenta que vendes las primeras, y esas pueden estar en ganancias.\n- **La cuenta es en euros.** Una acción que cae en dólares puede no dar pérdida en euros, porque el dólar ha subido.\n- **Si recompras antes de tiempo, la pérdida no desaparece:** se aplaza hasta que vendas las nuevas.\n- **No lo dejes para el jueves.** No hemos podido confirmar si cuenta el día de la venta o el de la liquidación, que llega después. Pregunta a tu bróker.\n\nVender solo por impuestos no tiene sentido si quieres seguir teniendo la empresa."
+    },
+    {
+     "id": "2026-12-27-mercados-4",
+     "lang": "en",
+     "title": "Your week in the markets: BYD's self-driving event at noon today, Fed minutes on Wednesday, a half day on Thursday",
+     "summary": "At 12:00 Madrid time BYD presents its new driving assistance. Its poster hints that the version in its cheaper cars will learn to drive in cities, though BYD hasn't confirmed it. On Wednesday the Federal Reserve publishes the minutes of its December meeting, when every voting member backed a rate rise; AP says Wall Street expects another in January. Madrid closes at 14:00 on Thursday, and Madrid and New York are both shut on Friday.",
+     "why": "BYD needs a push: its sales in China fell to 327,700 cars in November from 348,500 a year earlier. And the minutes are the week's best clue on US rates, which move your tech shares and the dollar.",
+     "sources": [
+      {
+       "name": "EVXL",
+       "url": "https://evxl.co/2026/12/26/byd-gods-eye-c-city-driving-3000-highway-stations/"
+      },
+      {
+       "name": "CarNewsChina, November sales",
+       "url": "https://carnewschina.com/2026/12/16/byds-assisted-driving-fleet-passes-4-41-million-cars/"
+      },
+      {
+       "name": "AP in WTOP",
+       "url": "https://wtop.com/national/2026/12/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/"
+      },
+      {
+       "name": "Intereconomía",
+       "url": "https://intereconomia.com/noticia/la-bolsa-espanola-cerrara-este-viernes-por-navidad-tras-una-semana-con-sesiones-reducidas-20261224-1055/"
+      }
+     ],
+     "tags": [
+      "BYD",
+      "Fed",
+      "calendar"
+     ],
+     "kind": "news"
+    },
+    {
+     "id": "2026-12-27-mercados-2",
+     "lang": "en",
+     "title": "Iran says more tankers hit mines near Hormuz. Washington says it's lying, and nobody has named a ship",
+     "summary": "Iran's navy and Revolutionary Guards say several tankers caught fire on mines on Friday night and Saturday; the count runs from three to five depending on the statement. Reuters couldn't verify it. Iran has made the same claim repeatedly since November, and on Thursday US Treasury Secretary Scott Bessent said its leaders were \"lying\". Meanwhile, debris from a Houthi missile killed two women in Riyadh. Brent closed at $90.80 on Thursday and hasn't traded since.",
+     "why": "Occidental and YPF gain when oil rises and IAG pays more for fuel; Monday's opening will show how much of this traders believe.",
+     "sources": [
+      {
+       "name": "Reuters in Pakistan Today",
+       "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+      },
+      {
+       "name": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+      },
+      {
+       "name": "AP in Newsday",
+       "url": "https://www.newsday.com/news/nation/saudi-riyadh-attack-houthis-yemen-missile-x78544"
+      },
+      {
+       "name": "Yahoo Finance, Brent",
+       "url": "https://finance.yahoo.com/quote/BZ=F"
+      }
+     ],
+     "tags": [
+      "oil",
+      "Hormuz",
+      "OXY",
+      "YPF",
+      "IAG"
+     ],
+     "kind": "news",
+     "chart": {
+      "type": "line",
+      "title": "Brent before the weekend ($ a barrel)",
+      "unit": " $",
+      "data": [
+       [
+        "14 Dec",
+        84.78
+       ],
+       [
+        "15 Dec",
+        83.17
+       ],
+       [
+        "16 Dec",
+        86.18
+       ],
+       [
+        "17 Dec",
+        89.66
+       ],
+       [
+        "18 Dec",
+        90.02
+       ],
+       [
+        "21 Dec",
+        90.61
+       ],
+       [
+        "22 Dec",
+        93.9
+       ],
+       [
+        "23 Dec",
+        90.65
+       ],
+       [
+        "24 Dec",
+        90.8
+       ]
+      ],
+      "highlight": "24 Dec",
+      "source": {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/BZ=F"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "2026-12-27-espana-1",
+     "lang": "es",
+     "title": "PP y Vox no tendrán pacto antes de Nochevieja: les separan la inmigración legal, Europa y el clima",
+     "summary": "Los dos partidos dejan el programa de gobierno para enero. Los votos de Vox para investir a Feijóo están garantizados, pero Abascal decidirá si entra en el Gobierno cuando vea el texto; en su sede lo ven «al 50 %». Según El Español, coinciden en ligar las ayudas al arraigo, devolver a los menores extranjeros que llegan solos y prohibir el burka. El mayor escollo es la «remigración»: Vox quiere que alcance también a residentes legales que vivan de subsidios, y el PP solo acepta expulsar a quien delinca. El PSOE exigió ayer a Feijóo que aclare qué está negociando.",
+     "why": "De ese texto saldrán las leyes de los próximos años, y todavía no hay nada publicado que se pueda leer.",
+     "sources": [
+      {
+       "name": "Europa Press",
+       "url": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html"
+      },
+      {
+       "name": "El Español",
+       "url": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html"
+      },
+      {
+       "name": "La Nueva España",
+       "url": "https://www.lne.es/espana/2026/12/26/psoe-critica-feijoo-asuma-termino-137843607.html"
+      }
+     ],
+     "tags": [
+      "política",
+      "PP",
+      "Vox",
+      "inmigración"
+     ],
+     "kind": "news"
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "id": "2026-12-27-mundo-3",
+     "lang": "en",
+     "title": "Israel strikes Hezbollah's military chief near Beirut, as the group's supporters force the airport to close",
+     "summary": "On Saturday evening Israel hit an apartment building south of Beirut, aiming at Bilal Abu Issa, Hezbollah's chief of staff. It isn't confirmed whether he was killed. The Guardian calls it the worst breach of June's ceasefire. Hours earlier, Hezbollah supporters had blocked the airport road again, in protest at a court case that is part of the government's push to disarm the group. All flights stop from 05:00 today, Madrid time.",
+     "why": "It's another front that could reopen in the region your oil shares and IAG depend on.",
+     "sources": [
+      {
+       "name": "Al Jazeera: the strike",
+       "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      },
+      {
+       "name": "Al Jazeera: the airport",
+       "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+      }
+     ],
+     "tags": [
+      "Lebanon",
+      "Israel"
+     ],
+     "kind": "news",
+     "body": "**When does the airport reopen?** Our sources disagree: Al Jazeera says at midday today, the BBC says midday on Monday. If you know someone flying, check with the airline."
+    },
+    {
+     "id": "2026-12-27-mundo-1",
+     "lang": "en",
+     "title": "Cuba: the Dominican Republic seizes fuel bound for the island with US help, and refuelling planes gather in Florida",
+     "summary": "Dominican authorities took ten containers with 265,740 litres of diesel off a ship listed for Cuba, helped by two US agencies. About 20 US refuelling aircraft have moved to Florida, according to flight data cited by AFP. The US aviation regulator also sent Miami-bound international flights over the sea until at least 03:00 today, Madrid time, for \"special operations\" it didn't explain. President Díaz-Canel says there will be \"no surrender\". None of this proves an attack is coming: Trump said on Thursday he would decide in the \"next couple of weeks\".",
+     "why": "Cuba is one of the places you've thought of for recruiting tradespeople, and the pressure has gone from words to seizing fuel.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+      },
+      {
+       "name": "Airways",
+       "url": "https://www.airwaysmag.com/new-post/faa-miami-fort-lauderdale-reroutes"
+      }
+     ],
+     "tags": [
+      "Cuba",
+      "US"
+     ],
+     "kind": "news"
+    },
+    {
+     "id": "2026-12-27-mundo-2",
+     "lang": "en",
+     "title": "Kyiv: Friday's missiles killed one person, and Zelensky expects a bigger strike before New Year",
+     "summary": "What's new since yesterday: one dead and 14 hurt in the capital, according to its mayor. Ukraine says Russia fired North Korean missiles at a power plant; Moscow says it hit one that supplied the Ukrainian military. At least 3,000 apartment blocks have no heating. Zelensky says intelligence points to a \"massive\" attack in the last days of the year, before the next 48-hour truce starts on Wednesday night.",
+     "why": "The pauses hold only for the holidays themselves, so they say little yet about a lasting ceasefire.",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+      }
+     ],
+     "tags": [
+      "Ukraine",
+      "Russia"
+     ],
+     "kind": "news"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA y negocios",
+   "items": [
+    {
+     "id": "2026-12-27-ia-1",
+     "lang": "en",
+     "title": "When an AI does your shopping, who keeps you as a customer? So far, the shop that holds your card",
+     "summary": "Amazon, Walmart and OpenAI have spent a year testing what happens when an assistant buys for you. Selling inside ChatGPT, Walmart turned visits into sales about three times less often than on its own site, and dropped it; now it lets Meta's assistant buy, but with the card you saved at Walmart. Amazon still makes you pay on Amazon. And hardly anyone buys this way yet: Bain puts it at 0.4% of online purchases worldwide.",
+     "why": "You own Amazon, Alphabet and Uber, and all three depend on you coming to them directly.",
+     "sources": [
+      {
+       "name": "The Next Web (Amazon, citing the FT)",
+       "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+      },
+      {
+       "name": "The Paypers (Walmart)",
+       "url": "https://thepaypers.com/payments/news/walmart-drops-openai-checkout-and-deploys-sparky-on-ai-platforms"
+      },
+      {
+       "name": "CTOL Digital (Walmart and Meta)",
+       "url": "https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+      },
+      {
+       "name": "TechCrunch (Uber)",
+       "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/"
+      },
+      {
+       "name": "The Next Web (Okta survey)",
+       "url": "https://thenextweb.com/news/ai-agent-shoppers-payment-details-okta-survey"
+      },
+      {
+       "name": "The Next Web (Perplexity case)",
+       "url": "https://thenextweb.com/news/perplexity-comet-privacy-class-action-amazon-lawsuit"
+      },
+      {
+       "name": "Europa Press in MSN (Visa survey)",
+       "url": "https://www.msn.com/es-es/noticias/otras/uno-de-cada-tres-espa%C3%B1oles-permitir%C3%ADa-a-un-agente-de-ia-completar-una-compra-en-su-nombre-seg%C3%BAn-visa/ar-AA2iLmQe"
+      }
+     ],
+     "tags": [
+      "AI",
+      "Amazon",
+      "Walmart",
+      "Uber"
+     ],
+     "kind": "deep",
+     "chart": {
+      "type": "hbar",
+      "title": "Would let an AI agent use at least one of their payment methods (%)",
+      "unit": "%",
+      "data": [
+       [
+        "India",
+        75
+       ],
+       [
+        "US",
+        49
+       ],
+       [
+        "UK",
+        40
+       ],
+       [
+        "Germany",
+        38
+       ],
+       [
+        "France",
+        36
+       ],
+       [
+        "Netherlands",
+        33
+       ]
+      ],
+      "source": {
+       "name": "Harris Poll for Okta, in The Next Web",
+       "url": "https://thenextweb.com/news/ai-agent-shoppers-payment-details-okta-survey"
+      }
+     },
+     "body": "**What's at stake**\n\nA shop earns from more than the sale. It sees what you look at, suggests the next thing and shows you ads. Advertising should bring in about a tenth of the $830 billion Amazon is expected to make this year, [the FT says](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft). If an assistant does the looking, nobody sees those ads.\n\n**Walmart gave up the payment, took it back, and is now trying again on its own terms**\n\nFrom November 2025, about 200,000 Walmart products could be bought without leaving ChatGPT. People completed the purchase about [three times less often](https://thepaypers.com/payments/news/walmart-drops-openai-checkout-and-deploys-sparky-on-ai-platforms) than when they clicked through to Walmart's site. By March 2026 Walmart had dropped it. Its own assistant, Sparky, now works inside ChatGPT, and you pay in Walmart's system.\n\nLast month it opened a second door. Meta's assistant, Muse, can [complete a Walmart purchase inside the chat](https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/), but with a card you've already saved at Walmart and a spending limit you set. Walmart picks the matching products and the prices, and only lets in agents it has approved. We haven't found any results yet.\n\n**Amazon opens the door a little**\n\nAmazon blocks the shopping agents of Meta and OpenAI. Its first exception came on 21 December: a start-up's assistant, Instinct, can recommend Amazon products, but you pay on Amazon. It is [talking to Meta and OpenAI](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft) too, with no deal yet, and wants a \"fair fee\" for its data.\n\nAmazon is also in court with Perplexity, whose Comet browser can shop for you. On 30 November a judge [threw out much of Amazon's hacking claim](https://thenextweb.com/news/perplexity-comet-privacy-class-action-amazon-lawsuit), but let it continue for the iPhone version. An earlier appeal ruling had found that with Comet, it's the user who enters Amazon, not Perplexity. If that view spreads, blocking agents gets harder.\n\n**Hardly anyone uses it yet**\n\n- **Worldwide:** AI agents make 0.4% of online purchases and 0.2% of the money spent, [according to Bain](https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html).\n- **Uber:** in Halloween week, agents ordered [about 500 meals and four rides](https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/), out of some 320 million trips and orders.\n- **Trust:** in the chart above, fewer than half of people in the US and the four European countries would let an agent use a way to pay. Spain wasn't in that survey. In a separate one by Visa, which sells these payments, [35% of Spaniards](https://www.msn.com/es-es/noticias/otras/uno-de-cada-tres-espa%C3%B1oles-permitir%C3%ADa-a-un-agente-de-ia-completar-una-compra-en-su-nombre-seg%C3%BAn-visa/ar-AA2iLmQe) said they'd let an agent complete a purchase.\n\n**Who pays when it goes wrong**\n\nThere's no settled answer. BBVA says you do, if you gave the agent your passwords. The US chain Best Buy's terms say it isn't responsible for an agent's mistakes. American Express says it will cover eligible customers when the agent gets it wrong.\n\n**What to watch as a shareholder**\n\n1. **Where you pay** in any Amazon deal with Meta or OpenAI. If it's still on Amazon, little changes. If it's in the chat, look at who holds the card and chooses the product: that's what Walmart kept.\n2. **Amazon's advertising growth.** Its chief executive said in October that outside agents weren't having a meaningful effect.\n3. **Everyday repeat orders.** Our view: if agents catch on, it will be with dull purchases you already know you want, where there's nothing to browse.\n\nFor now, the assistant is a new way into the shop. The big shops are letting it in, but they're keeping the customer's account and card."
+    },
+    {
+     "id": "2026-12-27-ia-2",
+     "lang": "en",
+     "title": "A US hospital group went back to pen and paper after an attack with an AI hacking tool anyone can download",
+     "summary": "Orlando Health, which runs 28 hospitals, began shutting down systems on 20 December and said on Saturday it believes the attack is contained. Some operations were delayed and appointments moved to January. It blames ARTEX, a free tool released in July whose AI agents carry out each stage of a break-in with little human help. It hasn't published proof, or said whether patient data was taken. The FBI warned in November that several groups were already using ARTEX.",
+     "why": "It shows AI doing real damage outside a lab. Our view: companies like the ones you own will have to spend more on defence.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+      }
+     ],
+     "tags": [
+      "AI",
+      "security"
+     ],
+     "kind": "news"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "title": "Ideas",
+   "items": [
+    {
+     "id": "2026-12-27-ideas-1",
+     "lang": "es",
+     "title": "Recuperar dividendos de Suiza: Divizend ya acepta a residentes en España, y el hueco se estrecha",
+     "summary": "Quedaba una duda en esta idea: si Divizend, la plataforma alemana que recupera el impuesto cobrado de más en dividendos extranjeros, aceptaba a quien vive en España. Sí: está entre los 22 países de residencia que atiende, y cobra el 17,5 % de lo recuperado. Copiar ese servicio ya no tiene sentido. Queda una versión pequeña, acompañar el trámite a precio cerrado, que se puede confirmar o descartar en enero sin gastar un euro.",
+     "why": "Te gustó esta idea, y es mejor saber que las cuentas empeoran antes de dedicarle tiempo.",
+     "sources": [
+      {
+       "name": "Divizend, países que atiende",
+       "url": "https://divizend.com/en-US"
+      },
+      {
+       "name": "Divizend, tarifas",
+       "url": "https://divizend.com/en-US/private-investors"
+      },
+      {
+       "name": "Renta 4",
+       "url": "https://www.r4.com/centro-de-ayuda/articulo/como-funciona-retencion-dividendos"
+      },
+      {
+       "name": "Hacienda suiza, formulario 90",
+       "url": "https://www.estv.admin.ch/en/spain"
+      },
+      {
+       "name": "Rankia (2026)",
+       "url": "https://www.rankia.com/foros/bolsa/temas/4624201-como-recuperar-retenciones-dividendos-empresas-alemanas?page=13"
+      },
+      {
+       "name": "Directiva europea FASTER",
+       "url": "https://www.boe.es/doue/2025/050/L00001-00032.pdf"
+      }
+     ],
+     "tags": [
+      "dividendos",
+      "Suiza"
+     ],
+     "kind": "idea",
+     "idea": "idea-0006",
+     "mode": "build",
+     "line": "inversores",
+     "body": "**Las cuentas.** Suiza retiene el 35 % del dividendo y el convenio con España lo deja en el 15 %. De 1.000 € al año se pueden reclamar 200 €; en tres años, 600 €. Divizend se queda 105 €. Con su mismo modelo ganarías 35 € por cliente y año: harían falta unos 343 clientes para ingresar 12.000 €.\n\n**Quién está ya.** Divizend, a comisión. Renta 4 reclama para sus propios clientes cuando compensa.\n\n**Lo que queda (hipótesis).** Acompañar el trámite por 60 € fijos. Al cliente le sale más barato que Divizend si recupera más de unos 343 €. Diez clientes serían 600 €: un extra, no un sueldo. Alemania puede dar más trabajo: en Rankia, un usuario cobró un año después de pedirlo y otros se perdieron con el cambio de web.\n\n**Reglas.** Suiza tiene un formulario 90 para residentes en España. Manejarías datos fiscales de otros, con la ley de protección de datos encima. Una norma europea promete devoluciones más rápidas desde 2030, pero Suiza no está en la UE.\n\n**Primer paso, antes del 10 de enero.** Busca a un conocido con Nestlé, Novartis o Roche. Que compare la calculadora de Divizend con el formulario 90, y apuntad dónde se atasca.\n\n**Cuándo parar.** El 31 de enero, si Divizend se lo resuelve casi todo o si no encuentras a tres personas que pagarían 60 €.\n\n**Riesgo principal.** Que el hueco ya no exista. Seguimos sin saber cuánto recupera de media un ahorrador español."
+    }
+   ]
+  },
+  {
+   "id": "sobremesa",
+   "title": "Para la sobremesa",
+   "items": [
+    {
+     "id": "2026-12-27-mundo-4",
+     "lang": "en",
+     "title": "The mistletoe over the door has 30 times more DNA than you do, and it's now a world record",
+     "summary": "Scientists at the Wellcome Sanger Institute and the University of Edinburgh have read and assembled the DNA of European mistletoe: 94 billion letters, the longest of any living thing so far. It beats the South American lungfish. Stretched out, the DNA in a single cell would measure 60 metres. Nobody knows why some plants carry so much.",
+     "why": "Nothing to do with your portfolio: it's one to tell at the table.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+      }
+     ],
+     "tags": [
+      "science"
+     ],
+     "kind": "news",
+     "chart": {
+      "type": "hbar",
+      "title": "DNA letters (billions)",
+      "unit": "",
+      "data": [
+       [
+        "Mistletoe",
+        94
+       ],
+       [
+        "South American lungfish",
+        91
+       ],
+       [
+        "Human",
+        3
+       ]
+      ],
+      "highlight": "Mistletoe",
+      "source": {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Tubos Reunidos: solo hay dos ofertas, de Tubacex y Welspun, y las dos por la planta de Trapagaran. Nadie puja por Amurrio ni por Iruña de Oca."
+  },
+  {
+   "id": "oficios-madrid",
+   "title": "Oficios en Madrid: falta de mano de obra",
+   "update": "Cuba: del aviso a los hechos, con un cargamento de gasóleo incautado. PP y Vox siguen sin texto sobre arraigo."
+  }
+ ]
+}

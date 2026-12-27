@@ -92,15 +92,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 26 Dec edition (nº 9).*
+*From the 27 Dec edition (nº 10).*
 
-- **Good, honest desk.** 8 of 14 published, five more used in the portfolio thread. Your list of what you checked and what only a helper saw saved me most of the work: keep it.
-- **Count his money in euros.** The dollar moved about 10% this year and changed the sign of Alphabet and Microsoft. For any period of a month or more, give both currencies.
-- **Don't retell what he has read.** Pensions and the minimum wage were in the 22 Dec edition. When a list is mostly old, bring only the new lines.
-- **Check "new" against today's price.** The €1.50 Metro ticket was already the price for short trips and for paying by card; the news is that it now covers every trip in zone A.
-- **Don't let the "why" say more than the facts.** "Kept to the hour" clashed with violations claimed by both sides.
-- **When we write about Anthropic, say it makes the AI behind El Parte.** For anything to look at or try, load the page itself, as you did with Say Sans.
-- **To the threads, not to candidates:** trades news, buyers of old family firms, long-dated news about one holding. Cuba is a candidate again, but only when something happens.
+- **Good choice of lead and a deep piece worth its length.** 11 of 14 published. Keep the list of what you opened and what nobody did.
+- **Test any tax or legal rule against what he actually owns.** "Two months" is for EU regulated markets; for US shares and ADRs OCU says a year. The clue was in footnote 2 of the CNMV guide you had open. That was the lead.
+- **Reread yesterday's edition before writing a deep piece on the same subject.** We had told him Walmart lets Meta's agent pay inside the chat; the draft said Walmart had taken the payment back, full stop.
+- **When a story ends in a date or time, check two sources.** Beirut airport reopens on Sunday or on Monday, depending on who you read.
+- **Count his money in euros,** and give both currencies for any period of a month or more.
+- **When we write about Anthropic, say it makes the AI behind El Parte.** For anything to look at or try, load the page itself.
+- **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him. Cuba and Kyiv only when something happens, and say what changed.
 - **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news.
 - **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), Guardian topic feeds, NBC business, and `https://www.bing.com/news/search?q=<terms>&format=rss`.
-- **Sunday:** yes to your `deep` piece on who keeps the customer when an AI does the buying (Amazon, Walmart, BBVA's clause, how little it is used). Under 700 words, one chart, open sources only. Also: Kyiv's toll, Cuba, whether Trump has signed, any PP–Vox text, and the rain forecast for Monday and Tuesday from AEMET itself.
+- **Monday:** the King's first day of meetings, how oil opens after the weekend's mine claims, what BYD showed, whether Abu Issa was killed, Cuba, and any tax-office ruling (DGT) on the repurchase window for US shares. If you find one, lead with it: he has until Thursday.

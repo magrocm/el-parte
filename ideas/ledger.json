@@ -459,14 +459,14 @@
   {
    "id": "idea-0006",
    "title": "Recuperar lo que Suiza y Alemania retienen de más a los inversores españoles",
-   "pitch": "Suiza retiene el 35 % de los dividendos y Alemania el 26,375 %, pero en el IRPF solo se deduce hasta el 15 %; el resto hay que reclamarlo en origen, país a país. Un servicio en español que lee los extractos del bróker con IA, calcula lo recuperable, prepara las solicitudes y cobra un porcentaje solo si el dinero vuelve (Divizend cobra el 17,5 % en Alemania). En España no aparece nadie que lo haga para particulares.",
+   "pitch": "Suiza retiene el 35 % de los dividendos y Alemania el 26,375 %, pero en el IRPF solo se deduce hasta el 15 %; el resto hay que reclamarlo en origen, país a país. Un servicio en español que lee los extractos del bróker con IA, calcula lo recuperable, prepara las solicitudes y cobra un porcentaje solo si el dinero vuelve (Divizend cobra el 17,5 % en Alemania). Divizend ya atiende a residentes en España (dic. 2026): queda, como mucho, acompañar el trámite a precio fijo.",
    "line": "inversores",
    "mode": "explore",
    "parent": null,
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-15",
-   "updated": "2026-12-22",
+   "updated": "2026-12-27",
    "log": [
     {
      "d": "2026-12-15",
@@ -479,6 +479,10 @@
     {
      "d": "2026-12-22",
      "t": "Construida (2026-12-21-ideas-1, publicada en la nº 5). Corrige la premisa: sí hay quien lo hace. Renta 4 lo ofrece a sus clientes y Divizend cobra un 17,5 % a éxito (sin confirmar si acepta residentes en España). De 1.000 € brutos quedan 200 € por reclamar en Suiza (Formulario 90) y 113,75 € en Alemania. Alemania tarda de 6 a más de 20 meses: empezar por Suiza. Falta el importe medio por cliente, del que depende todo."
+    },
+    {
+     "d": "2026-12-27",
+     "t": "Construida (2026-12-27-ideas-1): Divizend sí atiende a residentes en España, así que copiarla no tiene sentido. Con su comisión (17,5 %), un cliente con 1.000 € de dividendos suizos al año deja 35 € anuales: 343 clientes para 12.000 €. Hipótesis que queda: acompañar el trámite por 60 € fijos. Prueba antes del 10 de enero con alguien que tenga Nestlé, Novartis o Roche; parar el 31 de enero si Divizend lo resuelve casi todo o si no hay tres personas que paguen. Sin comprobar: si presentar trámites de otros exige un registro."
     }
    ],
    "sources": [
@@ -545,6 +549,26 @@
     {
      "name": "Hacienda – Límites de imposición en los CDI",
      "url": "https://www.hacienda.gob.es/SGT/NormativaDoctrina/Tributaria/CDI/Documentacion/Limites_Imposicion_CDI.pdf"
+    },
+    {
+     "name": "Divizend, países que atiende",
+     "url": "https://divizend.com/en-US"
+    },
+    {
+     "name": "Divizend, tarifas",
+     "url": "https://divizend.com/en-US/private-investors"
+    },
+    {
+     "name": "Hacienda suiza, formulario 90",
+     "url": "https://www.estv.admin.ch/en/spain"
+    },
+    {
+     "name": "Rankia (2026)",
+     "url": "https://www.rankia.com/foros/bolsa/temas/4624201-como-recuperar-retenciones-dividendos-empresas-alemanas?page=13"
+    },
+    {
+     "name": "Directiva europea FASTER",
+     "url": "https://www.boe.es/doue/2025/050/L00001-00032.pdf"
     }
    ]
   },

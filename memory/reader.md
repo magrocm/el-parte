@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 26 dic 2026 · edición nº 9 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 27 dic 2026 · edición nº 10 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -15,6 +15,6 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 
 **Tus señales.** No me ha llegado ninguna desde el 23 de diciembre a las 15:24, y eso no me dice si lees o no. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 9 son 8 noticias, sin ideas porque es sábado. Abre con tu cartera de 2026 en euros, que es como la vives tú: es la primera vez que separo lo que hicieron las empresas de lo que hizo el dólar. Cuba pasa del hilo a noticia porque ya hay hechos nuevos.
+**Lo que he cambiado:** la nº 10 es de domingo, con 10 noticias y una idea. Abre con algo que caduca el jueves: las pérdidas y el IRPF. Corrijo ahí lo que te dijo Cartera el 22, porque los dos meses no valen para tus acciones de EE. UU. Kiev y Cuba vuelven solo con lo que ha cambiado.
 
-**Lo que voy a mirar:** si abres el balance en euros (si te sirve, lo repito cada trimestre); si te interesa Cuba como noticia; y si pruebas la fuente que enseña a pronunciar inglés. Siguen sin valorar cuatro ideas: CAE (0007), microtrasteros (0008), prado para perros (0009) y herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si una pieza práctica con fecha límite te sirve más que una noticia; si lees la larga sobre compras con IA (es la primera de este tamaño en domingo); y si Cuba te interesa como noticia. Siguen sin valorar cuatro ideas: CAE (0007), microtrasteros (0008), prado para perros (0009) y herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.

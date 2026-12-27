@@ -97,3 +97,11 @@ riesgos). No son recomendaciones de compra o venta.
 - **Ley de chips:** sin noticia de la firma. China avisa de un «caos» en las cadenas de suministro y promete contramedidas «firmes» ([BBC](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)).
 - **Uber:** CGT cifra en un 76 % el seguimiento de la huelga de repartidores; no hay balance de las empresas. Se repite del 1 de enero a las 9:00 del día 2 ([Público](https://www.publico.es/economia/ccoo-celebra-gran-seguimiento-huelga-riders-primera-jornada.html); lo abrió el reportero).
 - **Euríbor:** media provisional de diciembre, 3,328 %, frente al 2,267 % de hace un año ([Euribor.com.es](https://www.euribor.com.es/anuario-euribor-2026/); lo abrió el reportero).
+
+## 27 dic 2026 · editor
+
+- **Pérdidas e IRPF, corrección:** la regla de los dos meses vale para mercados regulados (IAG, OHLA). Para acciones de EE. UU. y ADR el plazo es de un año, según la [OCU](https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/analisis/2021/05/irpf-2020-norma-antiaplicacion-en-las-acciones-britanicas) (2021); la [guía de la CNMV](https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadAcciones2026.pdf) (nota 2) da el año para lo que no cotiza en mercados regulados, sin nombrar EE. UU. Falta una consulta de Hacienda que lo confirme. En criptos no hay acuerdo.
+- **Tubos Reunidos:** solo dos ofertas, de Tubacex y Welspun, por Trapagaran; ninguna por Amurrio ni Iruña de Oca ([Crónica Vasca](https://cronicavasca.elespanol.com/empresas/20261226/mercado-tubos-reunidos-amurrio-trapagaran-pendiente-sepi/1003742822984_0.html); lo abrió el reportero).
+- **BYD:** acto sobre conducción asistida hoy a las 12:00. Ventas en China en noviembre: 327.700, frente a 348.500 un año antes ([CarNewsChina](https://carnewschina.com/2026/12/16/byds-assisted-driving-fleet-passes-4-41-million-cars/)).
+- **Walmart y Meta:** desde el 24 de noviembre, Muse puede completar la compra dentro del chat con la tarjeta guardada en Walmart ([CTOL](https://ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/)). Es la referencia para leer un posible acuerdo de Amazon.
+- **Ley de chips:** sin noticia de la firma.

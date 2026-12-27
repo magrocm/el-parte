@@ -119,4 +119,6 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- First notes. Start from `mantener` on everything and make each call earn its place.
+- **Correct the 22 Dec tax line on Monday.** It gave two months for buying back after a loss. That holds for IAG and OHLA; for US shares and ADRs OCU (2021) says one year, and footnote 2 of the CNMV guide points the same way. We found no tax-office ruling. Today's edition corrects it; say it in your note too, because the deadline is Thursday.
+- **Any tax or legal rule: check it against where each holding trades,** and say what isn't confirmed.
+- No reactions to your notes yet, so start from `mantener` and make each call earn its place.

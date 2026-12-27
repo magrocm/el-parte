@@ -77,3 +77,4 @@ precious metals, defence, semiconductors.
 - *(Editor, 13 dic 2026)* Un hilo «Gobierno Feijóo: qué cambia para ti», medida a medida (vivienda, IRPF, inmigración, empresa), desde el pacto PP-Vox hasta los Presupuestos de 2027.
 - *(Editor, 13 dic 2026)* Petróleo y Ormuz como termómetro de tres posiciones a la vez: OXY, YPF e IAG.
 - *(Editor, 14 dic 2026)* Una línea de ideas «Cuidados y envejecimiento» (dependencia, cuidadoras, residencias): poca competencia y dinero público creciente. Hoy estrena con la idea-0005.
+- *(Editor, 27 dic 2026)* Una lista de fin de año para tu cartera: qué hacer antes del 31 de diciembre, repetida cada diciembre con las reglas al día.
