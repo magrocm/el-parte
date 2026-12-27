@@ -2,15 +2,15 @@
  "id": "era-calibration",
  "track": "era",
  "title": "Being right about how sure you are",
- "hook": "A quiz show against a chatbot that's 99% sure of everything. Being sure is expensive.",
- "minutes": 7,
- "version": 2,
- "updated": "2026-12-24T16:57:58Z",
+ "hook": "A chatbot that's 99% sure of everything goes broke on a quiz show. One number can save it.",
+ "minutes": 8,
+ "version": 3,
+ "updated": "2026-12-27T02:29:23Z",
  "steps": [
   {
    "t": "play",
    "h": "You against the bot",
-   "md": "You're on a quiz show, and your rival is a chatbot. You both start with €100. After every statement, you lose money according to how *wrong and sure* you were. A shrug costs a little. Being sure and wrong costs a fortune.\n\nThe bot says 99% to everything. It's rather well informed. Can you beat it?",
+   "md": "You're on a quiz show, and your rival is a chatbot. You both start with €100. After every statement, you lose money according to how *wrong and sure* you were. A shrug, 50%, costs a little. Being sure and wrong costs a fortune.\n\nThe bot says 99% to everything. It's rather well informed. Can you beat it?",
    "viz": "calib-quiz",
    "goal": "Answer all ten and finish with more money than the bot.",
    "hint": "You don't have to know more than it does. You only have to know what you don't know."
@@ -18,7 +18,7 @@
   {
    "t": "say",
    "h": "Why the bot lost",
-   "md": "The bot got seven out of ten, which may well be more than you. And it lost to anybody who simply shrugged at everything.\n\nThere's what you know, and there's how well you know *what you know*. That second skill is called **calibration**: when you say 70%, it happens about 70% of the time.\n\nNational weather services tend to be good at it, because they find out the next day, every day. Most of us never check, so we stay sure of ourselves, and wrong."
+   "md": "The bot got seven out of ten. It still finished with €13. Somebody who shrugged, 50%, at every question would have kept €20.\n\nThere's what you know, and there's how well you know *what you know*. That second skill is called **calibration**: when you say 70%, it happens about 70% of the time.\n\nNational weather services tend to be good at it, because they find out the next day, every day. Most of us never check, so we stay sure of ourselves, and often wrong."
   },
   {
    "t": "ask",
@@ -43,7 +43,7 @@
   {
    "t": "play",
    "h": "Can you cheat the score?",
-   "md": "You lose points by the *square* of the gap between what you said and what happened. Suppose you believe something is 70% likely. Would it pay to sound bolder and say 100%? Or safer, and say 50%?",
+   "md": "You lose points by the *square* of the gap between what you said and what happened. (If it happens, that counts as 100%. If not, 0%.) Suppose you believe something is 70% likely. Would it pay to sound bolder and say 100%? Or safer, and say 50%?",
    "viz": "brier-bet",
    "goal": "Find the cheapest answer, then name it straight away for a new belief.",
    "hint": "Slide slowly. The orange dots draw a valley."
@@ -55,9 +55,40 @@
    "deep": "Say you believe $p$ and answer $r$. With chance $p$ it happens and costs $(1-r)^2$. Otherwise it costs $r^2$. On average:\n\n$$p(1-r)^2+(1-p)r^2$$\n\nExpand it and tidy up, and you get\n\n$$(r-p)^2+p(1-p)$$\n\nThe second part doesn't depend on your answer. The first is zero only when $r=p$. So honesty wins, whatever you believe."
   },
   {
+   "t": "ask",
+   "id": "exam",
+   "q": "An exam gives 1 point for a right answer, and 0 for a wrong one or for \"I don't know\". You train a student, or an AI, on thousands of exams like that. What does it learn to do when it has no idea?",
+   "options": [
+    {
+     "t": "To say so, since a wrong answer would look worse",
+     "why": "Worse to you, perhaps. This exam can't see the difference: both get 0. So nothing rewards owning up."
+    },
+    {
+     "t": "To guess in a confident voice, since a guess is free",
+     "why": "A guess sometimes scores and never costs. In 2025 researchers from OpenAI and Georgia Tech argued that this is one reason chatbots make things up: most of their tests are marked like this one.",
+     "ok": true
+    },
+    {
+     "t": "To study that topic more, so that next time it knows",
+     "why": "That helps with topics it can learn. For whatever it still doesn't know, this exam always pays it to guess."
+    }
+   ]
+  },
+  {
    "t": "say",
-   "h": "The bot's interview",
-   "md": "After the show, someone asks the bot how it feels. \"99% fine,\" it says.\n\nReal ones are a mixed bag. A 2017 study found that modern neural networks were *worse* calibrated than those of ten years earlier: more often right, and too sure of themselves. A 2022 one found that large language models can judge their own answers quite well, *if you ask in the right way*.\n\nSo a confident tone tells you nothing. Ask for a percentage, write it down, and count how often it comes true. It works with people too."
+   "h": "How a bot loses its doubts",
+   "md": "The producers want the bot back next week, a little humbler. But how did it get so sure of itself?\n\nHere's a true story. When OpenAI presented GPT-4 in 2023, it reported that the model straight after reading its mountain of text was *highly calibrated* on multiple-choice questions. How sure it was matched how often it was right.\n\nThen came the training that turned it into a helpful assistant, and the two drifted clearly apart.\n\nCould you bring a machine's doubts back *without teaching it a single new fact*?",
+   "deep": "It isn't only chatbots. A 2017 study compared a small network of a 1998 design with a deep one of a 2016 design, on the same pictures. The old one was as sure as it deserved to be. The new one was right more often, and much too sure of itself.\n\nA 2022 study by Anthropic found that large language models can judge their own answers quite well, *if you ask in the right format*, and that they do it less well on unfamiliar kinds of task.\n\nIn all these studies, \"confidence\" is a number read from inside the machine, not its tone of voice."
+  },
+  {
+   "t": "play",
+   "h": "The humility dial",
+   "md": "Each dot is a pile of answers. Further right, the bot *sounds* surer. Higher up, it's right *more often*. On the orange line, the two agree.\n\nThe dial changes only how sure it sounds: at 2, \"99%\" becomes \"91%\". Repair the quiz bot, then its shy cousin.",
+   "viz": "calib-dial",
+   "goal": "Put both bots on the line, and pass the test on new questions.",
+   "hint": "A dot to the right of the line says more than it knows. Which way must it move? The cousin's dots are on the other side.",
+   "after": "That's **temperature scaling**. In 2022 Anthropic tried it on a model that assistant training had left badly calibrated. This *one number*, set to 2.5, largely repaired it on three different tests.",
+   "deep": "A network gives each possible answer a score $z$. The softmax turns scores into chances. Temperature scaling divides every score by the same number $T$ first:\n\n$$p_i=\\frac{e^{z_i/T}}{\\sum_j e^{z_j/T}}$$\n\nThe highest score stays the highest, whatever $T$ is. So its first choice never changes, only how sure it sounds. With two options, the dial takes the $T$-th root of the *odds*: 99% is 99 to 1, $\\sqrt{99}\\approx9.9$, and 9.9 to 1 is 91%.\n\nThe same formula sets a chatbot's temperature when it writes. There it does change the words, because the machine picks at random by those chances.\n\nTo set the dial you need questions whose answers you know, and then different ones to test it. It's no cure-all: one number lines up the dots only if they stray from the line in one particular way. Here I built the bots so that they do."
   },
   {
    "t": "ask",
@@ -80,31 +111,16 @@
    ]
   },
   {
-   "t": "ask",
-   "id": "train",
-   "q": "You want to get better at knowing *how sure to be*. Which habit would help most?",
-   "options": [
-    {
-     "t": "Reading more, so that you're right more often in general",
-     "why": "You'd know more, which is good. But the bot knew a lot too, and it lost to a shrug."
-    },
-    {
-     "t": "Writing down a percentage, and checking it when you find out",
-     "why": "It's how forecasters learn: a number, a result, a small sting. Without the check, everyone remembers having \"known it all along\".",
-     "ok": true
-    },
-    {
-     "t": "Always choosing a number near 50%, to stay on the safe side",
-     "why": "That's the shrug. It loses slowly, and it's no use to anybody who needs a decision."
-    }
-   ]
+   "t": "say",
+   "h": "The rematch",
+   "md": "A week later the bot is back, with ten new statements. Again it gets seven right and three wrong. But this time it has seen last week's score sheet, so it doesn't say 99%. It says **70%**.\n\nIt finishes with **€34**. Last week it was €13. It knows no more than before. It has only learned how far to trust itself.\n\nYou can't reach a chatbot's dial from your side of the chat, and a confident tone tells you nothing. But you can do what weather forecasters do: get a percentage *before* you find out, write it down, and count how often it comes true.\n\nIt works on chatbots, on experts on television and, less comfortably, on you."
   }
  ],
  "recap": [
-  "Calibrated means your 70% comes true about 70% of the time.",
-  "One miss proves nothing. Judge many forecasts together.",
+  "Calibrated means your 70% comes true about 70% of the time. One miss proves nothing: judge many together.",
   "Brier score: the squared gap between what you said and what happened. Honesty costs least.",
-  "To train it: write down a percentage before you find out, and check later."
+  "If wrong answers cost nothing, guessing pays, and you train a confident guesser.",
+  "One number, the temperature, can fix how sure a machine is. It adds no knowledge."
  ],
  "sources": [
   {
@@ -120,10 +136,24 @@
   {
    "name": "Kadavath and others, Language Models (Mostly) Know What They Know (2022)",
    "url": "https://arxiv.org/abs/2207.05221",
-   "what": "When a language model can judge its own answers"
+   "what": "Good judges of their own answers, if asked properly. Section 3.3 has the dial set to 2.5"
+  },
+  {
+   "name": "OpenAI: GPT-4 Technical Report (2023)",
+   "url": "https://arxiv.org/abs/2303.08774",
+   "what": "Calibrated before the assistant training, less so after (section 5)"
+  },
+  {
+   "name": "Kalai and others: Why Language Models Hallucinate (2025)",
+   "url": "https://arxiv.org/abs/2509.04664",
+   "what": "Why tests that reward guessing make confident guessers"
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-27",
+   "t": "The bot now gets repaired: you turn the one dial that makes it honest, and see that it gets no cleverer. With a true story about GPT-4, and a rematch."
+  },
   {
    "d": "2026-12-24",
    "t": "Now a duel: you against a chatbot that's 99% sure of everything. It goes broke, and you find out why."

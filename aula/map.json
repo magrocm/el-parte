@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:27:58Z",
+ "updated": "2026-12-27T02:29:23Z",
  "tracks": [
   {
    "id": "math",
@@ -451,15 +451,15 @@
    "id": "era-calibration",
    "track": "era",
    "title": "Being right about how sure you are",
-   "hook": "A quiz show against a chatbot that's 99% sure of everything. Being sure is expensive.",
+   "hook": "A chatbot that's 99% sure of everything goes broke on a quiz show. One number can save it.",
    "needs": [
     "era-base-rate"
    ],
    "lesson": true,
-   "min": 7,
-   "version": 2,
-   "updated": "2026-12-24T16:57:58Z",
-   "change": "Now a duel: you against a chatbot that's 99% sure of everything. It goes broke, and you find out why."
+   "min": 8,
+   "version": 3,
+   "updated": "2026-12-27T02:29:23Z",
+   "change": "The bot now gets repaired: you turn the one dial that makes it honest, and see that it gets no cleverer. With a true story about GPT-4, and a rematch."
   },
   {
    "id": "era-causality",
