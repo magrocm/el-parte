@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-27",
+ "meta": {
+  "started_at": "2026-12-27T01:21:16Z",
+  "finished_at": "2026-12-27T01:27:37Z",
+  "subagents": 6,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 2
+   },
+   {
+    "name": "Mesa de ideas",
+    "model": "opus",
+    "candidates": 1
+   }
+  ],
+  "sources": 57,
+  "notes": "Domingo: cuatro helpers Sonnet, la mesa de ideas (Opus, una sola idea porque hay cuatro sin valorar) y un ayudante para releer dos páginas. Páginas pedidas según ellos: España 10, Mercados 9, Mundo 10, IA 14, ideas 12 y 2 de la relectura: 57 en total, varias fallidas. IA pasó de 10 con permiso, por la pieza larga. Yo abrí unas 25 más, por encima de las 10 previstas y varias repetidas de los helpers, además de los datos de la Aemet de 18 municipios. «sources» es la suma de los ayudantes, sin feeds ni las mías."
+ },
+ "notes_for_editor": "- **Señales:** nada nuevo desde el 23 dic a las 15:25, ni mensajes en el buzón. La #16 («Voices», para el Asesor) y la #15 son propuestas de trabajo del equipo, no lecturas.\n- **Si solo caben 9 noticias:** mercados-1, espana-1, ia-1, mundo-1, mercados-2, mundo-2, mundo-3, ia-2 y espana-2.\n- **Comprobadas por mí, con la página abierta:** espana-1 (Europa Press y El Español), espana-2 (datos de la Aemet y El Debate), espana-3, mercados-1 (guía de la CNMV y horario), mercados-2 (salvo el Brent), mercados-3 (EVXL y CarNewsChina), mercados-4, mundo-1 a mundo-4 e ia-2. De ia-1, The Next Web (tres piezas), The Paypers y TechCrunch; CNBC lo leyó un helper, con dos frases pedidas al pie de la letra.\n- **Sin abrir por nadie:** la petición del PSOE en espana-1 (extractos de La Nueva España y 20 Minutos; la página de La Nueva España no dejó leer el texto; habla Francisco Lucas, del PSOE de Murcia), la encuesta de Visa en ia-1 (extracto claro) y CnEVPost en mercados-3.\n- **Pérdidas e IRPF (mercados-1):** la nota de Cartera del 22 ya contó la regla de los dos meses en una línea. Lo nuevo es el plazo, el 25 % sobre dividendos y el ejemplo, que es inventado y así lo dice. No encontré fuente oficial sobre si cuenta el día de la venta o el de liquidación: por eso solo aconsejo no apurar. Que la cuenta es en euros es conocimiento general, no sale en la guía. No sabemos a qué precio compró Carlos ni si ha vendido algo este año.\n- **DANA (espana-2):** la Aemet no la nombra en las páginas que pude leer; lo de «pierde fuerza» es lectura nuestra al comparar la prensa del 24 y 25 con la predicción por municipios del 26 a las 21:03. Míralo otra vez antes de cerrar: los datos se actualizan (aemet.es/xml/municipios/localidad_28079.xml). Los avisos de Tarragona y Girona vienen del radar.\n- **PP y Vox (espana-1):** no hay ningún texto publicado. Las coincidencias y los choques son información de El Español. Hay versiones enfrentadas sobre si el PP asume la palabra «remigración»: El Español dice que la rechaza, El País tituló el 15 que la asumía. No lo resuelvo en la pieza.\n- **Minas en Ormuz (mercados-2):** ojo, Irán lo dice casi cada semana desde noviembre (23 nov, 1, 13, 18 y 24 dic) y EE. UU. lo niega. El helper lo traía como noticia de importancia 5; lo he rebajado y puesto en contexto. El desmentido de Bessent es del jueves, anterior a los casos del viernes y el sábado. Brent: 90,80 $ es el cierre diario de Yahoo; su serie por horas marca 88,22 $ para el mismo día, seguramente de otro vencimiento.\n- **Riad:** ya lo contó el radar de ayer por la tarde; aquí va solo como contexto.\n- **BYD (mercados-3):** el acto es a las 12:00 de Madrid, después de publicar. Hoy solo es «lo que viene»; el resultado, para el radar de la tarde.\n- **Cuba (mundo-1):** el desvío de vuelos acababa a las 3:00 de Madrid; no sabemos si se ha prorrogado. Míralo. Al Jazeera cita a AFP para los aviones cisterna.\n- **Kiev (mundo-2):** la BBC dice que los misiles cayeron a los pocos minutos de acabar la tregua; nuestra edición de ayer decía «cerca de una hora después». No lo he resuelto y no pongo hora. Los 3.000 edificios sin calefacción son por los ataques rusos en general, no solo el del viernes.\n- **Beirut (mundo-3):** no está confirmado si murió el jefe militar de Hezbolá. El Guardian habla de al menos dos cuerpos, según un testigo.\n- **Muérdago (mundo-4):** es del 23, la sorpresa del domingo. Descarté una mejor en apariencia, la primera señal de radio de un planeta lejano: la prensa la recoge hoy, pero es de septiembre.\n- **Pieza larga (ia-1):** cerca de 500 palabras y un gráfico. No la he llenado de porcentajes que se contradicen: Accertify, Adyen y Salesforce apuntan a lo mismo que Bain (menos del 1 %), y una agencia de marketing da un 1,5 % que no me creo. La cláusula de BBVA salió el 25 y Amazon con Instinct ayer; aquí van en una frase. El dato de Walmart es de marzo y la pieza lo dice. No hemos encontrado ningún comercio español que venda así; Santander (marzo) y CaixaBank (julio) solo han hecho pruebas.\n- **Hospital (ia-2):** la relación con ARTEX la afirma el hospital, sin pruebas publicadas. Lo de que las empresas gastarán más en defensa es opinión nuestra.\n- **Idea 0006:** responde a lo que pediste. Es una mala noticia para la idea y lo dice. Abrí la web de Divizend: España está en la lista; no sabemos desde cuándo. Sin gráfico, porque una de las barras era una hipótesis nuestra. No comprobado: si presentar trámites de otros exige un registro. De la 0004 no hay texto de PP y Vox sobre el arraigo.\n- **Ley de chips:** sin firma a las 2:30 del domingo; no la traigo.\n- **Al hilo de cartera:** Tubos Reunidos solo ha recibido dos ofertas, de Tubacex y Welspun, por la planta de Trapagaran, y ninguna por Amurrio ni Iruña de Oca (abierta: https://cronicavasca.elespanol.com/empresas/20261226/mercado-tubos-reunidos-amurrio-trapagaran-pendiente-sepi/1003742822984_0.html). Nada relevante del resto de empresas este fin de semana.\n- **Blackboard:** no encontramos que haya vuelto; el radar ya lo contó.\n- **Fuera, por si quieres una línea:** HappyRobot, empresa de agentes de IA de origen español, valorada en 1.120 M$ o € (extractos que no aclaran la moneda, del 17 dic: https://www.europapress.es/portaltic/empresas/noticia-happyrobot-ya-gestiona-30-millones-tareas-agentes-ia-mes-160-empresas-todo-mundo-20261217172013.html). El otoño de 2026 fue el más cálido desde al menos 1869, según la Aemet (16 dic, abierta: https://www.aemet.es/es/noticias).\n\n**Pulso (Yahoo, 02:24 del domingo 27, cambio en 24 horas):** BTC 49.254 $ (−1,4 %); ETH 1.579 $ (−0,7 %); DOT 0,537 $ (−4,0 %); EUR/USD 1,0704 (viernes). Bolsas y petróleo, sin cambios desde el cierre del 24.",
+ "candidates": [
+  {
+   "id": "2026-12-27-espana-1",
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-26",
+   "lang": "es",
+   "title": "PP y Vox no tendrán pacto antes de Nochevieja: les separan la inmigración legal, Europa y el clima",
+   "summary": "Los dos partidos dejan el programa de gobierno para enero. Los votos de Vox para investir a Feijóo están garantizados, pero Abascal decidirá si entra en el Gobierno cuando vea el texto; en su sede lo ven «al 50 %». Según El Español, coinciden en ligar las ayudas al arraigo, devolver a los menores extranjeros que llegan solos y prohibir el burka. El mayor escollo es la «remigración»: Vox quiere que alcance también a residentes legales que vivan de subsidios, y el PP solo acepta expulsar a quien delinca. El PSOE exigió ayer a Feijóo que aclare qué está negociando.",
+   "why": "De ese texto saldrán las leyes de los próximos años, y todavía no hay nada publicado que se pueda leer.",
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html"
+    },
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html"
+    },
+    {
+     "name": "La Nueva España",
+     "url": "https://www.lne.es/espana/2026/12/26/psoe-critica-feijoo-asuma-termino-137843607.html"
+    }
+   ],
+   "tags": [
+    "política",
+    "PP",
+    "Vox",
+    "inmigración"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-espana-2",
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-26",
+   "lang": "es",
+   "title": "La DANA de mañana y el martes pierde fuerza: la Aemet no ve lluvia en Madrid ni en casi todo el Mediterráneo",
+   "summary": "La predicción por municipios que la Aemet hizo ayer a las 21:03 da un 0 % de probabilidad de lluvia el lunes y el martes en Madrid, València, Alicante, Murcia, Málaga y Sevilla. La excepción es Menorca, con un 80 % en Maó el lunes; en Barcelona sube al 20 % el martes. Donde sí lloverá es en el norte: Bilbao está entre el 90 y el 100 % hasta el miércoles. Hoy lo que molesta es el viento, con avisos en Castellón, Tarragona y Girona.",
+   "why": "Si viajas estos días por el centro, el este o el sur, la lluvia no debería complicarte la vuelta; mira los avisos de viento.",
+   "sources": [
+    {
+     "name": "Aemet, predicción de Madrid",
+     "url": "https://www.aemet.es/xml/municipios/localidad_28079.xml"
+    },
+    {
+     "name": "Aemet, predicción de València",
+     "url": "https://www.aemet.es/xml/municipios/localidad_46250.xml"
+    },
+    {
+     "name": "Aemet, predicción de Maó",
+     "url": "https://www.aemet.es/xml/municipios/localidad_07032.xml"
+    },
+    {
+     "name": "El Debate",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261226/aemet-extiende-aviso-este-domingo-27-diciembre-comunidad-valenciana-llegan-vientos-huracanados_495558.html"
+    }
+   ],
+   "tags": [
+    "tiempo",
+    "viajes"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-espana-3",
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-26",
+   "lang": "es",
+   "title": "El Supremo frena los pleitos en masa contra los bancos que solo buscan cobrar las costas",
+   "summary": "En varias sentencias de los últimos meses, el Supremo critica los recursos presentados «en masa» en nombre de clientes con cláusulas abusivas para generar honorarios. En un caso reciente, un cliente ganó la nulidad de los gastos de su hipoteca, pero no había pedido que le devolvieran el dinero. El tribunal superior vio en ello un pleito artificial, montado para que el banco pagara las costas.",
+   "why": "Si algún día reclamas a tu banco con un despacho, comprueba que la demanda pide tu dinero y no solo anular la cláusula.",
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-supremo-critica-recursos-mala-fe-buscan-negocio-no-interes-consumidor-frente-clausulas-abusivas-20261226104851.html"
+    }
+   ],
+   "tags": [
+    "tribunales",
+    "banca"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mercados-1",
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-26",
+   "lang": "es",
+   "title": "Vender con pérdidas para pagar menos IRPF: quedan cuatro sesiones, y ojo si recompras antes de dos meses",
+   "summary": "Lo que pierdas al vender este año resta de lo que hayas ganado con otras ventas. Si aun así sales en negativo, resta hasta un 25 % de tus dividendos e intereses, y lo que sobre se guarda cuatro años. La trampa: si has comprado acciones de la misma empresa dos meses antes o las recompras en los dos meses siguientes, la pérdida no cuenta todavía. La Bolsa de Madrid cierra el jueves 31 a las 14:00.",
+   "why": "Strategy, BYD, Uber y Novo caen en euros este año; si las compraste más caras y ya has ganado con otras ventas en 2026, es el momento de echar la cuenta.",
+   "sources": [
+    {
+     "name": "CNMV, guía de fiscalidad de las acciones (enero de 2026)",
+     "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadAcciones2026.pdf"
+    },
+    {
+     "name": "Las Provincias / Gestha",
+     "url": "https://www.lasprovincias.es/economia/fiscalidad/tecnicos-hacienda-inversiones-irpf-20261226103245-nt.html"
+    },
+    {
+     "name": "Intereconomía, horario de la Bolsa",
+     "url": "https://intereconomia.com/noticia/la-bolsa-espanola-cerrara-este-viernes-por-navidad-tras-una-semana-con-sesiones-reducidas-20261224-1055/"
+    }
+   ],
+   "tags": [
+    "impuestos",
+    "cartera"
+   ],
+   "kind": "news",
+   "body": "**Un ejemplo (números inventados)**\n\n- Este año vendiste una acción y ganaste 1.000 €. Pagarías 190 € (el primer tramo es del 19 %).\n- Vendes otra con 600 € de pérdida. Ahora tributas por 400 €: 76 €. Te ahorras 114 €.\n\n**Antes de tocar nada**\n\n- **Salen primero las más antiguas.** Si compraste en varias veces, Hacienda cuenta que vendes las primeras que compraste, y esas pueden estar en ganancias.\n- **La cuenta es en euros.** Una acción que cae en dólares puede no dar pérdida en euros, porque el dólar ha subido.\n- **Si recompras antes de dos meses, la pérdida no desaparece:** se aplaza hasta que vendas las nuevas. En mercados como BME Growth el plazo es de un año.\n- **No lo dejes para el jueves.** No hemos podido confirmar en una fuente oficial si cuenta el día de la venta o el de la liquidación, que llega después. Pregunta a tu bróker.\n- **Bitcoin y otras criptos:** la guía solo habla de acciones, así que no des por hecho que la regla de los dos meses funciona igual.\n\nVender solo por impuestos no tiene sentido si quieres seguir teniendo la empresa."
+  },
+  {
+   "id": "2026-12-27-mercados-2",
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-26",
+   "lang": "en",
+   "title": "Iran says more tankers hit mines near Hormuz. Washington says it's lying, and nobody has named a ship",
+   "summary": "Iran's navy and Revolutionary Guards say several tankers caught fire on mines on Friday night and Saturday; the count runs from three to five depending on the statement. Reuters couldn't verify it. Iran has made the same claim repeatedly since November, and on Thursday US Treasury Secretary Scott Bessent said its leaders were \"lying\". Meanwhile, debris from a Houthi missile killed two women in Riyadh. Brent closed at $90.80 on Thursday and hasn't traded since.",
+   "why": "Occidental and YPF gain when oil rises and IAG pays more for fuel; Monday's opening will show how much of this traders believe.",
+   "sources": [
+    {
+     "name": "Reuters in Pakistan Today",
+     "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+    },
+    {
+     "name": "AP in Newsday",
+     "url": "https://www.newsday.com/news/nation/saudi-riyadh-attack-houthis-yemen-missile-x78544"
+    },
+    {
+     "name": "Yahoo Finance, Brent",
+     "url": "https://finance.yahoo.com/quote/BZ=F"
+    }
+   ],
+   "tags": [
+    "oil",
+    "Hormuz",
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "line",
+    "title": "Brent before the weekend ($ a barrel)",
+    "unit": " $",
+    "data": [
+     [
+      "14 Dec",
+      84.78
+     ],
+     [
+      "15 Dec",
+      83.17
+     ],
+     [
+      "16 Dec",
+      86.18
+     ],
+     [
+      "17 Dec",
+      89.66
+     ],
+     [
+      "18 Dec",
+      90.02
+     ],
+     [
+      "21 Dec",
+      90.61
+     ],
+     [
+      "22 Dec",
+      93.9
+     ],
+     [
+      "23 Dec",
+      90.65
+     ],
+     [
+      "24 Dec",
+      90.8
+     ]
+    ],
+    "highlight": "24 Dec",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BZ=F"
+    }
+   }
+  },
+  {
+   "id": "2026-12-27-mercados-3",
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-26",
+   "lang": "en",
+   "title": "BYD shows its new self-driving assistant at noon today, and may bring city driving to its cheaper cars",
+   "summary": "The event starts at 12:00 Madrid time. The poster hints that God's Eye C, the system in BYD's more affordable cars, will learn to drive in cities; BYD hasn't confirmed it. In May it named December for the start of the rollout, after missing an earlier date. On Saturday it also opened its 3,000th fast-charging station on Chinese motorways and promised 3,000 more in 2027.",
+   "why": "You own BYD, and its sales in China were down again in November, to 327,700 from 348,500 a year earlier: better driving assistance on cheap cars is one way to win buyers back.",
+   "sources": [
+    {
+     "name": "EVXL",
+     "url": "https://evxl.co/2026/12/26/byd-gods-eye-c-city-driving-3000-highway-stations/"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
+    },
+    {
+     "name": "CarNewsChina, November sales",
+     "url": "https://carnewschina.com/2026/12/16/byds-assisted-driving-fleet-passes-4-41-million-cars/"
+    }
+   ],
+   "tags": [
+    "BYD",
+    "cars"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mercados-4",
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-25",
+   "lang": "en",
+   "title": "Your week in the markets: Fed minutes on Wednesday, a half day in Madrid on Thursday, everything shut on Friday",
+   "summary": "On Wednesday the Federal Reserve publishes the minutes of its December meeting, when every voting member backed a rate rise. AP says Wall Street expects another in January. US unemployment claims come on Thursday, when Madrid closes at 14:00. Madrid and New York are both shut on Friday 1 January.",
+   "why": "The minutes are the week's best clue on US rates, which move your tech shares and the dollar.",
+   "sources": [
+    {
+     "name": "AP in WTOP",
+     "url": "https://wtop.com/national/2026/12/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/"
+    },
+    {
+     "name": "Intereconomía",
+     "url": "https://intereconomia.com/noticia/la-bolsa-espanola-cerrara-este-viernes-por-navidad-tras-una-semana-con-sesiones-reducidas-20261224-1055/"
+    }
+   ],
+   "tags": [
+    "Fed",
+    "calendar"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mundo-1",
+   "section": "mundo",
+   "importance": 5,
+   "published": "2026-12-27",
+   "lang": "en",
+   "title": "Cuba: the Dominican Republic seizes fuel bound for the island with US help, and refuelling planes gather in Florida",
+   "summary": "Dominican authorities took ten containers with 265,740 litres of diesel off a ship listed for Cuba, helped by two US agencies. Nearly 20 US refuelling aircraft have moved to Florida, according to flight data cited by AFP. The US aviation regulator also sent Miami-bound international flights over the sea until 03:00 today, Madrid time, for \"special operations\" it didn't explain. None of this proves an attack is coming: Trump said on Thursday he would decide in the \"next couple of weeks\".",
+   "why": "Cuba is one of the places you've thought of for recruiting tradespeople, and the pressure has gone from words to seizing fuel.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
+    {
+     "name": "Airways",
+     "url": "https://www.airwaysmag.com/new-post/faa-miami-fort-lauderdale-reroutes"
+    }
+   ],
+   "tags": [
+    "Cuba",
+    "US"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mundo-2",
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-26",
+   "lang": "en",
+   "title": "Kyiv after the truce: one dead, 14 hurt and 3,000 blocks without heating, with a bigger strike feared before New Year",
+   "summary": "That's the toll from Friday night's missiles on the capital, according to the mayor. President Zelensky gave the heating figure. Another person was killed in Sloviansk. Zelensky says intelligence points to a \"massive\" attack in the days before New Year. Two more short truces are planned: one for New Year's Eve and Day, and one for 5–7 January.",
+   "why": "The pauses hold only for the holidays themselves, so they say little yet about a lasting ceasefire.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+    }
+   ],
+   "tags": [
+    "Ukraine",
+    "Russia"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mundo-3",
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-26",
+   "lang": "en",
+   "title": "Beirut airport shuts until Monday midday as Hezbollah supporters block the roads, and Israel strikes near the city",
+   "summary": "All flights are suspended from 05:00 today, Madrid time, because staff can't get to work. The protests began after the government sent a case about seized Hezbollah explosives to a security court, as part of its push to disarm the group. On Saturday evening Israel hit a building about 10 km south of the airport, aiming at the head of Hezbollah's military wing. The Guardian calls it the worst breach of June's ceasefire; it isn't clear whether he was killed.",
+   "why": "It's another front that could reopen in the region your oil shares and IAG depend on.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    }
+   ],
+   "tags": [
+    "Lebanon",
+    "Israel"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-mundo-4",
+   "section": "mundo",
+   "importance": 2,
+   "published": "2026-12-23",
+   "lang": "en",
+   "title": "The mistletoe over the door has 30 times more DNA than you do, and it's now a world record",
+   "summary": "Scientists at the Wellcome Sanger Institute and the University of Edinburgh have read and assembled the DNA of European mistletoe: 94 billion letters, the longest of any living thing so far. It beats the South American lungfish. Stretched out, the DNA in a single cell would measure 60 metres. Nobody knows why some plants carry so much.",
+   "why": "Nothing to do with your portfolio: it's one to tell at the table.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+    }
+   ],
+   "tags": [
+    "science"
+   ],
+   "kind": "news",
+   "chart": {
+    "type": "hbar",
+    "title": "DNA letters (billions)",
+    "unit": "",
+    "data": [
+     [
+      "Mistletoe",
+      94
+     ],
+     [
+      "South American lungfish",
+      91
+     ],
+     [
+      "Human",
+      3
+     ]
+    ],
+    "highlight": "Mistletoe",
+    "source": {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
+    }
+   }
+  },
+  {
+   "id": "2026-12-27-ia-1",
+   "section": "ia",
+   "importance": 5,
+   "published": "2026-12-27",
+   "lang": "en",
+   "title": "When an AI does your shopping, who keeps you as a customer? So far, the shop that takes the payment",
+   "summary": "Amazon, Walmart and OpenAI have spent a year testing what happens when an assistant buys for you. Walmart let people pay inside ChatGPT and sold about three times less often than on its own site, so it took the payment back. Amazon now lets an outside assistant recommend its products, but you still pay on Amazon. And hardly anyone buys this way yet: Bain puts it at 0.4% of online purchases worldwide.",
+   "why": "You own Amazon, Alphabet and Uber, and all three depend on you coming to them directly.",
+   "sources": [
+    {
+     "name": "The Next Web (Amazon, citing the FT)",
+     "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+    },
+    {
+     "name": "The Paypers (Walmart)",
+     "url": "https://thepaypers.com/payments/news/walmart-drops-openai-checkout-and-deploys-sparky-on-ai-platforms"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+    },
+    {
+     "name": "TechCrunch (Uber)",
+     "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/"
+    },
+    {
+     "name": "The Next Web (Okta survey)",
+     "url": "https://thenextweb.com/news/ai-agent-shoppers-payment-details-okta-survey"
+    },
+    {
+     "name": "The Next Web (Perplexity case)",
+     "url": "https://thenextweb.com/news/perplexity-comet-privacy-class-action-amazon-lawsuit"
+    },
+    {
+     "name": "Europa Press in MSN (Visa survey)",
+     "url": "https://www.msn.com/es-es/noticias/otras/uno-de-cada-tres-espa%C3%B1oles-permitir%C3%ADa-a-un-agente-de-ia-completar-una-compra-en-su-nombre-seg%C3%BAn-visa/ar-AA2iLmQe"
+    }
+   ],
+   "tags": [
+    "AI",
+    "Amazon",
+    "Walmart",
+    "Uber"
+   ],
+   "kind": "deep",
+   "chart": {
+    "type": "hbar",
+    "title": "Would let an AI agent use at least one of their payment methods (%)",
+    "unit": "%",
+    "data": [
+     [
+      "India",
+      75
+     ],
+     [
+      "US",
+      49
+     ],
+     [
+      "UK",
+      40
+     ],
+     [
+      "Germany",
+      38
+     ],
+     [
+      "France",
+      36
+     ],
+     [
+      "Netherlands",
+      33
+     ]
+    ],
+    "source": {
+     "name": "Harris Poll for Okta, in The Next Web",
+     "url": "https://thenextweb.com/news/ai-agent-shoppers-payment-details-okta-survey"
+    }
+   },
+   "body": "**What's at stake**\n\nA shop earns from more than the sale. It sees what you look at, suggests the next thing and shows you ads. Advertising should bring in about a tenth of the $830 billion Amazon is expected to make this year, [the FT says](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft). If an assistant does the looking, nobody sees those ads.\n\n**Walmart tried giving up the payment, and took it back**\n\nFrom November 2025, about 200,000 Walmart products could be bought without leaving ChatGPT. People completed the purchase about [three times less often](https://thepaypers.com/payments/news/walmart-drops-openai-checkout-and-deploys-sparky-on-ai-platforms) than when they clicked through to Walmart's site. By March 2026 Walmart had dropped it, and OpenAI was retiring the feature.\n\nWalmart's own assistant, Sparky, now works inside ChatGPT. You sign in with your Walmart account and pay in Walmart's system. ChatGPT brings the visitor; Walmart keeps the customer.\n\n**Amazon opens the door a little**\n\nAmazon blocks the shopping agents of Meta and OpenAI. Its first exception came on 21 December: a start-up's assistant, Instinct, can recommend Amazon products, but you pay on Amazon. It is [talking to Meta and OpenAI](https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft) too, with no deal yet, and wants a \"fair fee\" for its data.\n\nIt is also in court with Perplexity, whose Comet browser can shop for you. On 30 November a judge [threw out much of Amazon's hacking claim](https://thenextweb.com/news/perplexity-comet-privacy-class-action-amazon-lawsuit), but let it continue for the iPhone version. An earlier appeal ruling had found that with Comet, it's the user who enters Amazon, not Perplexity. If that view spreads, blocking agents gets harder.\n\n**Hardly anyone uses it yet**\n\n- **Worldwide:** AI agents make 0.4% of online purchases and 0.2% of the money spent, [according to Bain](https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html).\n- **Uber:** in Halloween week, agents ordered [about 500 meals and four rides](https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/), out of some 320 million trips and orders.\n- **Trust:** in the chart above, fewer than half of people in the US and the four European countries would let an agent use a way to pay. Spain wasn't in that survey. In a separate one by Visa, which sells these payments, [35% of Spaniards](https://www.msn.com/es-es/noticias/otras/uno-de-cada-tres-espa%C3%B1oles-permitir%C3%ADa-a-un-agente-de-ia-completar-una-compra-en-su-nombre-seg%C3%BAn-visa/ar-AA2iLmQe) said they'd let an agent complete a purchase.\n\n**Who pays when it goes wrong**\n\nThere's no settled answer. BBVA says you do, if you gave the agent your passwords. The US chain Best Buy's terms say it isn't responsible for an agent's mistakes. American Express says it will cover eligible customers when the agent gets it wrong.\n\n**What to watch as a shareholder**\n\n1. **Where you pay** in any Amazon deal with Meta or OpenAI. If it's still on Amazon, little changes. If it's in the chat, Amazon becomes a warehouse with someone else's shop window.\n2. **Amazon's advertising growth.** Its chief executive said in October that outside agents weren't having a meaningful effect.\n3. **Everyday repeat orders.** Our view: if agents catch on, it will be with dull purchases you already know you want, where there's nothing to browse.\n\nFor now, the assistant is a new way into the shop, and the shop still owns the till."
+  },
+  {
+   "id": "2026-12-27-ia-2",
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-26",
+   "lang": "en",
+   "title": "A US hospital group went back to pen and paper after an attack with an AI hacking tool anyone can download",
+   "summary": "Orlando Health, which runs 28 hospitals, shut down systems on 20 December and said on Saturday it believes the attack is contained. Some operations were delayed and appointments moved to January. It blames ARTEX, a free tool released in July whose AI agents carry out each stage of a break-in with little human help. The hospital hasn't published proof of that link. The FBI warned in November that several groups were already using it.",
+   "why": "It shows AI doing real damage outside a lab, and why companies you invest in will have to spend more on defence.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+    }
+   ],
+   "tags": [
+    "AI",
+    "security"
+   ],
+   "kind": "news"
+  },
+  {
+   "id": "2026-12-27-ideas-1",
+   "section": "ideas",
+   "importance": 3,
+   "published": "2026-12-27",
+   "lang": "es",
+   "title": "Recuperar dividendos de Suiza: Divizend ya acepta a residentes en España, y el hueco se estrecha",
+   "summary": "Quedaba una duda en esta idea: si Divizend, la plataforma alemana que recupera el impuesto cobrado de más en dividendos extranjeros, aceptaba a quien vive en España. Sí: está entre los 22 países de residencia que atiende, y cobra el 17,5 % de lo recuperado. Copiar ese servicio ya no tiene sentido. Queda una versión pequeña, acompañar el trámite a precio cerrado, que se puede confirmar o descartar en enero sin gastar un euro.",
+   "why": "Te gustó esta idea, y es mejor saber que las cuentas empeoran antes de dedicarle tiempo.",
+   "sources": [
+    {
+     "name": "Divizend, países que atiende",
+     "url": "https://divizend.com/en-US"
+    },
+    {
+     "name": "Divizend, tarifas",
+     "url": "https://divizend.com/en-US/private-investors"
+    },
+    {
+     "name": "Renta 4",
+     "url": "https://www.r4.com/centro-de-ayuda/articulo/como-funciona-retencion-dividendos"
+    },
+    {
+     "name": "Hacienda suiza, formulario 90",
+     "url": "https://www.estv.admin.ch/en/spain"
+    },
+    {
+     "name": "Rankia (2026)",
+     "url": "https://www.rankia.com/foros/bolsa/temas/4624201-como-recuperar-retenciones-dividendos-empresas-alemanas?page=13"
+    },
+    {
+     "name": "Directiva europea FASTER",
+     "url": "https://www.boe.es/doue/2025/050/L00001-00032.pdf"
+    }
+   ],
+   "tags": [
+    "dividendos",
+    "Suiza"
+   ],
+   "kind": "idea",
+   "idea": "idea-0006",
+   "mode": "build",
+   "line": "inversores",
+   "body": "**Las cuentas.** Suiza retiene el 35 % del dividendo y el convenio con España lo deja en el 15 %. De 1.000 € al año se pueden reclamar 200 €; en tres años, 600 €. Divizend se queda 105 €. Con su mismo modelo ganarías 35 € por cliente y año: harían falta unos 343 clientes para ingresar 12.000 €.\n\n**Quién está ya.** Divizend, a comisión. Renta 4 reclama para sus propios clientes cuando compensa.\n\n**Lo que queda (hipótesis).** Acompañar el trámite por 60 € fijos. Al cliente le sale más barato que Divizend si recupera más de unos 343 €. Diez clientes serían 600 €: un extra, no un sueldo. Alemania puede dar más trabajo: en Rankia, un usuario cobró un año después de pedirlo y otros se perdieron con el cambio de web.\n\n**Reglas.** Suiza tiene un formulario 90 para residentes en España. Manejarías datos fiscales de otros, con la ley de protección de datos encima. Una norma europea promete devoluciones más rápidas desde 2030, pero Suiza no está en la UE.\n\n**Primer paso, antes del 10 de enero.** Busca a un conocido con Nestlé, Novartis o Roche. Que compare la calculadora de Divizend con el formulario 90, y apuntad dónde se atasca.\n\n**Cuándo parar.** El 31 de enero, si Divizend se lo resuelve casi todo o si no encuentras a tres personas que pagarían 60 €.\n\n**Riesgo principal.** Que el hueco ya no exista. Seguimos sin saber cuánto recupera de media un ahorrador español."
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Una lista de fin de año para el inversor particular: qué hacer antes del 31 de diciembre, repetida cada año con las reglas al día"
+ ]
+}
