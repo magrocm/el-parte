@@ -70,6 +70,10 @@
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Bitcoin cede a 48.940 $ (49.340 anoche) y se aleja de los 50.000 $; Zcash, 793 $. Sin propuesta formal nueva."
+    },
+    {
+     "at": "2026-12-27T05:59:02Z",
+     "t": "Bitcoin sube un poco, a 49.230 $ (48.940 ayer por la mañana), aún por debajo de los 50.000 $; Zcash, 808 $ (793). Sin propuesta formal nueva que yo haya visto."
     }
    ],
    "verdict": null
@@ -371,6 +375,10 @@
     {
      "at": "2026-12-26T17:42:40Z",
      "t": "Dos muertas y 24 heridos en Riad por los restos de un misil hutí (confirmado por Arabia Saudí). Medios afines a los hutíes dicen que rodean la ciudadela de Taiz, sin confirmar; Polymarket da un 92 % a que la ciudad caiga antes del 31 dic. Yanbu, sin confirmación saudí. Falta ver el Brent el lunes."
+    },
+    {
+     "at": "2026-12-27T05:59:02Z",
+     "t": "Corrección: Polymarket da un 67 % a que Taiz caiga antes del 31 dic, no el 92 % que puse anoche; probablemente leí el contrato de marzo. Aun así sube 27 puntos en un día. Los combates se acercan al castillo de Al-Qahira, según una fuente militar anónima (Xinhua). La ciudad no ha caído. Yanbu, sin novedades."
     }
    ],
    "verdict": null
@@ -397,8 +405,26 @@
     {
      "at": "2026-12-26T17:42:40Z",
      "t": "Apagado por un incidente de seguridad desde las 10:47 de Madrid, sin fecha de vuelta. Los campus de Sevilla, Pablo de Olavide y Nebrija no abren. Cuaja si confirman robo de datos o sigue caído el lunes 28; se apaga si vuelve antes sin datos robados. Cierre del seguimiento: 2 ene."
+    },
+    {
+     "at": "2026-12-27T05:59:02Z",
+     "t": "Sigue apagado, y como mínimo hasta las 22:24 de hoy. La empresa cree que los clientes afectados son «un subconjunto aislado»; robo de datos, sin confirmar. Los tres campus españoles siguen dando error y Amberes podría retrasar exámenes."
     }
-   ]
+   ],
+   "verdict": null
+  },
+  {
+   "id": "coinbase-lido",
+   "title": "Coinbase y Lido: dos ataques en Navidad",
+   "stage": "masivo",
+   "first_seen": "2026-12-27T05:59:02Z",
+   "log": [
+    {
+     "at": "2026-12-27T05:59:02Z",
+     "t": "Coinbase pierde dinero propio por un fallo ya corregido (80-86 M$ según analistas, sin confirmar) y Lido retira el ether que gestionaba Launchnodes tras un ataque a sus sistemas. Clientes sin tocar, según las dos. Cuaja si Coinbase da una cifra mayor o aparecen clientes afectados; se apaga si el lunes la acción no lo nota y no sale nada nuevo. Cierre del seguimiento: 5 ene."
+    }
+   ],
+   "verdict": null
   }
  ]
 }

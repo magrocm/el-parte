@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-27-1am",
+ "at": "2026-12-27T05:59:02Z",
+ "summary": "Roban dinero a Coinbase por un fallo ya corregido, y Lido saca parte de su ether de un operador atacado: ni una ni otro piden nada a sus clientes. Y una corrección: anoche di un 92 % en las apuestas a que Taiz caiga este año; hoy marcan un 67 %.",
+ "meta": {
+  "started_at": "2026-12-27T05:52:45Z",
+  "finished_at": "2026-12-27T05:59:02Z",
+  "sources": 150,
+  "notes": "Noche tranquila: dos señales, ninguna urgente para la cartera. Bolsas y petróleo cerrados hasta el lunes; la de Riad abre hoy a las 8:00 de Madrid, después de este barrido. Fuentes: cuenta aproximada, sumando páginas, consultas y búsquedas de los tres ayudantes. Funcionaron: getdaytrends, trends24, Google Trends, Google News, Bluesky (tendencias), Stocktwits, ApeWisdom, CoinGecko, Yahoo, Hacker News, Techmeme, Hugging Face, AESAN, Meteoalarm y el foro de Lido. Fallaron: INCIBE (rechaza la petición: sus alertas quedan sin mirar), el histórico de precios de Polymarket, la página de avisos de la AEMET (sin texto útil) y la sede de la DGT (corta la conexión; puede ser cosa de nuestra red). De X solo se han visto listas de tendencias, no mensajes. Corrección: el barrido de anoche dio un 92 % a que Taiz cayera antes del 31 de diciembre; hoy ese contrato marca un 67 %, 27 puntos más que hace 24 horas. El 92-93 % es hoy el del contrato del 31 de marzo, así que lo más probable es que se confundieran, pero sin histórico no se puede comprobar. Para el editor: (1) Blackboard sigue apagado y dice que no volverá antes de las 22:24 de hoy; cree que los clientes afectados son «un subconjunto aislado» y no confirma robo de datos. Los campus de Sevilla, Pablo de Olavide y Nebrija seguían dando error hacia las 7:00. Amberes podría retrasar los exámenes de enero. (2) Líbano: Hezbolá confirma la muerte de su jefe militar, que la edición de hoy daba sin confirmar. El aeropuerto de Beirut cierra de 5:00 a 11:00 de Madrid, y un titular de AFP dice que Hezbolá levantará hoy el bloqueo. (3) MERS en China: sube en las búsquedas de España, aún con poco volumen (más de 200). Son tres casos y una muerte en Urumqi, con 367 contactos y ningún contagio detectado entre los que han completado el seguimiento, según la OMS. El virus de un paciente es idéntico en un 99,87 % al de un camello de Kazajistán, lo que no prueba el origen. Puede dar para una pieza que calme. (4) Bagdad: Kataib Hezbolá pidió a los vecinos que se alejaran de la embajada de EE. UU.; un medio dice que la tensión baja, sin confirmar. No consta ningún ataque. (5) Cuba: no he visto que se amplíe el desvío de vuelos ni acción militar; en Polymarket, el ataque antes del 31 dic baja al 15,5 %. (6) SK Hynix empieza antes de lo previsto a fabricar en serie HBM4E, la siguiente memoria para IA (Bloomberg, solo titular). (7) DANA: pierde fuerza, como dice la edición; hoy, avisos naranjas de viento en el interior norte de Castellón y el prelitoral sur de Tarragona, y de mar en el Ampurdán. (8) Posible bombeo: los tokens MAGMA (+67 %) y SKYAI (+24 %)."
+ },
+ "signals": [
+  {
+   "id": "2026-12-27-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Two Christmas break-ins in crypto: Coinbase loses company cash, and Lido pulls ether from an operator that was hacked",
+   "summary": "Coinbase says thieves used a bug in how it processes deposits to take \"a small amount\" of its own cash; customer funds weren't touched and the bug is fixed. Separately, Lido, which pools people's ether to earn interest, is moving stake away from Launchnodes, a company whose systems were compromised. Lido says holders of its token stETH don't need to do anything.",
+   "why": "You own bitcoin and ether. If yours are on Coinbase or staked through Lido, this is the calm version, before the scary headlines or a fake support email reach you.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Coinbase: analistas calculan entre 80 y 86 M$, más que sus 61,7 M$ de beneficio operativo del tercer trimestre; la empresa no da cifra. Lido: 182.897 ether parados, y una pérdida estimada de unos 421 (cerca de 0,7 M$) a repartir entre todos.",
+   "risk": "Coinbase no ha explicado cómo funcionaba el fallo ni cuánto perdió, y Lido promete su informe para cuando acabe el traslado. Lo seguro hoy es lo que dicen ellos mismos. El ether no se ha asustado: 1.578 $, un 1,2 % más en 24 horas.",
+   "body": "**What to do.** Nothing with your coins. Ignore any message that asks you to \"secure\" or move them: neither company has asked customers to act. If in doubt, open the app yourself rather than a link.\n\n**What Lido holders will notice.** Slightly less interest: about 0.09 percentage points below the usual 2.30% a year while those machines are off. Lido says there is no sign that anyone got hold of the keys, and that an operator can't redirect the ether anyway. It will ask Launchnodes to pay the money back.\n\n**What I'll watch:** whether Coinbase gives a figure, and how its shares react when Wall Street opens on Monday.",
+   "sources": [
+    {
+     "name": "The Next Web: Coinbase",
+     "url": "https://thenextweb.com/news/coinbase-corporate-cash-theft-deposit-bug"
+    },
+    {
+     "name": "Security Affairs: Coinbase",
+     "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    },
+    {
+     "name": "Lido forum: Launchnodes disclosure",
+     "url": "https://research.lido.fi/t/12340"
+    },
+    {
+     "name": "FinanceFeeds: Lido",
+     "url": "https://financefeeds.com/lido-faces-289-million-ethereum-validator-migration-after-launchnodes-security-breach/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Correction on Taiz: bets on the Yemeni city falling this year stand at 67%, not the 92% I gave you last night",
+   "summary": "The odds have still jumped, from about 40% a day earlier. A local military official told Xinhua that fighting is getting closer to the castle above the city centre, with around 25 fighters dead. Taiz has not been reported fallen.",
+   "why": "I overstated how close this was. It matters to you through oil, which moves Occidental, YPF and IAG and trades again on Monday.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "Polymarket, hacia las 7:00: 67 % antes del 31 de diciembre (27 puntos más en 24 horas), 89 % antes del 31 de enero y 93 % antes del 31 de marzo. Es un mercado pequeño: unos 77.000 $ en un día en el contrato de diciembre.",
+   "risk": "Creo que anoche leí el contrato de marzo en lugar del de diciembre, pero no puedo comprobarlo: el histórico de precios no está disponible. El avance hacia el castillo lo cuenta una fuente anónima.",
+   "body": "**What the bet measures.** It pays out if the Houthis control Al-Qahira Castle, not the whole city.\n\n**The Houthi version.** One of their officials says mediators are trying to get the remaining government fighters to hand over their weapons in exchange for an amnesty.\n\n**What I'll watch:** the Saudi stock market, which opens at 08:00 Madrid time for its first session since the deaths in Riyadh, and Brent on Monday. It closed at $90.80 on Thursday; $95 is my line for real worry.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle"
+    },
+    {
+     "name": "Xinhua: the battle for Taiz",
+     "url": "https://english.news.cn/20261227/9480fa0c060041debf62c23375fe91eb/c.html"
+    },
+    {
+     "name": "The National: Riyadh and Taiz",
+     "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+    }
+   ]
+  }
+ ]
+}
