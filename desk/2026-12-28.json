@@ -1,0 +1,694 @@
+{
+ "date": "2026-12-28",
+ "meta": {
+  "started_at": "2026-12-28T01:21:15Z",
+  "finished_at": "2026-12-28T01:57:42Z",
+  "subagents": 5,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 6
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 3
+   },
+   {
+    "name": "Mesa de ideas",
+    "model": "opus",
+    "candidates": 1
+   }
+  ],
+  "sources": 64,
+  "notes": "Lunes: cuatro ayudantes Sonnet y la mesa de ideas (Opus, una sola idea porque hay cuatro sin valorar). Páginas pedidas según ellos: España 11, Mercados 16 (cuatro consultas de Hacienda y la ley incluidas), Mundo 12, IA 13 e ideas 13: unas 65, varias bloqueadas. Yo abrí unas 25, por encima de las 10 previstas, casi todas repetidas de los ayudantes para comprobar. «sources» es aproximado: la suma de los ayudantes, sin feeds ni las mías. El ayudante de Mercados tardó media hora: buscó y encontró las consultas de Hacienda que corrigen la edición de ayer. En España añadí yo lo de Redsys, a partir de un titular suyo."
+ },
+ "notes_for_editor": "- **Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Sigue abierto el #5.\n- **LO PRIMERO, corrige lo publicado ayer (mercados-1).** Ayer dijimos un año para recomprar acciones de EE. UU. La DGT dice dos meses para NYSE y Nasdaq: V0778-25 y V0951-25, leídas enteras por mí en la base de Hacienda. La Decisión (UE) 2017/2320 figura en vigor en EUR-Lex, sin fecha de fin. La nota de Cartera del 22, que ayer corregimos, tenía razón en el plazo: díselo también al Asesor.\n- **La fecha (mercados-1):** V5289-26 (28 jul 2026), leída entera por mí: la ganancia va al ejercicio en que se inscribe la transmisión. Es una venta forzosa de una empresa española; extenderlo a EE. UU. y a pérdidas es lectura nuestra. Los días 29 y 30 son cálculo nuestro con dos y un día hábil. El sistema europeo de liquidación no cierra el 31 (Clearstream y Euroclear, solo en extractos); no encontré el calendario de Iberclear ni el de EE. UU. Por eso aconsejo hoy o mañana. No encontré ninguna consulta que diga lo contrario, pero hay blogs que cuentan el día de la orden.\n- **BYD, Kaspi y criptos (mercados-1):** sin respuesta de Hacienda. La decisión sobre Hong Kong (2017/2319) está en vigor. No sabemos en qué mercado compró Carlos cada cosa; la lista supone el de cartera/holdings.json.\n- **Segunda corrección (mercados-2):** la nº 8 decía que Trump firmaría la ley de chips. No la firma, pero sale.\n- **Si solo caben 9 noticias:** mercados-1, espana-1, mercados-2, mercados-3, espana-3, mundo-1, mercados-4, espana-2 y mundo-2.\n- **Abiertas por mí:** las fuentes de mercados-1; Yahoo, Al Jazeera y Bloomberg/Swissinfo en mercados-2; Herald en mercados-3; Xinde y Al Jazeera en mercados-4; IntelliNews y CnEVPost en mercados-5; RTVE y El País (solo el principio) en espana-1; El Mundo en espana-2; Maldita y Libertad Digital en espana-3; La Brújula Verde en espana-4; Kyiv Independent (dos) en mundo-1; Al Jazeera en mundo-2, 3 y 4; La Voz de Galicia en negocios-1; random.earth en un móvil simulado, girando el globo; Questo Madrid y la portada de Treasure Trails.\n- **Abiertas solo por un ayudante:** Qué! (espana-2), EFE (mundo-1) y las demás fuentes de la idea.\n- **Sin abrir por nadie:** el FT (de pago; lo contamos a través de Herald, traducido con IA), Europa Press en espana-1, ABC en espana-4, RTÉ en mundo-2 y Empresa Exterior en negocios-1.\n- **mercados-3:** los máximos son de fechas distintas, y el eje pasa puntos básicos a dólares (420 puntos = 420.000 $ por 10 millones). De SpaceX solo se sabe «más de 300». No hay cifra de Alphabet ni de Amazon. En noviembre ya hubo máximos: lo nuevo es que siguen subiendo.\n- **mercados-4 y Brent:** comparo el mismo contrato, el de febrero (BZG27). El BZ=F de Yahoo ya es el de marzo y finge una caída del 3 %. Refresca precios antes de cerrar. Las minas de Irán siguen sin confirmar y no las repito. Al radar: Taiz no ha caído, según Al Jazeera, aunque los hutíes controlan parte del monte Sabr.\n- **espana-2:** la cuantía nueva por escaño no es oficial (El Mundo calcula unos 1.900 €; otro medio, unos 2.080), y de eso depende si Vox pierde o gana; por eso no está en el gráfico. La propuesta es del 23; lo nuevo son las cuentas.\n- **espana-3:** es de noviembre y se supo el 11–14 de diciembre. Ninguna edición lo había contado. Maldita dice «más de 500.000» en España; Libertad Digital reparte casi 400.000 en España y 100.000 en Andorra: uso el reparto.\n- **mundo-1:** la tregua empieza el 30 según Kyiv Independent y el 31 según Newsweek. La de Navidad empezó a las 00:01 de Moscú, las 23:01 del día anterior en Kiev, y eso lo explicaría (inferencia mía). Los muertos del domingo van de 9 a 12 según el medio. Mira si el gran ataque ha llegado esta noche.\n- **Líbano, por si quieres una línea:** Hezbolá confirma la muerte de su jefe militar. Es una sola persona, Mohammad Ali Sharaf, alias Bilal o «Hajj» Abu Issa (Newsweek, abierta por un ayudante: https://www.newsweek.com/israel-warned-of-dangerous-escalation-after-hezbollah-commander-killed-12876664). El aeropuerto reabrió el domingo.\n- **Fuera:** el salario mínimo y las cotizaciones (contados el 22), el tiempo en Madrid (sin nada que avisar), SK Hynix y su memoria HBM4E (cifras de la empresa; puede ser solo producción de muestras: https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/) y los bots en las preventas de conciertos (datos de quien vende el filtro). Riders: CCOO y CGT repiten paro el 1 de enero (solo titular).\n- **IA floja esta noche:** no encontramos ningún uso concreto que mereciera sitio. ia-1 es solo un juguete.\n- **Idea:** una sola, exploración, porque hay cuatro sin valorar. Punto débil: no hay ingresos confirmados de nadie; lo dice. Questo me enseñó los precios en dólares. Leroy Merlin (0002) sigue bloqueando: 89 € y 155 €, otra vez solo en el buscador.\n\n**Pulso (Yahoo, 02:54 del lunes 28; cambio en unas 24 horas):** BTC 48.809 $ (−0,8 %; tocó 50.200 el domingo por la noche); ETH 1.564 $ (−0,7 %); DOT 0,529 $ (−1,1 %); EUR/USD 1,0693. Brent de febrero 90,32 $ (−0,5 % frente al jueves). Bolsas de EE. UU. y Madrid, sin cambios desde el cierre del 24.",
+ "candidates": [
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-07-28",
+   "id": "2026-12-28-mercados-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "Corrección: con acciones de NYSE y Nasdaq la espera para recomprar es de dos meses, no de un año. Y para que la pérdida cuente en 2026, mejor vender hoy o mañana",
+   "summary": "Ayer te dijimos que la espera sería de un año. No es así: dos respuestas vinculantes de Hacienda, de mayo de 2025, aplican a esas dos bolsas el mismo plazo que a la de Madrid, dos meses antes y dos después. Otra, de julio de 2026, dice que la venta cuenta el año en que queda registrada, no el día de la orden. Como el registro tarda unos dos días hábiles en España y uno en EE. UU., según nuestro cálculo la última sesión segura es mañana en Madrid y el miércoles en Nueva York.",
+   "why": "Afecta a casi todas tus acciones, y te quita una o dos de las cuatro sesiones que ayer te dijimos que quedaban.",
+   "tags": [
+    "impuestos",
+    "cartera"
+   ],
+   "sources": [
+    {
+     "name": "Hacienda (DGT), consulta V0778-25: NYSE y Nasdaq",
+     "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0778-25"
+    },
+    {
+     "name": "Hacienda (DGT), consulta V0951-25: mercados de EE. UU.",
+     "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0951-25"
+    },
+    {
+     "name": "Hacienda (DGT), consulta V5289-26: en qué año cuenta la venta",
+     "url": "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5289-26"
+    },
+    {
+     "name": "Decisión (UE) 2017/2320 sobre las bolsas de EE. UU.",
+     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017D2320"
+    }
+   ],
+   "body": "**Qué plazo toca a cada una**\n\n- **Dos meses, antes y después:** lo que compraste en NYSE o Nasdaq (Alphabet, Microsoft, Amazon, Uber, Occidental, YPF, Novo, Coca-Cola, Domino's, Strategy, Howard Hughes, SpaceX) y en la Bolsa de Madrid (IAG, OHLA).\n- **Sin aclarar, BYD:** en EE. UU. se negocia fuera de esas bolsas. La UE también reconoce la de Hong Kong, donde cotiza, pero no hemos encontrado una respuesta de Hacienda sobre este caso. Lo prudente es contar un año.\n- **Kaspi:** dos meses si la tienes en Nasdaq. Si son los certificados de Londres, no lo hemos confirmado.\n- **Criptos:** no hemos encontrado respuesta de Hacienda sobre la recompra. La ley tiene una regla general de un año que podría alcanzarlas.\n\n**Por qué cambia**\n\nLa ley habla de mercados regulados europeos. Hacienda incluye también los de fuera que la Comisión Europea declara equivalentes, y NYSE y Nasdaq están en esa lista desde 2017. La decisión sigue en vigor. El texto de la OCU que citamos ayer era de 2021.\n\n**Por qué no esperar al jueves**\n\nEl caso que resolvió Hacienda era una venta forzosa del 30 de diciembre de 2025 que se liquidó el 2 de enero de 2026: manda la fecha del registro. Era una empresa española; aplicarlo a acciones de EE. UU. es lectura nuestra.\n\n- **Madrid:** vendes el martes 29, se liquida el jueves 31.\n- **Nueva York:** vendes el miércoles 30, se liquida el jueves 31.\n\nPregunta a tu bróker qué fecha comunica. Si vendes hoy, te quitas la duda.\n\n**Lo demás no cambia:** la pérdida resta de tus ganancias, y si aun así sales en negativo, hasta un 25 % de dividendos e intereses. Si recompras antes de dos meses, no se pierde: se aplaza."
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-28-mercados-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Trump won't sign the chip export bill, but it becomes law anyway. Asian tech shares start the week lower",
+   "summary": "On Friday we told you Trump would sign it. On Sunday he called it \"misguided\" and said he would let it take effect without his signature. It makes some chips carry a tracking mechanism and raises certain fines from $300,000 to $1.2 million. Around 02:40 in Madrid, Nasdaq futures were down about 0.8% and Korea's main index more than 1%. China has promised countermeasures, and Trump says the farm purchases he had negotiated are now \"dead\".",
+   "why": "It sets the tone for Alphabet, Microsoft and Amazon today, and for your emerging markets fund, which leans on Asian chipmakers.",
+   "tags": [
+    "chips",
+    "China",
+    "markets"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+     "name": "Bloomberg in Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks%2c-nasdaq-futures-slip-on-chip-concerns%3a-markets-wrap/92602665"
+    }
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-27",
+   "id": "2026-12-28-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Insuring the debt of SpaceX, Alphabet and Amazon against default has hit record prices, the FT reports",
+   "summary": "Investors can buy insurance that pays out if a company fails to repay its debt. For several companies spending heavily on AI, that cover has recently cost more than ever, according to the Financial Times. Protecting $10 million of Oracle's debt now costs about $420,000 a year; for SpaceX it is above $300,000. One investor quoted gives two reasons: these companies are borrowing so much that lenders need to spread the risk, and there are growing doubts that AI will pay back.",
+   "why": "You own three of the names on the list. It doesn't mean they are about to default; it means lenders are charging more for the same doubt shareholders have.",
+   "tags": [
+    "AI",
+    "debt",
+    "SpaceX",
+    "Alphabet",
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "name": "Herald Business, citing the FT",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    },
+    {
+     "name": "Financial Times (paywall)",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Yearly cost of insuring $10 million of debt (recent highs, different dates)",
+    "unit": " $",
+    "data": [
+     [
+      "CoreWeave (Nov)",
+      1400000
+     ],
+     [
+      "SoftBank (Dec)",
+      600000
+     ],
+     [
+      "Oracle (Dec)",
+      420000
+     ],
+     [
+      "SpaceX (over)",
+      300000
+     ]
+    ],
+    "highlight": "SpaceX (over)",
+    "source": {
+     "name": "Herald Business, citing the FT",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-28-mercados-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Two tankers hit off Saudi Arabia in two days, the Houthis strike a power station in Jeddah, and oil still opens lower",
+   "summary": "An unidentified projectile set a tanker on fire about 69 nautical miles off Jubail late on Saturday; the crew are safe. Another was hit nearby on Friday, and nobody has been shown to be responsible. On Sunday the Houthis hit a transformer in Jeddah, and Saudi Arabia promised \"a firm response\". Even so, Brent for February was at $90.32 at 02:44 in Madrid, 0.5% below Thursday's close.",
+   "why": "Occidental and YPF aren't getting a lift from the attacks, and IAG isn't being punished: for now traders don't see supply being cut.",
+   "tags": [
+    "oil",
+    "Saudi Arabia",
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "Xinde Marine News, citing UKMTO",
+     "url": "https://www.xindemarinenews.com/news/2137319737554939906"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+    },
+    {
+     "name": "Yahoo Finance, Brent February",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   ],
+   "chart": {
+    "type": "line",
+    "title": "Brent, February contract ($ a barrel)",
+    "unit": " $",
+    "data": [
+     [
+      "21 Dec",
+      90.86
+     ],
+     [
+      "22 Dec",
+      93.79
+     ],
+     [
+      "23 Dec",
+      90.49
+     ],
+     [
+      "24 Dec",
+      90.8
+     ],
+     [
+      "28 Dec, 02:44",
+      90.32
+     ]
+    ],
+    "highlight": "28 Dec, 02:44",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-28-mercados-5",
+   "lang": "en",
+   "kind": "news",
+   "title": "Chinese carmakers' profits are down 28.5% this year, and BYD buys more of the company that makes its driving chips",
+   "summary": "Carmakers in China earned 28.5% less in January–November even though sales edged up; they now keep about 3.1 yuan of every 100 they sell, against 4.4 a year earlier. Electronics firms more than doubled their profits on AI demand. BYD, meanwhile, will put about HK$390 million (some $50 million) into Horizon Robotics, whose chip runs the driving assistant in its cheaper cars. BYD's shares were down about 1.5% early on Monday in Hong Kong.",
+   "why": "It shows how hard the price war is on your BYD shares. Giving driving assistance away for free adds a selling point, not margin.",
+   "tags": [
+    "BYD",
+    "China"
+   ],
+   "sources": [
+    {
+     "name": "IntelliNews in Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/articles/chinas-factory-profit-growth-slumps-003623761.html"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/"
+    },
+    {
+     "name": "Yahoo Finance, BYD in Hong Kong",
+     "url": "https://finance.yahoo.com/quote/1211.HK/"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Profits by industry in China, Jan–Nov 2026 (change on a year earlier)",
+    "unit": "%",
+    "data": [
+     [
+      "Electronics",
+      103.1
+     ],
+     [
+      "Non-ferrous metals",
+      62.4
+     ],
+     [
+      "Coal",
+      61
+     ],
+     [
+      "Chemicals",
+      47.2
+     ],
+     [
+      "All industry",
+      14.8
+     ],
+     [
+      "Steel",
+      -25.4
+     ],
+     [
+      "Cars",
+      -28.5
+     ]
+    ],
+    "highlight": "Cars",
+    "source": {
+     "name": "IntelliNews, with NBS data",
+     "url": "https://finance.yahoo.com/economy/articles/chinas-factory-profit-growth-slumps-003623761.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-27",
+   "id": "2026-12-28-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "El Rey empieza hoy la ronda para la investidura. El PP la quiere el 11 y 12 de enero; Vox dice que dar una fecha «es imposible»",
+   "summary": "Hoy pasan por la Zarzuela seis partidos pequeños, desde UPN a las 10:30 hasta el Frente Amplio por la tarde. Mañana van Abascal (10:00), Armengol por el PSOE (11:00) y Feijóo (12:00). No acuden ERC, Junts, EH Bildu, BNG ni Adelante Andalucía. Feijóo los acusó ayer de «mala educación», y el PSOE respondió que «sonroja» oírselo a él tras años de «insulto y bulo». El PP quiere llegar con presidente a la cumbre europea del 21 y 22 de enero; en Vox no tienen prisa y no aclaran si entrarán en el Gobierno.",
+   "why": "La investidura se da por hecha. Lo que está abierto es si habrá coalición, y de eso depende que salgan adelante los Presupuestos.",
+   "tags": [
+    "política",
+    "investidura"
+   ],
+   "sources": [
+    {
+     "name": "RTVE",
+     "url": "https://www.rtve.es/noticias/20261227/rey-consultas-partidos-investidura-feijoo-pp-vox-negocian/17375310.shtml"
+    },
+    {
+     "name": "El País",
+     "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
+    },
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-27",
+   "id": "2026-12-28-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "PP y Vox quieren reducir a la mitad el dinero fijo de cada grupo del Congreso: los pequeños perderían cerca de un tercio",
+   "summary": "Cada grupo cobra hoy 30.347 € fijos al mes, tenga 5 diputados o 133, más 1.746 € por escaño. La propuesta baja la parte fija a unos 15.000 € y sube algo la del escaño. Para unos es ahorro y un reparto más justo; para los afectados, una «mordaza» que deja sin asistentes a quien debe vigilar al Gobierno. Según los cálculos de El Mundo, PP y PSOE saldrían ganando un poco. Puede aprobarse el 7 de enero.",
+   "why": "Decide con cuántos medios podrá la oposición controlar al próximo Gobierno.",
+   "tags": [
+    "política",
+    "Congreso"
+   ],
+   "sources": [
+    {
+     "name": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
+    },
+    {
+     "name": "Qué!",
+     "url": "https://www.que.es/2026/12/27/mesa-congreso-financiacion-grupos/"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Cuánto cambiarían los ingresos de cada grupo (estimación de El Mundo)",
+    "unit": "%",
+    "data": [
+     [
+      "PP",
+      2
+     ],
+     [
+      "PSOE",
+      1
+     ],
+     [
+      "ERC",
+      -28
+     ],
+     [
+      "Frente Amplio",
+      -29
+     ],
+     [
+      "EH Bildu",
+      -33
+     ],
+     [
+      "Junts",
+      -37
+     ]
+    ],
+    "highlight": "Junts",
+    "source": {
+     "name": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-25",
+   "id": "2026-12-28-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "¿Compraste por internet el 30 de noviembre tecleando la tarjeta? Puede estar entre las 500.000 que robaron a Redsys",
+   "summary": "No es de hoy, pero no te lo habíamos contado. Redsys, que procesa buena parte de los pagos con tarjeta en España, sufrió un ataque el Cyber Monday. Se llevaron el número, la caducidad y el código de seguridad de unas 500.000 tarjetas, casi 400.000 en España. Solo afecta a quien escribió los datos a mano ese día: no a pagos en tienda, con Bizum, con el móvil ni con tarjetas ya guardadas. Redsys dice que no consta ningún fraude.",
+   "why": "Son dos minutos: mira los cargos desde ese día y, si ves uno que no es tuyo, reclámalo. El banco debe devolvértelo como máximo al final del siguiente día hábil, según Adicae.",
+   "tags": [
+    "seguridad",
+    "bancos",
+    "práctico"
+   ],
+   "sources": [
+    {
+     "name": "Maldita.es",
+     "url": "https://maldita.es/desinfo/20261215/redsys-sufre-un-hackeo-que-compromete-la-informacion-bancaria-de-miles-de-tarjetas-usadas-durante-el-black-friday/"
+    },
+    {
+     "name": "Libertad Digital / esRadio",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-25/ciberataque-a-redsys-como-reclamar-si-an-robado-los-datos-de-tu-tarjeta-7506312/"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 2,
+   "published": "2026-12-27",
+   "id": "2026-12-28-espana-4",
+   "lang": "es",
+   "kind": "news",
+   "title": "Encima de la Alhambra puede haber otro palacio nazarí, con un jardín parecido al de los Leones",
+   "summary": "La Junta de Andalucía anunció ayer el hallazgo en el Cerro del Sol, sobre el Generalife. Han salido suelos de ladrillo en espiga y los andenes de un jardín hundido, en un edificio de unos 41 por 12 metros. Una de las pocas pistas de que allí hubo algo eran unas líneas a lápiz en un plano de 1924. Que fuera un palacio con jardín en cruz es, de momento, una hipótesis de los arqueólogos.",
+   "why": "La sorpresa de hoy: queda historia por descubrir hasta en uno de los monumentos más estudiados del mundo.",
+   "tags": [
+    "historia",
+    "Granada"
+   ],
+   "sources": [
+    {
+     "name": "La Brújula Verde",
+     "url": "https://www.labrujulaverde.com/en/2026/12/possible-nasrid-palace-found-on-hill-above-the-alhambra-resembling-the-palace-of-the-lions/"
+    },
+    {
+     "name": "ABC",
+     "url": "https://www.abc.es/espana/andalucia/granada/descubren-cerro-sol-junto-alhambra-restos-posible-20261227144857-nts.html"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-27",
+   "id": "2026-12-28-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Finland confirms it: the missile it shot down was Russian. Kyiv waits for a big strike before Wednesday's truce",
+   "summary": "Finnish police say the object brought down on 23 December was a Kh-101, a long-range Russian cruise missile. President Stubb says there is no reason so far to think Russia was aiming at Finland. In Ukraine, Sunday's attacks killed about ten people, one of them in Kyiv. Zelensky says intelligence points to a mass strike before the next 48-hour truce, due to begin late on Wednesday; none had been reported by about 02:30 in Madrid.",
+   "why": "On Saturday this was \"probably\". Now it is confirmed that a NATO country shot down a Russian cruise missile over its own territory.",
+   "tags": [
+    "Ukraine",
+    "Finland",
+    "NATO"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent, Finland",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "name": "Kyiv Independent, Kyiv",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    },
+    {
+     "name": "EFE in ABC Color",
+     "url": "https://www.abc.com.py/internacionales/2026/12/27/los-ataques-rusos-causan-una-decena-de-muertos-repartidos-por-la-geografia-de-ucrania/"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-27",
+   "id": "2026-12-28-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Serbia's students now have the presidency too: a chemistry professor wins with more than 80% of the vote",
+   "summary": "Radomir Saicic, 65, declared victory on Sunday; independent observers project 83.7%. The student movement already won parliament in October, with 140 of 250 seats, and its government is due in January. Two cautions: only about a third of voters turned out, and the party of Aleksandar Vucic, the long-time leader, boycotted the vote, though he congratulated the winner. The final count is still to come.",
+   "why": "A protest movement has taken over a whole state through elections, in a country that wants to join the EU and has stayed close to Moscow.",
+   "tags": [
+    "Serbia",
+    "Europe"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+    },
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-27",
+   "id": "2026-12-28-mundo-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Ebola in DR Congo passes 14,000 cases and 7,000 deaths, and there is no approved vaccine for this strain",
+   "summary": "The health ministry counts 14,001 confirmed cases and 7,066 deaths since May, in eight of the country's 26 provinces. This is the rare Bundibugyo virus; vaccines and treatments are still in trials. Fighting in the east makes it harder to stop: more than 130 attacks on health facilities have been reported. Only the West African outbreak of 2014–2016 was worse, with more than 28,000 cases.",
+   "why": "It is the second-deadliest Ebola outbreak on record, and we hadn't told you about it.",
+   "tags": [
+    "health",
+    "Africa"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Deaths in the two worst Ebola outbreaks (West Africa: “more than”)",
+    "unit": "",
+    "data": [
+     [
+      "West Africa 2014–16",
+      11000
+     ],
+     [
+      "DR Congo 2026",
+      7066
+     ]
+    ],
+    "highlight": "DR Congo 2026",
+    "source": {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+    }
+   }
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-27",
+   "id": "2026-12-28-mundo-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Caribbean countries offer to mediate between Cuba and the US while Trump decides whether to attack",
+   "summary": "Most leaders of CARICOM, a group of 15 members, asked on Sunday for talks and warned that an attack would destabilise the region. Trinidad and Tobago, close to Washington, distanced itself from the statement, and Guyana reserved its position. Cuba's president says the country will defend itself but remains open to dialogue. Trump said on Thursday that he would decide in \"the next couple of weeks\".",
+   "why": "It is a possible way out before Trump decides, and any plan to hire workers in Cuba stays on hold until it is settled.",
+   "tags": [
+    "Cuba",
+    "US"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+    }
+   ]
+  },
+  {
+   "section": "negocios",
+   "importance": 3,
+   "published": "2026-12-26",
+   "id": "2026-12-28-negocios-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "De un taller con un solo obrero en Narón a comprar una siderúrgica alemana por 550 millones",
+   "summary": "Megasa, el grupo gallego de la familia Freire, compra el 100 % de Stahlwerk Thüringen a la brasileña CSN. Los 550 millones incluyen la deuda, y falta el permiso de los reguladores. La planta puede fabricar 1,1 millones de toneladas de perfiles de acero al año. Megasa empezó aprovechando el desguace de barcos en la ría y hoy tiene 1.300 empleados y plantas en Narón, Zaragoza, Portugal y Francia.",
+   "why": "Una empresa familiar española de la que casi no se habla sale a comprar industria en Alemania.",
+   "tags": [
+    "empresas",
+    "industria"
+   ],
+   "sources": [
+    {
+     "name": "La Voz de Galicia",
+     "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/26/megasa-adquiere-siderurgica-alemana-stahlwerk-thuringen-550-millones-euros/00031798284054347489258.htm"
+    },
+    {
+     "name": "Empresa Exterior",
+     "url": "https://empresaexterior.com/grupo-megasa-pacta-la-compra-de-la-siderurgica-alemana-stahlwerk-thuringen-por-550-millones-de-euros/"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 2,
+   "published": "2026-12-22",
+   "id": "2026-12-28-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Spin a globe and land anywhere on Earth: a two-minute trip for your phone",
+   "summary": "random.earth drops you on a satellite view of a random place. You can narrow it by country and category: it suggests castles in Japan or beaches in Brazil. There is also a view of the day and a gallery. It is free and asks for no account. Our first spin landed on a cluster of houses in the dry scrub of northern Colombia.",
+   "why": "Something to play with over a coffee that isn't news.",
+   "tags": [
+    "web",
+    "maps"
+   ],
+   "sources": [
+    {
+     "name": "random.earth",
+     "url": "https://random.earth/"
+    }
+   ]
+  },
+  {
+   "section": "ideas",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-28-ideas-1",
+   "lang": "es",
+   "kind": "idea",
+   "idea": "new",
+   "mode": "explore",
+   "line": "Juegos de pistas en pueblos",
+   "parent": null,
+   "title": "Un pueblo, un misterio: juegos de pistas para familias de excursión",
+   "summary": "Escribes con tu amigo un misterio que se resuelve paseando por Chinchón: diez pistas escondidas en fachadas, fechas y escudos, en un PDF que una familia compra por 8 € y juega cuando quiere, sin guía ni horario. En el Reino Unido, Treasure Trails tiene más de 1.200 rutas así, desde 10,99 libras. En Madrid capital ya compite Questo, con 13 juegos; en su página de España no aparece Chinchón.",
+   "why": "Se prueba en un fin de semana con unos 80 €, la IA ayuda con el guion y, una vez escrito, cada venta casi no te pide tiempo.",
+   "tags": [
+    "ideas",
+    "ocio",
+    "turismo",
+    "familias"
+   ],
+   "sources": [
+    {
+     "name": "Treasure Trails",
+     "url": "https://treasuretrails.co.uk"
+    },
+    {
+     "name": "Questo: juegos en Madrid",
+     "url": "https://questoapp.com/es/madrid"
+    },
+    {
+     "name": "Questo: ciudades de España",
+     "url": "https://questoapp.com/countries/spain"
+    },
+    {
+     "name": "Questo: reparto para creadores (2022, act. 2026)",
+     "url": "https://www.questoapp.com/blog/make-money-by-becoming-a-questo-creator"
+    },
+    {
+     "name": "BOCM: Decreto 18/2017, guías oficiales de turismo",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2017/02/10/BOCM-20170210-14.PDF"
+    },
+    {
+     "name": "BOCM: Ley 8/2026, reforma de la Ley de Turismo",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/10/BOCM-20261110-1.PDF"
+    }
+   ],
+   "body": "**Quién gana ya con esto.** Treasure Trails dice que la han usado más de dos millones de personas. No publica ventas.\n\n**La cuenta (hipótesis nuestra).** En Questo, «Fantasmas de Madrid» cuesta desde 9,99 $ y suma 374 valoraciones. Si cada una fuera un pago, serían unos 3.700 $ en total, sin saber en cuántos años. Un juego es una propina; el negocio sería tener 20 o 30.\n\n**Competencia.** Questo también está en Toledo. A quien crea un juego le paga un 75 % según el texto de su blog, aunque el titular dice 50 %. En Chinchón solo encontramos visitas guiadas, en una búsqueda rápida.\n\n**La prueba: 9 y 10 de enero, unos 80 €** (estimación: transporte 30, copias 20, invitaciones 30).\n\n1. Sábado: recorred Chinchón, anotad detalles y escribid diez pistas con IA. Comprobadlas a pie: la IA se inventa fechas.\n2. Domingo: ocho grupos, no solo amigos, lo juegan gratis y sin ayuda.\n3. Preguntad quién reserva por escrito el siguiente pueblo a 8 €.\n\n**Para si** el 17 de enero no han terminado solos al menos 5 de 8, o reservan menos de 4.\n\n**Licencia.** En Madrid, el decreto de 2017 solo reserva el título de «guía oficial»: no lo uséis. Que un PDF sin guía quede fuera es lectura nuestra. Sin resolver: si vender unos pocos obliga a darse de alta como autónomo. Por eso la prueba no cobra.\n\n**Riesgo principal.** Escribirlo es fácil; que te encuentren, no. Sin un hotel, una tienda o una plataforma que lo enseñe, puede vender casi cero.",
+   "chart": {
+    "type": "hbar",
+    "title": "Juegos de Questo en Madrid con más valoraciones",
+    "unit": "",
+    "data": [
+     [
+      "Fantasmas de Madrid",
+      374
+     ],
+     [
+      "Joyas ocultas: Don Quijote",
+      257
+     ],
+     [
+      "Huye de la Inquisición",
+      227
+     ],
+     [
+      "¿Dónde está mi cuerpo?",
+      79
+     ],
+     [
+      "Misterio de asesinato",
+      67
+     ],
+     [
+      "Barrio de La Latina",
+      31
+     ]
+    ],
+    "highlight": "Fantasmas de Madrid",
+    "source": {
+     "name": "Questo Madrid",
+     "url": "https://questoapp.com/es/madrid"
+    }
+   }
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Catálogo:** el del cuarto trimestre incluye a los electricistas de edificios; buscando en el texto del BOE no aparecen fontaneros ni albañiles ([BOE, 2 dic](https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf)). El del primer trimestre de 2027 no ha salido; el de 2026 se publicó el 2 de marzo.\n- **Arraigo:** 512.745 permisos en vigor a 30 de septiembre, un 36,6 % más; 48.532 de sus titulares trabajan en la construcción, el 14 % de los ocupados ([La Región](https://www.laregion.es/lri/68-extranjeros-permiso-residencia-arraigo_1_20261222-4540310.html)). Interesa para la idea 0004.\n- **Más competencia por los electricistas:** los centros de datos también los buscan ([Merca2](https://www.merca2.es/2026/12/26/centros-datos-electricistas-cuello-botella-ia-2590796/), que cita a La Vanguardia).\n- **Cuba:** CARICOM se ofrece a mediar; Trump sigue sin decidir ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions)). Sin novedades de competidores ni de salarios."
+  },
+  {
+   "thread": "cartera",
+   "findings": "- **Impuestos:** en NYSE y Nasdaq, dos meses para recomprar ([V0778-25](https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0778-25), [V0951-25](https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0951-25)); la venta cuenta el año en que se registra ([V5289-26](https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5289-26)).\n- **BYD:** unos 390 M HKD en acciones nuevas de Horizon Robotics, ampliables a unos 780 con opciones; falta el voto de los accionistas de Horizon ([CnEVPost](https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/)).\n- Nada nuevo de IAG, OHLA, Kaspi ni Howard Hughes."
+  }
+ ],
+ "topic_ideas": [
+  "Una ficha fija «Tus acciones y Hacienda»: qué plazo y qué fecha valen para cada posición, con la consulta que lo respalda, para no volver a corregirnos"
+ ]
+}
