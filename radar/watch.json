@@ -78,6 +78,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Bitcoin roza otra vez los 50.000 $: 49.912 $ (49.230 esta mañana). Zcash, 810 $. Sin propuesta formal nueva que yo haya visto."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "Bitcoin se aleja de los 50.000 $: 48.328 $, −2 % en el día. Google bloqueará el uso de Gemini para debilitar la criptografía más usada."
     }
    ],
    "verdict": null
@@ -115,6 +119,10 @@
     {
      "at": "2026-12-25T17:42:46Z",
      "t": "El Ministerio de Comercio chino se suma a la amenaza, sin nombrar medidas ni tierras raras. Las acciones aguantaron hasta el cierre: Shenghe +10 %, Northern Rare Earth +3,7 %, con Shanghái en −0,7 %. No he visto que Trump haya firmado."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "La ley saldrá sin la firma de Trump. Shenghe suma un 4,0 % a las 6:41 y un 14 % en dos sesiones; Northern Rare Earth casi no se mueve. Pekín sigue sin anunciar una medida."
     }
    ],
    "verdict": null
@@ -165,6 +173,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin sesión en Taipéi hoy, según Yahoo. La prueba pasa a la próxima."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "Trump deja que la ley salga sin su firma y llama a Taiwán parte de China. Taipéi cierra en 37.870 (−0,4 %) y TSMC, plana: la caída no sigue, pero tampoco recupera los 39.500. El golpe pasa a Corea (−2,3 %). Sigue abierta hasta el 5 ene."
     }
    ],
    "verdict": null
@@ -323,6 +335,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Segundo petrolero alcanzado cerca de Jubail en dos días: sábado a las 23:45 de Madrid, a 69 millas, con incendio a bordo y la tripulación a salvo, según UKMTO citado por la prensa. Sin autor ni nombre del barco. Las minas de Irán siguen sin confirmar."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "Irán dice que otros tres petroleros han chocado con minas al este del estrecho; sin confirmación independiente. Axios revela una carta de EE. UU., del 5 dic, que proponía hablar sin mediadores. Brent de febrero, plano: 90,78 $."
     }
    ],
    "verdict": null
@@ -399,6 +415,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Polymarket baja al 34 % a que Taiz caiga antes del 31 dic (67 % esta mañana); enero, 82 %. Hay informaciones sin confirmar de que el castillo ha caído. La coalición dice que los hutíes atacaron un transformador en Yeda. Bolsa saudí, −0,7 %; Aramco, −0,8 %. Yanbu, sin confirmación. Falta el Brent del lunes: comparar con el contrato de febrero (90,52 $ en Yahoo el jueves), porque Yahoo ya enseña el de marzo (87,94 $)."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "Taiz no ha caído. Polymarket baja al 25 % para el 31 dic (34 % anoche) y al 72 % para enero. El Gobierno yemení cuenta 14 misiles balísticos contra la ciudad en 24 horas. El petróleo no reacciona: Brent de febrero, 90,78 $ frente a 90,80 $ el jueves."
     }
    ],
    "verdict": null
@@ -433,6 +453,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Sigue apagado a las 18:36, segundo día, y ya no da un plazo de vuelta. Robo de datos, sin confirmar. Los campus de Sevilla y Pablo de Olavide siguen dando error. Mañana, lunes 28, es la prueba que marqué."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "Empieza a volver: a la 1:00 la empresa dijo que restaura el servicio a la mayoría en 24–36 horas, es decir, entre la madrugada y el mediodía del martes. Confirma un acceso no autorizado, no un robo de datos. Los campus de Sevilla y Pablo de Olavide seguían sin cargar hacia las 7:00."
     }
    ],
    "verdict": null
@@ -476,6 +500,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Actualización gratuita para 3 millones de coches en China, en tres tandas hasta finales de febrero. Cuaja si un rival responde bajando precios o regalando lo suyo, o si la acción se mueve claramente más que la bolsa de Hong Kong; se apaga si nada de eso ocurre. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "BYD cae un 4,0 % en Hong Kong, frente al −1,2 % del Hang Seng, pero Geely baja lo mismo y Xiaomi y Xpeng casi un 5 %: es el sector, así que no lo cuento como reacción al anuncio. No he encontrado respuesta de ningún rival."
     }
    ],
    "verdict": null
@@ -489,6 +517,19 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Aviso de hoy a los clientes, sin cifra de afectados. Cuaja si da una cifra, aparecen estafas con esos datos o lo recogen los grandes medios; se apaga si no hay nada nuevo. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "huelga-portugal-vuelos",
+   "title": "Portugal: huelgas de easyJet y Ryanair en Fin de Año",
+   "stage": "subiendo",
+   "first_seen": "2026-12-28T05:57:12Z",
+   "log": [
+    {
+     "at": "2026-12-28T05:57:12Z",
+     "t": "easyJet ha cancelado unos 175 de 293 vuelos entre el 30 dic y el 3 ene; ninguna ruta a España está en los servicios mínimos. Cuaja si hay cancelaciones con España recogidas por los grandes medios; se apaga si se desconvoca. Cierre del seguimiento: 4 ene."
     }
    ],
    "verdict": null

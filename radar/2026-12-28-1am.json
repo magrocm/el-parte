@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-28-1am",
+ "at": "2026-12-28T05:57:12Z",
+ "summary": "BYD cae un 4 % en Hong Kong, con todo el sector del coche y más que la bolsa: preocupan un cambio de impuestos el 1 de enero y las ventas de 2027. Trump llama a Taiwán parte de China. Y si vuelas entre Portugal y España en Fin de Año con easyJet, mira tu reserva.",
+ "meta": {
+  "started_at": "2026-12-28T05:52:47Z",
+  "finished_at": "2026-12-28T05:57:12Z",
+  "sources": 100,
+  "notes": "Tres señales, ninguna urgente. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, CoinGecko, Polymarket, Stocktwits, ApeWisdom, Hacker News, el resumen de Techmeme, Hugging Face, getdaytrends, trends24, Google Trends, Google News, Menéame, Bluesky y la página de estado de Blackboard. Fallaron: INCIBE y AESAN (rechazan la petición: sus alertas quedan sin mirar), GitHub trending, y con error 403 BleepingComputer, TechCrunch y Axios. De X solo se han visto listas de tendencias, no mensajes. Para el editor y el asesor: (1) La caída de Asia va a más desde la edición: a las 6:36 Corea perdía un 2,3 % y SK Hynix un 4,3 %; los futuros del Nasdaq, un 0,8 %. (2) Irán y EE. UU.: Axios publica que Vance y Bessent propusieron por carta, fechada el 5 de diciembre, hablar directamente y sin mediadores. No está claro si Irán respondió. No he podido abrir Axios; lo he visto en buscador. (3) Ormuz: Irán dice que otros tres petroleros han chocado con minas; sin confirmación independiente. El Brent de febrero, plano: 90,78 $. (4) Sanidad ha ordenado retirar vapeadores ROLLZ 10-OH (cuatro denominaciones, también escritas ROLZZ) tras cinco posibles intoxicaciones en Logroño el 28 de noviembre; la alerta se amplió el 22 de diciembre y la prensa la recogió ayer (EFE, Europa Press). (5) OJO: Vozpópuli titula hoy que Marruecos corta todo el diésel a España. No he encontrado una segunda fuente, y puede apoyarse en datos de agosto ya publicados en octubre: comprobar antes de darlo. (6) Hoy es el Día de los Inocentes: cuidado con las noticias raras. (7) Anthropic, la empresa que hace el modelo con el que se escribe El Parte: un empleado admite una prueba, ya desactivada, que comprobaba datos del dispositivo en algunas cuentas de Claude Desktop para detectar abusos, y dice que no leía los chats. 715 puntos en Hacker News en unas tres horas. (8) Cuba sigue primera entre las tendencias de X en España en getdaytrends; no he visto acción militar. (9) El jefe militar de Hezbolá muerto: Al Jazeera lo llama Mohammad Ali Sharaf y otros medios Bilal Abu Issa; sigue sin aclararse. (10) Expansión titula que los grandes grupos mundiales han duplicado los despidos, hasta 600.000 en un año: posible pieza, sin abrir."
+ },
+ "signals": [
+  {
+   "id": "2026-12-28-radar-1am-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "BYD cae un 4 % en Hong Kong, igual que otros fabricantes de coches",
+   "summary": "Es la primera sesión en Hong Kong desde el jueves, y la primera tras regalar la conducción asistida en ciudad a sus coches baratos. Pero el anuncio no parece la causa: Geely pierde lo mismo, y Xiaomi y Xpeng, casi un 5 %. La prensa financiera china lo relaciona con el impuesto especial que pagan los coches, que desde el 1 de enero se cobrará al venderlos al cliente y no al salir de fábrica.",
+   "why": "Tienes BYD. De momento es un mal día del sector, no un problema solo suyo.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "BYD, 54,70 HKD a las 6:41 de Madrid: −4,0 % desde el jueves, frente al −1,2 % del Hang Seng. Borra lo ganado desde el 18 de diciembre. En Shenzhen baja menos, en torno a un 1,5 %.",
+   "risk": "La causa no está clara: el cambio de impuesto se conoce desde el 14 de diciembre, y hoy caen también las tecnológicas. Además, la sesión seguía abierta.",
+   "body": "**Qué cambia el 1 de enero.** Los tipos del impuesto son los mismos, pero se aplican al precio de venta al público, que es algo más alto. El banco BOCOM International calcula entre 150 y 300 yuanes más (unos 20 a 40 €) en un coche de 100.000 yuanes que pague el 3 %. Los eléctricos puros normales siguen sin pagarlo, así que su ventaja podría crecer. Los informes que he leído no detallan qué pasa con los híbridos enchufables, que BYD también vende.\n\n**Lo que pesa más.** JPMorgan espera que en 2027 las ventas de turismos en China se queden igual o bajen hasta un 5 %, con más competencia y piezas más caras, según el mismo medio.\n\n**Qué miraré:** el cierre de Hong Kong, si algún rival responde a BYD y sus ventas de diciembre, que deberían salir en los primeros días de enero.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "Caiwen (en chino): caída del sector, BOCOM y JPMorgan",
+     "url": "https://www.caiwennews.com/article/1766625.shtml"
+    },
+    {
+     "name": "Cailianshe (en chino): el cambio de impuesto",
+     "url": "https://m.cls.cn/detail/2561417"
+    },
+    {
+     "name": "Yahoo Finance: BYD en Hong Kong",
+     "url": "https://finance.yahoo.com/quote/1211.HK/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Trump calls Taiwan part of China, in the same post that attacks the chip bill",
+   "summary": "\"Almost all Chips are made in China (Taiwan!)\", he wrote on Sunday. Reuters says that is seemingly at odds with long-standing US policy, which takes no official position on who Taiwan belongs to. Taiwan's foreign ministry answered that \"Taiwan is Taiwan\".",
+   "why": "Emerging-market funds like yours usually hold a lot of Taiwan, above all the chipmaker TSMC. This morning's edition covered the bill, but not this remark.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Taiwán apenas se mueve: TSMC cerró plana y la bolsa de Taipéi, en −0,4 %. El golpe hoy es para Corea (−2,3 %) y SK Hynix (−4,3 %).",
+   "risk": "Puede ser una frase suelta y no un cambio de política. La Casa Blanca y el Departamento de Estado no habían respondido a Reuters.",
+   "body": "**The other half of the story.** Axios and the Wall Street Journal reported that Trump has warned Republican lawmakers that cutting China off from AI chips would make an invasion of Taiwan \"inevitable\". Taiwan called the remarks \"erroneous\".\n\n**What I'll watch:** whether the White House clarifies, whether Beijing quotes the remark back, and how TSMC trades in New York this afternoon.",
+   "tickers": [
+    "MSCI EM"
+   ],
+   "sources": [
+    {
+     "name": "Reuters, via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-calls-taiwan-part-china-041359747.html"
+    },
+    {
+     "name": "Yahoo Finance: Taipei index",
+     "url": "https://finance.yahoo.com/quote/%5ETWII/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-radar-1am-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "Flying between Portugal and Spain over New Year? No easyJet or Ryanair route to Spain is protected during the strikes",
+   "summary": "easyJet's cabin crew in Portugal strike from Wednesday 30 December to Sunday 3 January, and Ryanair's ground staff there are out until tonight. The flights the Portuguese government has ordered to run include none to Spain. That doesn't mean every one is cancelled, but none is guaranteed.",
+   "why": "If you, family or friends are spending New Year in Lisbon or Porto, today is a better day to look for a plan B than Wednesday.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 1,
+   "metrics": "easyJet ya ha cancelado unos 175 de los 293 vuelos que tenía previstos esos cinco días, según Air Journal.",
+   "risk": "easyJet dice que sigue negociando, así que la huelga aún podría cambiar. Ryanair no esperaba interrupciones.",
+   "body": "**What to do.** Check your flight in the airline's app. If it's cancelled, EU rules let you choose between a refund and another way to get there. Compensation on top is possible when the strike is by the airline's own staff, but it depends on the case.\n\n**Also in Spain:** air traffic controllers at eight airports, including Seville, Vigo, A Coruña and Lanzarote, remain on an open-ended strike that began in April. Minimum services there are higher until 10 January.",
+   "sources": [
+    {
+     "name": "Aviacionline",
+     "url": "https://www.aviacionline.com/english/commercial-aviation/europe/ryanair-and-easyjet-strike-in-portugal-over-the-new-year-and-no-flights-to-spain-are-included-in-the-minimum-services_a6b3047205854ea63b1e8eddc"
+    },
+    {
+     "name": "Air Journal",
+     "url": "https://www.air-journal.fr/en/2026-12-26-strikes-in-portugal-175-easyjet-flights-already-cancelled-for-new-years-eve-ryanair-affected-from-27-december-5285244.html"
+    },
+    {
+     "name": "Qué.es: tus derechos",
+     "url": "https://www.que.es/2026/12/27/huelga-ryanair-easyjet-portugal/"
+    }
+   ]
+  }
+ ]
+}
