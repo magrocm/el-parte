@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-28",
+ "at": "2026-12-28T04:55:14Z",
+ "prices_asof": "cierre del 24 dic; cripto, euro y Asia, hacia las 6:00 de Madrid del 28",
+ "headline": "Yo no tocaría nada hoy. Pero si ya pensabas vender algo con pérdidas, hazlo hoy o mañana: el jueves 31 puede ser tarde para que cuente en 2026.",
+ "mood": "**No cambio ninguna opinión.** Madrid y Wall Street no han abierto desde mi última nota, así que esta es corta.\n\n**Una corrección mía, y corre prisa.** El viernes te puse el 31 de diciembre como fecha para vender con pérdidas. Es arriesgado: [Hacienda dice](https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V5289-26) que la venta cuenta el año en que queda registrada, no el día en que das la orden. Según nuestro cálculo, la última sesión segura es **mañana en Madrid y el miércoles en Nueva York**. Esa respuesta trataba de una ganancia en una empresa española; aplicarla a lo demás es lectura nuestra. Para recomprar lo mismo, el plazo en NYSE y Nasdaq es de [dos meses, antes y después](https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0951-25), como te dije el 22, no el año que leíste ayer. Con BYD, Kaspi si la tienes en Londres, el ETF y las criptos no está claro: pregunta antes. Y si quieres seguir teniendo la empresa, yo no vendería solo por impuestos.\n\n**Lo que ha cambiado fuera.** Trump [no firma la ley de chips](https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html), pero entrará en vigor igual, y China promete responder. De madrugada, los futuros del Nasdaq bajaban un 0,7 %: molesto, no grave. Me fijo más en que asegurar la deuda de SpaceX, Alphabet y Amazon [cuesta más que nunca](https://biz.heraldcorp.com/article/10981155). Parte se debe a que estas empresas piden muchísimo prestado, no solo a miedo. Aun así, si las tres juntas pesan mucho en tu cartera, no metería ahí el próximo dinero.",
+ "views": [
+  {
+   "id": "2026-12-28-cartera-MSTR",
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "65,90 $",
+   "title": "Hoy puede tocarle bajar con bitcoin",
+   "summary": "Desde que cerró el jueves, bitcoin ha caído cerca de un 2 %, así que no me extrañaría que hoy abriera floja. Los lunes suele contar si ha comprado bitcoin y cuántas acciones ha emitido para pagarlo. Al cierre de esta nota no había nada publicado.",
+   "bull": "Si bitcoin sigue subiendo, lo normal es que suba más que él. Tiene unos 4.700 M$ en dólares para pagar intereses y dividendos.",
+   "bear": "Contra mí: si prefiero bitcoin a secas, quedarse en «vigilar» sabe a poco. Si cambiar te costara poco en impuestos, bitcoin sería la forma más limpia de tener la misma apuesta. No sé cuánto te costaría, y por eso no digo «reducir».",
+   "trigger": "Pasaría a «reducir» si cotiza claramente por debajo de lo que valen sus bitcoins, descontadas deuda y preferentes, y aun así sigue emitiendo acciones; o si deja de pagar las preferentes.",
+   "horizon": "6–12 meses",
+   "sources": [
+    {
+     "name": "Strategy, informe a inversores del 20 dic",
+     "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b28b7ec12c01d29cdebbab6/MSTR_Investor_Briefing_As_of_2026-12-20.pdf"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-BYDDF",
+   "ticker": "BYDDF",
+   "name": "BYD",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "7,33 $",
+   "title": "Baja en Hong Kong, pero lo que decide son las ventas de diciembre",
+   "summary": "Esta madrugada perdía un 3,5 % en Hong Kong; el precio de arriba es el del jueves en EE. UU. y aún no lo recoge. No he encontrado una causa clara. Lleva la conducción asistida a sus coches baratos sin cobrarla, y los fabricantes chinos ganan este año un 28,5 % menos. Las ventas de diciembre salen a principios de enero.",
+   "bull": "Dar gratis la conducción asistida puede ayudarle a vender más. Y meterá unos 390 M de dólares de Hong Kong en Horizon Robotics, que fabrica chips para coches: poco dinero para asegurarse un proveedor.",
+   "bear": "Regalar funciones en plena guerra de precios puede ser señal de debilidad: más coste por coche cuando el sector ya gana menos. Y en Hungría sigue abierta la investigación sobre su fábrica.",
+   "trigger": "Que las ventas totales de diciembre y enero queden por debajo de las de un año antes. En Hungría, que el arranque se vaya más allá de 2027.",
+   "horizon": "3–6 meses",
+   "sources": [
+    {
+     "name": "CnEVPost, conducción asistida, 27 dic",
+     "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/"
+    },
+    {
+     "name": "CnEVPost, Horizon Robotics, 27 dic",
+     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/"
+    },
+    {
+     "name": "IntelliNews, beneficios industriales en China",
+     "url": "https://finance.yahoo.com/economy/articles/chinas-factory-profit-growth-slumps-003623761.html"
+    },
+    {
+     "name": "AFP, en Free Malaysia Today, 24 dic",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/hungary-probes-byd-plant-over-reports-of-unpermitted-production"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/1211.HK/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-SPCX",
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "stance": "mantener",
+   "changed": false,
+   "price": "155,15 $",
+   "summary": "Asegurar su deuda contra impago cuesta más que nunca: más de 300.000 $ al año por cada 10 millones. No significa que vaya a quebrar, pero apunta a la misma duda que ya tenía: si tanto gasto en IA dará dinero. Me haría cambiar una ampliación de capital grande, y no he visto ninguna.",
+   "sources": [
+    {
+     "name": "Herald Business, que cita al Financial Times",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/SPCX/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-YPF",
+   "ticker": "YPF",
+   "name": "YPF",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "37,77 $",
+   "title": "Sin cambios: lo próximo es el 8 de enero",
+   "summary": "Sin novedades propias desde el jueves. El 8 de enero el Supremo de EE. UU. estudia si admite el recurso por la expropiación, y el petróleo apenas se ha movido.",
+   "bull": "El Supremo rechaza la gran mayoría de los recursos, y un rechazo favorecería a Argentina y a YPF. Shell pone el 45 % del proyecto.",
+   "bear": "Ha subido mucho en un mes, así que parte de lo bueno puede estar ya en el precio. Y la EIA prevé un Brent medio de 85 $ en 2027, por debajo del actual.",
+   "trigger": "Que el Supremo admita el caso, que el riesgo país pase de 1.000 puntos o que el Brent esté un mes por debajo de 75 $. La respuesta del Supremo puede llegar días después del 8.",
+   "horizon": "1–10 meses",
+   "sources": [
+    {
+     "name": "EFE, en Swissinfo",
+     "url": "https://www.swissinfo.ch/spa/ypf%2c-shell%2c-pluspetrol-y-gyp-se-asocian-en-multimillonario-proyecto-en-vaca-muerta/92586359"
+    },
+    {
+     "name": "Tribunal Supremo de EE. UU., expediente 26-442",
+     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-442.html"
+    },
+    {
+     "name": "Oil & Gas Journal: previsión de la EIA",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/YPF/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-NVO",
+   "ticker": "NVO",
+   "name": "Novo Nordisk",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "39,61 $",
+   "title": "Sin cambios: lo importante es la previsión de febrero",
+   "summary": "Sin novedades que haya visto. Lo que puede mover la acción es lo que la empresa prevea para 2027, a principios de febrero.",
+   "bull": "Mucho pesimismo ya está en el precio, y la pastilla de Wegovy va bien.",
+   "bear": "Que el beneficio baje un poco en 2027 ya se espera. Lo malo sería una caída mayor, y Lilly crece mucho más deprisa.",
+   "trigger": "Que la empresa prevea para 2027 una caída del beneficio claramente mayor que el 2 % que esperan los analistas, o que las recetas de la pastilla dejen de crecer.",
+   "horizon": "Hasta febrero",
+   "sources": [
+    {
+     "name": "Investing.com, 21 dic",
+     "url": "https://www.investing.com/news/stock-market-news/novo-nordisk-files-itc-complaint-over-semaglutide-imports-5098620"
+    },
+    {
+     "name": "TIKR, 15 dic",
+     "url": "https://www.tikr.com/blog/novo-nordisk-is-down-20-in-2026-despite-the-strongest-ever-glp-1-launch-by-volume-time-to-buy"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/NVO/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-UBER",
+   "ticker": "UBER",
+   "name": "Uber",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "61,67 $",
+   "title": "Sin novedades que cambien nada hasta febrero",
+   "summary": "La huelga de repartidores se repite el 1 de enero en España; no me cambia nada. Lo que pesa es el coche sin conductor, y eso no se aclara esta semana.",
+   "bull": "El negocio crece, y las flotas sin conductor también necesitan clientes: Uber puede llevárselos.",
+   "bear": "Un trimestre bueno no resuelve una duda que tardará años en aclararse. La acción podría seguir barata aunque los resultados gusten.",
+   "trigger": "Reservas del cuarto trimestre por debajo de 63.250 M$, el mínimo de su previsión, o que bajen los viajes o los precios en las ciudades con robotaxis. Resultados a principios de febrero; no he visto fecha oficial.",
+   "horizon": "Hasta febrero; la duda de fondo, 2–3 años",
+   "sources": [
+    {
+     "name": "CNBC, 16 dic",
+     "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
+    },
+    {
+     "name": "Onda Cero, 24 dic",
+     "url": "https://www.ondacero.es/noticias/economia/habra-huelga-repartidores-navidad-ano-nuevo-protesta-precariedad_202612246b2d3f31ca3ee244ee0b1de7.html"
+    },
+    {
+     "name": "TIKR (previsión de reservas, vista en búsqueda)",
+     "url": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-uber-wall-street-still-sees-97"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/UBER/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-TRG",
+   "ticker": "TRG",
+   "name": "Tubos Reunidos",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 3,
+   "price": "Fuera de bolsa",
+   "title": "Sin cambios: la daría por perdida, pero Hacienda seguramente aún no",
+   "summary": "Sigo sin contar con esta pérdida para la renta de 2026: por lo general nace cuando el juez declara extinguida la sociedad. La prisa de estos días por vender no va con ella, porque ya no cotiza.",
+   "bull": "Si al vender todo sobrara dinero después de pagar a los acreedores, cobrarías tu parte. No he visto nada que apunte a eso.",
+   "bear": "Que yo no encuentre la extinción no demuestra que no exista. Y puede haber otras vías para declarar la pérdida que no he comprobado: pregúntaselo a un asesor.",
+   "trigger": "Que el juez concluya el concurso y declare extinguida la sociedad: ahí nacería la pérdida fiscal. Guarda los justificantes de compra y pregunta a tu bróker si te cobra custodia. Antes de declararla, confírmalo con un asesor.",
+   "horizon": "Meses, quizá más",
+   "sources": [
+    {
+     "name": "CNMV, exclusión de negociación, 6 nov",
+     "url": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP?nreg=3412"
+    },
+    {
+     "name": "CNMV, auto de liquidación, 26 oct",
+     "url": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP?nreg=3370"
+    },
+    {
+     "name": "Orain (EITB), 26 oct",
+     "url": "https://orain.eus/es/actualidad/economia/2026/10/26/un-juzgado-vitoriagasteiz-abre-la-liquidacion-la-matriz-tubos-reunidos/"
+    },
+    {
+     "name": "Hacienda, consulta V0063-26 (en SuperContable)",
+     "url": "https://www.supercontable.com/informacion/impuesto_renta_IRPF/Consulta_Vinculante_V0063-26.Imputacion_de_perdida_.html"
+    },
+    {
+     "name": "Rankia, 17 nov",
+     "url": "https://www.rankia.com/blog/bolsa-al-dia/7544504-tubos-reunidos-excluida-bolsa-que-pasa-si-tienes-acciones"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-BTC",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "stance": "mantener",
+   "changed": false,
+   "price": "48.310 $",
+   "summary": "Ha devuelto cerca de un 2 % desde la nota del viernes. El rebote era con poco volumen y sigo igual: me lo quedaría, sin comprar más por esto."
+  },
+  {
+   "id": "2026-12-28-cartera-KSPI",
+   "ticker": "KSPI",
+   "name": "Kaspi.kz",
+   "stance": "mantener",
+   "changed": false,
+   "price": "89,75 $",
+   "summary": "Sin novedades. Su filial turca deja Nasdaq hacia el 7 de enero."
+  },
+  {
+   "id": "2026-12-28-cartera-GOOGL",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "stance": "mantener",
+   "changed": false,
+   "price": "292,91 $",
+   "summary": "La ley de chips sale adelante sin la firma de Trump, y el seguro de su deuda marca récord. Ninguna de las dos cosas me haría vender.",
+   "sources": [
+    {
+     "name": "Yahoo Finance, ley de chips, 27 dic",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "name": "Herald Business, que cita al Financial Times",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-MSFT",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "stance": "mantener",
+   "changed": false,
+   "price": "466,63 $",
+   "summary": "También le toca la ley de chips, por la nube. No aparece en la lista de récords del seguro de deuda. La dejaría quieta.",
+   "sources": [
+    {
+     "name": "Yahoo Finance, ley de chips, 27 dic",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "name": "Herald Business, que cita al Financial Times",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-AMZN",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "stance": "mantener",
+   "changed": false,
+   "price": "274,21 $",
+   "summary": "Como Alphabet: ley de chips y deuda más cara de asegurar. La dejaría quieta. Próxima cita: el juicio de California por precios, previsto para el 19 de enero.",
+   "sources": [
+    {
+     "name": "Yahoo Finance, ley de chips, 27 dic",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    },
+    {
+     "name": "Herald Business, que cita al Financial Times",
+     "url": "https://biz.heraldcorp.com/article/10981155"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-OXY",
+   "ticker": "OXY",
+   "name": "Occidental",
+   "stance": "mantener",
+   "changed": false,
+   "price": "52,54 $",
+   "summary": "El petróleo casi no se ha movido pese a dos petroleros alcanzados frente a Arabia Saudí. Sin noticias propias."
+  },
+  {
+   "id": "2026-12-28-cartera-IAG",
+   "ticker": "IAG",
+   "name": "IAG",
+   "stance": "mantener",
+   "changed": false,
+   "price": "5,53 €",
+   "summary": "Sin noticias. Le conviene que el petróleo siga tranquilo."
+  },
+  {
+   "id": "2026-12-28-cartera-MSCI-EM",
+   "ticker": "MSCI EM",
+   "name": "MSCI Emerging Markets (ETF)",
+   "stance": "mantener",
+   "changed": false,
+   "price": "57,11 $ (EEM)",
+   "summary": "El precio es de EEM, un ETF parecido, y es del jueves. Corea y Hong Kong bajan esta madrugada; lo que vigilaría es cómo responde China a la ley de chips.",
+   "sources": [
+    {
+     "name": "Yahoo Finance, ley de chips, 27 dic",
+     "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-cartera-KO",
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "stance": "mantener",
+   "changed": false,
+   "price": "94,07 $",
+   "summary": "Sin novedades."
+  },
+  {
+   "id": "2026-12-28-cartera-DPZ",
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "stance": "mantener",
+   "changed": false,
+   "price": "378,61 $",
+   "summary": "Sin novedades. Paga dividendo el miércoles."
+  },
+  {
+   "id": "2026-12-28-cartera-OHLA",
+   "ticker": "OHLA",
+   "name": "OHLA",
+   "stance": "mantener",
+   "changed": false,
+   "price": "3,98 €",
+   "summary": "Sin noticias. Si aún no lo has hecho, comprueba que tu bróker te haya cambiado las acciones: una nueva por cada diez."
+  },
+  {
+   "id": "2026-12-28-cartera-HHH",
+   "ticker": "HHH",
+   "name": "Howard Hughes",
+   "stance": "mantener",
+   "changed": false,
+   "price": "73,93 $",
+   "summary": "Sin noticias. Con los tipos altos, paciencia."
+  },
+  {
+   "id": "2026-12-28-cartera-ETH",
+   "ticker": "ETH",
+   "name": "Ethereum",
+   "stance": "mantener",
+   "changed": false,
+   "price": "1.555 $",
+   "summary": "Baja con bitcoin. Sigue siendo la misma apuesta: cuéntalos juntos."
+  },
+  {
+   "id": "2026-12-28-cartera-DOT",
+   "ticker": "DOT",
+   "name": "Polkadot",
+   "stance": "mantener",
+   "changed": false,
+   "price": "0,53 $",
+   "summary": "Lo más flojo de tus criptos esta semana. No metería más dinero."
+  }
+ ],
+ "macro": [
+  {
+   "label": "Futuros del Nasdaq",
+   "now": "−0,7 % (hacia las 5:45)",
+   "means": "Tus tecnológicas pueden abrir en rojo. Con poca gente operando estos días, no sacaría conclusiones."
+  },
+  {
+   "label": "Bono EE. UU. a 10 años",
+   "now": "5,03 % (24 dic)",
+   "means": "Sin cambios. A SpaceX y Strategy se les sigue exigiendo más."
+  },
+  {
+   "label": "VIX, el miedo en Wall Street",
+   "now": "14,8 (24 dic)",
+   "means": "Mucha calma: un susto con China pillaría a muchos confiados."
+  },
+  {
+   "label": "Brent",
+   "now": "90,69 $ (futuro de febrero)",
+   "means": "Casi igual que el jueves. De momento, nada que cambie OXY, YPF o IAG."
+  },
+  {
+   "label": "Euro",
+   "now": "1,069 $",
+   "means": "Casi en su mínimo del año. Si se recupera, tus acciones en dólares valdrán menos en euros."
+  }
+ ],
+ "risks": [
+  "Que China responda a la ley de chips limitando las tierras raras: ETF de emergentes, BYD y tus tecnológicas.",
+  "Que los que prestan a las empresas de IA se pongan más duros: lo notaría primero SpaceX, y después Alphabet y Amazon.",
+  "Que la Fed apunte a más subidas de las que se esperan: daría a la vez en SpaceX, Strategy y tus criptos."
+ ],
+ "calendar": [
+  {
+   "d": "2026-12-29",
+   "t": "Última sesión segura en Madrid para que una venta cuente en 2026, según nuestro cálculo (IAG, OHLA)."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Lo mismo en Nueva York; mejor no apurar. Domino's paga dividendo (1,99 $ por acción)."
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Bolsas cerradas. Hacia estos días entra en vigor la ley de chips y salen las ventas de diciembre de BYD (sin fecha confirmada)."
+  },
+  {
+   "d": "2027-01-07",
+   "t": "Hepsiburada, filial de Kaspi, deja Nasdaq hacia esta fecha."
+  },
+  {
+   "d": "2027-01-08",
+   "t": "YPF: el Supremo de EE. UU. estudia si admite el recurso. Empleo de diciembre en EE. UU."
+  },
+  {
+   "d": "2027-01-10",
+   "t": "Vence la pausa de la norma de EE. UU. sobre filiales de empresas chinas vetadas, si no la prorrogan."
+  },
+  {
+   "d": "2027-01-11",
+   "t": "BYD: primera fecha posible para que Szeged vuelva a trabajar, según el sindicato."
+  },
+  {
+   "d": "2027-01-13",
+   "t": "Inflación (IPC) de diciembre en EE. UU., la última antes de la reunión de la Fed del 26 y 27."
+  }
+ ],
+ "answers": []
+}
