@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-28-2pm",
+ "at": "2026-12-28T17:43:41Z",
+ "summary": "EE. UU. ha bombardeado La Habana y Cuba ha roto relaciones; Trump deja la puerta abierta a más, y las bolsas apenas se inmutan. Strategy vendió acciones por 300 M$ y no compró ni un bitcoin. Desde hoy puedes exigir una persona al teléfono. Y Fnac avisa de datos de clientes expuestos.",
+ "meta": {
+  "started_at": "2026-12-28T17:37:56Z",
+  "finished_at": "2026-12-28T17:43:41Z",
+  "sources": 120,
+  "notes": "Cuatro señales y no tres, porque el ataque a Cuba hace el día excepcional. Ninguna es urgente para la cartera. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Polymarket, Stocktwits, ApeWisdom, Hacker News, Techmeme, Hugging Face, getdaytrends, Google Trends, Google News (a ratos), Bing News, Menéame, Bluesky, AESAN, BOE y la página de estado de Blackboard. Fallaron: INCIBE, GitHub trending, la SEC (a mí me rechazó; un ayudante abrió solo parte del informe de Strategy, así que sus cifras salen de la prensa) y, con error 403, AP, SCMP, BleepingComputer, CNBC y MarketScreener. De X solo se han visto listas de tendencias, no mensajes. Precios de EE. UU. con la sesión abierta. Para el editor y el asesor: (1) Cuba: ABC destaca el silencio de Sánchez y Albares, y el PSOE pide al PP que condene (titulares). El WSJ habla de al menos 61 cuentas nuevas que acertaron en Polymarket (resumen de Bluesky). (2) Ronda del Rey: UPN apoya a Feijóo y el PNV no. Mañana, Abascal a las 10:00, PSOE a las 11:00 y Feijóo a las 12:00. Sin fecha de investidura. (3) BYD cerró en Hong Kong con un −3,6 %, a la par que las tecnológicas (−3,5 %), e invierte 390 millones de HKD en Horizon Robotics, su proveedor de chips de conducción asistida; Horizon cayó un 5,1 %. (4) Novo Nordisk, +2,1 %: WeightWatchers añade su fármaco Glemway (titulares). (5) Petróleo: el Brent de febrero marca 89,82 $ (−1,1 %). El 87,6 $ que da Yahoo es ya el contrato de marzo: la caída del 3,5 % que muestra no es del mercado. (6) Irán: Polymarket baja al 36,5 % (−13 puntos) la opción de que la tregua con EE. UU. pase del 31 de enero. Un proyectil alcanzó un petrolero cerca de Jasab el domingo, según UKMTO. (7) Zelenski espera un ataque ruso de unos 70 misiles antes de la tregua del miércoles (Europa Press). (8) El diésel de Marruecos: no darlo como noticia; son datos de agosto, publicados en octubre. (9) AESAN avisa del complemento Viltalfer, de Colombia, con sildenafilo y tadalafilo sin declarar (ES2026/769). (10) Titulares sin abrir: pensiones +3,5 % en 2027, abono transporte a 60 y 30 €, la prohibición de cortar suministros se alarga al 31 de enero y Verifactu no empieza en enero. (11) USA Rare Earth sube un 14 %: huele a apuesta de corto plazo, no a oportunidad. (12) Anthropic, la empresa que hace el modelo con el que se escribe El Parte: un hilo con 956 puntos en Hacker News la acusa de quedarse con trabajo de investigadores y bloquear sus cuentas. Es una acusación sin verificar. (13) Springer Nature, editora de Nature, sigue con sistemas caídos por un ciberataque del 24 de diciembre."
+ },
+ "signals": [
+  {
+   "id": "2026-12-28-radar-2pm-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "The US has bombed Havana, and Cuba has cut diplomatic ties. Trump says he may not be finished",
+   "summary": "Four F-35 jets hit military buildings in the port at around 8:00 this morning, Madrid time, after today's edition went out. Trump says Cuba was building attack drones and missiles there, though he admits there was no sign an attack was coming. Cuba denies it has weapons to attack the US and reports one person injured.",
+   "why": "Cuba is one of the places you've thought of for recruiting tradespeople, and that has just become much harder. Your shares have barely noticed.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Es el primer bombardeo de EE. UU. en Cuba desde Bahía de Cochinos, en 1961, según NPR. «Cuba» es lo primero en las tendencias de X en España y en EE. UU. A las 18:42, el S&P 500 bajaba un 0,4 % y el Nasdaq, un 0,7 %.",
+   "risk": "Todo cambia por horas, y solo hay datos de los dos gobiernos sobre los daños. Las apuestas de Polymarket ven un 40 % de opciones de que Díaz-Canel deje el poder antes de abril, pero solo un 5 % de una invasión este año.",
+   "body": "**What comes next.** Trump says he'll talk \"for a short period of time, but then we're going to act\", and that \"Phase 1 is not the end\". He says his secretary of state, Marco Rubio, has calls with Cuban leaders today and tomorrow. Havana denies there were talks before the strike, according to the Latin Times.\n\n**Flights from Spain.** Air Europa, the only Spanish airline flying there, has cancelled Madrid–Havana today and tomorrow. Europe's air safety agency advises against flying over Cuba until 4 January. IAG is hardly exposed: Iberia had already suspended the route until at least July 2027.\n\n**In Madrid, a first gap between PP and Vox** while they negotiate a government. Feijóo asked for restraint and respect for international law; Abascal backed the strike. Both see the King tomorrow.\n\n**What I'll watch:** any Cuban response, those calls, and 3 January, when Democrats take over Congress. Their leaders say they weren't warned.",
+   "tickers": [
+    "IAG"
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+    },
+    {
+     "name": "NBC News, live",
+     "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+    },
+    {
+     "name": "elDiario.es: vuelos",
+     "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html"
+    },
+    {
+     "name": "El Español: Feijóo y Abascal",
+     "url": "https://www.elespanol.com/espana/politica/20261228/abascal-respalda-ataque-trump-cuba-acusa-ue-apoyar-regimen-reclama-fin-dictadura-criminal/1003744508759_0.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Strategy sold $300 million of new shares last week and bought no bitcoin with it",
+   "summary": "Most of the money, $242.6 million, went to buying back STRC, its preferred stock, which pays a regular dividend. The other $57.4 million was kept as cash. It's the first week without a bitcoin purchase after eight in a row, and the company still holds 855,000 BTC.",
+   "why": "You own Strategy. There are now more shares over the same pile of bitcoin, so each of yours is backed by slightly less of it.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "De cada 100 $ que ha sacado vendiendo acciones en cuatro semanas, unos 73 fueron a recomprar preferentes, 20 a caja y 7 a bitcoin, según FinanceFeeds. La acción caía un 4,6 % a las 18:42, hasta 62,90 $.",
+   "risk": "La caída de hoy no parece venir de aquí: la acción ya bajaba casi un 5 % antes de publicarse el dato, porque bitcoin cayó durante el puente.",
+   "body": "**The case for it.** Buying back preferred stock means fewer dividends to pay before ordinary shareholders get anything, and Strategy paid slightly under face value. It also has about $4.8 billion in dollars.\n\n**The case against.** STRC now trades near $99, close to its $100 face value, so there's little discount left to gain. And at $48,270 a coin, its bitcoin was worth about $23 billion less than it cost.\n\n**What I'll watch:** next Monday's filing. One week proves little; a second one selling shares without buying bitcoin would say more.",
+   "chart": {
+    "type": "hbar",
+    "title": "Where each $100 from new shares went, last four weekly filings",
+    "unit": " $",
+    "data": [
+     [
+      "Buying back STRC",
+      73
+     ],
+     [
+      "Cash",
+      20
+     ],
+     [
+      "Bitcoin",
+      7
+     ]
+    ],
+    "highlight": "Bitcoin",
+    "source": {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/strategy-bought-no-bitcoin-sold-300-million-shares/"
+    }
+   },
+   "tickers": [
+    "MSTR",
+    "BTC"
+   ],
+   "sources": [
+    {
+     "name": "Unchained",
+     "url": "https://unchainedcrypto.com/strategy-ends-eight-week-bitcoin-buying-streak-puts-242-6-million-into-strc-buybacks/"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/strategy-bought-no-bitcoin-sold-300-million-shares/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-radar-2pm-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "Desde hoy puedes exigir que te atienda una persona cuando llames a tu compañía de luz o de móvil",
+   "summary": "Ha vencido el plazo que tenían las empresas para cumplir la ley de atención a la clientela. Pueden seguir usando robots, pero tienen que ofrecerte una persona desde el principio de la llamada. El 95 % de las peticiones debe atenderse, de media, en menos de tres minutos.",
+   "why": "Te sirve en la próxima llamada, y sobre todo si te cobran algo de más: tienen cinco días para responderte.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Plazos máximos: 5 días si es un cobro indebido, 2 horas para explicarte un corte de luz, gas o agua, y 15 días hábiles para el resto.",
+   "opportunity": "Muchas empresas pequeñas de suministros, transporte o telefonía también están obligadas, y necesitarán medir tiempos y pasar una auditoría. Montarles ese servicio podría ser un negocio. Antes habría que comprobar cuántas son y si alguien ya lo vende.",
+   "risk": "Los tres minutos son una media de la empresa, no una garantía para tu llamada. Y los bancos siguen sus propias reglas.",
+   "body": "**A quién obliga.** A las empresas de servicios básicos (luz, gas, agua, telefonía, transporte, correos), sea cual sea su tamaño, y a las grandes empresas que venden a particulares.\n\n**Qué puedes pedir.**\n- Una persona, en cualquier momento de la llamada o del chat.\n- Un supervisor, si no te convence la respuesta. Si no puede ponerse en tres minutos, la ley prevé que te llamen ese mismo día laborable.\n- Que no te cuelguen por llevar mucho rato en espera.\n\n**Si no cumplen,** puedes reclamar ante Consumo: es una infracción sancionable. Apunta la fecha, la hora y el número de la reclamación.",
+   "sources": [
+    {
+     "name": "BOE: Ley 10/2025",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-26698"
+    },
+    {
+     "name": "El Independiente",
+     "url": "https://www.elindependiente.com/sociedad/2026/12/28/adios-esperas-atencion-cliente-cambios-entran-hoy/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-radar-2pm-4",
+   "kind": "news",
+   "lang": "es",
+   "title": "¿Eres socio de Fnac? Desconfía de los mensajes que sepan tu número y tu tienda",
+   "summary": "Fnac España ha avisado a sus clientes de que alguien pudo consultar sus datos a través de fnac.es: nombre, correo, fecha de nacimiento, número de socio y tienda favorita. Según la empresa, no hay contraseñas ni datos bancarios entre ellos. Ya ha cerrado el acceso y lo ha notificado a la Agencia de Protección de Datos.",
+   "why": "Con esos datos, un correo falso sobre tus puntos o la renovación de la tarjeta puede parecer auténtico.",
+   "stage": "naciendo",
+   "check": "parcial",
+   "heat": 1,
+   "metrics": "El primer aviso que he encontrado en prensa es de las 13:30 de hoy; a las 18:00 lo daban tres medios especializados y ningún gran diario. Fnac no dice cuántos clientes hay afectados.",
+   "risk": "No he visto el correo original, solo cómo lo cuentan los medios. No se sabe cuándo ocurrió ni si tiene relación con el robo de datos que su matriz confirmó en Francia el 21 de diciembre.",
+   "body": "**Qué hacer.** No pulses enlaces sobre puntos, premios o renovaciones: entra tú en la web. Fnac dice que nunca pide contraseñas ni datos bancarios por correo, SMS o teléfono. Si dudas de un mensaje, el 017 de INCIBE es gratuito.",
+   "sources": [
+    {
+     "name": "Escudo Digital",
+     "url": "https://www.escudodigital.com/ciberseguridad/fnac-brecha-datos-clientes.html"
+    },
+    {
+     "name": "Brechas.es",
+     "url": "https://brechas.es/brecha/fnac-2026-12-28/"
+    }
+   ]
+  }
+ ]
+}

@@ -29,6 +29,10 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin novedades esta noche. Siguen las fechas del 30 dic y el 7 ene."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "La plantilla de Trapagaran vota por unanimidad a favor de la india Welspun como comprador (titular de El Correo). De Amurrio y Nanclares, nada nuevo."
     }
    ],
    "verdict": null
@@ -123,6 +127,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "La ley saldrá sin la firma de Trump. Shenghe suma un 4,0 % a las 6:41 y un 14 % en dos sesiones; Northern Rare Earth casi no se mueve. Pekín sigue sin anunciar una medida."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "USA Rare Earth sube un 14 % en Nueva York y MP Materials, un 2,4 %. Pekín no ha anunciado nada nuevo hoy."
     }
    ],
    "verdict": null
@@ -177,6 +185,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "Trump deja que la ley salga sin su firma y llama a Taiwán parte de China. Taipéi cierra en 37.870 (−0,4 %) y TSMC, plana: la caída no sigue, pero tampoco recupera los 39.500. El golpe pasa a Corea (−2,3 %). Sigue abierta hasta el 5 ene."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Corea cierra en −2,0 % y las tecnológicas de Hong Kong, en −3,5 %. El ETF de emergentes baja un 1,1 % en Nueva York."
     }
    ],
    "verdict": null
@@ -206,9 +218,13 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Sexto día sin servicio normal, según titulares de hoy, y sin fecha de vuelta. Robo de datos, sin confirmar por la DGT."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Una semana después, el sector no espera matricular coches hasta el 7 de enero (titular de Xataka). Sin fecha oficial de vuelta."
     }
    ],
-   "verdict": null
+   "verdict": "cuajó"
   },
   {
    "id": "spacex-chips-nvidia",
@@ -339,6 +355,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "Irán dice que otros tres petroleros han chocado con minas al este del estrecho; sin confirmación independiente. Axios revela una carta de EE. UU., del 5 dic, que proponía hablar sin mediadores. Brent de febrero, plano: 90,78 $."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Irán llama guerra psicológica a la oferta de EE. UU. de hablar. UKMTO informa de un petrolero alcanzado por un proyectil cerca de Jasab el domingo. Brent de febrero: 89,82 $, −1,1 %."
     }
    ],
    "verdict": null
@@ -419,6 +439,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "Taiz no ha caído. Polymarket baja al 25 % para el 31 dic (34 % anoche) y al 72 % para enero. El Gobierno yemení cuenta 14 misiles balísticos contra la ciudad en 24 horas. El petróleo no reacciona: Brent de febrero, 90,78 $ frente a 90,80 $ el jueves."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Polymarket sigue bajando: 20 % de que Taiz caiga antes del 31 dic y 66,5 % antes del 31 ene."
     }
    ],
    "verdict": null
@@ -457,9 +481,13 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "Empieza a volver: a la 1:00 la empresa dijo que restaura el servicio a la mayoría en 24–36 horas, es decir, entre la madrugada y el mediodía del martes. Confirma un acceso no autorizado, no un robo de datos. Los campus de Sevilla y Pablo de Olavide seguían sin cargar hacia las 7:00."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "A las 14:35 la empresa dijo que había restaurado todos los campus menos los pocos atacados, cuyos datos «pueden» estar afectados (visto en un medio menor). Su página de estado aún lo da por no resuelto. Cierro: el apagón fue real y afectó a varias universidades españolas."
     }
    ],
-   "verdict": null
+   "verdict": "cuajó"
   },
   {
    "id": "coinbase-lido",
@@ -474,6 +502,10 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Sin cifra oficial de Coinbase ni clientes afectados. En Lido, un cálculo externo sitúa la pérdida en unos 48 ether hasta el viernes, 19 más por día; Lido no lo confirma. Ether, 1.597 $, +1,3 % en 24 horas. Falta ver la acción de Coinbase el lunes."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Coinbase baja un 4,1 % en su primera sesión tras el robo, pero bitcoin también cae. Lido mueve unos 397 M$ en ether fuera de Launchnodes."
     }
    ],
    "verdict": null
@@ -504,6 +536,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "BYD cae un 4,0 % en Hong Kong, frente al −1,2 % del Hang Seng, pero Geely baja lo mismo y Xiaomi y Xpeng casi un 5 %: es el sector, así que no lo cuento como reacción al anuncio. No he encontrado respuesta de ningún rival."
+    },
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "BYD cierra en 55,00 HKD (−3,6 %), a la par que las tecnológicas de Hong Kong (−3,5 %). Invierte 390 millones de HKD en Horizon Robotics, su proveedor de chips para conducción asistida."
     }
    ],
    "verdict": null
@@ -530,6 +566,45 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "easyJet ha cancelado unos 175 de 293 vuelos entre el 30 dic y el 3 ene; ninguna ruta a España está en los servicios mínimos. Cuaja si hay cancelaciones con España recogidas por los grandes medios; se apaga si se desconvoca. Cierre del seguimiento: 4 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "eeuu-ataca-cuba",
+   "title": "EE. UU. bombardea La Habana",
+   "stage": "masivo",
+   "first_seen": "2026-12-28T17:43:41Z",
+   "log": [
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Ataque hacia las 8:00 de Madrid contra naves militares del puerto; un herido, según Cuba, que rompe relaciones. Cuaja si hay un segundo ataque, una respuesta cubana o un cambio en el Gobierno; se apaga si se queda en un solo golpe y vuelven a hablar. Cierre del seguimiento: 11 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "strategy-sin-bitcoin",
+   "title": "Strategy vende acciones para recomprar preferentes, no bitcoin",
+   "stage": "subiendo",
+   "first_seen": "2026-12-28T17:43:41Z",
+   "log": [
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Primera semana sin comprar bitcoin tras ocho seguidas: 300 M$ en acciones vendidas, 242,6 M$ a preferentes STRC. Cuaja si el informe del lunes 4 ene repite el patrón; se apaga si vuelve a comprar. Cierre del seguimiento: 11 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "fnac-datos",
+   "title": "Fnac España: datos de clientes expuestos",
+   "stage": "naciendo",
+   "first_seen": "2026-12-28T17:43:41Z",
+   "log": [
+    {
+     "at": "2026-12-28T17:43:41Z",
+     "t": "Aviso de hoy a los clientes, sin cifra de afectados. Cuaja si da una cifra, aparecen estafas o lo recogen los grandes medios; se apaga si no hay nada nuevo. Cierre del seguimiento: 11 ene."
     }
    ],
    "verdict": null
