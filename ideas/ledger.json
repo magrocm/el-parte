@@ -29,6 +29,11 @@
    "id": "barrio",
    "title": "Negocios físicos de barrio automatizados",
    "status": "activa"
+  },
+  {
+   "id": "escapadas",
+   "title": "Juegos y escapadas",
+   "status": "activa"
   }
  ],
  "ideas": [
@@ -737,6 +742,50 @@
     {
      "name": "Cuánto me cuesta: precio de un testamento (visto en el buscador)",
      "url": "https://cuantomecuesta.com/es/testamento/"
+    }
+   ]
+  },
+  {
+   "id": "idea-0011",
+   "title": "Un pueblo, un misterio: juegos de pistas para familias de excursión",
+   "pitch": "Un misterio que se resuelve paseando por un pueblo como Chinchón: diez pistas en fachadas, fechas y escudos, en un PDF de 8 € que una familia juega cuando quiere, sin guía ni horario. En el Reino Unido, Treasure Trails tiene más de 1.200 rutas así; en Madrid capital ya compite Questo.",
+   "line": "escapadas",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-28",
+   "updated": "2026-12-28",
+   "log": [
+    {
+     "d": "2026-12-28",
+     "t": "Primera exploración (2026-12-28-ideas-1). Treasure Trails: más de 1.200 rutas, desde 10,99 libras; no publica ventas. Questo: 13 juegos en Madrid; el más valorado suma 374 valoraciones a 9,99 $, unos 3.700 $ si cada una fuera un pago (hipótesis). Prueba: 9 y 10 de enero, unos 80 €, ocho grupos. Parar si el 17 de enero no lo terminan solos 5 de 8 o reservan menos de 4. Sin resolver: alta de autónomo para vender unos pocos. Riesgo: que nadie lo encuentre."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Treasure Trails",
+     "url": "https://treasuretrails.co.uk"
+    },
+    {
+     "name": "Questo: juegos en Madrid",
+     "url": "https://questoapp.com/es/madrid"
+    },
+    {
+     "name": "Questo: ciudades de España",
+     "url": "https://questoapp.com/countries/spain"
+    },
+    {
+     "name": "Questo: reparto para creadores (2022, act. 2026)",
+     "url": "https://www.questoapp.com/blog/make-money-by-becoming-a-questo-creator"
+    },
+    {
+     "name": "BOCM: Decreto 18/2017, guías oficiales de turismo",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2017/02/10/BOCM-20170210-14.PDF"
+    },
+    {
+     "name": "BOCM: Ley 8/2026, reforma de la Ley de Turismo",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/10/BOCM-20261110-1.PDF"
     }
    ]
   }

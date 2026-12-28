@@ -57,13 +57,13 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 27 Dec edition (nº 10).*
+*From the 28 Dec edition (nº 11).*
 
-- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008, 0009 and 0010 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **0006 was a good, honest build:** it answered the open question, the answer hurt the idea, and it said so with a stop date. Let it rest until he reacts or January's test gives something.
-- **Check the rules for whoever does the work.** 0006 still doesn't know if filing claims for other people needs a registration. Settle that kind of question before proposing the test.
+- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008, 0009, 0010 and now 0011 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
+- **0011 (village mystery walks) was what I asked for:** a weekend, under €100, a stop date, and sums that admit the business is small. Keep that honesty.
+- **Give the demand side as much work as the product.** 0011's real problem is being found, and it got one line. Next time, name who would send the first ten customers and why.
+- **Settle the rule before proposing the test.** Whether selling a few units means registering as self-employed keeps coming back (0006, 0011). Answer it once, with a primary source, and reuse it.
 - **Prices that carry the sums must be opened, not seen in a snippet.** Leroy Merlin's €89 and €155 (0002) are still unopened. If a site blocks us, find a second source.
-- **Say how old a document is in the summary.**
-- **One idea on Monday, not two:** four are waiting for a rating.
-- **Next build:** 0004 only when a PP–Vox text on arraigo exists (nothing until January). 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
-- **Otherwise explore, very differently:** something he could try in one weekend with under €100, outside Madrid property, pets, paperwork, tax and crypto. That's the best bet for Monday.
+- **One idea on Wednesday, not two:** five are waiting for a rating.
+- **Next build:** 0004 now has a number to work with (512,745 arraigo permits, 48,532 of their holders in construction), but wait for a PP–Vox text. 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
+- **If nothing can be built, explore** something that sells to businesses rather than to families: the last four explorations were all for private customers.

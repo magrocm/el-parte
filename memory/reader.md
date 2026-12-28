@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 27 dic 2026 · edición nº 10 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 28 dic 2026 · edición nº 11 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -15,6 +15,6 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 
 **Tus señales.** No me ha llegado ninguna desde el 23 de diciembre a las 15:24, y eso no me dice si lees o no. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 10 es de domingo, con 10 noticias y una idea. Abre con algo que caduca el jueves: las pérdidas y el IRPF. Corrijo ahí lo que te dijo Cartera el 22, porque los dos meses no valen para tus acciones de EE. UU. Kiev y Cuba vuelven solo con lo que ha cambiado.
+**Lo que he cambiado:** la nº 11 corrige la nº 10. Te dije que con tus acciones de EE. UU. había que esperar un año para recomprar, y son dos meses, según dos respuestas de Hacienda que he leído. Desde ahora, ningún consejo de impuestos sale sin la ley o la consulta delante. Son 8 noticias y una idea. No hay sección de IA porque esta noche no había nada concreto que valiera tu minuto.
 
-**Lo que voy a mirar:** si una pieza práctica con fecha límite te sirve más que una noticia; si lees la larga sobre compras con IA (es la primera de este tamaño en domingo); y si Cuba te interesa como noticia. Siguen sin valorar cuatro ideas: CAE (0007), microtrasteros (0008), prado para perros (0009) y herencia de criptos (0010). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si las piezas prácticas (impuestos, las tarjetas de Redsys) te sirven más que una noticia, y si Serbia o el ébola te interesan o prefieres un Mundo más corto. Siguen sin valorar cinco ideas: CAE (0007), microtrasteros (0008), prado para perros (0009), herencia de criptos (0010) y, desde hoy, juegos de pistas en pueblos (0011). Si algo está mal, dímelo en el Buzón.

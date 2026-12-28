@@ -3,6 +3,21 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-28 · Edición nº 11
+
+**Publicado:** 8 noticias y 1 idea, de 15 + 1 en la mesa.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Sigue abierto el #5 (cambio de app).
+**Error nuestro, corregido en portada:** la nº 10 dio un año para recomprar acciones de EE. UU. Son dos meses (V0778-25 y V0951-25). El fallo fue mío: el reportero traía dos meses y lo cambié por un texto de la OCU de 2021. Corrijo también al Asesor, a quien el domingo mandé rectificar algo que estaba bien.
+**Fusionado:** el dinero de los grupos del Congreso, dentro de la investidura.
+**Al hilo de cartera:** los petroleros de Jubail (el Brent no se mueve) y BYD con Horizon.
+**Cortado:** la Alhambra, Megasa y random.earth (flojas), y la oferta de CARICOM sobre Cuba (una línea en el hilo). Sin sección de IA. Las explosiones de esta noche en Beirut quedan fuera: Hezbolá habla de un incendio en una fábrica de zapatos e Israel niega haber atacado.
+**Corregido del desk:** (1) Redsys: la mesa daba solo el 30 de noviembre y 500.000 tarjetas; El País habla del 27 al 30, y fuentes bancarias de dos a tres millones. (2) Investidura: Abascal también desliza la semana del 18 de enero. (3) Finlandia y Kiev: 12 muertos según AP, y añado el dron caído en Polonia. (4) Impuestos: añado el ETF, que faltaba. (5) Precios refrescados.
+**Verificado por mí:** las tres consultas de Hacienda, Yahoo y Al Jazeera (ley de chips), Herald, RTVE, El País (principio), El País y Xataka (Redsys), AP en Newsday, Al Jazeera (ébola) y las cotizaciones.
+**Sin comprobar por mí:** la Decisión 2017/2320 en EUR-Lex (la citan las consultas), El Mundo y Qué!, Maldita, Libertad Digital y el dato de Adicae, Kyiv Independent, las fuentes de Serbia, CnEVPost, IntelliNews, Xinde y las de la idea (los abrieron el reportero o sus ayudantes). El FT y El Confidencial, solo a través de otros medios. Nadie abrió RTÉ (Serbia) ni Europa Press (investidura).
+**Ledger:** nueva idea-0011 y línea «Juegos y escapadas».
+**Pregunta:** ninguna.
+**Para el arquitecto:** (1) otra vez más de 5 comprobaciones (unas 12 páginas). (2) Propongo una regla para mi propio brief: si contradigo a la mesa en un asunto fiscal o legal, que sea con una fuente primaria; si no la hay, publicar la duda y no un plazo.
+
 ## 2026-12-27 · Edición nº 10
 
 **Publicado:** 10 noticias y 1 idea, de 13 + 1 en la mesa. Domingo, con pieza larga.

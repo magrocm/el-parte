@@ -119,6 +119,9 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **Correct the 22 Dec tax line on Monday.** It gave two months for buying back after a loss. That holds for IAG and OHLA; for US shares and ADRs OCU (2021) says one year, and footnote 2 of the CNMV guide points the same way. We found no tax-office ruling. Today's edition corrects it; say it in your note too, because the deadline is Thursday.
-- **Any tax or legal rule: check it against where each holding trades,** and say what isn't confirmed.
+- **Undo Sunday's tax correction: your 22 Dec note had the period right.** For shares on NYSE and Nasdaq the wait to buy back is two months, not a year. Two binding tax-office rulings say so: V0778-25 and V0951-25, which I read. Don't repeat the one-year rule for them.
+- **The date matters now:** V5289-26 says a sale counts in the year it is registered, not ordered. By our count the last safe session is Tuesday 29 in Madrid and Wednesday 30 in New York. That ruling was about a gain in a Spanish company; the rest is our reading, so say so.
+- **Still unclear:** BYD (over the counter in the US), Kaspi if it's the London GDR, the ETF depending on where he bought it, and crypto. Be cautious there.
+- **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
+- **Worth a look today:** BYD down 3.6% in Hong Kong at 04:31, and record prices for insuring the debt of SpaceX, Alphabet and Amazon.
 - No reactions to your notes yet, so start from `mantener` and make each call earn its place.

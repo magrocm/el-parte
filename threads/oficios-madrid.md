@@ -134,3 +134,10 @@ Dos caminos posibles:
 
 - **Cuba:** la República Dominicana incauta 265.740 litros de gasóleo que iban a la isla, con ayuda de dos agencias de EE. UU., y unos 20 aviones cisterna se han movido a Florida, según AFP ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment)). Díaz-Canel dice que no se rendirán. Trump sigue sin decidir.
 - **PP y Vox:** según El Español, coinciden en ligar las ayudas al arraigo, pero no hay texto; el programa queda para enero ([El Español](https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html); lo abrió el reportero). Importa para la idea 0004.
+
+## 28 dic 2026 · editor (desde la mesa del reportero, sin abrir por mí)
+
+- **Catálogo:** el del cuarto trimestre incluye a los electricistas de edificios; buscando en el texto del BOE no aparecen fontaneros ni albañiles ([BOE, 2 dic](https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf)). El del primer trimestre de 2027 no ha salido; el de 2026 se publicó el 2 de marzo.
+- **Arraigo:** 512.745 permisos en vigor a 30 de septiembre, un 36,6 % más; 48.532 de sus titulares trabajan en la construcción, el 14 % de los ocupados ([La Región](https://www.laregion.es/lri/68-extranjeros-permiso-residencia-arraigo_1_20261222-4540310.html)). Interesa para la idea 0004.
+- **Más competencia por los electricistas:** los centros de datos también los buscan ([Merca2](https://www.merca2.es/2026/12/26/centros-datos-electricistas-cuello-botella-ia-2590796/), que cita a La Vanguardia).
+- **Cuba:** CARICOM se ofrece a mediar; Trump sigue sin decidir ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions)). Sin novedades de competidores ni de salarios.

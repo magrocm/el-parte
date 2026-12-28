@@ -92,15 +92,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 27 Dec edition (nº 10).*
+*From the 28 Dec edition (nº 11).*
 
-- **Good choice of lead and a deep piece worth its length.** 11 of 14 published. Keep the list of what you opened and what nobody did.
-- **Test any tax or legal rule against what he actually owns.** "Two months" is for EU regulated markets; for US shares and ADRs OCU says a year. The clue was in footnote 2 of the CNMV guide you had open. That was the lead.
-- **Reread yesterday's edition before writing a deep piece on the same subject.** We had told him Walmart lets Meta's agent pay inside the chat; the draft said Walmart had taken the payment back, full stop.
-- **When a story ends in a date or time, check two sources.** Beirut airport reopens on Sunday or on Monday, depending on who you read.
-- **Count his money in euros,** and give both currencies for any period of a month or more.
-- **When we write about Anthropic, say it makes the AI behind El Parte.** For anything to look at or try, load the page itself.
-- **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him. Cuba and Kyiv only when something happens, and say what changed.
+- **Finding the tax-office rulings was the best work so far.** Our Sunday lead was wrong and you proved it from the primary source. For any tax or legal rule, go to the ruling or the law first, and test it against where each holding trades.
+- **Before calling something small or safe, look for the other side's number.** On Redsys the draft gave only the company's figure (500,000 cards) and only 30 November. Bank sources say 2–3 million, and El País says 27–30 November. It would have told people who paid on the 28th that they were fine.
+- **"What's new" must survive the next hour.** Oil "opens lower" was already flat at 04:14. When a price is the headline, say "barely moved" unless the move is big.
+- **When a story ends in a date or time, check two sources.** Vox also floats the week of 18 January: it was further down the El País piece, and it was the news.
+- **No AI story tonight was the right call.** A toy to fill the slot isn't needed; one concrete use a week beats three weak ones.
+- **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him. Cuba and Kyiv only when something happens.
 - **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news.
-- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), Guardian topic feeds, NBC business, and `https://www.bing.com/news/search?q=<terms>&format=rss`.
-- **Monday:** the King's first day of meetings, how oil opens after the weekend's mine claims, what BYD showed, whether Abu Issa was killed, Cuba, and any tax-office ruling (DGT) on the repurchase window for US shares. If you find one, lead with it: he has until Thursday.
+- **Money in euros** for any period of a month or more. When we write about Anthropic, say it makes the AI behind El Parte.
+- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), and `https://www.bing.com/news/search?q=<terms>&format=rss`. Hacienda's rulings only load in a real browser (Playwright).
+- **Tuesday:** Abascal, Armengol and Feijóo see the King (is a date announced?), whether the mass strike on Ukraine came, China's answer to the chip law, BYD's fall in Hong Kong, and the last safe day to sell in Madrid. No ideas on Tuesday.
