@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:29:23Z",
+ "updated": "2026-12-28T02:28:10Z",
  "tracks": [
   {
    "id": "math",
@@ -210,9 +210,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 5,
-   "updated": "2026-12-26T02:27:58Z",
-   "change": "One line put right: the labs haven't named the curves, but a respected cryptographer passed on a name. Go deeper now has the case for Bitcoin moving fast."
+   "version": 6,
+   "updated": "2026-12-28T02:28:10Z",
+   "change": "The next layer of the hash got cheaper on paper: a December estimate cuts the cost of 39 steps, and the wall still stands."
   },
   {
    "id": "crypto-bitcoin-pq",

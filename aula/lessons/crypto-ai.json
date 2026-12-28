@@ -4,8 +4,8 @@
  "title": "Is AI breaking Bitcoin's locks?",
  "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
  "minutes": 8,
- "version": 5,
- "updated": "2026-12-26T02:27:58Z",
+ "version": 6,
+ "updated": "2026-12-28T02:28:10Z",
  "steps": [
   {
    "t": "say",
@@ -45,7 +45,7 @@
   {
    "t": "say",
    "h": "The wall at 39",
-   "md": "38 of 64. More than half. Is it nearly over?\n\nThe 38-layer attack costs about $2^{55}$ operations, a job for a few graphics cards. The best estimate for 39 layers is about $2^{99}$, and nobody has run it. That's more than ten million million times more, for *one* extra layer.\n\nThat's how armour works from the inside. It doesn't always get just a bit harder with the next layer. Here it exploded.\n\n(These figures are from November 2026, and people are already pushing them down.)"
+   "md": "38 of 64. More than half. Is it nearly over?\n\nThe 38-layer attack costs about $2^{55}$ operations, a job for a few graphics cards. For 39 layers, a paper in late November estimated about $2^{99}$. Nine days later, another claimed about $2^{88}$. Nobody has run either.\n\nEven the lower figure is billions of times more, for *one* extra layer. Armour doesn't always get just a bit harder with the next layer. Here it exploded.\n\n(The lower figure is its author's own projection, and nobody has formally reviewed it. Expect it to move again.)"
   },
   {
    "t": "ask",
@@ -153,9 +153,18 @@
    "name": "Porechna and others: A Collision Attack on 39-Step SHA-256 (preprint, 2026)",
    "url": "https://arxiv.org/abs/2611.38903",
    "what": "Where the 2^99 comes from. No collision has been found"
+  },
+  {
+   "name": "Wain: Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256 (preprint, 2026)",
+   "url": "https://arxiv.org/abs/2612.11613",
+   "what": "Where the 2^88 comes from. A projection, not a collision"
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-28",
+   "t": "The next layer of the hash got cheaper on paper: a December estimate cuts the cost of 39 steps, and the wall still stands."
+  },
   {
    "d": "2026-12-26",
    "t": "One line put right: the labs haven't named the curves, but a respected cryptographer passed on a name. Go deeper now has the case for Bitcoin moving fast."
