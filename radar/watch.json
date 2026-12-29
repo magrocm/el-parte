@@ -139,6 +139,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Se enfría: Shenghe, plana (+0,1 %), aunque conserva un 15 % desde el 24 dic; Northern Rare Earth, −2,6 %. Pekín sigue sin anunciar una medida."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Vuelve la apuesta en EE. UU.: USA Rare Earth, 7,13 $, un 28 % más en cuatro sesiones. Pekín sigue sin anunciar una medida."
     }
    ],
    "verdict": null
@@ -201,6 +205,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Taipéi rebota un 2,4 %, hasta 38.774 a las 6:33, y TSMC, un 0,9 %. Recupera buena parte de la caída, pero no los 39.500. Corea, +1,9 %."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Taipéi cierra en 38.774 (+2,4 %) y TSMC en 2.140 (+0,9 %). Sigue por debajo de los 39.500."
     }
    ],
    "verdict": null
@@ -375,6 +383,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "InvestingLive cuenta dos petroleros alcanzados cerca de Omán, según UKMTO: uno con un herido, junto a Kumzar, y otro cerca de Jasab. La Guardia Revolucionaria habla de minas; sin confirmar. Brent de febrero: 91,19 $, +1,4 % desde las 20:00 de ayer."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Titulares hablan de otro metanero catarí alcanzado y de tres petroleros que Irán atribuye a minas; sin confirmar. El Brent de febrero vuelve a bajar: 89,74 $."
     }
    ],
    "verdict": null
@@ -426,6 +438,10 @@
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Nació Digital daba el 24 dic siete afectados leves en Cataluña, uno más de los seis que conté ayer, sin ingresos. No he visto pruebas que los confirmen ni casos nuevos."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Aviso nuevo de AESAN (2026/101): once marcas más, con Eroski y Consum, repartidas por casi toda España. No he visto casos nuevos ni pruebas de los de Cataluña."
     }
    ],
    "verdict": null
@@ -564,6 +580,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "BYD cierra en 55,00 HKD (−3,6 %), a la par que las tecnológicas de Hong Kong (−3,5 %). Invierte 390 millones de HKD en Horizon Robotics, su proveedor de chips para conducción asistida."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "BYD cierra en 55,70 HKD (+1,3 %) antes de conocerse las ayudas de 2027, que sigo aparte. Sin respuesta de rivales que yo haya visto."
     }
    ],
    "verdict": null
@@ -607,6 +627,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "No he visto un segundo ataque ni una respuesta militar cubana. La ONU se reúne hoy a las 16:00. Las bolsas asiáticas suben."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "El Consejo de Seguridad se reúne; no he visto votación ni resolución. Sigue sin haber noticia de un segundo ataque."
     }
    ],
    "verdict": null
@@ -659,6 +683,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Segunda fase del ciberataque ya cerrado como «cuajó». Los gestores de Madrid citan a Tráfico: ningún trámite hasta el 7 ene incluido, como mínimo. Cuaja si pasa del 8 ene sin servicio o si compradores pierden la ayuda; se apaga si vuelve antes o se salva la fecha del 31 dic. Cierre del seguimiento: 11 ene."
+    },
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Sin fecha de vuelta ni solución para las ayudas al coche eléctrico, que cierran el 31 dic a las 14:00."
     }
    ],
    "verdict": null
@@ -672,6 +700,45 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Dato de Red Eléctrica publicado por El País; base pequeña. Cuaja si el nuevo Gobierno anuncia la derogación del decreto o el Supremo lo suspende; se apaga si no hay movimiento. Cierre del seguimiento: 12 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "aeat-datos",
+   "title": "Hacienda: segundo acceso ilegal a datos de contribuyentes",
+   "stage": "subiendo",
+   "first_seen": "2026-12-29T17:43:47Z",
+   "log": [
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Accesos del 26 dic con certificados robados: nombre, domicilio fiscal y fecha de nacimiento; sin cifra de afectados. Cuaja si da una cifra, aparecen cartas falsas o hay un tercer acceso; se apaga si no hay nada nuevo. Cierre del seguimiento: 12 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "google-gemini-codigo",
+   "title": "Google: robo de código de dos modelos Gemini 4",
+   "stage": "masivo",
+   "first_seen": "2026-12-29T17:43:47Z",
+   "log": [
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "Copiado el 24 y 25 dic desde un entorno de pruebas; Alphabet, −1,3 % con la sesión abierta. Cuaja si se confirma que se llevaron los pesos, aparecen copias o la acción se descuelga claramente del mercado; se apaga si Google cierra el caso sin más daños. Cierre del seguimiento: 12 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "china-ayudas-electricos",
+   "title": "China: ayuda directa al coche eléctrico en 2027",
+   "stage": "subiendo",
+   "first_seen": "2026-12-29T17:43:47Z",
+   "log": [
+    {
+     "at": "2026-12-29T17:43:47Z",
+     "t": "6 % del precio, hasta 13.000 yuanes, sin entregar un coche viejo; los de gasolina quedan fuera. Cuaja si BYD sube claramente más que el Hang Seng en los próximos días o mejoran sus ventas; se apaga si la bolsa no reacciona. Cierre del seguimiento: 12 ene."
     }
    ],
    "verdict": null

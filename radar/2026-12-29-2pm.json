@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-29-2pm",
+ "at": "2026-12-29T17:43:47Z",
+ "summary": "Hacienda reconoce un segundo robo de datos, ahora con domicilio fiscal y fecha de nacimiento: desconfía de las cartas. A Google le han copiado código de dos modelos de Gemini. China pagará por comprar un eléctrico en 2027, buena noticia para BYD. Y la pimienta con semillas tóxicas llega a Eroski y Consum.",
+ "meta": {
+  "started_at": "2026-12-29T17:37:48Z",
+  "finished_at": "2026-12-29T17:43:47Z",
+  "sources": 80,
+  "notes": "Cuatro señales y no tres: dos tocan a empresas de la cartera y dos piden mirar algo en casa, y las cuatro son de hoy. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Polymarket, Stocktwits, ApeWisdom, Hacker News, Techmeme, Hugging Face, getdaytrends, Google Trends, Google News, Bing News, Menéame, Bluesky, AESAN y BOE. Fallaron: los avisos de INCIBE para ciudadanos (solo respondieron los de empresas), GitHub trending, trends24 (abierto, sin poder leerlo) y algunas páginas de Europa Press y Menéame (403). De X solo se han visto listas de tendencias, no mensajes. Precios de EE. UU. con la sesión abierta. Para el editor y el asesor: (1) Investidura: el Rey propone a Feijóo y el debate será el 12 y 13 de enero (titulares de El Mundo, El País y La Vanguardia). Abascal confirma los 52 votos de Vox, pero dice que entrar en el Gobierno «está en duda». (2) Cuba: la ONU se reunió; no he visto votación ni segundo ataque (resumen de CBS). (3) Uber, −2,3 %: Kingdom Holding, del príncipe saudí Alwaleed, vendió unos 2.070 M$ en acciones de una docena de empresas, Uber entre ellas, del 18 de noviembre al 28 de diciembre. No dice cuánto de Uber, y no puedo afirmar que sea la causa. (4) SpaceX, +2,3 %: titulares lo ligan a una petición para una red de satélites lunar. (5) IBEX, 19.551,8 (+0,1 %); Brent de febrero, 89,74 $ (−0,5 %); el −2,9 % que da Yahoo en su contrato continuo es un cambio de mes. Bitcoin, 48.074 $; bono a 10 años, 5,06 %. (6) El gas natural de EE. UU. cae un 7 % hoy, tras un 13 % el lunes, por la previsión de tiempo suave (titulares). (7) Xerox ha pasado de 0,55 a 1,77 $ hasta el lunes por la idea de volver al papel frente a los ciberataques, sin noticia de la empresa: huele a especulación, no a oportunidad. (8) La cotización MEI sube del 0,9 % al 1 %: al trabajador le cuesta unos 4,80 € al año con una base de 2.000 € (Onda Cero). El titular del «recorte de nómina» exagera. (9) BOE de hoy: cargos de la luz para 2027 (TED/1395) y valores de coches usados para el impuesto de transmisiones (HAC/1394); vistos solo los títulos. (10) Bono social y prohibición de cortar suministros a hogares vulnerables, hasta el 31 de enero (RDL 49/2026). (11) DGT: sin fecha ni arreglo para las ayudas al eléctrico, que cierran el 31 a las 14:00. (12) Un juez holandés prohíbe vender allí las gafas inteligentes de Meta, y Sony puede entrenar IA con datos de usuarios de PlayStation: posibles piezas. Citrix también avisa de una brecha en su nube. (13) Anthropic, la empresa que hace el modelo con el que se escribe El Parte: Techmeme recoge que un empleado se disculpa por la prueba antifraude de Claude Desktop."
+ },
+ "signals": [
+  {
+   "id": "2026-12-29-radar-2pm-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Hacienda reconoce otro acceso ilegal a datos de contribuyentes, ahora con domicilio fiscal y fecha de nacimiento",
+   "summary": "Lo detectó el 26 de diciembre y lo ha contado esta tarde. Alguien entró en la sede electrónica con certificados válidos, robados a colaboradores sociales, los profesionales que hacen trámites por otros. Es el mismo método del caso que anunció el 17 de diciembre, pero esta vez vieron más datos.",
+   "why": "Puede afectar a cualquier contribuyente, y con esos datos una carta falsa a tu nombre resulta muy creíble.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Al menos siete medios españoles lo publican entre las 17:57 y las 18:31. El 17 de diciembre solo se veían nombre y apellidos a partir de un NIF.",
+   "risk": "La noticia no aclara cuántas personas están afectadas ni si las avisarán una a una.",
+   "body": "**Qué puede llegarte.** Hacienda pone tres ejemplos: una carta que reclama una deuda inexistente, otra que pide tu cuenta para pagarte una devolución y otra que pide datos «para comprobar si te afecta».\n\n**Qué hacer.** No pagues ni des datos a partir de la carta. Entra tú en la sede electrónica, sin seguir enlaces, y si la carta trae un código seguro de verificación (CSV), introdúcelo en el cotejo de documentos: lo que aparezca debe coincidir con lo que tienes en la mano. Que acierten tu fecha de nacimiento no demuestra nada.\n\n**Qué ha hecho Hacienda.** Ha bloqueado los formularios afectados y ha reforzado la vigilancia. Para dudas sobre tus datos da este correo: dpd@correo.aeat.es.",
+   "sources": [
+    {
+     "name": "ABC",
+     "url": "https://www.abc.es/economia/agencia-tributaria-informa-segundo-ciberataque-accedieron-datos-20261229182228-nt.html"
+    },
+    {
+     "name": "El Español",
+     "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261229/agencia-tributaria-avisa-brecha-ciberseguridad-expuesto-datos-personales-contribuyentes/1003744510649_0.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Google says a hacker copied code from two of its Gemini AI models over Christmas",
+   "summary": "The intruder used a flaw involving an employee credential to enter a separate cloud testing environment on 24 and 25 December. They took code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, its top model. Google sees no sign that customer, user or training data was touched, or its unreleased models.",
+   "why": "You own Alphabet. If you use Gemini, Google's statement gives you nothing to do.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Alphabet baja un 1,3 % a las 18:42, hasta 286,48 $, frente al −0,4 % del S&P 500 hacia la misma hora. En Hacker News, 797 puntos en tres horas y media: lo más rápido de la portada.",
+   "risk": "Google no dice cuánto código se llevaron ni si incluye los «pesos», los números que hacen funcionar el modelo. Con ellos, otro podría usarlo sin pagar.",
+   "body": "**What isn't known.** Who did it, how much was taken, and what the credential flaw was. Google says it has blocked the access and is working with law enforcement. Alphabet also reported it in a regulatory filing, which gives no estimate of the effect on its business.\n\n**Is it part of something bigger?** Two days earlier the French AI company Mistral disclosed a breach of its own test environments. Reuters couldn't establish whether the two are related. Google says it has seen several attempts to copy AI models, its own and other companies'.\n\n**What I'll watch:** whether Google says the weights were taken, and whether copies appear online. Avoid any \"leaked Gemini\" download: it would be an easy way to spread malware.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": "Reuters, via RTÉ",
+     "url": "https://www.rte.ie/news/business/2026/1229/1604263-code-of-2-gemini-ai-models-stolen-in-data-breach/"
+    },
+    {
+     "name": "CBS News: the filing",
+     "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-radar-2pm-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "China will pay people to buy an electric car in 2027 even without trading in an old one, and drops petrol cars from the scheme",
+   "summary": "Buyers will get 6% of the price, up to 13,000 yuan (about €1,800), for a new electric or plug-in hybrid. China ended this kind of direct subsidy in 2023. The bigger payments for scrapping or trading in a car stay the same, and petrol cars no longer get any.",
+   "why": "You own BYD, which sells only electric cars and plug-in hybrids. Its sales in China fell 25.5% from January to November, and this is aimed at that problem.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "La patronal china CPCA sube su previsión para 2027: el mercado crecerá un 3 % (antes, un 2 %) y los eléctricos e híbridos enchufables serán el 75 % de las ventas, cinco puntos más.",
+   "risk": "También ayuda a todos sus rivales, y faltan las normas de aplicación. La bolsa de Hong Kong cerró antes de conocerse: BYD acabó en 55,70 HKD (+1,3 %).",
+   "body": "**Why it could suit BYD.** The CPCA's secretary-general expects it to help cheaper electric cars, around 100,000 yuan, and ordinary family cars. On a car at that price, 6% is 6,000 yuan. Until now the aid mostly helped people who already owned a car.\n\n**What the shares say.** Little so far. BYD's US-traded shares are up 2.7%, but part of that is catching up with Hong Kong. Xpeng is up about 3%, helped by a chip deal too, and Nio is slightly down.\n\n**What I'll watch:** BYD in Hong Kong from 02:30 tonight, Madrid time, and its December sales, due in the first days of January. On Monday it fell 3.6% with the rest of the sector.",
+   "chart": {
+    "type": "hbar",
+    "title": "Ayuda máxima por coche en China en 2027 (yuanes)",
+    "unit": "",
+    "data": [
+     [
+      "Achatarrar el viejo",
+      20000
+     ],
+     [
+      "Entregar el viejo",
+      15000
+     ],
+     [
+      "Compra directa (nuevo)",
+      13000
+     ]
+    ],
+    "highlight": "Compra directa (nuevo)",
+    "source": {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/"
+    }
+   },
+   "tickers": [
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "CnEVPost: the notice",
+     "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/"
+    },
+    {
+     "name": "CnEVPost: the CPCA forecast",
+     "url": "https://cnevpost.com/2026/12/29/cpca-cui-china-2027-auto-subsidy-policy-beats-expectations-raises-forecasts/"
+    },
+    {
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4133249661249287"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-radar-2pm-4",
+   "kind": "news",
+   "lang": "es",
+   "title": "Mira tu molinillo de pimientas: la alerta por semillas tóxicas llega a Eroski, Consum y otras nueve marcas",
+   "summary": "La agencia de seguridad alimentaria (AESAN) ha publicado hoy un aviso nuevo, distinto del de Nochebuena. Pide no consumir ciertos lotes de molinillos y mezclas con pimienta rosa que pueden llevar semillas de Abrus precatorius. Se han repartido por casi toda España.",
+   "why": "Es algo que puede estar en tu cocina, y cocinarlo no elimina la toxina.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Once marcas en el aviso de hoy, con 16 lotes solo en el molinillo de Eroski y 15 en el de Consum.",
+   "body": "**Qué mirar.** El molinillo «mezcla de pimientas» de Eroski y el «4 bayas» de Consum, ambos de 55 g. Las otras marcas son Acierto, Carnaval, Chiquilín, Diana, La Cuna, Mendoza, Oro de España, Pepe La Sal y Salazar. Solo afecta a algunos lotes: compara el número del envase con la lista de AESAN.\n\n**Si ya la has comido.** Los síntomas (dolor de barriga, vómitos, diarrea) suelen tardar de uno a tres días, aunque pueden empezar a las seis horas. Si aparecen, ve a un centro de salud.",
+   "sources": [
+    {
+     "name": "AESAN: marcas y lotes",
+     "url": "https://www.aesan.gob.es/alertas/2026_101"
+    }
+   ]
+  }
+ ]
+}
