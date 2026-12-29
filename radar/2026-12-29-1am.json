@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-29-1am",
+ "at": "2026-12-29T05:58:23Z",
+ "summary": "El Congreso de EE. UU. quiere cerrar su mercado a BYD hasta 2042, incluso si fabrica allí, y solo falta la decisión de Trump. En España no se podrá matricular ni transferir un coche hasta después del 7 de enero, como pronto. Y la luz que gastan los servicios de datos sube más de un 50 %.",
+ "meta": {
+  "started_at": "2026-12-29T05:53:00Z",
+  "finished_at": "2026-12-29T05:58:23Z",
+  "sources": 85,
+  "notes": "Tres señales, ninguna urgente; noche tranquila. Ninguna nació esta noche: son historias que crecen y que El Parte no había contado así. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Polymarket (sin histórico), Stocktwits, ApeWisdom, Hacker News, Techmeme, getdaytrends, Google News (a ratos), Bing News y Bluesky. Fallaron: el BOE de hoy (aún daba error 404 a las 6:57: queda sin mirar), Faro de Vigo, ABC y FXStreet (403), y el PDF de la DGT con la ampliación de plazos. No se miraron GitHub trending ni trends24, y los ayudantes no detallan si INCIBE respondió: sus alertas se dan por no comprobadas. De X solo se han visto listas de tendencias, no mensajes. Para el editor y el asesor: (1) BYD: según CarNewsChina, la ley se presentó a Trump el 22 de diciembre. El plazo del 2 de enero es cálculo mío (diez días sin domingos). (2) Asia rebota: Taiwán +2,4 %, Corea +1,9 %, Japón +1,0 % y Hong Kong +0,8 % hacia las 6:35; BYD, 55,95 HKD (+1,7 %). Reuters lo atribuye a que Cuba no ha respondido (titular). (3) Petróleo: Brent de febrero, 91,19 $ a las 6:44, +1,4 % desde las 20:00 de ayer. InvestingLive cuenta dos petroleros alcanzados cerca de Omán según UKMTO, uno con un herido; la Guardia Revolucionaria habla de minas, sin confirmar. (4) Cuba: no he visto un segundo ataque; la ONU se reúne a las 16:00. La UE evita condenar el ataque, sin la firma de Eslovaquia (titular de Europa Press). (5) No he visto que llegara esta noche el gran ataque ruso que espera Kiev. (6) Tubos Reunidos: The Objective publica, con fuentes anónimas, que la empresa rechazó en febrero aplazar el préstamo de 112,8 M€ de la SEPI. (7) El Supremo exime a Vodafone de casi toda una multa por llamadas comerciales de sus subcontratas (Cinco Días): posible pieza. (8) DGT: OKDiario dice que la Policía Nacional se ha quedado sin consultar datos de coches y carnés; una sola fuente. (9) Un grupo de extorsión dice haber atacado la Sagrada Família: sin confirmar. (10) Yen a 162,7 por dólar, cerca de su mínimo desde julio. (11) Anthropic, la empresa que hace el modelo con el que se escribe El Parte, reconoce en su web una prueba antifraude en Claude Desktop entre el 15 y el 27 de diciembre, en menos del 10 % de las cuentas personales. Dice que no leyó chats y que borra los datos. En Hacker News, una campaña para darse de baja llega a 1.489 puntos."
+ },
+ "signals": [
+  {
+   "id": "2026-12-29-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "A US law shutting BYD out until at least 2042, even if it builds there, is waiting for Trump's decision",
+   "summary": "Congress passed it almost unanimously, 405 to 7 in the House, and as of early Monday Trump hadn't signed it. BYD is now pitching in public: its executive vice president, Stella Li, told CBS's 60 Minutes that the US \"should welcome BYD\" and invite it to invest.",
+   "why": "You own BYD. It hardly sells cars in the US today, so this wouldn't cut current sales much: it would remove a market it might have won later.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "BYD vendió fuera de China un 84,7 % más entre enero y noviembre, y un 25,5 % menos dentro, según CarNewsChina. Lo de fuera ya es el 40,9 % del total.",
+   "risk": "Trump dijo en septiembre que aceptaría fábricas chinas en EE. UU., pero un senador que impulsa la ley espera que la firme. Y China ha prometido defender a sus empresas.",
+   "body": "**What it would change.** An earlier US rule already bars most Chinese carmakers, and tariffs on Chinese electric cars exceed 100%. This would turn that into law for 15 years, extendable. It would cover Chinese trucks and buses by 2032, which puts BYD's electric bus plant in Lancaster, California, in doubt. It has more than 750 unionised workers.\n\n**The date.** The bill reached Trump on 22 December. The Constitution gives him ten days, not counting Sundays: by my count, until about 2 January.\n\n**What the shares say.** Nothing clear. BYD was up 1.7% in Hong Kong at 06:38 today, on a morning when most of Asia was rising.\n\n**What I'll watch:** his decision, and whether Beijing answers it.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "sources": [
+    {
+     "name": "CarNewsChina",
+     "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/"
+    },
+    {
+     "name": "Reuters, via Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+    },
+    {
+     "name": "Daily Caller (unsigned as of Monday)",
+     "url": "https://dailycaller.com/2026/12/28/stella-li-byd-60-minutes-chinese-cars-ban-national-security"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-radar-1am-2",
+   "kind": "news",
+   "lang": "es",
+   "title": "¿Compras o vendes un coche? La DGT no hará ningún trámite hasta el 7 de enero incluido, como mínimo",
+   "summary": "Lo han comunicado los gestores administrativos de Madrid, que citan a Tráfico: ni por internet ni a mano. El ciberataque del 21 de diciembre mantiene paradas las matriculaciones y los cambios de titularidad. Hay miles de coches vendidos que no se pueden entregar.",
+   "why": "Si tú o alguien cercano tenéis un coche a medias, no contéis con cerrarlo este año, y preguntad ya por la ayuda si es eléctrico.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Hoy es el noveno día desde el ataque. Los concesionarios esperaban volver a matricular ayer; ahora hablan de después del 7 de enero. Para hacerse una idea, en noviembre se matricularon más de 120.000 coches en España.",
+   "risk": "El 7 de enero es un mínimo, no una fecha de vuelta: los gestores no esperan nuevas indicaciones antes del día 8. Después habrá atasco.",
+   "body": "**Las ayudas al coche eléctrico.** La fecha de matriculación es clave para cobrarlas, y nadie ha aclarado qué pasará con quien no llegue al 31 de diciembre. El sector ha propuesto que esos coches se matriculen en enero conservando la fecha del 31, pero no está aprobado.\n\n**Qué hacer.** Si tu coche está pagado y sin matricular, pide al concesionario por escrito la fecha de compra y qué hará con la ayuda. Si vendes uno de segunda mano, ten presente que el cambio de titular tendrá que esperar.\n\n**Lo que sí está resuelto.** La DGT amplió todos sus plazos desde el 22 de diciembre hasta que vuelva el servicio.",
+   "sources": [
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html"
+    },
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/movilidad/ataque-a-dgt-ha-dejado-ayudas-plan-auto-aire-concesionarios-no-esperan-matriculaciones-7-enero"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-radar-1am-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "La informática y los datos ya gastan en España más de un 50 % más de luz, y en octubre los mayores centros de datos seguían sin enchufar",
+   "summary": "Es el sector cuyo consumo más crece en el índice de Red Eléctrica, entre diciembre de 2025 y noviembre de 2026. Aún pesa poco. Pero a 1 de octubre los centros de datos tenían concedidos 6.329 MW en la red de transporte, y ninguno estaba en servicio.",
+   "why": "Junta tres cosas tuyas: tu factura de la luz, los centros de datos de Amazon, Microsoft y Google, y lo que hará el Gobierno de Feijóo.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 1,
+   "metrics": "Más del 50 %, frente al 20 % de las telecomunicaciones, el 14 % de las inmobiliarias y menos del 13 % de la metalurgia. Algunos meses pasó del 70 %.",
+   "opportunity": "La fecha que mirar es la del cambio de norma: el PP prometió antes de las elecciones derogar el decreto que pone exigencias a estos centros. La patronal habla de unos 70.000 M€ de inversión posible.",
+   "risk": "La subida parte de una base pequeña y solo la he visto en El País. El índice agrupa informática, alojamiento web y otros servicios de información: no mide solo la IA.",
+   "body": "**Las dos posturas.** El Gobierno saliente dice que, sin reglas, la luz se encarecería para todos: su memoria calcula que el coste variable de generarla se triplicaría en 2030. El PP y las empresas creen que esas exigencias equivalen a prohibir los centros. Algunas consultoras contratadas por el sector rebajan el impacto en el precio.\n\n**Qué miraré:** quién lleva Energía en el nuevo Gobierno, y qué decide el Supremo sobre los recursos contra el decreto.",
+   "chart": {
+    "type": "hbar",
+    "title": "Cuánto sube el consumo de luz, por sector (cifras aproximadas)",
+    "unit": " %",
+    "data": [
+     [
+      "Informática y datos (más de)",
+      50
+     ],
+     [
+      "Telecomunicaciones",
+      20
+     ],
+     [
+      "Inmobiliarias",
+      14
+     ],
+     [
+      "Metalurgia (menos de)",
+      13
+     ]
+    ],
+    "highlight": "Informática y datos (más de)",
+    "source": {
+     "name": "Red Eléctrica, vía El País",
+     "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html"
+    }
+   },
+   "tickers": [
+    "AMZN",
+    "MSFT",
+    "GOOGL"
+   ],
+   "sources": [
+    {
+     "name": "El País",
+     "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html"
+    },
+    {
+     "name": "Híbridos y Eléctricos",
+     "url": "https://www.hibridosyelectricos.com/energia/presidenta-red-electrica-sobre-centros-datos-6-gigavatios-concedidos-cero-kilovatios-conectados_90541_102.html"
+    }
+   ]
+  }
+ ]
+}

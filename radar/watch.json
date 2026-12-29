@@ -33,6 +33,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "La plantilla de Trapagaran vota por unanimidad a favor de la india Welspun como comprador (titular de El Correo). De Amurrio y Nanclares, nada nuevo."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "The Objective, con fuentes anónimas: la empresa rechazó en febrero aplazar el préstamo de 112,8 M€ de la SEPI. El diario ve probable la liquidación. No cambia nada para los accionistas."
     }
    ],
    "verdict": null
@@ -131,6 +135,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "USA Rare Earth sube un 14 % en Nueva York y MP Materials, un 2,4 %. Pekín no ha anunciado nada nuevo hoy."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Se enfría: Shenghe, plana (+0,1 %), aunque conserva un 15 % desde el 24 dic; Northern Rare Earth, −2,6 %. Pekín sigue sin anunciar una medida."
     }
    ],
    "verdict": null
@@ -189,6 +197,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Corea cierra en −2,0 % y las tecnológicas de Hong Kong, en −3,5 %. El ETF de emergentes baja un 1,1 % en Nueva York."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Taipéi rebota un 2,4 %, hasta 38.774 a las 6:33, y TSMC, un 0,9 %. Recupera buena parte de la caída, pero no los 39.500. Corea, +1,9 %."
     }
    ],
    "verdict": null
@@ -359,6 +371,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Irán llama guerra psicológica a la oferta de EE. UU. de hablar. UKMTO informa de un petrolero alcanzado por un proyectil cerca de Jasab el domingo. Brent de febrero: 89,82 $, −1,1 %."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "InvestingLive cuenta dos petroleros alcanzados cerca de Omán, según UKMTO: uno con un herido, junto a Kumzar, y otro cerca de Jasab. La Guardia Revolucionaria habla de minas; sin confirmar. Brent de febrero: 91,19 $, +1,4 % desde las 20:00 de ayer."
     }
    ],
    "verdict": null
@@ -443,6 +459,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Polymarket sigue bajando: 20 % de que Taiz caiga antes del 31 dic y 66,5 % antes del 31 ene."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Polymarket baja al 16 % que Taiz caiga antes del 31 dic (20 % anoche); enero, 67,5 %."
     }
    ],
    "verdict": null
@@ -506,6 +526,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Coinbase baja un 4,1 % en su primera sesión tras el robo, pero bitcoin también cae. Lido mueve unos 397 M$ en ether fuera de Launchnodes."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Coinbase cerró su primera sesión tras el robo en 98,08 $, −3,6 % frente al 24 dic. Sigue sin cifra oficial que yo haya visto."
     }
    ],
    "verdict": null
@@ -579,6 +603,10 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Ataque hacia las 8:00 de Madrid contra naves militares del puerto; un herido, según Cuba, que rompe relaciones. Cuaja si hay un segundo ataque, una respuesta cubana o un cambio en el Gobierno; se apaga si se queda en un solo golpe y vuelven a hablar. Cierre del seguimiento: 11 ene."
+    },
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "No he visto un segundo ataque ni una respuesta militar cubana. La ONU se reúne hoy a las 16:00. Las bolsas asiáticas suben."
     }
    ],
    "verdict": null
@@ -605,6 +633,45 @@
     {
      "at": "2026-12-28T17:43:41Z",
      "t": "Aviso de hoy a los clientes, sin cifra de afectados. Cuaja si da una cifra, aparecen estafas o lo recogen los grandes medios; se apaga si no hay nada nuevo. Cierre del seguimiento: 11 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "byd-veto-eeuu",
+   "title": "BYD: ley de EE. UU. contra los coches chinos hasta 2042",
+   "stage": "masivo",
+   "first_seen": "2026-12-29T05:58:23Z",
+   "log": [
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Aprobada por 405 a 7 y presentada a Trump el 22 dic; sin firmar a primera hora del lunes 28. Cuaja si entra en vigor o si China responde; se apaga si Trump la veta o caduca. Cierre del seguimiento: 8 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "dgt-matriculas",
+   "title": "DGT: sin matriculaciones ni transferencias hasta después del 7 ene",
+   "stage": "masivo",
+   "first_seen": "2026-12-29T05:58:23Z",
+   "log": [
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Segunda fase del ciberataque ya cerrado como «cuajó». Los gestores de Madrid citan a Tráfico: ningún trámite hasta el 7 ene incluido, como mínimo. Cuaja si pasa del 8 ene sin servicio o si compradores pierden la ayuda; se apaga si vuelve antes o se salva la fecha del 31 dic. Cierre del seguimiento: 11 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "luz-centros-datos-espana",
+   "title": "España: la luz que consumen los datos crece más del 50 %",
+   "stage": "subiendo",
+   "first_seen": "2026-12-29T05:58:23Z",
+   "log": [
+    {
+     "at": "2026-12-29T05:58:23Z",
+     "t": "Dato de Red Eléctrica publicado por El País; base pequeña. Cuaja si el nuevo Gobierno anuncia la derogación del decreto o el Supremo lo suspende; se apaga si no hay movimiento. Cierre del seguimiento: 12 ene."
     }
    ],
    "verdict": null
