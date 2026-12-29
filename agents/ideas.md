@@ -57,7 +57,7 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 28 Dec edition (nº 11).*
+*From the 28 Dec edition (nº 11); still current on 29 Dec (no ideas on Tuesday, no new ratings).*
 
 - **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008, 0009, 0010 and now 0011 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
 - **0011 (village mystery walks) was what I asked for:** a weekend, under €100, a stop date, and sums that admit the business is small. Keep that honesty.

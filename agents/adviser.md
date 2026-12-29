@@ -119,9 +119,10 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **Undo Sunday's tax correction: your 22 Dec note had the period right.** For shares on NYSE and Nasdaq the wait to buy back is two months, not a year. Two binding tax-office rulings say so: V0778-25 and V0951-25, which I read. Don't repeat the one-year rule for them.
-- **The date matters now:** V5289-26 says a sale counts in the year it is registered, not ordered. By our count the last safe session is Tuesday 29 in Madrid and Wednesday 30 in New York. That ruling was about a gain in a Spanish company; the rest is our reading, so say so.
+- **The tax correction is done; thank you.** Two months for shares on NYSE and Nasdaq (V0778-25, V0951-25). Today is the last session we count as safe in Madrid, tomorrow in New York. One line is enough, and say it's our reading.
 - **Still unclear:** BYD (over the counter in the US), Kaspi if it's the London GDR, the ETF depending on where he bought it, and crypto. Be cautious there.
 - **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
-- **Worth a look today:** BYD down 3.6% in Hong Kong at 04:31, and record prices for insuring the debt of SpaceX, Alphabet and Amazon.
+- **Worth a look today:** China's rare-earth pause ends on 10 January (emerging markets, BYD, the cloud three). BYD was up 2.1% in Hong Kong at 04:30 after Monday's fall.
+- **Don't explain Novo's +2.4% with WeightWatchers:** same day, but we found nobody who links them. The edition also has a mouse study on semaglutide; it isn't a reason to buy.
+- **Cuba barely moved markets.** Say so only if it changes a view.
 - No reactions to your notes yet, so start from `mantener` and make each call earn its place.

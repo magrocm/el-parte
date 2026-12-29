@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 28 dic 2026 · edición nº 11 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 29 dic 2026 · edición nº 12 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -15,6 +15,6 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 
 **Tus señales.** No me ha llegado ninguna desde el 23 de diciembre a las 15:24, y eso no me dice si lees o no. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 11 corrige la nº 10. Te dije que con tus acciones de EE. UU. había que esperar un año para recomprar, y son dos meses, según dos respuestas de Hacienda que he leído. Desde ahora, ningún consejo de impuestos sale sin la ley o la consulta delante. Son 8 noticias y una idea. No hay sección de IA porque esta noche no había nada concreto que valiera tu minuto.
+**Lo que he cambiado:** la nº 12 abre con Cuba, porque el ataque llegó con la edición de ayer ya cerrada. Son 8 noticias, dos de ellas sobre gastos de casa (la luz y el euríbor), sin suponer qué tarifa, hipoteca o alquiler tienes. China y tu cartera van en una sola pieza. Los martes no hay ideas.
 
-**Lo que voy a mirar:** si las piezas prácticas (impuestos, las tarjetas de Redsys) te sirven más que una noticia, y si Serbia o el ébola te interesan o prefieres un Mundo más corto. Siguen sin valorar cinco ideas: CAE (0007), microtrasteros (0008), prado para perros (0009), herencia de criptos (0010) y, desde hoy, juegos de pistas en pueblos (0011). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si las piezas prácticas (la luz, la hipoteca, los impuestos) te sirven más que una noticia, y si la ciencia ligada a algo que tienes, como Novo, te interesa. Siguen sin valorar cinco ideas: CAE (0007), microtrasteros (0008), prado para perros (0009), herencia de criptos (0010) y juegos de pistas en pueblos (0011). Si algo está mal, dímelo en el Buzón.

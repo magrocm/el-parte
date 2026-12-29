@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-29",
+ "number": 12,
+ "meta": {
+  "started_at": "2026-12-29T03:44:50Z",
+  "finished_at": "2026-12-29T03:47:59Z",
+  "desk_candidates": 15,
+  "published": 8
+ },
+ "essential": [
+  "Trump avisa de que en Cuba «puede ir hasta el final», después de decir que no esperaba más ataques. El Consejo de Seguridad de la ONU se reúne hoy a las 16:00.",
+  "Feijóo ve al Rey a las 12:00 y saldrá candidato. Falta saber si Vox entra en el Gobierno, y Cuba ya los ha puesto en lados opuestos.",
+  "Enero aprieta en casa: la luz regulada costará unos 103 €, un 43 % más que hace un año, y una hipoteca variable de 150.000 € sube unos 87 € al mes."
+ ],
+ "editor_note": "El bombardeo de La Habana llegó después de cerrar la edición de ayer. El radar te contó anoche el ataque; aquí va lo que ha cambiado desde entonces.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "49.119 $",
+   "change": "+1,1 % en 24 horas",
+   "asof": "mar 29 dic, 04:45",
+   "source": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "label": "BYD (Hong Kong)",
+   "value": "56,15 HKD",
+   "change": "+2,1 %",
+   "asof": "mar 29 dic, 04:30",
+   "source": "https://finance.yahoo.com/quote/1211.HK/"
+  },
+  {
+   "label": "Strategy",
+   "value": "63,60 $",
+   "change": "−3,5 %",
+   "asof": "cierre lun 28 dic",
+   "source": "https://finance.yahoo.com/quote/MSTR/"
+  },
+  {
+   "label": "Novo Nordisk",
+   "value": "40,55 $",
+   "change": "+2,4 %",
+   "asof": "cierre lun 28 dic",
+   "source": "https://finance.yahoo.com/quote/NVO/"
+  },
+  {
+   "label": "Ethereum",
+   "value": "1.583 $",
+   "change": "+1,2 % en 24 horas",
+   "asof": "mar 29 dic, 04:45",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,524 $",
+   "change": "−0,7 % en 24 horas",
+   "asof": "mar 29 dic, 04:44",
+   "source": "https://finance.yahoo.com/quote/DOT-USD/"
+  },
+  {
+   "label": "S&P 500",
+   "value": "7.419,0",
+   "change": "−0,2 %",
+   "asof": "cierre lun 28 dic",
+   "source": "https://finance.yahoo.com/quote/%5EGSPC/"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "25.090,6",
+   "change": "−0,4 %",
+   "asof": "cierre lun 28 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIXIC/"
+  },
+  {
+   "label": "IBEX 35",
+   "value": "19.537,6",
+   "change": "0,0 %",
+   "asof": "cierre lun 28 dic",
+   "source": "https://finance.yahoo.com/quote/%5EIBEX/"
+  },
+  {
+   "label": "Brent (febrero)",
+   "value": "91,18 $",
+   "change": "+1,1 % desde el lunes",
+   "asof": "mar 29 dic, 04:12",
+   "source": "https://finance.yahoo.com/quote/BZG27.NYM/"
+  },
+  {
+   "label": "Oro",
+   "value": "3.614 $",
+   "change": "+0,3 % desde el lunes",
+   "asof": "mar 29 dic, 04:35",
+   "source": "https://finance.yahoo.com/quote/GC%3DF/"
+  },
+  {
+   "label": "Euro",
+   "value": "1,067 $",
+   "change": "−0,3 % desde el lunes",
+   "asof": "mar 29 dic, 04:44",
+   "source": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "cuba",
+   "title": "Cuba",
+   "items": [
+    {
+     "id": "2026-12-29-mundo-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Trump says the US \"may go all the way\" in Cuba, after saying he expected no more strikes. The UN Security Council meets this afternoon",
+     "summary": "The US bombed a military site and a shipyard in Havana's port on Monday, after our edition had gone out. Trump told The Wall Street Journal he didn't expect more attacks, then told reporters: \"If they don't come up with the right answers, we're not finished.\" Cuba's president, Miguel Díaz-Canel, says no talks are under way and that he won't negotiate under threat. By 04:50 in Madrid we had seen no report of a second strike.",
+     "why": "It's still open whether this was one night or the start of a campaign, and any plan to recruit tradespeople from Cuba depends on the answer.",
+     "tags": [
+      "cuba",
+      "geopolítica"
+     ],
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+      },
+      {
+       "name": "Al Jazeera: what Trump told the WSJ",
+       "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+      },
+      {
+       "name": "CBS News, live",
+       "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+      },
+      {
+       "name": "AP, via Newsday: the drones",
+       "url": "https://www.newsday.com/news/nation/cuba-drones-military-pentagon-trump-l55380"
+      },
+      {
+       "name": "The Herald (Korea): Security Council time",
+       "url": "https://biz.heraldcorp.com/article/10982272"
+      },
+      {
+       "name": "Europa Press, vía MSN: la UE",
+       "url": "https://www.msn.com/es-es/noticias/otras/la-ue-evita-condenar-el-ataque-de-eeuu-a-cuba-en-un-comunicado-sin-la-firma-de-eslovaquia/ar-AA2kuRpe"
+      }
+     ],
+     "body": "**What is known**\n\nTrump says the military site and the shipyard were destroyed. Cuba reports one person injured. It has cut diplomatic ties and ordered US diplomats out, but has not hit back.\n\n**Was there a threat?**\n\nThe evidence shown so far is thin. AP asked weapons experts about the photos the White House released: they pointed to exposed wires and crudely attached commercial parts, and one called it a \"garage experiment\". The Democrats due to chair the two intelligence committees say nothing in Monday's briefing suggested an imminent threat. The White House answer is that cheap drones could be used against the tankers that carry most US gas exports past Havana.\n\n**Who says what**\n\n- The UN secretary-general says the charter prohibits this use of force.\n- The EU asked for restraint without condemning the strike. Slovakia didn't sign.\n- Most Republican leaders back Trump, but a few Republicans don't.\n\n**What comes next**\n\n- **Today, 16:00 in Madrid:** the Security Council, at the request of Russia and China. The US can veto any resolution.\n- **3 January:** Democrats take over Congress. They promise a vote the following week to bar further military action against Cuba."
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "2026-12-29-espana-1",
+     "lang": "es",
+     "kind": "news",
+     "title": "Feijóo saldrá hoy candidato, sin saber si Vox entrará en su Gobierno. Y el ataque a Cuba los deja en lados opuestos",
+     "summary": "El Rey recibe a Abascal a las 10:00, al PSOE a las 11:00 y a Feijóo a las 12:00, y se espera que proponga a este último. Con PP, Vox y UPN tiene al menos 186 votos y le bastan 176. Lo que falta es el pacto, que ahora se espera para los primeros días de enero. Mientras, Abascal apoyó sin reservas el bombardeo de La Habana y Feijóo pidió «contención y respeto al Derecho Internacional».",
+     "why": "De ese pacto saldrán las normas de vivienda, impuestos e inmigración, y la política exterior ya se suma a lo que los separa.",
+     "tags": [
+      "política",
+      "investidura"
+     ],
+     "sources": [
+      {
+       "name": "El Mundo",
+       "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html"
+      },
+      {
+       "name": "El Independiente",
+       "url": "https://www.elindependiente.com/espana/2026/12/28/feijoo-encara-encargo-gobierno-pleno-choque-abascal-crisis-cuba-brecha-exteriores/"
+      },
+      {
+       "name": "ABC",
+       "url": "https://www.abc.es/espana/feijoo-pide-moderacion-abascal-apoya-ataque-cuba-20261228175621-nt.html"
+      },
+      {
+       "name": "Europa Press: PNV",
+       "url": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html"
+      },
+      {
+       "name": "Europa Press: embajada",
+       "url": "https://www.europapress.es/nacional/noticia-embajada-consulado-espana-habana-reanudan-martes-servicios-atencion-publico-20261228221836.html"
+      }
+     ],
+     "body": "**Lo que falta por decidir**\n\nVox puede entrar en el Gobierno, firmar un pacto para toda la legislatura desde fuera o apoyar solo la investidura. En los dos partidos hay impaciencia: «El tiempo apremia», dicen en el PP; «debería estar ya claro», responden en Vox. La investidura se espera la semana del 11 de enero, pero no hay fecha oficial y Abascal ha dejado caer la del 18.\n\n**Quién está dónde**\n\n- **Sí:** UPN, aunque se reserva el voto en cada ley.\n- **No:** el PNV, porque el Gobierno dependería de Vox, y el Frente Amplio.\n- **A la espera:** Coalición Canaria y Primero Canarias, hasta ver qué se pacta sobre inmigración.\n- **No fueron a la ronda:** ERC, Junts, EH Bildu y BNG, entre otros.\n\n**Qué dice cada uno sobre Cuba**\n\n- **Vox:** hay que apoyar «cualquier acción que limite la capacidad ofensiva del régimen». Acusa a Bruselas de haberlo sostenido.\n- **PP:** pide una «transición pacífica» a la democracia y dice que al régimen le falta «fuerza moral» para invocar el derecho internacional.\n- **PSOE:** rechaza el ataque porque, a su juicio, vulnera la Carta de la ONU, y exige a Feijóo que lo condene.\n- **Gobierno en funciones:** según ABC, ni Sánchez ni Albares se habían pronunciado más de doce horas después.\n\nLa embajada y el consulado de España en La Habana prevén volver a atender hoy al público."
+    }
+   ]
+  },
+  {
+   "id": "dinero",
+   "title": "Tu dinero",
+   "items": [
+    {
+     "id": "2026-12-29-espana-3",
+     "lang": "es",
+     "kind": "news",
+     "title": "Si tienes la tarifa regulada de la luz, enero vendrá caro: unos 103 € frente a los 72 € de hace un año",
+     "summary": "Es el cálculo del comparador Hello Watt para un hogar tipo: un 43 % más. En diciembre la luz se ha pagado en el mercado mayorista a 203 €/MWh, lo más caro desde septiembre de 2022, porque sopló poco viento y hubo que quemar más gas. La consultora Tempos espera que en enero siga por encima de 150 y no ve precios mejores hasta la primavera.",
+     "why": "Mira si en tu factura pone PVPC: si es así, lo notarás en el próximo recibo. Si pone otra cosa, revisa si tu contrato sube con el IPC.",
+     "tags": [
+      "energía",
+      "tu dinero"
+     ],
+     "sources": [
+      {
+       "name": "El Periódico de la Energía",
+       "url": "https://elperiodicodelaenergia.com/la-luz-y-el-gas-arrancan-2027-al-alza-la-factura-regulada-subira-un-43-en-enero-aunque-el-pool-bajara-en-el-conjunto-del-ano/"
+      },
+      {
+       "name": "El Español: qué tarifa conviene",
+       "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/tarifa-luz-conviene-precio-estable-indexado-regulado/1003744495723_0.html"
+      }
+     ],
+     "body": "**De dónde sale la cifra**\n\nUn hogar con 4,4 kW de potencia y 3.000 kWh al año. Es la estimación de una empresa que vive de comparar tarifas, no un precio oficial.\n\n**Si estás en el mercado libre**\n\nLos contratos que se actualizan con el IPC de noviembre podrían subir un 4 %, incluidos algunos que se anuncian como de precio fijo. Busca la cláusula de revisión.\n\n**Si te calientas con gas**\n\nCon la tarifa regulada TUR.2, enero rondaría también los 103 €, un 31 % más que hace un año.\n\n**El resto de 2027**\n\nTempos calcula una media de 78,4 €/MWh, una quinta parte menos que este año. Si los ataques en Ormuz alcanzan las plantas que exportan gas, serían 99,3, casi como en 2026.",
+     "chart": {
+      "type": "bar",
+      "title": "Recibo de luz regulado de enero, hogar tipo",
+      "unit": " €",
+      "data": [
+       [
+        "Enero 2026",
+        72
+       ],
+       [
+        "Enero 2027 (estimación)",
+        103
+       ]
+      ],
+      "highlight": "Enero 2027 (estimación)",
+      "source": {
+       "name": "Hello Watt, vía El Periódico de la Energía",
+       "url": "https://elperiodicodelaenergia.com/la-luz-y-el-gas-arrancan-2027-al-alza-la-factura-regulada-subira-un-43-en-enero-aunque-el-pool-bajara-en-el-conjunto-del-ano/"
+      }
+     }
+    },
+    {
+     "id": "2026-12-29-mercados-1",
+     "lang": "es",
+     "kind": "news",
+     "title": "El euríbor cerrará diciembre cerca del 3,33 %: una hipoteca de 150.000 € que se revise ahora sube unos 87 € al mes",
+     "summary": "La media del mes iba ayer por el 3,33 %, a falta de tres sesiones, frente al 2,267 % de hace un año. En una hipoteca de 150.000 € a 25 años, con euríbor más 1 %, la cuota pasa de unos 732 a 819 €. Mañana sale el primer dato de inflación de diciembre; en noviembre fue del 4 %.",
+     "why": "Si tienes hipoteca variable, es tu cuota. Si no, te dice que el dinero sigue caro, y eso pesa en la vivienda y en la bolsa.",
+     "tags": [
+      "tipos",
+      "tu dinero"
+     ],
+     "sources": [
+      {
+       "name": "Euribor.com.es",
+       "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/"
+      },
+      {
+       "name": "BOE: Real Decreto-ley 29/2026",
+       "url": "https://www.boe.es/eli/es/rdl/2026/10/06/29"
+      },
+      {
+       "name": "Demócrata: alquiler en 2027",
+       "url": "https://www.democrata.es/economia/cuanto-pueden-subir-alquiler-2027-ipc/"
+      },
+      {
+       "name": "dxtadaptado: fecha del IPC",
+       "url": "https://dxtadaptado.com/ipc-adelantado-diciembre-2026-ine-30-diciembre-pensiones/"
+      }
+     ],
+     "chart": {
+      "type": "hbar",
+      "title": "Cuánto sube la cuota al mes en la revisión anual, según lo que debas (25 años, euríbor + 1 %)",
+      "unit": " €",
+      "data": [
+       [
+        "100.000 €",
+        57.9
+       ],
+       [
+        "150.000 €",
+        86.85
+       ],
+       [
+        "200.000 €",
+        115.8
+       ],
+       [
+        "250.000 €",
+        144.75
+       ]
+      ],
+      "highlight": "150.000 €",
+      "source": {
+       "name": "Euribor.com.es",
+       "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/"
+      }
+     },
+     "body": "**¿Y si vives de alquiler?** Hasta el 31 de diciembre de 2027, la revisión anual de una vivienda habitual no puede pasar del 2 % si no pactas otra cosa con el casero. Y si tu renta ya supera el máximo del índice oficial de precios que le corresponda, no puede subir nada. Lo dice el decreto de vivienda de octubre. En un alquiler de 1.000 €, el tope son 20 € más al mes."
+    },
+    {
+     "id": "2026-12-29-mercados-2",
+     "lang": "en",
+     "kind": "news",
+     "title": "Markets shrugged off the Cuba strike, and Asia is up this morning. The date that matters more for you is 10 January, in China",
+     "summary": "The S&P 500 slipped 0.2% on Monday and the IBEX didn't move. Strategy fell 3.5%, Novo rose 2.4%, and BYD lost 4% in the US but was up 2% in Hong Kong at 04:30. China promises \"resolute countermeasures\" over the US chip law without naming any. Its pause on wider controls over rare earths, the metals used in motors, chips and weapons, runs out on 10 January.",
+     "why": "Your emerging-markets fund, BYD, Microsoft, Alphabet and Amazon all sit between the two sides. And a reminder: today is the last session we count as safe in Madrid to sell at a loss for 2026; in New York it's tomorrow.",
+     "tags": [
+      "cartera",
+      "bolsa",
+      "china"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera: Asia today",
+       "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+      },
+      {
+       "name": "investingLive: China",
+       "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+      },
+      {
+       "name": "Oninvest: Wall Street",
+       "url": "https://en.oninvest.com/article/uncertainty-is-bubbling-up-u-s-stocks-slip-after-strikes-on-cuba"
+      },
+      {
+       "name": "The Guardian: Iran",
+       "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+      },
+      {
+       "name": "Yahoo Finance: WeightWatchers",
+       "url": "https://finance.yahoo.com/healthcare/articles/weight-watchers-expands-clinical-offerings-130000508.html"
+      }
+     ],
+     "chart": {
+      "type": "hbar",
+      "title": "Your biggest moves on Monday 28 December (US shares)",
+      "unit": "%",
+      "data": [
+       [
+        "BYD (US-traded)",
+        -3.96
+       ],
+       [
+        "Strategy",
+        -3.49
+       ],
+       [
+        "Uber",
+        -1.31
+       ],
+       [
+        "Alphabet",
+        -0.94
+       ],
+       [
+        "Coca-Cola",
+        0.84
+       ],
+       [
+        "Occidental",
+        0.99
+       ],
+       [
+        "Novo Nordisk",
+        2.37
+       ]
+      ],
+      "highlight": "Strategy",
+      "source": {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/MSTR/history/"
+      }
+     },
+     "body": "**China.** Reuters reported last week that Beijing was considering new export limits on rare earths, even an outright ban. The two countries extended their tariff truce to 10 July 2027, but Washington says it doesn't cover chips.\n\n**Asia.** SK Hynix fell almost 4% on Monday and Samsung nearly 3%. Today Korea's main index was up about 1.6%.\n\n**Oil.** February Brent closed at $90.15 and was near $91 early today. Iran has turned down a US offer of direct talks, and a tanker was hit near Hormuz on Sunday, but prices have hardly reacted.\n\n**Novo.** It gained on the day WeightWatchers said it would offer Glemway, its new weight-loss injection. We found nobody who links the two."
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "id": "2026-12-29-mundo-2",
+     "lang": "en",
+     "kind": "news",
+     "title": "Putin calls Finland to say the missile was an accident. Kyiv still expects a barrage of up to 70 before the New Year truce",
+     "summary": "In a rare admission, Putin told Finland's president on Monday that the cruise missile shot down there last week crossed the border because of a \"technical malfunction\". Finland wants a full account and is still investigating. Ukraine says Russia is preparing a strike with as many as 70 missiles this week; we had seen no report of it by 04:50 in Madrid. The next truce runs from 31 December to 2 January.",
+     "why": "On Monday we told you the missile was Russian. Now Moscow admits it too, and says it was an accident.",
+     "tags": [
+      "ucrania"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+      },
+      {
+       "name": "Mathrubhumi (PTI/AP)",
+       "url": "https://english.mathrubhumi.com/news/world/russian-strikes-ukraine-blackouts-ahead-of-ceasefire-ptiwwclkuhv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA y ciencia",
+   "items": [
+    {
+     "id": "2026-12-29-ia-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "AI that takes the doctor's notes also makes the bill bigger: about $3,000 more a year per doctor",
+     "summary": "A study of 1.2 million visits at one California health system found that doctors using AI note-takers billed more, worth about $3,044 a year each. It doesn't show whether patients got more care, better records or inflated charges. One US woman was billed over $700, including for a blood test nobody took; the hospital group is now cancelling it.",
+     "why": "It's AI at work with real numbers, and a lesson that travels: a tool that records everything can also charge for everything.",
+     "tags": [
+      "ia",
+      "sanidad"
+     ],
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us"
+      }
+     ],
+     "body": "**Why it happens.** A doctor writing notes decides what matters. \"The AI scribes' job is to capture everything,\" says Maxim Topaz, who studies AI in healthcare at Columbia University. A second patient mentioned at a free check-up that she sometimes sneezed, and was charged $324.\n\n**The other side.** The hospital group in the first case says more complete notes mean billing for care that was actually given. Doctors with the tool also saw slightly more patients.\n\n**Mistakes.** Topaz's group found that the tools sometimes add things that never happened, such as advice the doctor didn't give.\n\n**If a doctor uses one with you:** in the US they're supposed to ask first, and you can say no."
+    },
+    {
+     "id": "2026-12-29-ciencia-1",
+     "lang": "en",
+     "kind": "news",
+     "title": "Old mice on Ozempic's active ingredient lived 12% longer, and they weren't even overweight",
+     "summary": "Mice given semaglutide lived a median of 834 days, against 742 for those given salt water, in a study released in September. On memory and blood sugar they improved with age, which mice that simply ate less did not. In people the evidence is early: one small trial in patients with HIV, plus company studies that other scientists haven't reviewed.",
+     "why": "You own Novo Nordisk, which makes it. This is a reason for curiosity, not for buying: what works in mice often fails in people.",
+     "tags": [
+      "ciencia",
+      "novo nordisk"
+     ],
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+      }
+     ],
+     "chart": {
+      "type": "bar",
+      "title": "Median lifespan of the mice, in days",
+      "unit": "",
+      "data": [
+       [
+        "Salt water",
+        742
+       ],
+       [
+        "Semaglutide",
+        834
+       ]
+      ],
+      "highlight": "Semaglutide",
+      "source": {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Cierres del lunes, y el 10 de enero como fecha clave por las tierras raras."
+  },
+  {
+   "id": "oficios-madrid",
+   "title": "Oficios en Madrid: falta de mano de obra",
+   "update": "El ataque de EE. UU. a Cuba deja en el aire la vía de traer trabajadores de allí."
+  }
+ ]
+}

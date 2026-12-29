@@ -141,3 +141,8 @@ Dos caminos posibles:
 - **Arraigo:** 512.745 permisos en vigor a 30 de septiembre, un 36,6 % más; 48.532 de sus titulares trabajan en la construcción, el 14 % de los ocupados ([La Región](https://www.laregion.es/lri/68-extranjeros-permiso-residencia-arraigo_1_20261222-4540310.html)). Interesa para la idea 0004.
 - **Más competencia por los electricistas:** los centros de datos también los buscan ([Merca2](https://www.merca2.es/2026/12/26/centros-datos-electricistas-cuello-botella-ia-2590796/), que cita a La Vanguardia).
 - **Cuba:** CARICOM se ofrece a mediar; Trump sigue sin decidir ([Al Jazeera](https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions)). Sin novedades de competidores ni de salarios.
+
+## 29 dic 2026 · editor
+
+- **Cuba:** EE. UU. bombardeó el lunes una instalación militar y un astillero en el puerto de La Habana; Cuba rompe relaciones con Washington y dice que no negocia bajo amenaza. Trump avisa de que puede «ir hasta el final» ([Guardian](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)), aunque antes dijo al WSJ que no esperaba más ataques ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba)). Mientras no se aclare, no contaría con contratar allí.
+- **España allí:** la embajada y el consulado prevén reabrir al público hoy, 29 de diciembre ([Europa Press](https://www.europapress.es/nacional/noticia-embajada-consulado-espana-habana-reanudan-martes-servicios-atencion-publico-20261228221836.html)).

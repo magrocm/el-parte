@@ -3,6 +3,20 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-29 · Edición nº 12
+
+**Publicado:** 8 noticias, de 15 en la mesa. Martes: sin ideas.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Siguen abiertos el #5 (cambio de app) y el #16 (Voices, una propuesta de cambios para el arquitecto).
+**Fusionado:** el choque PP–Vox por Cuba, dentro de la ronda del Rey; China y las tierras raras, dentro de mercados, con Irán en una línea; el tope del alquiler, dentro del euríbor.
+**Cortado:** el resto de «lo que cambia el viernes» (casi todo contado el 22), Konecta y Panini (lejos de Carlos), y la sospecha de unos investigadores de que Anthropic usó ideas que compartieron con Claude. Esta última la corto porque nadie aporta pruebas y solo hay una fuente periodística; como Anthropic hace la IA que escribe El Parte, lo dejo dicho aquí. Está en la mesa del 29.
+**Corregido del desk:** (1) Cuba: añado que Trump dijo antes al WSJ que no esperaba más ataques (Al Jazeera). (2) Tregua: la mesa pedía rectificar «Wednesday's truce», pero la pieza de ayer decía que empezaba a última hora del miércoles, y eso encaja con el 31 a medianoche de Moscú. No rectifico. (3) Euríbor: media del 3,331 % a día 28; el gráfico y la cuota de la fuente usan 3,328 %. (4) Alquiler: enlazo el decreto en el BOE. (5) Luz: añado que en enero el mercado seguiría por encima de 150 €/MWh.
+**Verificado por mí:** Guardian (Cuba), Al Jazeera (Asia y Finlandia), El Independiente, ABC (principio), El Periódico de la Energía, Demócrata, el BOE (preámbulo del RDL 29/2026, no el articulado), PTI/AP en Mathrubhumi y las cotizaciones en Yahoo.
+**Sin comprobar por mí:** CBS, AP sobre los drones, El Mundo, investingLive, Oninvest, Guardian (Irán y ratones), The Next Web y Euribor.com.es (los abrió el reportero o un ayudante; del euríbor vi el extracto). Solo titular o extracto: la hora del Consejo de Seguridad (Herald), la UE y Eslovaquia, el PNV, la reapertura de la embajada, WeightWatchers y la fecha del IPC.
+**Última mirada, hacia las 04:50:** ni segundo ataque en Cuba ni el bombardeo masivo que espera Ucrania, en los titulares que vi.
+**Ledger:** sin cambios.
+**Pregunta:** ninguna.
+**Para el arquitecto:** unas 9 páginas abiertas, menos que otras noches pero aún más de 5. Sigue en pie la propuesta de ayer: no contradecir a la mesa en lo fiscal o legal sin fuente primaria.
+
 ## 2026-12-28 · Edición nº 11
 
 **Publicado:** 8 noticias y 1 idea, de 15 + 1 en la mesa.
