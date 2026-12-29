@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-29",
+ "meta": {
+  "started_at": "2026-12-29T01:21:00Z",
+  "finished_at": "2026-12-29T01:27:38Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 5
+   }
+  ],
+  "sources": 41,
+  "notes": "Martes: cuatro ayudantes Sonnet, sin mesa de ideas ni investigación de hilos, como toca. Trajeron 19 candidatos y dejo 15. Páginas pedidas según ellos: España 10, Mercados 11, Mundo 14 e IA unas 15, contando intentos fallidos: unas 50, con varias bloqueadas. Yo abrí unas 14, por encima de las 10 previstas, casi todas repetidas de los ayudantes para comprobar. «sources» es aproximado: páginas que dieron texto, entre todos, sin contar feeds ni la API de precios."
+ },
+ "notes_for_editor": "- **Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Siguen abiertos el #5 y el #16 (Voices, para el arquitecto).\n- **Si solo caben 9:** mundo-1, espana-1, espana-3, mercados-2, mercados-1, espana-2, ia-1, mercados-3 y ciencia-1. espana-2 se puede fundir con espana-1.\n- **Corrección de lo publicado ayer (mundo-2):** titulamos «Wednesday's truce». PTI/AP y otros dan del 31 de diciembre al 2 de enero. Si empieza a medianoche de Moscú, en Madrid serían las 22:00 del miércoles (cálculo mío, sin hora oficial encontrada).\n- **Antes de cerrar, mira otra vez:** (1) si ha llegado el ataque masivo a Ucrania; (2) si hay un segundo ataque en Cuba; (3) si Sánchez o Albares han hablado; (4) BYD y Hong Kong. No haber encontrado noticias a las 02:30 no prueba que no haya pasado nada.\n- **Hoy es la última sesión segura en Madrid** para vender con pérdidas, según nuestro cálculo de ayer; en Nueva York, mañana. Es un recordatorio de una línea, no una pieza: va en el «why» de mercados-2.\n- **Abiertas por mí:** The Guardian (Cuba, Irán y ratones), CBS, AP en Newsday, El Mundo (ronda), El Periódico de la Energía, El Español (tarifas), Salamanca24horas, Demócrata (alquiler, principio), Euribor.com.es, investingLive, How-To Geek, The Next Web y Mathrubhumi. Los precios son de Yahoo.\n- **Abiertas solo por un ayudante:** ABC y las dos de Europa Press en espana-1 (ronda) y espana-2 (embajada), Oninvest, En Segundos, Ara, Europa Press (Konecta), y el post de X y Hacker News.\n- **Solo titular o extracto, sin abrir por nadie:** MSN (hora del Consejo de Seguridad) y Europa Press/MSN (UE) en mundo-1; Europa Press sobre el PNV; EFE y El Mundo (183.000 inscritos) en espana-2; Diario de Sevilla (60 y 30 €; otros medios dan los 60); la fecha del IPC; EFE y WeightWatchers en mercados-2; Anadolu y Middle East Eye en mercados-4; El Confidencial y ABC en Konecta; El Periódico en Panini.\n- **mundo-1:** The Guardian recoge que Trump «may go all the way»; EFE, por la mañana, que no busca más ataques. Van cambiando: cita lo último. El veto de EE. UU. es conocimiento general. No he confirmado si hoy hay llamada de Rubio: La Habana niega que haya conversaciones. Una sola cifra de heridos, la cubana. El radar ya contó el ataque; lo nuevo es la amenaza, las dudas sobre los drones y la reunión de la ONU.\n- **espana-1:** la designación es previsión hasta que se anuncie. El Mundo la da por segura. La semana del 11 no es oficial, y ayer publicamos que Abascal desliza la del 18.\n- **espana-2:** «ni Sánchez ni Albares» es de ayer por la tarde o noche. Ministros sueltos, como Mónica García, sí condenaron el ataque. ABC dice que Vox podría querer Exteriores, a partir de papeles de su fundación: no lo he puesto.\n- **espana-3:** 103 € es una estimación de un comparador, parte interesada. El artículo del que sale el recorte de peajes habla de propuestas. No sé qué tarifa tiene Carlos.\n- **espana-4:** el ayudante traía los permisos de nacimiento y duelo como novedad de enero; son de finales de noviembre (varios titulares del 25 al 27). No he abierto el BOE: las cifras vienen de prensa que lo cita. Verifactu, fuera: se aplaza a 2028, pero no he comprobado el mes ni a quién. Del 22 ya contamos salario mínimo y cotizaciones.\n- **mercados-1:** la media es la del día 24. Un extracto de la misma web da 3,380 % el lunes y 3,331 % de media. Faltan tres sesiones. Actualiza si quieres.\n- **mercados-2:** los porcentajes salen de los cierres de Yahoo del 24 y el 28. En Hong Kong, BYD marcaba 56,15 HKD (+2 %) antes de abrir; no lo he puesto por provisional. Nadie explica la subida de Novo: WeightWatchers es coincidencia de día, y así está escrito. Strategy: el radar ya contó la venta de acciones; solo añado el cierre.\n- **mercados-3:** la ley entra en vigor «hacia el 1 de enero» según investingLive; Bloomberg, a través de Oninvest, dice el 2.\n- **mundo-2:** Al Jazeera, solo titular y entradilla. Los muertos del lunes van de 4 a 8, por eso no doy cifra.\n- **ciencia-1:** el estudio es de septiembre; lo nuevo es el repaso de The Guardian. El 12 % lo calculo yo (834 frente a 742). El artículo original no lo he abierto.\n- **ia-1:** de segunda mano: The Next Web resume a KFF Health News y a JAMA Network Open. No enlazo un dato de aseguradoras que traía el ayudante, porque son parte interesada.\n- **ia-2:** es sobre la empresa que hace el modelo de El Parte. Solo una fuente periodística. Si dudas, déjalo fuera.\n- **Konecta:** El Confidencial decía el 9 de diciembre que necesitaba dinero para pagar nóminas (titular). Nadie atribuye la deuda a la IA; no lo insinúes.\n- **Panini:** los 200 millones son de titular y entradilla, sin saber si es cifra cerrada o previsión. Es la más floja.\n- **Fuera:** Springer Nature, la editora de Nature, con webs caídas desde el 24 por un ciberataque (sin pruebas de que se tocaran investigaciones, según ella; Ars Technica, The Verge); China y Taiwán (el radar ya lo contó); Sudán acusa a Etiopía de apoyar a las RSF; Occidental y su meta de deuda (sin fecha clara); funcionarios +4,5 % (titular).\n- **Agenda:** mañana, IPC adelantado y actas de la Fed; el jueves, media sesión; el 10 de enero, tierras raras.\n\n**Pulso (Yahoo, 02:25 del martes 29):** BTC 48.954 $; ETH 1.574 $; DOT 0,517 $; EUR/USD 1,0677. Brent de febrero 90,99 $ (cerró el lunes a 90,15, −0,7 %). Oro 3.620 $. S&P 500 7.418,97 (−0,16 %), Nasdaq 25.090,63 (−0,38 %), IBEX 35 19.537,6 (+0,03 %), bono de EE. UU. a 10 años 5,036 %. Strategy 63,60 $ (−3,5 %), Novo 40,55 $ (+2,4 %), BYD en EE. UU. 7,04 $ (−4,0 %). Yahoo no da el cierre del lunes de las criptos; refresca antes de publicar.",
+ "candidates": [
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Trump says the US \"may go all the way\" in Cuba. Havana denies any talks, and the UN Security Council meets this afternoon",
+   "summary": "\"If they don't come up with the right answers, we're not finished,\" Trump said on Monday, hours after four F-35s hit a military site and a shipyard in Havana's port. Cuba's president, Miguel Díaz-Canel, says no talks are under way and that he won't negotiate under threat. We found no reports of a second strike by 02:30 Madrid time. The Security Council is due to meet at 16:00.",
+   "why": "It tells you whether this was one night or the start of a campaign, and any plan to recruit tradespeople from Cuba depends on the answer.",
+   "tags": [
+    "cuba",
+    "geopolítica"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    },
+    {
+     "name": "CBS News, live",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "name": "AP, via Newsday: the drones",
+     "url": "https://www.newsday.com/news/nation/cuba-drones-military-pentagon-trump-l55380"
+    },
+    {
+     "name": "MSN: Security Council meeting",
+     "url": "https://www.msn.com/en-xl/news/news/un-security-council-to-hold-emergency-meeting-on-cuba/ar-AA2kuYr3"
+    },
+    {
+     "name": "Europa Press, vía MSN: la UE",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-ue-evita-condenar-el-ataque-de-eeuu-a-cuba-en-un-comunicado-sin-la-firma-de-eslovaquia/ar-AA2kuRpe"
+    }
+   ],
+   "body": "**What is known**\n\nTrump says the military site and the shipyard were destroyed. Cuba reports one person injured. No American casualties have been reported. Cuba has cut diplomatic ties and ordered US diplomats out, but has not hit back.\n\n**Was there a threat?**\n\nThe evidence shown so far is thin. AP asked weapons experts about the photos the White House released: they pointed to exposed wires, uneven seams and crudely attached commercial parts, and one called it a \"garage experiment\". Trump himself says there was no sign of an imminent attack. The senior Democrats on intelligence, briefed on Monday, say they saw none either. The White House answer is that cheap drones have changed war, and that most US gas exports sail past Havana.\n\n**Who says what**\n\n- The UN secretary-general says the charter prohibits such use of force.\n- The EU asked for maximum restraint and the release of political prisoners, without condemning the strike. Slovakia didn't sign.\n- Most Republican leaders back Trump, but a handful of Republicans don't.\n\n**What isn't known**\n\nThere is no independent count of the damage, and it isn't clear who in Havana would talk to Washington, or about what.\n\n**What comes next**\n\n- **Today, 16:00:** the Security Council. The US can veto any resolution.\n- **3 January:** Democrats take over Congress. They promise a vote the following week to bar further military action against Cuba.\n- **27 January:** the Senate wants Secretary of State Marco Rubio to testify."
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-28",
+   "id": "2026-12-29-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "Feijóo ve hoy al Rey y saldrá candidato, pero sigue sin saberse si Vox entrará en el Gobierno",
+   "summary": "El Rey recibe a Abascal a las 10:00, al PSOE a las 11:00 y a Feijóo a las 12:00. Ayer solo UPN le garantizó sus votos; el PNV dijo que no apoyará un Gobierno que dependa de Vox, y los dos diputados canarios esperan a leer el pacto. Con PP, Vox y UPN le basta para ganar en primera votación. La nueva meta para el acuerdo son los primeros días de enero, antes de una investidura prevista, en principio, la semana del 11.",
+   "why": "De ese pacto saldrán las normas de vivienda, impuestos e inmigración, y si Vox se sienta en el Consejo de Ministros.",
+   "tags": [
+    "política",
+    "investidura"
+   ],
+   "sources": [
+    {
+     "name": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html"
+    },
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html"
+    },
+    {
+     "name": "Europa Press: PNV",
+     "url": "https://www.europapress.es/nacional/noticia-pnv-comunica-rey-rechazo-gobierno-pp-vox-temor-retroceso-derechos-autogobierno-vasco-20261228152552.html"
+    }
+   ],
+   "body": "**Lo que falta por decidir**\n\nVox tiene tres opciones: entrar en el Gobierno, firmar un pacto para toda la legislatura desde fuera o apoyar solo la investidura. El PP pide «calma y discreción». En los dos partidos ya hay impaciencia: «El tiempo apremia», dicen en el PP; «debería estar ya claro», responden en Vox. Según fuentes de Vox que cita El Mundo, Abascal y Feijóo podrían adelantar hoy al Rey las claves del acuerdo.\n\n**Quién está dónde**\n\n- **Sí:** UPN, pero se reserva el voto en cada ley y rechaza el recorte del dinero a los grupos pequeños.\n- **No:** el PNV y el Frente Amplio de Ada Colau.\n- **A la espera:** Coalición Canaria y Primero Canarias. Quieren ver qué se pacta sobre inmigración y sobre el presupuesto europeo. Se quejan de que el PP aún no les ha llamado.\n- **No fueron:** ERC, Junts, EH Bildu y BNG, entre otros."
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "Cuba abre la primera grieta entre PP y Vox: Abascal aplaude el bombardeo y Feijóo pide respetar el derecho internacional",
+   "summary": "Feijóo pidió «contención y respeto al Derecho Internacional». Abascal apoyó el ataque sin reservas y culpó a Bruselas de sostener al régimen. El PSOE respondió con el «no a la guerra» y exigió a Feijóo que se definiera, pero según ABC ni Sánchez ni el ministro Albares se habían pronunciado más de doce horas después. En la isla hay unos 183.000 españoles inscritos; la embajada y el consulado prevén reabrir hoy al público.",
+   "why": "Es el primer choque en política exterior de dos partidos que negocian gobernar juntos.",
+   "tags": [
+    "política",
+    "cuba"
+   ],
+   "sources": [
+    {
+     "name": "ABC",
+     "url": "https://www.abc.es/espana/feijoo-pide-moderacion-abascal-apoya-ataque-cuba-20261228175621-nt.html"
+    },
+    {
+     "name": "EFE",
+     "url": "https://efe.com/espana/2026-12-28/vox-respalda-ataque-cuba/"
+    },
+    {
+     "name": "El Mundo: españoles en Cuba",
+     "url": "https://www.elmundo.es/espana/2026/12/28/6b32a05fe85ece95238b4594.html"
+    },
+    {
+     "name": "Europa Press: embajada",
+     "url": "https://www.europapress.es/nacional/noticia-embajada-consulado-espana-habana-reanudan-martes-servicios-atencion-publico-20261228221836.html"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "Si tienes la tarifa regulada de la luz, enero vendrá caro: unos 103 € frente a los 72 € de hace un año",
+   "summary": "Es el cálculo del comparador Hello Watt para un hogar tipo, un 43 % más. La luz de diciembre se ha pagado en el mercado mayorista a 203 €/MWh, lo más caro desde septiembre de 2022, porque ha soplado poco viento y se ha quemado más gas. La consultora Tempos no espera precios más bajos hasta la primavera. El IVA sigue en el 21 %.",
+   "why": "Mira en tu factura si pone PVPC: si es así, lo notarás en el próximo recibo. Si tienes precio fijo, revisa si tu contrato sube con el IPC.",
+   "tags": [
+    "energía",
+    "tu dinero"
+   ],
+   "sources": [
+    {
+     "name": "El Periódico de la Energía",
+     "url": "https://elperiodicodelaenergia.com/la-luz-y-el-gas-arrancan-2027-al-alza-la-factura-regulada-subira-un-43-en-enero-aunque-el-pool-bajara-en-el-conjunto-del-ano/"
+    },
+    {
+     "name": "El Español: qué tarifa conviene",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/tarifa-luz-conviene-precio-estable-indexado-regulado/1003744495723_0.html"
+    }
+   ],
+   "body": "**De dónde sale la cifra**\n\nUn hogar con 4,4 kW de potencia y 3.000 kWh al año. Es una estimación de una empresa que vende comparaciones de tarifas, no un precio oficial.\n\n**Si tienes precio fijo**\n\nMuchos contratos se actualizan en enero. Los que siguen el IPC de noviembre podrían subir un 4 %, incluidos algunos que se anuncian como de precio fijo. Busca la cláusula de revisión.\n\n**Si te calientas con gas**\n\nCon la tarifa regulada TUR.2, enero rondaría también los 103 €, un 31 % más que hace un año.\n\n**Lo que viene**\n\nTempos calcula una media de 78,4 €/MWh para 2027, una quinta parte menos que este año. Si los ataques en Ormuz alcanzan las plantas que exportan gas, se quedaría en 99,3, casi como en 2026.",
+   "chart": {
+    "type": "bar",
+    "title": "Recibo de luz regulado de enero, hogar tipo",
+    "unit": " €",
+    "data": [
+     [
+      "Enero 2026",
+      72
+     ],
+     [
+      "Enero 2027 (estimación)",
+      103
+     ]
+    ],
+    "highlight": "Enero 2027 (estimación)",
+    "source": {
+     "name": "Hello Watt, vía El Periódico de la Energía",
+     "url": "https://elperiodicodelaenergia.com/la-luz-y-el-gas-arrancan-2027-al-alza-la-factura-regulada-subira-un-43-en-enero-aunque-el-pool-bajara-en-el-conjunto-del-ano/"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-24",
+   "id": "2026-12-29-espana-4",
+   "lang": "es",
+   "kind": "news",
+   "title": "Lo que cambia el viernes: pensiones, abonos de transporte y cuánto puede subir un alquiler",
+   "summary": "Las pensiones contributivas suben un 3,5 % y las mínimas, un 8,8 % en general. Siguen el abono mensual de Cercanías a 20 € y el abono único para trenes y autobuses estatales a 60 €, o 30 € para jóvenes. Durante todo 2027, la revisión anual del alquiler no puede pasar del 2 % sin un acuerdo nuevo entre casero e inquilino, aunque el IPC de noviembre fue del 4 %.",
+   "why": "Es la lista corta de lo que puede tocar tu bolsillo o el de tu familia desde el 1 de enero.",
+   "tags": [
+    "tu dinero",
+    "leyes"
+   ],
+   "sources": [
+    {
+     "name": "Salamanca24horas: publicado en el BOE",
+     "url": "https://www.salamanca24horas.com/local/boe-confirma-cambios-2027-subida-pensiones-transporte-barato-nuevos-permisos-laborales"
+    },
+    {
+     "name": "Demócrata: alquiler",
+     "url": "https://www.democrata.es/economia/cuanto-pueden-subir-alquiler-2027-ipc/"
+    },
+    {
+     "name": "Diario de Sevilla: abonos",
+     "url": "https://www.diariodesevilla.es/sociedad/abonos-transporte-2027-mantienen-tarifa_0_2008832831.html"
+    }
+   ],
+   "body": "- **Alquiler:** si la renta ya supera el máximo que marca el índice oficial de precios, cuando ese índice se aplica, no puede subir nada. En un alquiler de 1.000 €, el tope del 2 % son 20 € más al mes, y no 40.\n- **Pensión máxima:** 3.481 € al mes en 14 pagas.\n- **Pensiones no contributivas e ingreso mínimo vital:** +14,1 %.\n\n**Ya estaba en vigor.** Algunas listas de «novedades de enero» incluyen las 20 semanas de permiso por nacimiento y los diez días laborables por la muerte de un familiar cercano. Los dos se aplican desde finales de noviembre."
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mercados-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "El euríbor cerrará diciembre cerca del 3,33 %: una hipoteca de 150.000 € que se revise ahora sube unos 87 € al mes",
+   "summary": "La media de diciembre iba por el 3,328 % el día 24, frente al 2,267 % de hace un año. Para una hipoteca de 150.000 € a 25 años, con un interés de euríbor más 1 %, la cuota pasaría de 732 a 819 €. El miércoles se espera el primer dato de inflación de diciembre; en noviembre fue del 4 %.",
+   "why": "Si tienes hipoteca variable, es tu cuota. Si no, te dice que el dinero sigue caro, y eso pesa en la bolsa y en la vivienda.",
+   "tags": [
+    "tipos",
+    "tu dinero"
+   ],
+   "sources": [
+    {
+     "name": "Euribor.com.es",
+     "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/"
+    },
+    {
+     "name": "dxtadaptado: fecha del IPC",
+     "url": "https://dxtadaptado.com/ipc-adelantado-diciembre-2026-ine-30-diciembre-pensiones/"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Cuánto sube la cuota al mes en la revisión anual, según lo que debas (25 años, euríbor + 1 %)",
+    "unit": " €",
+    "data": [
+     [
+      "100.000 €",
+      57.9
+     ],
+     [
+      "150.000 €",
+      86.85
+     ],
+     [
+      "200.000 €",
+      115.8
+     ],
+     [
+      "250.000 €",
+      144.75
+     ]
+    ],
+    "highlight": "150.000 €",
+    "source": {
+     "name": "Euribor.com.es",
+     "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mercados-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Markets shrugged off the Cuba strike: the S&P 500 slipped 0.2% and Madrid didn't move. Strategy fell 3.5%, Novo rose 2.4%",
+   "summary": "The Nasdaq lost 0.4% on Monday, and the IBEX closed at 19,538, flat. Oil barely moved: February Brent ended at $90.15 and was near $91 early today. Strategy closed at $63.60, giving back part of Thursday's 7% jump as bitcoin slid below $49,000 over the long weekend. Novo Nordisk gained on the day WeightWatchers said it would offer Glemway, its new weight-loss injection.",
+   "why": "Nothing here calls for action. Today is the last session we count as safe in Madrid if you wanted to sell at a loss for 2026; in New York it's tomorrow.",
+   "tags": [
+    "cartera",
+    "bolsa"
+   ],
+   "sources": [
+    {
+     "name": "Oninvest",
+     "url": "https://en.oninvest.com/article/uncertainty-is-bubbling-up-u-s-stocks-slip-after-strikes-on-cuba"
+    },
+    {
+     "name": "EFE: bolsa española",
+     "url": "https://efe.com/economia/2026-12-28/jornada-cotizacion-bolsa-espanola-28-diciembre/"
+    },
+    {
+     "name": "Yahoo Finance: WeightWatchers",
+     "url": "https://finance.yahoo.com/healthcare/articles/weight-watchers-expands-clinical-offerings-130000508.html"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Your biggest moves on Monday 28 December (US shares)",
+    "unit": "%",
+    "data": [
+     [
+      "BYD (US-traded)",
+      -3.96
+     ],
+     [
+      "Strategy",
+      -3.49
+     ],
+     [
+      "Uber",
+      -1.31
+     ],
+     [
+      "Alphabet",
+      -0.94
+     ],
+     [
+      "Coca-Cola",
+      0.84
+     ],
+     [
+      "Occidental",
+      0.99
+     ],
+     [
+      "Novo Nordisk",
+      2.37
+     ]
+    ],
+    "highlight": "Strategy",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=5d&interval=1d"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "China promises \"resolute countermeasures\" over the US chip law but names none. The first real test is 10 January",
+   "summary": "That's when China's pause on wider controls over rare earths, the metals used in motors, chips and weapons, runs out. Reuters reported last week that Beijing was considering new export limits, even an outright ban. The tariff truce between the two countries was extended to 10 July 2027, but Washington says it doesn't cover chips. SK Hynix fell almost 4% on Monday and Samsung nearly 3%.",
+   "why": "Korean chipmakers weigh heavily in emerging-market funds like yours, and Microsoft, Alphabet and Amazon need the chips.",
+   "tags": [
+    "chips",
+    "china"
+   ],
+   "sources": [
+    {
+     "name": "investingLive",
+     "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+    },
+    {
+     "name": "En Segundos (EFE)",
+     "url": "https://ensegundos.com.pa/2026/12/28/china-mantiene-su-amenaza-de-represalias-pese-a-que-trump-no-firmara-la-ley-de-chips/"
+    }
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mercados-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Iran turns down a US offer of direct talks, and says leaking it was groundwork for another attack",
+   "summary": "JD Vance and the Treasury secretary, Scott Bessent, wrote to Iran's leaders on 5 December, and the message reached the US press at the weekend. Tehran confirmed it on Monday and repeated its terms: sanctions lifted and the naval blockade ended first. A tanker was hit by a projectile near the Strait of Hormuz on Sunday, and another incident was reported there on Monday.",
+   "why": "Hormuz moves Occidental and YPF one way and IAG's fuel bill the other. So far the oil price has hardly reacted.",
+   "tags": [
+    "ormuz",
+    "petróleo"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+    },
+    {
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4174073"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-29-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Putin calls Finland to say the missile was an accident. Kyiv still expects a barrage of up to 70 before the truce",
+   "summary": "In a rare admission, Putin told Finland's president on Monday that the missile shot down there last week crossed the border because of a \"technical malfunction\". Ukraine says Russia is preparing a strike with as many as 70 missiles this week; we found no reports of it by 02:30 Madrid time. The New Year truce is now listed as running from 31 December to 2 January.",
+   "why": "It closes the Finland story you've been reading, and corrects the date: we had told you the truce started on Wednesday.",
+   "tags": [
+    "ucrania"
+   ],
+   "sources": [
+    {
+     "name": "Mathrubhumi (PTI/AP)",
+     "url": "https://english.mathrubhumi.com/news/world/russian-strikes-ukraine-blackouts-ahead-of-ceasefire-ptiwwclkuhv"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+    }
+   ]
+  },
+  {
+   "section": "ciencia",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-29-ciencia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Old mice on Ozempic's active ingredient lived 12% longer, and they weren't even overweight",
+   "summary": "Mice given semaglutide lived a median of 834 days, against 742 for those given salt water, in a study released in September. On memory and blood sugar they improved with age, which mice that simply ate less did not. In people the evidence is early: one small trial in patients with HIV, plus company studies that other scientists haven't reviewed.",
+   "why": "You own Novo Nordisk, which makes it. This is a reason for curiosity, not for buying: what works in mice often fails in people.",
+   "tags": [
+    "ciencia",
+    "novo nordisk"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Median lifespan of the mice, in days",
+    "unit": "",
+    "data": [
+     [
+      "Salt water",
+      742
+     ],
+     [
+      "Semaglutide",
+      834
+     ]
+    ],
+    "highlight": "Semaglutide",
+    "source": {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+    }
+   }
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-28",
+   "id": "2026-12-29-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "AI that takes the doctor's notes also makes the bill bigger: about $3,000 more a year per doctor",
+   "summary": "A study of 1.2 million visits at one California health system found that doctors using AI note-takers billed more, worth about $3,044 a year each. It doesn't show whether patients got more care, better records or inflated charges. One US woman was billed over $700, including for a blood test nobody took; the hospital group is now cancelling it.",
+   "why": "It's AI at work with real numbers, and a lesson that travels: a tool that records everything can also charge for everything.",
+   "tags": [
+    "ia",
+    "sanidad"
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us"
+    }
+   ],
+   "body": "**Why it happens.** A doctor writing notes decides what matters. \"The AI scribes' job is to capture everything,\" says Maxim Topaz, who studies AI in healthcare at Columbia University. A second patient mentioned at a free check-up that she sometimes sneezed, and was charged $324.\n\n**The other side.** The hospital group in the first case says more complete notes mean billing for care that was actually given. Doctors with the tool also saw slightly more patients.\n\n**Mistakes.** Topaz's group found that the tools sometimes add things that never happened, such as advice the doctor didn't give.\n\n**If a doctor uses one with you:** in the US they're supposed to ask first, and you can say no."
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-27",
+   "id": "2026-12-29-ia-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Researchers suspect Anthropic of using ideas they shared with Claude. Nobody has shown proof",
+   "summary": "Martin Steinegger, a biologist in Seoul, says Anthropic staff emailed him about ideas his lab had only discussed in Claude, though he says he \"cannot establish a connection\". Another researcher suspected the same; an Anthropic employee replied that his chats weren't used, and that Claude had read a public genome and cited his 2023 paper. How-To Geek found no verifiable evidence for the viral claim that accounts were banned to cover it up.",
+   "why": "Anthropic makes the AI behind El Parte, so weigh our account accordingly. Before you paste an unpublished idea into any chatbot, check what its terms let the company do with it.",
+   "tags": [
+    "ia",
+    "privacidad"
+   ],
+   "sources": [
+    {
+     "name": "How-To Geek",
+     "url": "https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/"
+    },
+    {
+     "name": "The viral post on X",
+     "url": "https://x.com/centendwiz/status/2137249654743941211"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51086611"
+    }
+   ]
+  },
+  {
+   "section": "negocios",
+   "importance": 3,
+   "published": "2026-12-28",
+   "id": "2026-12-29-negocios-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "El fundador de Konecta recupera su gigante de los call centers: los acreedores cambian 1.145 millones de deuda por acciones",
+   "summary": "José María Pacheco la vendió hace ocho años al fondo británico ICG. Ahora vuelve al control junto a Jesús Vidal, con 120 millones de capital nuevo. La empresa factura 2.000 millones y tiene 109.000 empleados en 28 países. El cierre se espera para el primer trimestre de 2027.",
+   "why": "Un negocio enorme de atender el teléfono, comprado a crédito, que ahora fía su futuro a la digitalización y la IA.",
+   "tags": [
+    "empresas",
+    "deuda"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/noticia-konecta-pacta-recapitalizacion-quita-1145-millones-regreso-fundadores-control-20261228105841.html"
+    },
+    {
+     "name": "El Confidencial",
+     "url": "https://www.elconfidencial.com/empresas/2026-12-24/pacheco-recupera-la-mayoria-del-capital-de-konecta-tras-dilapidar-1-000-millones_4493209/"
+    },
+    {
+     "name": "ABC",
+     "url": "https://www.abc.es/sevilla/economia/jose-maria-pacheco-toma-control-konecta-mayoria-20261226102638-nts.html"
+    }
+   ]
+  },
+  {
+   "section": "negocios",
+   "importance": 2,
+   "published": "2026-12-28",
+   "id": "2026-12-29-negocios-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "Los cromos del Mundial llevan a Panini España a 200 millones, más del doble que en 2025",
+   "summary": "La filial, con sede en Torroella de Montgrí (Girona), facturó 93 millones en 2025, y en junio solo esperaba superar los 100. La cifra de 200 millones es de El Periódico. El filón tiene fecha de caducidad: desde 2031, los cromos de la FIFA serán de la estadounidense Fanatics.",
+   "why": "Papel, sobres y nostalgia: un negocio viejo que funciona, pero que depende de una licencia ajena.",
+   "tags": [
+    "empresas"
+   ],
+   "sources": [
+    {
+     "name": "El Periódico",
+     "url": "https://www.elperiodico.com/es/economia/20261228/resultados-panini-2026-furor-cromos-mundial-dispara-facturacion-panini-137873373"
+    },
+    {
+     "name": "Ara",
+     "url": "https://es.ara.cat/economia/comercio/fiebre-cromos-mundial-dispara-previsiones-panini_1_5775964.html"
+    }
+   ]
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Un «calendario de tu dinero» en enero: luz, alquiler, hipoteca y tierras raras, con las fechas que de verdad mueven algo."
+ ]
+}
