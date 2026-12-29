@@ -4,8 +4,8 @@
  "title": "Is AI breaking Bitcoin's locks?",
  "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
  "minutes": 8,
- "version": 6,
- "updated": "2026-12-28T02:28:10Z",
+ "version": 7,
+ "updated": "2026-12-29T02:30:00Z",
  "steps": [
   {
    "t": "say",
@@ -84,7 +84,7 @@
   {
    "t": "say",
    "h": "Why the apprentice is good at this",
-   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. In December nine Bitcoin developers made that their top priority, with drafts due by the end of January 2027."
+   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. In December, Bitcoin's developers published two rival designs for it. *Bitcoin meets the quantum computer* has the quarrel."
   },
   {
    "t": "say",
@@ -161,6 +161,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-29",
+   "t": "One line brought up to date: Bitcoin now has two rival designs for new signatures."
+  },
   {
    "d": "2026-12-28",
    "t": "The next layer of the hash got cheaper on paper: a December estimate cuts the cost of 39 steps, and the wall still stands."

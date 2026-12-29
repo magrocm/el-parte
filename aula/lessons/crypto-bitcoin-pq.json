@@ -4,13 +4,13 @@
  "title": "Bitcoin meets the quantum computer",
  "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
  "minutes": 8,
- "version": 4,
- "updated": "2026-12-25T02:29:23Z",
+ "version": 5,
+ "updated": "2026-12-29T02:32:21Z",
  "steps": [
   {
    "t": "say",
    "h": "Brasa's cousin",
-   "md": "Brasa has a cousin made of glass. She's still small, and nobody knows when she'll be fully grown. She has one terrible gift: *show her a lock and she knows its key*.\n\nShe can hardly smash walls any faster than Brasa. She can't read minds. But one look at a public key, and she has the private one.\n\nHer real name is **quantum computer**. What should worry a dragon who keeps bitcoin?",
+   "md": "Brasa, the valley's dragon, has a cousin made of glass. She's still small, and nobody knows when she'll be fully grown. She has one terrible gift: *show her a lock and she knows its key*.\n\nShe can hardly smash walls any faster than Brasa. She can't read minds. But one look at a public key, and she has the private one.\n\nHer real name is **quantum computer**. What should worry a dragon who keeps bitcoin?",
    "viz": "saga",
    "opts": {
     "scene": "twin"
@@ -37,39 +37,44 @@
    "deep": "A square root sounds huge, and on paper it is. But Grover's steps must run one after another, so a thousand machines don't make it a thousand times faster, only about thirty times. Each quantum step is also far slower than a step in a mining chip.\n\nHow big a machine does Shor need for Bitcoin's curve? Google's 2026 estimate is at most 1,200 *logical* (error-free) qubits and 90 million basic operations, about $2^{26}$. That might take fewer than 500,000 *physical* (real, error-prone) qubits and a matter of minutes. Other designs need fewer qubits but far longer. For comparison, Google's Willow chip has 105 physical qubits. Estimates have been falling, and nobody knows when such a machine will exist."
   },
   {
-   "t": "ask",
-   "id": "what",
-   "q": "One day someone builds a large, reliable quantum computer. What is the most direct danger to Bitcoin?",
-   "options": [
-    {
-     "t": "It mines all the blocks, because it hashes so much faster",
-     "why": "Its gain on hashes is modest, and the machine is slow. A 2026 paper from Google's team calls quantum attacks on mining infeasible."
-    },
-    {
-     "t": "It works out private keys from public ones, and signs",
-     "why": "That's the real one. A quantum method from 1994 undoes the step from private key to public key. The thief then signs like the owner, and the network can't tell.",
-     "ok": true
-    },
-    {
-     "t": "It rewrites the old blocks, because it can break the chain",
-     "why": "The chain is held together by hashes and by work. Those hold up far better than signatures do."
-    }
-   ]
-  },
-  {
    "t": "say",
    "h": "Now look at your own",
-   "md": "Look at how your address starts:\n\n- ***bc1q***, ***1*** or ***3***: only the envelope shows, until your first payment out\n- ***bc1p***: the lock shows from the start\n- **On an exchange**: the exchange decides, so ask what it plans\n\nThe glass dragon isn't at the gate. Google's 2026 estimate is that she'd need nearly half a million physical qubits, and its own Willow chip has 105. Estimates have been falling, and nobody knows when she'll grow up.",
-   "deep": "How much is exposed? About 1.7 million bitcoin sit in very old payments with a visible key, many of them probably lost. With reused and *bc1p* addresses, one count (Glassnode's, as reported in late December 2026) finds about 5.6 million, 28% of all coins. A month earlier it was over seven million. Nobody has shown who moved the rest, or why."
+   "md": "Look at how your address starts:\n\n- ***bc1q***, ***1*** or ***3***: only the envelope shows, until your first payment out\n- ***bc1p***: the lock shows from the start\n- **On an exchange**: the exchange decides, so ask what it plans\n\nThe glass dragon isn't at the gate. Google's 2026 estimate is that she'd need up to half a million physical qubits, the raw parts of such a machine, and its own Willow chip has 105. Estimates have been falling, and nobody knows when she'll grow up.",
+   "deep": "How much is exposed? About 1.7 million bitcoin sit in very old payments with a visible key, many of them probably lost. With reused and *bc1p* addresses, one count (Glassnode's, as reported in late December 2026) finds about 5.6 million, 28% of all coins. A month earlier it was over seven million.\n\nWho moved the rest? Exchanges did much of it. By the labels of CryptoQuant, another firm, Binance moved about 506,000 bitcoin and Upbit 200,000 to fresh addresses in the first half of December. Many individuals moved too. Fresh envelopes, same locks: it's a precaution, not a cure."
   },
   {
    "t": "play",
-   "h": "Freeze or leave?",
-   "md": "The repair exists on paper. New addresses, new signatures, and then the hard part: every owner has to *move their own coins*. In December 2026 the new address is a draft, BIP 360, and no new signature has been chosen. Nine developers have promised proposals by the end of January 2027.\n\nBut some owners never will move. They're dead, or they've lost the key. Freeze their coins for ever, or leave them for the first thief who can open them? You have a vote.",
-   "viz": "freeze-vote",
-   "goal": "Hear the best argument against both sides.",
-   "hint": "Vote once, then vote the other way.",
-   "deep": "Size is another cost. A Schnorr signature takes 64 bytes. ML-DSA, one of the new standards, needs at least 2,420, about 38 times more, and block space is scarce. SLH-DSA, which relies only on hashes, is larger still.\n\nThen there's a question that maths can't settle: what about coins whose owners have died or lost the key? Freeze them and you break the promise that nobody can touch your coins. Leave them and they may go to whoever builds the machine first.\n\nBIP 360 adds an address type that shows no public key until you spend. By itself it doesn't bring new signatures."
+   "h": "One door or two?",
+   "md": "Bitcoin needs a new lock. The old one has stood for years, but quantum computers threaten it, and since December so do reports of an attack found by AI. The new one has hardly been tested. Which do you trust?\n\nTeo's answer is to use both. The question is *how*. Picture an address as a vault. Every door is one way to spend, and spending shows its locks. Both locks on the same door, or a door for each?",
+   "viz": "two-locks",
+   "goal": "Call all six vaults correctly. The ones you miss come back.",
+   "hint": "The thief needs one door. For each door, ask: is every lock on it both broken and seen?"
+  },
+  {
+   "t": "say",
+   "h": "What the developers are arguing about",
+   "md": "In December 2026 two leading drafts for a new Bitcoin address appeared, two days apart. Both let a vault have several doors. Both add new locks, which may guard a door alone or together with the old one.\n\nThey disagree about one door: the one with *only the old lock*.\n\n- **Waystone** bans it. An upgrade that still leans on the old lock, say its authors, isn't one.\n- **Hashstone** allows it. The old signature is the smallest and no weakness in it is public, so let owners use it, ideally with a second door as a way out.\n\nWho's right depends on a thief you can't see. If someone breaks the old lock *and says nothing*, you'll go on using that door.",
+   "deep": "Hashstone's side has a good reply. If you never reuse an address, the old lock stays in its envelope until the moment you pay, so a silent thief has only the minutes before the payment is confirmed. The other side answers that people do reuse addresses, and that keys leak in other ways, for instance through wallet services.\n\nBoth drafts offer the same two new locks. One is a bigger elliptic curve, P-521. It's there because of the reported attacks *without* a quantum computer on smaller curves. A large quantum computer would open it too. The other is SHRINCS, built only on hashes, which Shor's method doesn't touch.\n\nThe price is space in the block, which is scarce. The old signature takes 64 bytes, P-521 takes 131, and SHRINCS between 548 and 5,777. Two locks on one door means paying for both, every time.\n\nPieter Wuille posted Waystone on 17 December, and James O'Beirne posted Hashstone on the 19th. Both build on an address format called BIP 360. Neither is finished, and neither has a start date. Other proposals exist too."
+  },
+  {
+   "t": "ask",
+   "id": "hybrid",
+   "q": "Some systems now ask for *two* signatures on the same message: an old, well-tested kind and a new, quantum-safe kind. Both must be valid. Why not only the new one?",
+   "options": [
+    {
+     "t": "Because the old kind also resists quantum computers when it's combined",
+     "why": "It doesn't. A big quantum computer would forge the old signature either way. Against that thief, only the new one is holding the door."
+    },
+    {
+     "t": "Because the new maths may hide a flaw, and then the old one still holds",
+     "why": "It's insurance against being wrong about either. A forger must break both, and nobody has to guess which will fail first. The price is bigger signatures. It works best when the two rest on *different* maths.",
+     "ok": true
+    },
+    {
+     "t": "Because two signatures take twice as long to guess as a single one",
+     "why": "Doubling the work is only one extra bit, almost nothing. The gain is that two *different* ideas are needed, not twice as much of one."
+    }
+   ]
   },
   {
    "t": "ask",
@@ -99,14 +104,15 @@
    "opts": {
     "scene": "twin",
     "line": "She asked to see my locks. \"Just a peek\", she said. I showed her the garden."
-   }
+   },
+   "deep": "One question is still open, and maths can't settle it. A new address protects nothing until its owner moves the coins there, and some owners never will. They're dead, or they've lost the key.\n\nFreeze those coins and you break the promise that nobody can touch your money. Leave them, and they may go to whoever breaks the lock first. About 1.7 million bitcoin sit in payments that show the key by design, and around 1.1 million are usually credited to Bitcoin's inventor, Satoshi Nakamoto. What would you do?"
   }
  ],
  "recap": [
-  "The quantum danger is to signatures, not to mining: Shor breaks public keys, Grover only halves a hash's exponent.",
+  "The quantum danger is to signatures, not to mining: Shor opens public keys, while Grover only speeds up a search that stays hopeless.",
   "Coins are exposed when their public key is visible for longer than the thief needs.",
-  "About 1.7 million bitcoin sit in very old payments that show the key. Reused and *bc1p* addresses add millions more.",
-  "The repair needs new addresses, new signatures, and every owner to move. In December 2026 it's still a draft."
+  "Two locks on one door hold as long as either does. With a door each, the weaker one decides, unless it has never been seen.",
+  "In December 2026 Bitcoin has rival drafts for a new address, and no date. When it comes, you'll have to move your own coins."
  ],
  "sources": [
   {
@@ -120,6 +126,16 @@
    "what": "The draft itself, with its limits spelled out"
   },
   {
+   "name": "Wuille: Waystone, a Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+   "what": "The first draft, with its reasons and the size of each signature"
+  },
+  {
+   "name": "O'Beirne: Hashstone",
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
+   "what": "The rival, and the case for keeping the old lock"
+  },
+  {
    "name": "Bitcoin Optech: Quantum resistance",
    "url": "https://bitcoinops.org/en/topics/quantum-resistance/",
    "what": "Follow the debate among developers"
@@ -130,17 +146,21 @@
    "what": "The new standards"
   },
   {
-   "name": "Bitcoin Magazine: Developers make post-quantum signatures top priority",
-   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-   "what": "The December pledge, and its deadline"
-  },
-  {
    "name": "shattered.io: Bitcoin quantum exposure falls",
    "url": "https://shattered.io/bitcoin-quantum-exposed-supply-drops-1-73m-btc-record-glassnode-dec-24/",
    "what": "How many coins show their key, late December 2026"
+  },
+  {
+   "name": "Bulkeley: Unmigrated coins, getting the data on the table",
+   "url": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834",
+   "what": "Who has moved, and how many coins may never move. The Binance and Upbit figures"
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-29",
+   "t": "A new puzzle: two locks on one door, or a door for each? Bitcoin's developers have been arguing about just that since two rival drafts came out in December."
+  },
   {
    "d": "2026-12-25",
    "t": "Fresh numbers: far fewer coins now show their key, and nine developers have set themselves a deadline for the repair."

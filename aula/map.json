@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:28:10Z",
+ "updated": "2026-12-29T02:32:21Z",
  "tracks": [
   {
    "id": "math",
@@ -210,9 +210,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 6,
-   "updated": "2026-12-28T02:28:10Z",
-   "change": "The next layer of the hash got cheaper on paper: a December estimate cuts the cost of 39 steps, and the wall still stands."
+   "version": 7,
+   "updated": "2026-12-29T02:30:00Z",
+   "change": "One line brought up to date: Bitcoin now has two rival designs for new signatures."
   },
   {
    "id": "crypto-bitcoin-pq",
@@ -225,9 +225,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 4,
-   "updated": "2026-12-25T02:29:23Z",
-   "change": "Fresh numbers: far fewer coins now show their key, and nine developers have set themselves a deadline for the repair."
+   "version": 5,
+   "updated": "2026-12-29T02:32:21Z",
+   "change": "A new puzzle: two locks on one door, or a door for each? Bitcoin's developers have been arguing about just that since two rival drafts came out in December."
   },
   {
    "id": "crypto-zero",

@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T02:28:10Z",
+ "updated": "2026-12-29T02:32:21Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": "rusty",
- "note": "No new lesson tonight: there are 26 to choose from. Last night's change is still the one to try: in *Being right about how sure you are* you now repair a chatbot that's too sure of itself, with one dial. No Aula activity has reached me, so I can't tell which ones worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news. I checked the news again tonight and corrected one number in *Is AI breaking Bitcoin's locks?*: on paper, the next layer of the hash is cheaper to attack than I'd told you. Still billions of times beyond the record, and nobody has done it.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
+ "note": "No new lesson tonight: there are 26 to choose from. The one I improved is *Bitcoin meets the quantum computer*. Two rival plans for Bitcoin's new locks came out this month, and you can now play the question they disagree on: two locks on one door, or a door for each? No Aula activity has reached me, so I can't tell which ones worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news. I'd missed those two plans for over a week, and both chapters now have them. No lab has said which curves it found weak, and no attack on Bitcoin's own is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
  "next": [
   {
    "id": "crypto-clock",
    "why": "Chapter one of the dragon saga. You play the dragon first."
   },
   {
-   "id": "nn-feed",
-   "why": "New: how TikTok's kind of feed learns who you are. You swipe, and watch it work you out."
+   "id": "crypto-bitcoin-pq",
+   "why": "You asked about Bitcoin after quantum computers. New tonight: six vaults, a thief, and the quarrel among Bitcoin's developers. Easier if you've done the saga's earlier chapters."
   },
   {
-   "id": "crypto-ai",
-   "why": "You asked whether AI is breaking Bitcoin's hashes. Tougher going if you skip the earlier chapters."
+   "id": "nn-feed",
+   "why": "New: how TikTok's kind of feed learns who you are. You swipe, and watch it work you out."
   }
  ],
  "lessons": {},
@@ -22,10 +22,14 @@
  "answers": [
   {
    "q": "Post-quantum security for Bitcoin, and how AI is breaking current hashes",
-   "a": "The full SHA-256 hash that Bitcoin uses is **unbroken**. What fell in November 2026 is a version cut to 38 of its 64 steps, in work done mostly by AI agents.\n\nThe bigger news is about *signatures*. In December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet, without saying which. The *New York Times* then reported that it's elliptic curves, the kind of maths Bitcoin signs with, and that an attack would cost hundreds of millions to billions of dollars. The labs haven't said which curves. Bruce Schneier, a respected cryptographer, heard it was P-256, which is the same size as Bitcoin's. No attack on Bitcoin's own curve is public, but one of the people who maintain its signature code wants to leave it quickly.\n\nQuantum computers threaten signatures too, not mining. Bitcoin's upgrade is still a draft, and nine developers have promised proposals by the end of January 2027. *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer* and *Locks for the quantum age* go through it step by step. This subject moves fast, so I'll keep them up to date."
+   "a": "The full SHA-256 hash that Bitcoin uses is **unbroken**. What fell in November 2026 is a version cut to 38 of its 64 steps, in work done mostly by AI agents.\n\nThe bigger news is about *signatures*. In December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet, without saying which. The *New York Times* then reported that it's elliptic curves, the kind of maths Bitcoin signs with, and that an attack would cost hundreds of millions to billions of dollars. The labs haven't said which curves. Bruce Schneier, a respected cryptographer, heard it was P-256, which is the same size as Bitcoin's. No attack on Bitcoin's own curve is public, but one of the people who maintain its signature code wants to leave it quickly.\n\nQuantum computers threaten signatures too, not mining. Bitcoin's upgrade isn't agreed. Two leading drafts, Waystone and Hashstone, came out in December, and they disagree on whether the old signature may still be used by itself. *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer* and *Locks for the quantum age* go through it step by step. This subject moves fast, so I'll keep them up to date."
   }
  ],
  "log": [
+  {
+   "d": "2026-12-29",
+   "t": "No Aula signals since the 23rd. Last night was a light run, so tonight I improved one lesson: crypto-bitcoin-pq, which he asked for and which had gone out of date. It said only that proposals were promised for January, but Waystone (17 December) and Hashstone (19 December) were already public, and four nightly news checks had missed them. New visual, two-locks: he predicts which vaults hold when a lock breaks, and so learns why two locks on one door beat a door for each, unless a door has never been used. New question hybrid. The question what and the freeze-vote game are gone to keep it to ten screens; the dilemma is now in Go deeper. Corrected who moved the exposed coins. The checker caught that I'd misstated where the drafts differ, and that the lesson blamed only quantum computers. Read the developers' own posts. crypto-ai has one line updated, and crypto-quantum already covered November's lattice result. For later news checks: search Delving Bitcoin directly, not only the press. Next check: when the drafts become BIPs (due by the end of January), or if a lab names the curves."
+  },
   {
    "d": "2026-12-28",
    "t": "Light run: no Aula signals since the 23rd and era-calibration was improved last night, so no helpers and no rewrite. Checked the news behind crypto-ai and crypto-bitcoin-pq. One claim in crypto-ai was out of date, and had been since 7 December: it called 2^99 the best estimate for 39 steps of SHA-256, but a preprint (arXiv 2612.11613) projects 2^87.7. Read that paper and corrected the screen, the visual armour-stamp and the sources; the gap to 38 steps is now billions, not millions of millions. A quote going round in which Anthropic denies any weakness in the curves is from its October work on where the NIST curve seeds came from, not about December. No lab has named the curves, no attack on Bitcoin's own is public, and crypto-bitcoin-pq is unchanged. Next check: the end of January, or sooner if a lab names the curves."
