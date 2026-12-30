@@ -121,3 +121,12 @@ riesgos). No son recomendaciones de compra o venta.
 - **Novo:** WeightWatchers ofrecerá Glemway ([Yahoo Finance](https://finance.yahoo.com/healthcare/articles/weight-watchers-expands-clinical-offerings-130000508.html); solo extracto). Nadie lo señala como causa de la subida.
 - **Petróleo (OXY, YPF, IAG):** Irán rechaza hablar directamente con EE. UU. ([Guardian](https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks); lo abrió el reportero). El Brent de febrero cerró a 90,15 $ y rondaba 91 el martes de madrugada.
 - **Euríbor:** media provisional de diciembre, 3,331 % a día 28 ([Euribor.com.es](https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/)).
+
+## 30 dic 2026 · editor
+
+- **Cierres del martes 29-dic (Yahoo):** BYD en EE. UU. 7,27 $ +3,1 %; YPF 38,08 $ +0,9 %; OXY 53,34 $ +0,5 %; DPZ 382,02 $ +0,4 %; SpaceX 154,50 $ 0,0 %; AMZN 273,99 $ 0,0 %; KO 94,70 $ −0,2 %; KSPI 88,88 $ −0,4 %; MSFT 461,84 $ −0,4 %; Novo 40,31 $ −0,6 %; HHH 73,44 $ −0,8 %; MSTR 62,61 $ −1,6 %; GOOGL 285,55 $ −1,6 %; UBER 58,86 $ −3,3 %.
+- **BYD:** 58,45 HKD en Hong Kong a las 04:30 del miércoles, +4,9 %, en la primera sesión tras la ayuda de China a la compra directa de eléctricos en 2027 ([CnEVPost](https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/); lo abrió el radar). No hemos visto a nadie que confirme la causa.
+- **Uber:** Kingdom Holding vendió 2.070 M$ en acciones de una docena de empresas, entre ellas Uber, del 18 de noviembre al 28 de diciembre; no dice cuántas de cada una ([Europa Press](https://www.europapress.es/economia/noticia-saudi-kingdom-holding-vende-casi-2000-millones-acciones-telefonica-uber-meta-otras-nueve-firmas-20261229134855.html); lo abrió el reportero).
+- **Brent:** Yahoo ya sigue el contrato de marzo: 87,99 $ el lunes y 87,18 $ el martes. No es comparable con los 90,15 $ del contrato de febrero.
+- **Bitcoin:** los fondos de EE. UU. pierden 7.400 M$ en 2026, tras captar 57.000 M$ en los dos años anteriores ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/bitcoin-drives-crypto-market-rebound-173200753.html); lo abrió el reportero).
+- **Tubos Reunidos (solo titular):** la plantilla de Trapagaran apoya la oferta de Welspun, según El Correo del 28 de diciembre.

@@ -146,3 +146,8 @@ Dos caminos posibles:
 
 - **Cuba:** EE. UU. bombardeó el lunes una instalación militar y un astillero en el puerto de La Habana; Cuba rompe relaciones con Washington y dice que no negocia bajo amenaza. Trump avisa de que puede «ir hasta el final» ([Guardian](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike)), aunque antes dijo al WSJ que no esperaba más ataques ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba)). Mientras no se aclare, no contaría con contratar allí.
 - **España allí:** la embajada y el consulado prevén reabrir al público hoy, 29 de diciembre ([Europa Press](https://www.europapress.es/nacional/noticia-embajada-consulado-espana-habana-reanudan-martes-servicios-atencion-publico-20261228221836.html)).
+
+## 30 dic 2026 · editor
+
+- **Cuba:** Trump dice que Rubio habla con La Habana «cada hora» y que va muy bien; Rubio no aclara con quién ni en qué condiciones ([CBS](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/)). A las 04:45 no habíamos visto noticia de un segundo ataque. Sigue sin poder contarse con contratar allí.
+- **Calendario:** la investidura es el 12 y 13 de enero ([Europa Press](https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html); lo abrió el reportero). Las normas de inmigración dependen de un programa PP–Vox que aún no existe.

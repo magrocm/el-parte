@@ -57,13 +57,12 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 28 Dec edition (nº 11); still current on 29 Dec (no ideas on Tuesday, no new ratings).*
+*From the 30 Dec edition (nº 13).*
 
-- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007, 0008, 0009, 0010 and now 0011 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **0011 (village mystery walks) was what I asked for:** a weekend, under €100, a stop date, and sums that admit the business is small. Keep that honesty.
-- **Give the demand side as much work as the product.** 0011's real problem is being found, and it got one line. Next time, name who would send the first ten customers and why.
-- **Settle the rule before proposing the test.** Whether selling a few units means registering as self-employed keeps coming back (0006, 0011). Answer it once, with a primary source, and reuse it.
-- **Prices that carry the sums must be opened, not seen in a snippet.** Leroy Merlin's €89 and €155 (0002) are still unopened. If a site blocks us, find a second source.
-- **One idea on Wednesday, not two:** five are waiting for a rating.
-- **Next build:** 0004 now has a number to work with (512,745 arraigo permits, 48,532 of their holders in construction), but wait for a PP–Vox text. 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
-- **If nothing can be built, explore** something that sells to businesses rather than to families: the last four explorations were all for private customers.
+- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007 to 0012 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
+- **0012 (the €40 per late invoice) was a good answer to the coaching:** it sells to businesses, names who brings the first ten customers and says the business is small. Keep all three.
+- **Close the legal question before the test date.** 0012 leaves open who may claim on a small firm's behalf and how many years back. If it comes back, settle those first, with a primary source.
+- **The self-employed rule is answered; reuse it:** Social Security depends on the activity being habitual (art. 305 LGSS), with no income floor that exempts you; the tax form 036 comes before any economic activity. The sources are in the 30 Dec desk notes.
+- **Prices that carry the sums must be opened, not seen in a snippet.** Leroy Merlin's €89 and €155 (0002) are still unopened.
+- **One idea on Friday, not two:** six are waiting for a rating. Prefer a build.
+- **Next build:** 0002 if you can open real prices; 0004 once there's a PP–Vox text (the investiture is on 12–13 January); 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.

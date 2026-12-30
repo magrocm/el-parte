@@ -34,6 +34,11 @@
    "id": "escapadas",
    "title": "Juegos y escapadas",
    "status": "activa"
+  },
+  {
+   "id": "cobros",
+   "title": "Cobros de pymes",
+   "status": "activa"
   }
  ],
  "ideas": [
@@ -786,6 +791,54 @@
     {
      "name": "BOCM: Ley 8/2026, reforma de la Ley de Turismo",
      "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/11/10/BOCM-20261110-1.PDF"
+    }
+   ]
+  },
+  {
+   "id": "idea-0012",
+   "title": "Cobrar los 40 € por factura que la Administración debe a las pymes cuando paga tarde",
+   "pitch": "Una IA cruza facturas y extractos de una pyme, encuentra las que la Administración pagó fuera de plazo y prepara la reclamación de los 40 € por factura más intereses, a comisión del 20 %. Los clientes llegan a través de su gestoría.",
+   "line": "cobros",
+   "mode": "explore",
+   "parent": null,
+   "status": "nueva",
+   "rating": null,
+   "first_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "log": [
+    {
+     "d": "2026-12-30",
+     "t": "Primera exploración (2026-12-30-ideas-1), la primera que vende a empresas. El 94 % de los proveedores no reclama la indemnización (encuesta de la PMcM en Law&Trends, morosos en general). Hipótesis: 100 facturas de 300 € cobradas 10 días tarde dan 4.085 €; con un 20 % y la cuarta parte para la gestoría quedan 613 € por cliente. Prueba: del 11 al 29 de enero, 0 €, dos gestorías y tres clientes cada una. Parar si llega tarde menos de una de cada cinco facturas. Sin resolver: autorización para reclamar, prescripción y si en Madrid los 40 € van por factura. Riesgo: miedo a molestar al cliente público."
+    }
+   ],
+   "sources": [
+    {
+     "name": "BOE: Ley 3/2004 de morosidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830"
+    },
+    {
+     "name": "Poder Judicial: 40 € por cada factura",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-fija-que-el-deudor-moroso-debe-abonar-40-euros-por-cada-factura-pagada-fuera-de-plazo"
+    },
+    {
+     "name": "BOE: interés de demora, 10,40 %",
+     "url": "https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf"
+    },
+    {
+     "name": "Law&Trends: la encuesta",
+     "url": "https://www.lawandtrends.com/noticias/empresa/grandes-empresas-y-administraciones-pagan-fuera-del-plazo-legal-sus-facturas-y-asfixian-a-las-pymes-1.html"
+    },
+    {
+     "name": "Hacienda: plazos de pago, octubre",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20262212-NP-PMP-OCTUBRE.aspx"
+    },
+    {
+     "name": "Copilot Gestoría: cómo se reclama",
+     "url": "https://copilotgestoria.com/blog/cliente-cobra-administracion-70-dias-reclamar-intereses-demora-gestorias-2026"
+    },
+    {
+     "name": "BOE: Ley General de la Seguridad Social, art. 305",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
     }
    ]
   }

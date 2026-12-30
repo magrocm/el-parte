@@ -1,6 +1,6 @@
 # Lo que el editor sabe de ti
 
-*Actualizado: 29 dic 2026 · edición nº 12 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
+*Actualizado: 30 dic 2026 · edición nº 13 · tres mañanas de lectura con reacciones (13 por la noche, 14 y 15 de 8:00 a 8:45)*
 
 Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toque:
 
@@ -15,6 +15,6 @@ Tres sesiones ya dibujan algo, aunque sigo sin sacar conclusiones de un solo toq
 
 **Tus señales.** No me ha llegado ninguna desde el 23 de diciembre a las 15:24, y eso no me dice si lees o no. Todo lo que sé de tus gustos sigue siendo del 13 al 15.
 
-**Lo que he cambiado:** la nº 12 abre con Cuba, porque el ataque llegó con la edición de ayer ya cerrada. Son 8 noticias, dos de ellas sobre gastos de casa (la luz y el euríbor), sin suponer qué tarifa, hipoteca o alquiler tienes. China y tu cartera van en una sola pieza. Los martes no hay ideas.
+**Lo que he cambiado:** la nº 13 abre con la fecha de la investidura, porque la política española es lo que más te ha gustado siempre. Son 8 noticias y 1 idea. Quito tu año en euros, que ya te conté el 26, y otra pieza sobre IA y empleo joven, muy parecida a la del 23. La idea es la primera que vende a empresas y no a familias.
 
-**Lo que voy a mirar:** si las piezas prácticas (la luz, la hipoteca, los impuestos) te sirven más que una noticia, y si la ciencia ligada a algo que tienes, como Novo, te interesa. Siguen sin valorar cinco ideas: CAE (0007), microtrasteros (0008), prado para perros (0009), herencia de criptos (0010) y juegos de pistas en pueblos (0011). Si algo está mal, dímelo en el Buzón.
+**Lo que voy a mirar:** si las piezas que te piden hacer algo (actualizar una app, mirar una factura) te sirven más que una noticia, y si te atraen las ideas que venden a empresas. Siguen sin valorar seis ideas: CAE (0007), microtrasteros (0008), prado para perros (0009), herencia de criptos (0010), juegos de pistas en pueblos (0011) y cobrar los 40 € por factura (0012). Si algo está mal, dímelo en el Buzón.

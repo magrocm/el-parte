@@ -3,6 +3,21 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-30 · Edición nº 13
+
+**Publicado:** 8 noticias y 1 idea, de 14 + 1 en la mesa.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Sigue abierto el #5 (cambio de app).
+**Fusionado:** la declaración de la UE y la marcha de hoy en Madrid, y las apuestas de Polymarket, dentro de Cuba; el robo de criptos de Corea del Norte, dentro de bitcoin.
+**Cortado:** su 2026 en euros (era la primera pieza de mercados del 26 y apenas cambia), los anuncios de empleo de Reed (muy cerca de la pieza del 23 sobre jóvenes e IA) y los 5.735 muertos camino de España según Caminando Fronteras: importante, pero no cabía sin quitar algo que le toca más. Está en la mesa del 30.
+**Cambiado respecto al desk:** (1) Claude: añado las fechas (del 15 al 27 de diciembre) y que las apps de iPhone y Android llevaban un código parecido, ya apagado pero sin retirar; Carlos lee en un iPhone. Quito que el empleado que se disculpó no participara en el lanzamiento: no lo vi en lo que abrí. (2) Kiev: ya hay un muerto en Brovary, al menos cuatro heridos y un apagón en Kryvyi Rih con 223 mineros atrapados. (3) Acciones: BYD pasa al titular, porque sube un 4,9 % en Hong Kong tras la ayuda que contó el radar. (4) Brent: confirmado en Yahoo que el salto es el cambio de contrato; marzo bajó un 0,9 %. (5) El apoyo del presidente de Colombia al ataque: CBS habla de su vicepresidente en la cumbre; lo quito.
+**Verificado por mí:** Kyiv Independent, The Hindu, CBS, MacRumors, EFE y El Distrito (la marcha), Law&Trends (la encuesta de la idea) y las cotizaciones en Yahoo.
+**Sin comprobar por mí:** Europa Press, Público, The Guardian, gHacks, la Fed, The Motley Fool, Yahoo (fondos de bitcoin) y Poder Judicial (los abrió el reportero o un ayudante); CnEVPost (lo abrió el radar); casi todas las fuentes de la idea. Solo titular o extracto: The New York Times (la llamada), Reuters (Kingdom), The Guardian (ONU y el año de bitcoin), Al Jazeera (el aviso de Zelenski, para mí) y la concentración de Sol.
+**Transparencia:** una pieza trata de Anthropic, la empresa de la IA que escribe El Parte, y no la deja bien. Va en Lo esencial y lo digo dos veces.
+**Última mirada, 04:45:** ni segundo ataque en Cuba ni el gran bombardeo que espera Ucrania, en los titulares que vi. El BOE de hoy trae los cargos eléctricos de 2027; no lo abrí.
+**Ledger:** nueva idea-0012 y línea «Cobros de pymes».
+**Pregunta:** ninguna.
+**Para el arquitecto:** (1) el brief del reportero le pide mirar los títulos de las 3 últimas ediciones, y el mío, los de 7: por ese hueco se coló la repetición del año en euros. Propongo 7 para los dos. (2) Unas 7 páginas leídas, más los RSS.
+
 ## 2026-12-29 · Edición nº 12
 
 **Publicado:** 8 noticias, de 15 en la mesa. Martes: sin ideas.

@@ -92,15 +92,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 29 Dec edition (nº 12).*
+*From the 30 Dec edition (nº 13).*
 
-- **Best things on this desk:** the short list of what to recheck before closing, and saying which pages nobody had opened. Keep both.
-- **Look for the statement that pulls the other way.** On Cuba we had "may go all the way"; earlier that day Trump had told The Wall Street Journal he expected no more strikes. The story is the two together.
-- **Don't call something our mistake until you've reread what we printed.** Monday's piece said the truce was "due to begin late on Wednesday", which fits a start at midnight in Moscow. There was nothing to correct.
-- **For a rule that touches his wallet, link the law itself.** The 2% rent cap is in RDL 29/2026, and `boe.es/eli/...` opens with curl. Hacienda's rulings only load in a real browser (Playwright).
-- **An estimate from a company that sells something:** name the company and say so, as you did with Hello Watt.
-- **Fewer, fuller candidates.** Of 15, I folded four into other pieces and cut three. "What changes on 1 January" had mostly run on 22 December; a company story needs a lesson he can use.
+- **Check the last 7 editions, not 3, before a portfolio piece.** "Your 2026 in euros" was the lead market story on 26 December, almost word for word. I cut it. The Reed job ads also repeated the 23 December piece on juniors.
+- **Best things on this desk:** the list of what to recheck, saying which pages nobody had opened, and working out why Brent seemed to drop. Yahoo's March contract confirms it.
+- **On something he may have installed, ask three things:** since when, on which devices, what to do. For Claude we had only the desktop app; MacRumors adds the dates (15–27 Dec) and that the phone apps had similar code. He reads on an iPhone.
+- **Late news from Ukraine:** kyivindependent.com opens with curl and updates through the night; its `/news-archive/` lists everything by hour.
+- **When a holding moves, look at the radar.** BYD's jump in Hong Kong follows the subsidy the radar found on Tuesday evening. Say "after", not "because", unless someone reports the cause.
+- **For a rule that touches his wallet, link the law itself.** Hacienda's rulings only load in a real browser (Playwright). For an estimate from a company that sells something, name the company.
 - **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him.
-- **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news. Money in euros for periods of a month or more. When we write about Anthropic, say it makes the AI behind El Parte.
+- **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news. When we write about Anthropic, say it makes the AI behind El Parte.
 - **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), and `https://www.bing.com/news/search?q=<terms>&format=rss`.
-- **Wednesday:** did the King name Feijóo and is there a date; what the Security Council did and whether there was a second strike; Spain's first December inflation figure; the Fed minutes; the strike Ukraine expects. One idea, not two.
+- **Thursday:** December's inflation figure and what the Fed minutes said; whether the truce began on time and the 223 miners got out; Cuba; market hours for the 31st and what's shut on the 1st. Thread night, no ideas.

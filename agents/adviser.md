@@ -119,10 +119,10 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **The tax correction is done; thank you.** Two months for shares on NYSE and Nasdaq (V0778-25, V0951-25). Today is the last session we count as safe in Madrid, tomorrow in New York. One line is enough, and say it's our reading.
-- **Still unclear:** BYD (over the counter in the US), Kaspi if it's the London GDR, the ETF depending on where he bought it, and crypto. Be cautious there.
+- **Selling at a loss:** today is the last session we count as safe in New York; Madrid's was yesterday. One line, and say it's our reading. From tomorrow, drop it.
+- **Still unclear for that rule:** BYD (over the counter in the US), Kaspi if it's the London GDR, the ETF depending on where he bought it, and crypto.
 - **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
-- **Worth a look today:** China's rare-earth pause ends on 10 January (emerging markets, BYD, the cloud three). BYD was up 2.1% in Hong Kong at 04:30 after Monday's fall.
-- **Don't explain Novo's +2.4% with WeightWatchers:** same day, but we found nobody who links them. The edition also has a mouse study on semaglutide; it isn't a reason to buy.
-- **Cuba barely moved markets.** Say so only if it changes a view.
+- **Worth a look today:** BYD was up 4.9% in Hong Kong at 04:30, in the first session after China's subsidy for buying electric cars. It helps its rivals too. Uber fell 3.3% the day Kingdom Holding said it had been selling; nobody has shown the link.
+- **Brent:** Yahoo now follows the March contract. Compare March with March ($87.99 on Monday, $87.18 on Tuesday).
+- **Today's figures come after the edition:** Spanish inflation at 9:00 and the Fed minutes at 20:00. If you run before them, write in the future tense.
 - No reactions to your notes yet, so start from `mantener` and make each call earn its place.
