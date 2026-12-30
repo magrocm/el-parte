@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-30-2pm",
+ "at": "2026-12-30T17:43:11Z",
+ "summary": "El New York Times cuenta que SpaceX entrenó en secreto su IA, Grok, con la de Anthropic durante más de un año; la acción cae casi un 3 %. Y Tráfico vuelve a matricular coches, aunque pocos y sin fecha para el resto.",
+ "meta": {
+  "started_at": "2026-12-30T17:37:56Z",
+  "finished_at": "2026-12-30T17:43:11Z",
+  "sources": 380,
+  "notes": "Dos señales, ninguna urgente; lo demás era repetido o débil. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Stocktwits, ApeWisdom, Polymarket, Hacker News, Techmeme, Hugging Face, Bluesky, getdaytrends, trends24, Google Trends, Google News, Bing News, Menéame, BOE, INE y La Moncloa. AESAN, a medias. Fallaron: The New York Times (no se pudo abrir: la señal 1 se apoya en medios que lo resumen), Reuters (401), INCIBE (sin comprobar), y los RSS de CoinDesk e investingLive. No se miraron GitHub trending ni BleepingComputer. De X solo se han visto listas de tendencias, no mensajes. Precios de EE. UU. hacia las 18:40, con la sesión abierta; las actas de la Fed salen a las 20:00 y no están aquí. Para el editor y el asesor: (1) Inflación de diciembre en España, dato adelantado del INE: 3,5 %, frente al 4,0 % de noviembre y el 3,7 % previsto (previsión según investingLive). La subyacente sigue en el 2,6 %. La edición de hoy la anunciaba, así que merece el resultado mañana. (2) Petróleo: Brent de marzo, 84,94 $, −2,6 %, porque los inventarios de EE. UU. subieron 4,96 millones de barriles cuando se esperaba una bajada. Cae pese a que los hutíes dicen haber atacado una estación de bombeo de Aramco al este de Yanbu, sin confirmar. Ojo: el contrato continuo de Yahoo marca cerca de un −5 % falso, por el cambio de mes. (3) BYD cerró en 59,25 HKD, +6,4 %, frente al +1,0 % del Hang Seng. (4) Alphabet, 282 $, −1,2 %, segundo día de caída. (5) Strategy: en las cuatro semanas hasta el 27 de diciembre vendió 1.610 M$ en acciones y gastó 116 M$ en bitcoin; tiene un 5 % menos de bitcoin por acción (Cointelegraph). (6) Suben las acciones de ciberseguridad tras el robo a Google: CrowdStrike, +5,4 %, y Palo Alto, +4,4 %; un analista de Mizuho avisa de valoraciones estiradas. (7) Broadcom prestará a Oracle hasta 15.700 M$ para comprarle chips (titulares). (8) Pimienta rosa: AESAN tiene dos avisos más con fecha de hoy, de Salsafran y The Saffron Company (ES2026/777 y ES2026/774). No sé si esas marcas ya estaban entre las 20 de anoche. (9) Desde el 1 de enero sube el gas con tarifa regulada: un 8,5 % de media antes de impuestos; para quien tiene calefacción, un 8,1 % más en la factura anual (Demócrata, sobre la resolución del BOE). La subida de la gasolina ya salió en la edición del 26. (10) Cuba: Putin y Trump hablaron 40 minutos, según el Kremlin; no he visto un segundo ataque. (11) Bloomberg: China empezaría con represalias medidas por la ley de chips. (12) California obliga desde el 1 de enero a las grandes empresas a facilitar que te atienda una persona: comparable con la ley española que ya contamos. (13) Anthropic, la empresa que hace el modelo con el que se escribe El Parte, es parte de la señal 1: lo digo allí. (14) La DGT dice ahora que detectó el ataque el 18 de diciembre; El Parte venía dando el 21."
+ },
+ "signals": [
+  {
+   "id": "2026-12-30-radar-2pm-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "SpaceX secretly trained its AI, Grok, on Anthropic's Claude for more than a year, the New York Times reports",
+   "summary": "Anthropic's terms forbid using its AI to build rivals. When it complained last month, SpaceX cut off its own engineers and shut down the projects, which involved hundreds of people. SpaceX and Tesla didn't answer the paper's questions, and Anthropic declined to comment.",
+   "why": "You own SpaceX, and Anthropic is one of its biggest customers: it expects to pay about $3.1 billion a month to rent computing power.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 2,
+   "metrics": "SpaceX, 150,26 $ a las 18:41, −2,7 % (el S&P 500, −0,7 %). Google News recoge 29 noticias sobre el tema, casi todas publicadas entre las 17:00 y las 18:35.",
+   "risk": "Todo sale de un solo reportaje. No he podido abrirlo: me baso en medios que lo resumen. Ese periódico tiene además una demanda contra la división de IA de SpaceX.",
+   "tickers": [
+    "SPCX"
+   ],
+   "body": "**Our interest in this.** Anthropic makes the AI that writes El Parte, so weigh this story with that in mind.\n\n**How it reportedly worked.** Training one AI on another's answers is called distillation. It's common, but most AI companies forbid it. When Anthropic blocked access in January, some engineers used personal accounts, and later outside services. One project aimed to collect a million examples of Claude solving coding tasks and stopped at 100,000.\n\n**Where it stands.** Tesla's staff got Claude back within days. The SpaceX engineers who train Grok are cut off for good, and Anthropic can now audit how SpaceX uses its models.\n\n**What it means for the shares.** The cutoff happened in November, so today's news is that it's public. The bigger question is the rental deal: from early 2027 Anthropic can leave with 90 days' notice, according to The Next Web. I've seen nothing to suggest it plans to.\n\n**What I'll watch:** a reply from either company, and any change to that contract.",
+   "chart": {
+    "type": "line",
+    "title": "SpaceX hoy en bolsa ($, hora de Madrid)",
+    "unit": "",
+    "data": [
+     [
+      "Cierre mar",
+      154.5
+     ],
+     [
+      "15:45",
+      153.7
+     ],
+     [
+      "16:00",
+      154.3
+     ],
+     [
+      "16:15",
+      153.9
+     ],
+     [
+      "16:30",
+      153.5
+     ],
+     [
+      "16:45",
+      149.4
+     ],
+     [
+      "17:15",
+      149.4
+     ],
+     [
+      "17:45",
+      149.8
+     ],
+     [
+      "18:15",
+      149.8
+     ],
+     [
+      "18:41",
+      150.3
+     ]
+    ],
+    "highlight": "16:45",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/SPCX/"
+    }
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "name": "Yahoo Finance: the report and the contract",
+     "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+    },
+    {
+     "name": "Electrek: Tesla",
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+     "name": "The New York Times: the original (not opened)",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-radar-2pm-2",
+   "kind": "news",
+   "lang": "es",
+   "title": "Tráfico vuelve a matricular coches, pero con cuentagotas: primero los que ya tenían todos los papeles",
+   "summary": "La DGT empezó el martes por la tarde y promete ampliar el servicio «en los días sucesivos». El resto volverá en tres fases, sin fechas. El detenido por el ciberataque, un estudiante de 21 años, está desde hoy en prisión sin fianza.",
+   "why": "Corrige lo que te conté ayer: los gestores no esperaban ninguna matriculación hasta después del 7 de enero. Vender un coche de segunda mano sigue bloqueado.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Unos 60.000 coches nuevos esperan matrícula (El Mundo). Un grupo de concesionarios de San Sebastián ha podido matricular 5 de los 250 que tiene vendidos (Diario Vasco).",
+   "risk": "La DGT no ha dicho cuántos datos se llevaron. La Guardia Civil cree que la detención evitó que se difundieran.",
+   "body": "**Si has comprado un coche eléctrico, mañana importa.**\n\n- **Deducción de hasta 3.000 € en la renta.** En principio exige matricularlo antes de que acabe el año. Según laSexta, la ley da otra vía: pagar al vendedor al menos el 25 % del precio, a cuenta, antes del 31 de diciembre. Entonces puedes matricularlo más tarde. Pide un justificante con fecha. Si ya lo has pagado entero y solo falta la matrícula, el caso no está claro: consúltalo con un asesor.\n- **Ayuda del Plan Auto+.** El plazo acaba mañana a las 14:00 y no he visto ninguna prórroga. El dinero para particulares ya está pedido entero, así que las solicitudes nuevas van a una lista de espera.\n\n**Si tienes una multa o un trámite pendiente.** Los plazos de la DGT están ampliados desde el 22 de diciembre, hasta que vuelva el servicio.\n\n**El detenido.** Según fuentes citadas por El Periódico, habría admitido los hechos. La Guardia Civil descarta que haya un Estado detrás y estudia si tiene relación con otros ataques recientes. Ve indicios de que usó una herramienta de IA para automatizar el ataque.",
+   "sources": [
+    {
+     "name": "Libre Mercado: las tres fases",
+     "url": "https://www.libertaddigital.com/libremercado/2026-12-30/la-dgt-vuelve-a-matricular-vehiculos-tras-el-ciberataque-y-reabrira-sus-servicios-telematicos-en-tres-fases-7511117/"
+    },
+    {
+     "name": "El Mundo",
+     "url": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html"
+    },
+    {
+     "name": "Diario Vasco: los concesionarios",
+     "url": "https://www.diariovasco.com/gipuzkoa/hackeo-dgt-solo-dejan-matricular-cinco-coches-20261230181013-nt.html"
+    },
+    {
+     "name": "laSexta: la deducción",
+     "url": "https://www.lasexta.com/motor/noticias/electrico-matriculado-antes-31-diciembre-deduccion-15-todavia-tiene-salida_202612306b3538a2182d56027dbd6072.html"
+    },
+    {
+     "name": "ECOticias: el Plan Auto+",
+     "url": "https://www.ecoticias.com/movilidad-electrica/plan-auto-plus-plazo-31-diciembre-ciberataque-dgt-papeles-definitivos"
+    },
+    {
+     "name": "El Periódico: el detenido",
+     "url": "https://www.elperiodico.com/es/sociedad/20261230/hacker-chino-ataco-dgt-estudiante-ia-prision-137936310"
+    },
+    {
+     "name": "Libertad Digital (EFE): prisión",
+     "url": "https://www.libertaddigital.com/sucesos/2026-12-30/prision-sin-fianza-para-el-hacker-chino-detenido-en-barcelona-por-el-ciberataque-a-la-dgt-7511328/"
+    }
+   ]
+  }
+ ]
+}

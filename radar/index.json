@@ -1,6 +1,11 @@
 {
  "scans": [
   {
+   "id": "2026-12-30-2pm",
+   "at": "2026-12-30T17:43:11Z",
+   "summary": "El New York Times cuenta que SpaceX entrenó en secreto su IA, Grok, con la de Anthropic durante más de un año; la acción cae casi un 3 %. Y Tráfico vuelve a matricular coches, aunque pocos y sin fecha para el resto."
+  },
+  {
    "id": "2026-12-30-1am",
    "at": "2026-12-30T05:58:23Z",
    "summary": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT; aún no se sabe qué datos se llevó, y los trámites siguen parados. Alguien anónimo publica, con ayuda de la IA, lo que dice ser un avance matemático enorme: de momento nadie le ha encontrado fallos. Y las acciones chinas de IA pura pierden una cuarta parte en tres sesiones."
