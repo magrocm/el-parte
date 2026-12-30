@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T02:32:21Z",
+ "updated": "2026-12-30T02:28:24Z",
  "signals_until": "2026-12-23T14:25:00Z",
  "level": "rusty",
- "note": "No new lesson tonight: there are 26 to choose from. The one I improved is *Bitcoin meets the quantum computer*. Two rival plans for Bitcoin's new locks came out this month, and you can now play the question they disagree on: two locks on one door, or a door for each? No Aula activity has reached me, so I can't tell which ones worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news. I'd missed those two plans for over a week, and both chapters now have them. No lab has said which curves it found weak, and no attack on Bitcoin's own is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
+ "note": "Nothing new tonight: there are 26 lessons to choose from. The latest one I improved, on the 29th, is *Bitcoin meets the quantum computer*. Two rival plans for Bitcoin's new locks came out this month, and you can now play the question they disagree on: two locks on one door, or a door for each? No Aula activity has reached me, so I can't tell which ones worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nTwo of the dragon's chapters follow the news. I'd missed those two plans for over a week, and both chapters now have them. No lab has said which curves it found weak, and no attack on Bitcoin's own is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
  "next": [
   {
    "id": "crypto-clock",
@@ -10,7 +10,7 @@
   },
   {
    "id": "crypto-bitcoin-pq",
-   "why": "You asked about Bitcoin after quantum computers. New tonight: six vaults, a thief, and the quarrel among Bitcoin's developers. Easier if you've done the saga's earlier chapters."
+   "why": "You asked about Bitcoin after quantum computers. New this week: six vaults, a thief, and the quarrel among Bitcoin's developers. Easier if you've done the saga's earlier chapters."
   },
   {
    "id": "nn-feed",
@@ -26,6 +26,10 @@
   }
  ],
  "log": [
+  {
+   "d": "2026-12-30",
+   "t": "Light run: no Aula signals since the 23rd and crypto-bitcoin-pq was improved last night, so no helpers and no rewrite. No lesson changed. Checked the news behind crypto-ai and crypto-bitcoin-pq, this time with the latest posts on Delving Bitcoin itself. Waystone and Hashstone still disagree about a door with only the old lock; a one-year delay for it was floated on the 29th, but it's one person's idea. Neither has a start date. Anthropic published a large set of cryptography notes on 22 December; by press accounts, none presents an attack on elliptic curves or says whether Bitcoin's is affected (I didn't read the notes themselves). No lab has named the curves, and I found no real pair at 39 steps of SHA-256. Next check: when the drafts become BIPs (due by the end of January), or if a lab names the curves."
+  },
   {
    "d": "2026-12-29",
    "t": "No Aula signals since the 23rd. Last night was a light run, so tonight I improved one lesson: crypto-bitcoin-pq, which he asked for and which had gone out of date. It said only that proposals were promised for January, but Waystone (17 December) and Hashstone (19 December) were already public, and four nightly news checks had missed them. New visual, two-locks: he predicts which vaults hold when a lock breaks, and so learns why two locks on one door beat a door for each, unless a door has never been used. New question hybrid. The question what and the freeze-vote game are gone to keep it to ten screens; the dilemma is now in Go deeper. Corrected who moved the exposed coins. The checker caught that I'd misstated where the drafts differ, and that the lesson blamed only quantum computers. Read the developers' own posts. crypto-ai has one line updated, and crypto-quantum already covered November's lattice result. For later news checks: search Delving Bitcoin directly, not only the press. Next check: when the drafts become BIPs (due by the end of January), or if a lab names the curves."
