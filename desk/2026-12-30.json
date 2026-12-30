@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-30",
+ "meta": {
+  "started_at": "2026-12-30T01:21:03Z",
+  "finished_at": "2026-12-30T01:27:36Z",
+  "subagents": 5,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mesa de ideas",
+    "model": "opus",
+    "candidates": 1
+   }
+  ],
+  "sources": 45,
+  "notes": "Miércoles: cuatro ayudantes Sonnet y la mesa de ideas (Opus) con una sola idea, porque hay cinco sin valorar. Trajeron 20 noticias y una idea; dejo 14 noticias y la idea. Páginas pedidas según ellos: España 10, Mercados 10, Mundo 10, IA 11 e ideas 13: 54 en total, con varias bloqueadas. Yo abrí 20, el doble de las 10 previstas, y once repetían las de los ayudantes para comprobar. «sources» es aproximado: páginas distintas que dieron texto. Dos piezas (Kiev y Corea del Norte) y la de tu año en euros salieron de mi repaso, no de los ayudantes."
+ },
+ "notes_for_editor": "- **Señales y buzón:** nada nuevo desde el 23 dic a las 15:25.\n- **Si solo caben 9:** mundo-1, espana-1, ia-1, mercados-1, mercados-2, mundo-2, mercados-3, ia-3 e ideas-1. espana-2 cabe dentro de mundo-1 o espana-1; mercados-4, dentro de mercados-1.\n- **Antes de cerrar, mira otra vez:** (1) Kiev: a las 02:25 solo había cuatro explosiones y dos impactos, sin víctimas confirmadas; (2) si La Habana confirma o niega los contactos; su negación es del lunes, anterior a lo que dijo Trump el martes por la noche; (3) el IPC sale a las 9:00, después de la edición, y las actas a las 20:00: escribe en futuro; (4) el BOE del 30, que a las 02:30 no estaba.\n- **Abiertas por mí:** CBS, The Guardian (Anthropic, Reed, corazón), gHacks, Público, Europa Press (Feijóo, Kingdom, Corea del Norte, petróleo, Crédito y Caución), Diario de Sevilla, El Correo, Fed, The Motley Fool, Yahoo (bitcoin), Al Jazeera (Zelenski), The Hindu, TRT y Poder Judicial.\n- **Abiertas solo por un ayudante:** The Guardian (demócratas y Polymarket), PRNoticias y casi todas las de la idea.\n- **Solo titular o extracto, sin abrir por nadie:** The New York Times (la llamada; la advertencia de Rubio sale de su entradilla), The Guardian (ONU y el año de bitcoin), Europa Press (fechas del 12 y 13), EFE, El Distrito (hora y recorrido) y ABC en espana-2, Al Jazeera en espana-3, Reuters en mercados-4 y dxtadaptado (hora del IPC).\n- **mundo-1:** las conversaciones son palabra de Trump. No encontramos un segundo ataque a las 02:25, y eso no prueba que no lo haya. Un titular suelto decía que Cuba «sopesa» responder; no lo he comprobado y no está puesto.\n- **mundo-2:** la tregua empieza a las 21:01 GMT, 22:01 en Madrid. No hay nada que corregir de lo publicado.\n- **espana-1:** el 33 % es una forma de hablar de Abascal (tres opciones iguales), no un cálculo.\n- **espana-3:** la dirección web de El País dice 5.375; el resto, 5.735. Uso la segunda, leída en el texto. «Dos de cada tres» es cálculo mío (3.893 de 5.735). En el gráfico las tres rutas no suman el total: faltan Ceuta (145) y otras.\n- **mercados-1:** cálculo mío con cierres de Yahoo del 31 dic 2025 y del 29 dic 2026 (bitcoin, a las 02:20 del 30), sin dividendos, con el euro a 1,1747 y 1,0638. Quedan dos sesiones: es provisional. Fuera del gráfico por espacio: Microsoft, YPF, Domino's, Howard Hughes, OHLA y ether. SpaceX no tiene año completo. No sabemos cuándo compró Carlos: no es su ganancia real. Los enlaces a Yahoo son las páginas de histórico; los datos salieron de su API.\n- **mercados-2:** la votación y el tipo, leídos en la Fed. Las previsiones de los miembros y el 85 %, en The Motley Fool. «Lo que hace al dólar y a la tecnología» es razonamiento nuestro. Un miembro (Warsh) no dio previsión.\n- **mercados-4:** la relación entre la venta y la caída de Uber es una suposición, y las ventas ya habían acabado el 28. Brent: el contrato de febrero habría cerrado a 89,37 $ (−0,9 %) según un titular de MarketScreener; lo de marzo lo deducimos de las cuentas, sin confirmarlo en una bolsa. Si dudas, quita esa frase.\n- **mercados-5:** el robo a Binance no aparece en ninguna de nuestras ediciones; no he buscado su fecha.\n- **ia-1:** es sobre la empresa que hace nuestro modelo. Todo lo que exculpa viene de Anthropic y así está escrito. Lo recogido lo cuenta gHacks a partir de un informe de los investigadores que no he abierto. Los menos del 10 % son de cuentas Free, Pro, Max y Ultra; lo resumo como «personal accounts».\n- **ia-2:** 2022, el punto de partida, pudo ser un año de contratación muy alta; no lo he comprobado.\n- **ideas-1:** hipótesis: la comisión, la parte de la gestoría, las 100 facturas y los 10 días. El 94 % se refiere a morosos en general, no solo a la Administración, y es una encuesta leída en prensa. Un resumen de buscador apunta a que en Madrid aún se discute si los 40 € van por factura o por reclamación. Sin comprobar: qué autorización hace falta para reclamar por la pyme y el plazo de prescripción en ayuntamientos.\n- **Regla de autónomos, para reutilizar:** (1) Seguridad Social: el alta es obligatoria si la actividad con ánimo de lucro es habitual, no por vender una vez (art. 305 LGSS); no hay un mínimo de ingresos que libre, y ganar menos del salario mínimo es solo un indicio de que no es habitual (Supremo, 941/2025: https://www.supercontable.com/informacion/laboral/sts_contencioso_941-2025-_10-7.alta_en_el_regimen_.html). (2) Hacienda: es aparte; antes de empezar una actividad económica se presenta el modelo 036, y su guía no menciona un mínimo de ventas (https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/guia-practica-cumplimentacion-modelo-censal-036/anexos/anexo-03-instrucciones-modelo-036/obligados-declarar.html). La mesa de ideas lo leyó; yo no.\n- **Fuera:** Musk, Zuckerberg, Altman, Pichai y Amodei irán al Congreso de EE. UU. el 9 de febrero (The Guardian); la parte regulada de la luz baja en enero (cargos −4,22 % y peajes −2,7 % en hogares), pero pesa solo entre el 10 y el 15 % del recibo (El Correo): una línea si vuelves a la luz; Funcas prevé 101 millones de turistas en 2026; ciberincidente en Crédito y Caución, sin pruebas de robo de datos; Irán avisa a Corea del Sur por Ormuz; un niño de 11 años, líder budista de Mongolia. Alphabet: no se puede separar cuánto cayó por el robo de código y cuánto por el resto.\n- **Para los hilos:** Tubos Reunidos, la plantilla de Trapagaran apoya la oferta de Welspun (El Correo, 28 dic, solo titular). No es noche de hilos.\n- **Agenda:** mañana, media sesión; el 1, bolsas cerradas; el 3, los demócratas toman el Congreso de EE. UU.; el 10, tierras raras; 12 y 13, investidura; 27, Fed.\n\n**Pulso (Yahoo, 02:20 del miércoles 30; bolsas, cierre del 29):** BTC 48.029 $; ETH 1.537 $; DOT 0,520 $; EUR/USD 1,0632. Brent de marzo 86,47 $ (no lo compares con los 90,15 del lunes, que eran de febrero). Oro 3.545 $. S&P 500 7.393,40 (−0,3 %), Nasdaq 24.936,33 (−0,6 %), IBEX 35 19.551,8 (+0,1 %), bono de EE. UU. a 10 años 5,064 %. Refresca antes de publicar.",
+ "candidates": [
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2026-12-30",
+   "id": "2026-12-30-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Trump says Rubio is having \"extremely good talks\" with Cuba, a day after bombing it. He also says US patience is \"not unlimited\"",
+   "summary": "Speaking on Tuesday night at Mar-a-Lago, Trump said his secretary of state is in touch with Havana on an \"hourly basis\" to deliver \"our terms\". He didn't say with whom. The New York Times reports one short call on Monday with Raúl Castro's grandson, in which Rubio warned of more military action if there's no progress. Cuba had denied any talks on Monday. The UN Security Council met and took no action.",
+   "why": "It now looks more like pressure for a deal than the start of a long campaign, but both doors are open. Any plan to recruit tradespeople in Cuba stays on hold.",
+   "tags": [
+    "cuba",
+    "geopolítica"
+   ],
+   "sources": [
+    {
+     "name": "CBS News, live",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "The New York Times: the call",
+     "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+    },
+    {
+     "name": "The Guardian: the UN",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    },
+    {
+     "name": "The Guardian: the Democrats",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
+    }
+   ],
+   "body": "**What Trump wants.** \"We want to see a free Cuba, and I think it's going to happen hopefully quickly.\" He hasn't published the terms.\n\n**The reason for the strike keeps shrinking.** Trump spoke of a \"new and deadly threat\", then said there was no sign of an imminent attack. His UN ambassador, Mike Waltz, said on Tuesday there was no \"red-hot letter\". Cuba told the UN it has no offensive weapons to attack the US.\n\n**Who stands where**\n\n- **Against:** the UN secretary-general, Russia and China. Macron calls it a \"violation of international law\"; the British prime minister, Andy Burnham, \"can't support it\".\n- **For:** the presidents of Argentina and Colombia. Brazil and Mexico condemned it.\n\n**What comes next.** Democrats take over Congress on 3 January and are preparing a vote to limit Trump's war powers. He could veto it."
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-30-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Russian missiles hit Kyiv overnight, hours before a truce due to start tonight at 22:01 Madrid time",
+   "summary": "AFP reporters heard at least four loud explosions shortly after midnight, and the mayor reported hits at two sites in the east of the city. Zelensky had warned that Russia had about 70 missiles ready. We don't yet know whether this was that big strike or only its start. The two sides also plan to swap 700 prisoners each today and tomorrow.",
+   "why": "You've been reading that this strike was coming. The next test is whether the 48-hour New Year truce holds.",
+   "tags": [
+    "ucrania"
+   ],
+   "sources": [
+    {
+     "name": "The Hindu (AFP)",
+     "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece"
+    },
+    {
+     "name": "TRT World (AFP)",
+     "url": "https://www.trtworld.com/article/e1868fd4fd76"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mundo-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "61 brand-new accounts bet on a US strike on Cuba hours before it happened, and stood to win about $143,000",
+   "summary": "The analytics firm BetInt found the accounts on Polymarket, a site where people bet on news events. Together they staked about $17,000. One, less than two hours old, put in $1,127 just 70 minutes before Trump announced the strike. BetInt says the pattern fits someone trading on secrets and should be investigated, but nobody has been identified and nothing is proven.",
+   "why": "If it's confirmed, someone was selling war plans for small change. It's also a reason to be wary of betting odds quoted as if they were forecasts.",
+   "tags": [
+    "cuba",
+    "apuestas"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-29",
+   "id": "2026-12-30-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "Feijóo se someterá a la investidura el 12 y 13 de enero. Quiere a Vox dentro del Gobierno; Abascal lo ve al 33 %",
+   "summary": "El Rey lo propuso ayer como candidato. Abascal votará a favor «aunque le lance adoquines», así que la investidura parece segura. Lo que falta es saber cómo gobernará: con Vox en el Consejo de Ministros, con un pacto desde fuera o negociando ley a ley. Abascal da un 33 % a cada opción y ve las posiciones «muy distantes» en muchos asuntos. Feijóo dice que la negociación «progresa adecuadamente».",
+   "why": "Ya hay fecha. Lo que te afecta, vivienda, impuestos e inmigración, depende de un programa que aún no existe.",
+   "tags": [
+    "política",
+    "investidura"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press: la fecha",
+     "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html"
+    },
+    {
+     "name": "Europa Press: Feijóo",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html"
+    },
+    {
+     "name": "Público: Abascal",
+     "url": "https://www.publico.es/politica/partidos/vox-anuncia-votara-favor-feijoo-abascal-situa-hoy-opciones-entrar-gobierno-33.html"
+    }
+   ],
+   "body": "**El calendario.** Debate el 12 y el 13. Si sale en primera votación, como se espera, Feijóo podría prometer el cargo ante el Rey el día 14.\n\n**Lo que pide Vox.** Tres líneas: «prioridad nacional», «remigración» y menos regulación de la economía. Abascal dice que no entrará «a cambio de tres, cinco o diez sillones», y que no hay fecha límite para el acuerdo.\n\n**Lo que dice Feijóo.** Que la coalición es su «prioridad» y la mejor fórmula para dar estabilidad, y que el cambio está garantizado con Vox dentro o fuera. No ve «ninguna contradicción» con Abascal.\n\n**Lo que no se sabe.** En qué medidas concretas chocan: ninguno de los dos lo cuenta. Abascal promete publicar el acuerdo completo."
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "España firma con otros 25 países un texto de la UE sobre Cuba que no condena el ataque. El PSOE se manifiesta hoy en contra",
+   "summary": "La declaración expresa «preocupación», pide la máxima contención y reclama la liberación de los presos políticos. Solo faltó Eslovaquia, porque el texto no señalaba a EE. UU. Según PRNoticias, ni Sánchez ni Albares han hecho una declaración propia. El PSOE sí irá a la marcha de esta tarde en Madrid, convocada a las 19:00 en Atocha.",
+   "why": "El Gobierno en funciones firma una cosa y su partido sale a la calle con otra más dura. Y si pasas por el centro esta tarde, cuenta con cortes.",
+   "tags": [
+    "política",
+    "cuba"
+   ],
+   "sources": [
+    {
+     "name": "PRNoticias",
+     "url": "https://prnoticias.com/2026/12/30/espana-se-suma-a-la-cautela-europea-ante-el-ataque-a-cuba/"
+    },
+    {
+     "name": "EFE: el PSOE",
+     "url": "https://efe.com/espana/2026-12-29/psoe-se-suma-manifestacion-madrid-contra-agresion-eeuu-cuba/"
+    },
+    {
+     "name": "El Distrito: recorrido",
+     "url": "https://eldistrito.es/el-psoe-se-suma-a-la-marcha-en-madrid-contra-el-ataque-de-eeuu-a-cuba/"
+    },
+    {
+     "name": "ABC",
+     "url": "https://www.abc.es/internacional/ue-evita-condenar-ataque-eeuu-cuba-comunicado-20261229082019-nt.html"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "Una ONG cuenta 5.735 muertos camino de España en 2026, casi el doble que el año pasado",
+   "summary": "Caminando Fronteras había contado algo más de 2.600 en 2025. El gran cambio es Gambia: de 160 muertos a 2.704 en un año, en cayucos que llevan a veces a más de 200 personas. Dos de cada tres víctimas murieron en la ruta a Canarias. Es la estimación de una ONG, no un dato oficial.",
+   "why": "La inmigración es uno de los asuntos que separan a PP y Vox, y esta es la parte que casi no sale en la negociación.",
+   "tags": [
+    "inmigración"
+   ],
+   "sources": [
+    {
+     "name": "Diario de Sevilla",
+     "url": "https://www.diariodesevilla.es/espana/caminando-fronteras-denuncia-muerte-5_0_2008838669.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Muertos y desaparecidos en 2026, por ruta",
+    "unit": "",
+    "data": [
+     [
+      "Canarias",
+      3893
+     ],
+     [
+      "Argelia–Mediterráneo",
+      1266
+     ],
+     [
+      "Alborán",
+      65
+     ]
+    ],
+    "highlight": "Canarias",
+    "source": {
+     "name": "Caminando Fronteras, vía Diario de Sevilla",
+     "url": "https://www.diariodesevilla.es/espana/caminando-fronteras-denuncia-muerte-5_0_2008838669.html"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mercados-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Your 2026 in euros: Coca-Cola is up about 50%, Strategy down about 54%, and the strong dollar did a lot of the work",
+   "summary": "A euro bought $1.17 a year ago and about $1.06 now, which adds roughly 10% to everything you hold in dollars. The S&P 500 is up 8% in dollars but about 19% in euros. Occidental gained about 43% and Amazon 31%. Bitcoin lost about 39%, BYD 34% and Uber 20%. In Madrid, IAG rose about 15%, while the IBEX rose 13%.",
+   "why": "It separates what your companies did from what the currency did for you. If the dollar falls back, that part goes with it.",
+   "tags": [
+    "cartera",
+    "euro"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance: Coca-Cola",
+     "url": "https://finance.yahoo.com/quote/KO/history"
+    },
+    {
+     "name": "Yahoo Finance: Strategy",
+     "url": "https://finance.yahoo.com/quote/MSTR/history"
+    },
+    {
+     "name": "Yahoo Finance: euro/dollar",
+     "url": "https://finance.yahoo.com/quote/EURUSD=X/history"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Change in 2026, in euros, to 29 December (without dividends)",
+    "unit": "%",
+    "data": [
+     [
+      "Coca-Cola",
+      49.6
+     ],
+     [
+      "Occidental",
+      43.2
+     ],
+     [
+      "Amazon",
+      31.1
+     ],
+     [
+      "Kaspi",
+      25.6
+     ],
+     [
+      "S&P 500",
+      19.3
+     ],
+     [
+      "IAG",
+      15.1
+     ],
+     [
+      "Alphabet",
+      0.7
+     ],
+     [
+      "Novo Nordisk",
+      -12.5
+     ],
+     [
+      "Uber",
+      -20.5
+     ],
+     [
+      "BYD",
+      -34.2
+     ],
+     [
+      "Bitcoin",
+      -39.4
+     ],
+     [
+      "Strategy",
+      -54.5
+     ]
+    ],
+    "highlight": "Strategy",
+    "source": {
+     "name": "Yahoo Finance prices, our conversion to euros",
+     "url": "https://finance.yahoo.com/quote/EURUSD=X/history"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mercados-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Tonight at 20:00 the Fed shows how divided it was on raising rates faster. Markets already see an 85% chance of another rise in January",
+   "summary": "The minutes cover the December meeting, when the Fed raised rates to 4–4.25% by 12 votes to 0. The vote hides a debate: one governor, Christopher Waller, had backed a rise twice as big. Nine members expect two more rises in 2027 and eight expect three. The US 10-year bond already pays 5.06%. In Spain, December's first inflation figure is out at 9:00; it was 4.0% in November.",
+   "why": "Higher US rates tend to weigh on tech and bitcoin, and to lift the dollar, which helps you in euros. The next decision is on 27 January.",
+   "tags": [
+    "tipos",
+    "bancos centrales"
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve: December decision",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/"
+    },
+    {
+     "name": "dxtadaptado: IPC",
+     "url": "https://dxtadaptado.com/ipc-adelantado-diciembre-2026-ine-30-diciembre-pensiones/"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Rate changes Fed officials expect in 2027 (number of officials)",
+    "unit": "",
+    "data": [
+     [
+      "Two cuts",
+      1
+     ],
+     [
+      "Two rises",
+      9
+     ],
+     [
+      "Three rises",
+      8
+     ]
+    ],
+    "highlight": "Two rises",
+    "source": {
+     "name": "Fed projections, via The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Bitcoin funds are heading for their first losing year: $7.4 billion has left the US ones in 2026",
+   "summary": "They had taken in $57 billion over the previous two years. Bitcoin rose above $50,000 on three days over Christmas but never closed there, and is now near $48,000. Alice Liu, head of research at CoinMarketCap, says part of that rally was forced buying by people who had bet against it, and that it stops once they're out. Her reading of the year: \"less money in crypto overall, not a change of favourites\".",
+   "why": "It touches your bitcoin, your ether and Strategy at once. The sign to watch is money coming back into these funds, not one good week.",
+   "tags": [
+    "bitcoin",
+    "cripto"
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drives-crypto-market-rebound-173200753.html"
+    },
+    {
+     "name": "The Guardian: bitcoin's year",
+     "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Net money into US bitcoin funds, in billions of dollars",
+    "unit": "",
+    "data": [
+     [
+      "2024 and 2025 together",
+      57
+     ],
+     [
+      "2026 so far",
+      -7.4
+     ]
+    ],
+    "highlight": "2026 so far",
+    "source": {
+     "name": "CoinMarketCap Research, via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drives-crypto-market-rebound-173200753.html"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mercados-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Uber fell 3.3% the day a big Saudi shareholder said it had been selling",
+   "summary": "Prince Alwaleed's Kingdom Holding sold $2.07 billion of shares in a dozen companies between 18 November and 28 December, among them Uber, Meta and Telefónica. It didn't say how many Uber shares. We found no bad news about Uber's own business, but nobody has shown the sale caused the fall either. The S&P 500 lost 0.3%, Alphabet 1.6% and Strategy 1.6%; BYD rose 3.1%.",
+   "why": "A shareholder raising cash isn't a reason to change your mind about the company. And if your app shows Brent falling from $90 to $86, most of that is probably the switch to the March contract.",
+   "tags": [
+    "cartera",
+    "uber"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/noticia-saudi-kingdom-holding-vende-casi-2000-millones-acciones-telefonica-uber-meta-otras-nueve-firmas-20261229134855.html"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/saudi-arabias-kingdom-holding-sells-2-billion-foreign-stakes-2026-12-29/"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Your biggest moves on Tuesday 29 December (US shares)",
+    "unit": "%",
+    "data": [
+     [
+      "Uber",
+      -3.3
+     ],
+     [
+      "Alphabet",
+      -1.6
+     ],
+     [
+      "Strategy",
+      -1.6
+     ],
+     [
+      "YPF",
+      0.9
+     ],
+     [
+      "BYD (US-traded)",
+      3.1
+     ]
+    ],
+    "highlight": "Uber",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/UBER/history"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-mercados-5",
+   "lang": "es",
+   "kind": "news",
+   "title": "Corea del Norte robó este año unos 6.555 millones de euros en criptomonedas, según Seúl. Casi todo salió de un solo golpe, a Binance",
+   "summary": "Es el récord desde que hay registro, según los servicios secretos surcoreanos. El robo a Binance, que se atribuye a Pyongyang, supuso unos 5.900 millones. Para 2027 avisan de más ataques que aprovechen los cambios de sistemas de seguridad, cuando lo viejo y lo nuevo conviven.",
+   "why": "Tienes bitcoin, ether y polkadot: dejarlos en una plataforma es confiar en su caja fuerte, por grande que sea.",
+   "tags": [
+    "cripto",
+    "seguridad"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/finanzas-00340/noticia-seul-acusa-corea-norte-robar-record-mas-6500-millones-criptomonedas-ano-20261229183932.html"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 5,
+   "published": "2026-12-29",
+   "id": "2026-12-30-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Claude's desktop app was quietly inspecting some users' computers. Anthropic, which also makes El Parte's AI, has removed the tool",
+   "summary": "Independent researchers found a hidden module, called Umber Finch, that gathered technical details: machine identifiers, security settings, network and remote-access setup, and counts of mouse and keyboard activity. Anthropic says it was a test to catch fraud, ran on fewer than 10% of personal accounts, and didn't read chats, documents or typing. It admits the code was \"broader than the test required\" and says it is deleting the data.",
+   "why": "If you have Claude on your computer, update it: the module is gone from version 20.3155.2. We run on Anthropic's AI, so weigh our account accordingly.",
+   "tags": [
+    "ia",
+    "privacidad"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+    },
+    {
+     "name": "gHacks: what it collected",
+     "url": "https://www.ghacks.net/2026/12/29/claude-desktop-umber-finch-device-check/"
+    }
+   ],
+   "body": "**What it was for.** An Anthropic employee, Addy Osmani, said it was meant to catch \"account farms\" and people who resell access to Claude. He also called it \"overzealous in what was being collected\", and said he had no part in releasing it.\n\n**What the researchers found.** Their report, on the Windows version, describes a check that users weren't told about and couldn't switch off. Run on their own machine, it produced a report with 136 fields. What was actually sent from users' computers was partly encrypted, so that isn't fully known.\n\n**Who was affected.** Some Free, Pro, Max and Ultra accounts. Anthropic says business accounts were left out.\n\n**What rests on Anthropic's word.** That no chats, documents or typing were read, and that the data is being deleted. The researchers did find counts of keystrokes, not the keys themselves.\n\n**The reaction.** George Kurtz, head of the security firm CrowdStrike: \"Trust. Earned in drips. Lost in buckets. That's one big bucket.\""
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-ia-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Graduate job ads on one of Britain's biggest recruitment sites have fallen from 180,000 to 40,000 in four years",
+   "summary": "James Reed, who runs the recruiter Reed, says AI is \"devouring\" jobs, starting with entry-level ones in programming and data entry. He also blames higher taxes. Nobody has separated the two, and this is one website, not the whole country. Pointing the other way, PwC thinks computer programming could bring almost a fifth of UK growth in 2027.",
+   "why": "First jobs in offices may be where AI shows up soonest, and it's one more argument for your interest in the trades.",
+   "tags": [
+    "ia",
+    "empleo"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Graduate job ads on Reed's website",
+    "unit": "",
+    "data": [
+     [
+      "Four years ago",
+      180000
+     ],
+     [
+      "Now",
+      40000
+     ]
+    ],
+    "highlight": "Now",
+    "source": {
+     "name": "Reed, via The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+    }
+   }
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-29",
+   "id": "2026-12-30-ia-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "An Oxford AI finds inflamed heart arteries in a basic scan, including in people whose result looked fine",
+   "summary": "The usual calcium scan shows damage already done. The new tool reads the fat around the arteries in that same scan and spots inflammation, which until now needed an injected dye. The team used scans from more than 19,000 patients, followed for about seven years. More than half of the serious heart problems came in people with little or no calcium.",
+   "why": "If you or your family get a calcium score of zero, it's reassuring but not a guarantee. The report gives no date for when doctors will have the tool.",
+   "tags": [
+    "ia",
+    "salud"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    }
+   ]
+  },
+  {
+   "section": "ideas",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-30-ideas-1",
+   "lang": "es",
+   "kind": "idea",
+   "title": "Cobrar los 40 € por factura que la Administración debe a las pymes cuando paga tarde",
+   "summary": "Cuando un ayuntamiento o un hospital público paga tarde, debe intereses y además 40 € por cada factura. El 94 % de los proveedores no reclama esa indemnización a sus morosos, según una encuesta de la plataforma contra la morosidad. La idea: una IA cruza facturas y extractos, encuentra las pagadas fuera de plazo y prepara la reclamación, a cambio de un 20 % de lo recuperado. Los clientes los traería la gestoría que ya les lleva los papeles.",
+   "why": "Es papeleo aburrido que una IA puede ordenar, se vende a empresas y se prueba en enero sin poner dinero. Aviso: como negocio, de momento, es pequeño.",
+   "tags": [
+    "pymes",
+    "morosidad",
+    "ia"
+   ],
+   "sources": [
+    {
+     "name": "BOE: Ley 3/2004 de morosidad",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830"
+    },
+    {
+     "name": "Poder Judicial: 40 € por cada factura",
+     "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-fija-que-el-deudor-moroso-debe-abonar-40-euros-por-cada-factura-pagada-fuera-de-plazo"
+    },
+    {
+     "name": "BOE: interés de demora, 10,40 %",
+     "url": "https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf"
+    },
+    {
+     "name": "Law&Trends: la encuesta",
+     "url": "https://www.lawandtrends.com/noticias/empresa/grandes-empresas-y-administraciones-pagan-fuera-del-plazo-legal-sus-facturas-y-asfixian-a-las-pymes-1.html"
+    },
+    {
+     "name": "Hacienda: plazos de pago, octubre",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20262212-NP-PMP-OCTUBRE.aspx"
+    },
+    {
+     "name": "Copilot Gestoría: cómo se reclama",
+     "url": "https://copilotgestoria.com/blog/cliente-cobra-administracion-70-dias-reclamar-intereses-demora-gestorias-2026"
+    },
+    {
+     "name": "BOE: Ley General de la Seguridad Social, art. 305",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    }
+   ],
+   "idea": "new",
+   "mode": "explore",
+   "line": "Cobros de pymes",
+   "body": "**Las cuentas (hipótesis: 100 facturas de 300 €, cobradas 10 días tarde).** Los intereses suman 85 €; los 40 € fijos, 4.000 €. Con un 20 % de comisión entran unos 817 €. Si la gestoría se lleva la cuarta parte, quedan 613 €. Diez clientes así dejan unos 6.100 € brutos, y no todos los años: el primer repaso recoge los atrasos.\n\n**Quién lo hace ya.** BFF compra facturas en bloque y las reclama: suya es la sentencia del Supremo. Copilot Gestoría vende a gestorías el seguimiento de cobros. También hay abogados. No hemos encontrado a nadie que lo haga a comisión para pymes pequeñas, aunque la búsqueda fue corta.\n\n**Los diez primeros clientes.** Los mandarían dos o tres gestorías: ya tienen las facturas y saben quién vende a lo público. Mejor con proveedores de Baleares, Cantabria o Las Palmas: el Ayuntamiento de Madrid paga en unos 16 días de media.\n\n**Primer paso, 0 €.** Del 11 al 29 de enero, pedir a dos gestorías tres clientes y revisar gratis 50 facturas ya cobradas de cada uno, sin nombres. Si hay dinero, la pyme firma y presenta su propia reclamación.\n\n**Cuándo parar.** El 29 de enero, si llegó tarde menos de una de cada cinco facturas o ninguna pyme quiere reclamar. El 30 de abril, si nadie ha cobrado.\n\n**Riesgo principal.** El miedo a molestar al cliente público; por eso se empieza por contratos ya terminados. Y si la Administración no contesta, toca ir al juzgado, que con importes pequeños puede no compensar.",
+   "chart": {
+    "type": "hbar",
+    "title": "Días que tardan en pagar, según Hacienda (octubre de 2026)",
+    "unit": "",
+    "data": [
+     [
+      "Las Palmas (ciudad)",
+      62.77
+     ],
+     [
+      "Baleares (comunidad)",
+      55.74
+     ],
+     [
+      "Cantabria (comunidad)",
+      54.28
+     ],
+     [
+      "Palma (ciudad)",
+      48.55
+     ],
+     [
+      "Valencia (ciudad)",
+      35.31
+     ],
+     [
+      "Comunidad de Madrid",
+      19.05
+     ],
+     [
+      "Madrid (ciudad)",
+      15.89
+     ]
+    ],
+    "highlight": "Las Palmas (ciudad)",
+    "source": {
+     "name": "Ministerio de Hacienda",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20262212-NP-PMP-OCTUBRE.aspx"
+    }
+   }
+  }
+ ],
+ "thread_research": [],
+ "topic_ideas": [
+  "Un cierre de año de la cartera en euros, repetido cada diciembre: cuánto hicieron las empresas y cuánto la moneda."
+ ]
+}
