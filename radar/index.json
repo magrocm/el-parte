@@ -1,6 +1,11 @@
 {
  "scans": [
   {
+   "id": "2026-12-30-1am",
+   "at": "2026-12-30T05:58:23Z",
+   "summary": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT; aún no se sabe qué datos se llevó, y los trámites siguen parados. Alguien anónimo publica, con ayuda de la IA, lo que dice ser un avance matemático enorme: de momento nadie le ha encontrado fallos. Y las acciones chinas de IA pura pierden una cuarta parte en tres sesiones."
+  },
+  {
    "id": "2026-12-29-2pm",
    "at": "2026-12-29T17:43:47Z",
    "summary": "Hacienda reconoce un segundo robo de datos, ahora con domicilio fiscal y fecha de nacimiento: desconfía de las cartas. A Google le han copiado código de dos modelos de Gemini. China pagará por comprar un eléctrico en 2027, buena noticia para BYD. Y la pimienta con semillas tóxicas llega a Eroski y Consum."

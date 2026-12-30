@@ -90,6 +90,10 @@
     {
      "at": "2026-12-28T05:57:12Z",
      "t": "Bitcoin se aleja de los 50.000 $: 48.328 $, −2 % en el día. Google bloqueará el uso de Gemini para debilitar la criptografía más usada."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Zcash sube un 14 %, a 933 $, con el mayor salto hacia las 6:00 y sin causa conocida. Bitcoin no la sigue: 48.622 $."
     }
    ],
    "verdict": null
@@ -209,6 +213,10 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "Taipéi cierra en 38.774 (+2,4 %) y TSMC en 2.140 (+0,9 %). Sigue por debajo de los 39.500."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Segundo día de subida: Taipéi, 39.076 (+0,8 %), y TSMC, 2.175 (+1,6 %). Hoy caen los chips de Corea."
     }
    ],
    "verdict": null
@@ -442,6 +450,10 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "Aviso nuevo de AESAN (2026/101): once marcas más, con Eroski y Consum, repartidas por casi toda España. No he visto casos nuevos ni pruebas de los de Cataluña."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Otra ampliación de AESAN el 29 dic: RTVE cuenta 20 marcas, con El Corte Inglés, Club del Gourmet, El Avión y Onena. Sigo sin ver casos nuevos."
     }
    ],
    "verdict": null
@@ -479,6 +491,10 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Polymarket baja al 16 % que Taiz caiga antes del 31 dic (20 % anoche); enero, 67,5 %."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Un proyectil alcanza un petrolero en la refinería saudí de Yazán, el segundo en diez días; tripulación a salvo. Los hutíes dicen haber atacado instalaciones de energía saudíes, sin confirmar. El Brent de marzo baja: 86,26 $."
     }
    ],
    "verdict": null
@@ -687,6 +703,10 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "Sin fecha de vuelta ni solución para las ayudas al coche eléctrico, que cierran el 31 dic a las 14:00."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Detenido en Barcelona el presunto autor, con datos de Tráfico en su casa, según fuentes de la operación. La DGT cerró el martes también su web. Sigue sin fecha de vuelta; El Mundo habla de 60.000 coches nuevos sin entregar (titular)."
     }
    ],
    "verdict": null
@@ -726,6 +746,10 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "Copiado el 24 y 25 dic desde un entorno de pruebas; Alphabet, −1,3 % con la sesión abierta. Cuaja si se confirma que se llevaron los pesos, aparecen copias o la acción se descuelga claramente del mercado; se apaga si Google cierra el caso sin más daños. Cierre del seguimiento: 12 ene."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Alphabet cerró el martes en 285,55 $, −1,6 %, frente al −0,3 % del S&P 500. No he visto que se confirme el robo de los pesos ni copias."
     }
    ],
    "verdict": null
@@ -739,6 +763,36 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "6 % del precio, hasta 13.000 yuanes, sin entregar un coche viejo; los de gasolina quedan fuera. Cuaja si BYD sube claramente más que el Hang Seng en los próximos días o mejoran sus ventas; se apaga si la bolsa no reacciona. Cierre del seguimiento: 12 ene."
+    },
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "Primera sesión tras el anuncio: BYD, 59,25 HKD (+6,4 %) hacia las 6:40, frente al +1,1 % del Hang Seng. Falta ver el cierre."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "langlands-ia",
+   "title": "IA y matemáticas: prueba anónima de parte del programa de Langlands",
+   "stage": "subiendo",
+   "first_seen": "2026-12-30T05:58:23Z",
+   "log": [
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "18 millones de líneas en Lean; 5 de 8 comprobaciones del MIT superadas, 1 en marcha y 2 sin veredicto. Cuaja si acaban las comprobaciones y especialistas dan por buenas las definiciones; se apaga si aparece un fallo de fondo. Cierre del seguimiento: 13 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "ia-china-bolsa",
+   "title": "MiniMax y Zhipu: la IA china pura se desploma en bolsa",
+   "stage": "subiendo",
+   "first_seen": "2026-12-30T05:58:23Z",
+   "log": [
+    {
+     "at": "2026-12-30T05:58:23Z",
+     "t": "MiniMax, −27 %, y Zhipu, −25 %, desde el 24 dic. Zhipu libera acciones el 8 ene. Cuaja si siguen cayendo tras esa fecha o arrastran a las grandes tecnológicas; se apaga si recuperan el nivel del 24 dic. Cierre del seguimiento: 13 ene."
     }
    ],
    "verdict": null
