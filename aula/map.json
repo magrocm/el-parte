@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:32:21Z",
+ "updated": "2026-12-31T02:45:00Z",
  "tracks": [
   {
    "id": "math",
@@ -209,10 +209,10 @@
     "crypto-signatures"
    ],
    "lesson": true,
-   "min": 8,
-   "version": 7,
-   "updated": "2026-12-29T02:30:00Z",
-   "change": "One line brought up to date: Bitcoin now has two rival designs for new signatures."
+   "min": 9,
+   "version": 8,
+   "updated": "2026-12-31T02:45:00Z",
+   "change": "The secret is partly out: on 30 December the US government named the methods AI has weakened. You work out whether Bitcoin's curve is among them."
   },
   {
    "id": "crypto-bitcoin-pq",
@@ -225,9 +225,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 5,
-   "updated": "2026-12-29T02:32:21Z",
-   "change": "A new puzzle: two locks on one door, or a door for each? Bitcoin's developers have been arguing about just that since two rival drafts came out in December."
+   "version": 6,
+   "updated": "2026-12-31T02:45:00Z",
+   "change": "The developers' quarrel has an ending: one side gave in on 30 December. What that means for you is one question to ask your wallet."
   },
   {
    "id": "crypto-zero",

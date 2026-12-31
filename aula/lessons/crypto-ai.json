@@ -3,9 +3,9 @@
  "track": "crypto",
  "title": "Is AI breaking Bitcoin's locks?",
  "hook": "A tireless apprentice taps on every scale of the dragon's armour. This part is real news.",
- "minutes": 8,
- "version": 7,
- "updated": "2026-12-29T02:30:00Z",
+ "minutes": 9,
+ "version": 8,
+ "updated": "2026-12-31T02:45:00Z",
  "steps": [
   {
    "t": "say",
@@ -57,8 +57,8 @@
      "why": "For that they'd have to match a hash that *already exists*, made by someone else. That takes at least $2^{160}$ tries, one address at a time, and a pair of their own doesn't help."
     },
     {
-     "t": "Swap a document they prepared in two versions, but not take others' coins",
-     "why": "A pair helps only when the attacker prepares both messages in advance, for instance in a contract agreed between several people. Coins already in place and blocks already mined don't fall to it.",
+     "t": "Swap a document they prepared in two versions, but not take coins from existing addresses",
+     "why": "A pair helps only when the attacker prepares both messages in advance, for instance in a contract agreed between several people. Coins already in place and blocks already mined don't fall to it. The exception to watch: a *new* shared wallet, set up together with a cheat.",
      "ok": true
     },
     {
@@ -69,9 +69,35 @@
   },
   {
    "t": "say",
-   "h": "The scale that may really be loose",
-   "md": "The apprentice taps once more, somewhere else, and it *does* sound different.\n\nIn December, Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the internet. No immediate threat, they said, and *no details*.\n\nThe *New York Times* then reported that it's elliptic curves. That's the cave, the kind of maths that Bitcoin signs with. Its sources put the price of an attack at hundreds of millions to billions of dollars, with no quantum computer.\n\nWhich curves? The labs haven't said. One respected cryptographer heard it was P-256, a curve the same size as Bitcoin's. No attack on Bitcoin's own is public.",
-   "deep": "On 2 December 2026 the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. On 5 December the two labs confirmed weaknesses \"in the underlying mathematics\" of some systems in use. The NSA's advice, as reported, asks organisations to find where they use elliptic curves, or most of them. Some read it as a hint that curves are weak *without a quantum computer*.\n\nOn 7 and 9 December the *New York Times*, citing people who knew of a closed meeting, named elliptic curves and gave the price. I read this in other outlets' reports, not in the *Times* itself. They don't say whether the price is per key or paid once, and the labs haven't confirmed it in public.\n\nThe name P-256 comes from Bruce Schneier, who wrote on 3 December that a reliable source had told him it was \"broken\". He added that he didn't know the details, and that cryptographers call something broken when it's weaker than expected, not only when it can be opened.\n\nOn 12 December Tim Ruffing, who helps maintain the signature code Bitcoin uses, argued that leaving its curve quickly should be the top priority. He thinks it's likely to be affected, and says plainly that nobody outside knows how bad it is.\n\nTwo papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nWhat would you expect to see if things got worse? Independent experts confirming a cost well below $2^{128}$ at 256 bits. Or a lab saying which curves it means. Until then, claims about Bitcoin's own curve are inference, not evidence."
+   "h": "The scale that sounds different",
+   "md": "The apprentice taps somewhere else, and this one *does* sound different.\n\nIn December, Anthropic and OpenAI said their researchers, testing new models, had found weaknesses in some of the cryptography that protects the internet. No immediate threat, they said, and no details.\n\nThe *New York Times* then reported that it was elliptic curves, the maths that Bitcoin signs with (the dragon's cave, a few chapters ago). The price of an attack: hundreds of millions to billions of dollars, with no quantum computer.\n\nFor weeks, all we had was press reports and hints. On 30 December the US government published a list.",
+   "deep": "On 2 December 2026 the US government urged a faster move to post-quantum cryptography, citing discoveries made with AI. On 5 December the two labs confirmed weaknesses \"in the underlying mathematics\" of some systems in use. On 7 and 9 December the *New York Times*, citing people who knew of a closed meeting, named elliptic curves and gave the price. I read this in other outlets' reports, not in the *Times* itself. They don't say whether the price is per key or paid once, and I've found no public confirmation from the labs.\n\nThe NSA's advice of 2 December already gave a hint: it asked organisations to flag every elliptic curve except P-384 and P-521. The first to pass on a name, as far as I know, was Bruce Schneier. He wrote on 3 December that a reliable source had told him P-256 was \"broken\". He added that he didn't know the details, and that cryptographers call something broken when it's weaker than expected, not only when it can be opened.\n\nOn 12 December Tim Ruffing, who helps maintain the signature code Bitcoin uses, argued that leaving its curve quickly should be the top priority. He thinks it's likely to be affected, and says plainly that nobody outside knows how bad it is.\n\nTwo papers followed in mid-December, written with a lot of help from AI. They claim much faster methods for ordinary computers on *very large* curves. At Bitcoin's size, the first author's rough estimate is $2^{151}$ operations, worse than the $2^{128}$ of the classic attack. The second has a better formula, but it says that large hidden costs still make it impractical there, and gives no firm figure. Neither has been through full review.\n\nFor honesty's sake: Anthropic, one of the two labs, also makes the AI that writes these lessons."
+  },
+  {
+   "t": "ask",
+   "id": "list",
+   "q": "On 30 December 2026, five US agencies listed the cryptography to replace faster because of what AI had found. One line covers \"Prime Field Elliptic Curves other than P-384 or P-521\". Bitcoin's curve, secp256k1, is a 256-bit prime-field curve, and the text never mentions it. What follows?",
+   "options": [
+    {
+     "t": "Bitcoin's curve is safe, or the agencies would have named it",
+     "why": "The line works by exclusion: every prime-field curve is in, except two. Bitcoin's isn't one of the two, so nobody needed to name it."
+    },
+    {
+     "t": "Bitcoin's curve is covered, though no attack on it was shown",
+     "ok": true,
+     "why": "Its *family* is on the list by definition. That's a reason to replace it faster, not proof that anyone can open it. The agencies published no method, and nothing about Bitcoin."
+    },
+    {
+     "t": "Bitcoin's curve is covered, which confirms that AI can break it",
+     "why": "Covered, yes. Confirmed, no. The list says what to replace, not what has been opened, and it puts three older or rarer methods ahead of curves in the queue."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Reading the list",
+   "md": "The list has two speeds.\n\n**Fix it immediately:** three older or rarer methods, where officials say an attack needs fairly few resources.\n\n**Replace it quickly:** most elliptic curves. Attacking these takes far more, they say. Bitcoin's curve fits here, though it isn't named. Two bigger curves, P-384 and P-521, are left out: same maths, more room.\n\nSo the reports were right about curves, but they weren't the whole story. Still secret: *how* the attack works, and what it really costs.\n\nOne comfort. An attack on a curve starts from your *public key*. An address that shows only a hash of it, and has never paid, gives a thief nothing to start from.",
+   "deep": "The three urgent ones are DSA (an old signature method), some outdated groups for the key exchange of *A secret agreed in public*, and pairing-based cryptography, which uses special curves for cleverer tricks.\n\nNIST, which sets US standards, now calls every curve smaller than 384 bits *deprecated*, and stops approving them after 31 December 2027, except to check old signatures and read old data. Even the bigger curves and RSA are due to be deprecated after 2028, with the quantum computer also in mind. These are rules for approved uses in the US. They don't bind Bitcoin.\n\nHow loose is the scale? With the attacks published so far, a curve of Bitcoin's size costs about $2^{128}$ operations. Matt Corallo, one of Bitcoin's developers, reads the official hints as pointing to somewhere between $2^{80}$ and $2^{90}$. That's his inference on a forum, not a result anyone can check. He also writes that no known algorithm beats $2^{128}$ on Bitcoin's curve.\n\nWhat would change the picture? A published method that independent experts confirm at 256 bits. Until then, the size of the danger to Bitcoin is a guess."
   },
   {
    "t": "play",
@@ -84,30 +110,55 @@
   {
    "t": "say",
    "h": "Why the apprentice is good at this",
-   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and nobody can fool the test, not even the machine itself.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. In December, Bitcoin's developers published two rival designs for it. *Bitcoin meets the quantum computer* has the quarrel."
+   "md": "Finding an attack is a huge search with a clear test at the end: it works or it doesn't. That suits a tireless machine perfectly, and when an attack can really be run, nobody can fool the test.\n\nSo expect more headlines like these, some real and some empty. And expect safety margins that looked comfortable for thirty years to shrink faster.\n\nThe answer is the same whether the threat is AI or a quantum computer: signatures built on *different* maths. In December, Bitcoin's developers published two rival designs for it. *Bitcoin meets the quantum computer* has the quarrel."
   },
   {
    "t": "say",
    "h": "Your verdict",
-   "md": "\"So,\" says Brasa. \"Am I going to die?\"\n\nNot today. The hash is thick, with 26 layers between the record and the real thing. One scale under the wing may be loose, and the people who know won't say which. You'd be foolish to panic, and foolish not to have a second suit of armour on order.\n\nShe nods slowly. That's more or less what the world's cryptographers are doing.",
+   "md": "\"So,\" says Brasa. \"Am I going to die?\"\n\nNot today. The hash is thick, with 26 layers between the record and the real thing. One scale under the wing fits an official list of things to replace, and the people who know won't say how loose it is. You'd be foolish to panic, and foolish not to have a second suit of armour on order.\n\nShe nods slowly. That's more or less what many cryptographers are saying. Some are more worried.",
    "viz": "saga",
    "opts": {
     "scene": "cracks",
-    "line": "Loose isn't broken. But I've booked the armourer."
+    "line": "So I fit the description. I've booked the armourer."
    }
   }
  ],
  "recap": [
   "The full 64-step SHA-256 is unbroken. The record for a real pair is 38 steps.",
-  "Making a pair is far easier than matching a hash that already exists, and only the second would open addresses.",
-  "In December 2026 two AI labs reported weaknesses in cryptography in use, without details. The press says elliptic curves, the family Bitcoin signs with, at a cost of up to billions.",
-  "No practical attack on Bitcoin's curve is public. Ask: real size, full version, actually run?"
+  "Making a pair is far easier than matching a hash that already exists, and only the second would open existing addresses.",
+  "In December 2026 the US government listed most elliptic curves among the cryptography to replace faster, because of weaknesses found by AI labs. Bitcoin's curve fits the description, but isn't named.",
+  "How the attack works and what it costs are still secret, and no practical attack on Bitcoin's curve is public. Ask: real size, full version, actually run?"
  ],
  "sources": [
   {
    "name": "Joint statement from Anthropic and OpenAI (5 December 2026)",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "what": "The announcement itself, in a few paragraphs"
+  },
+  {
+   "name": "ODNI, ONCD, NSA, CISA and NIST: Follow-up joint statement on post-quantum cryptography (30 December 2026)",
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "what": "The list itself. One page, plain words"
+  },
+  {
+   "name": "NIST: Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "what": "Which methods lose approval, and when"
+  },
+  {
+   "name": "Nextgov: US officials detail cryptography most at risk",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+   "what": "What officials said about how hard the attacks are"
+  },
+  {
+   "name": "CBS News on the list",
+   "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
+   "what": "The two speeds, explained by officials"
+  },
+  {
+   "name": "Corallo: Waystone updates",
+   "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+   "what": "A Bitcoin developer on what is and isn't known about its curve"
   },
   {
    "name": "Cointelegraph: Anthropic estimates cost of breaking elliptic curves",
@@ -161,6 +212,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-31",
+   "t": "The secret is partly out: on 30 December the US government named the methods AI has weakened. You work out whether Bitcoin's curve is among them."
+  },
   {
    "d": "2026-12-29",
    "t": "One line brought up to date: Bitcoin now has two rival designs for new signatures."

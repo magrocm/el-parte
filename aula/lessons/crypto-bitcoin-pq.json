@@ -4,8 +4,8 @@
  "title": "Bitcoin meets the quantum computer",
  "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
  "minutes": 8,
- "version": 5,
- "updated": "2026-12-29T02:32:21Z",
+ "version": 6,
+ "updated": "2026-12-31T02:45:00Z",
  "steps": [
   {
    "t": "say",
@@ -52,9 +52,9 @@
   },
   {
    "t": "say",
-   "h": "What the developers are arguing about",
-   "md": "In December 2026 two leading drafts for a new Bitcoin address appeared, two days apart. Both let a vault have several doors. Both add new locks, which may guard a door alone or together with the old one.\n\nThey disagree about one door: the one with *only the old lock*.\n\n- **Waystone** bans it. An upgrade that still leans on the old lock, say its authors, isn't one.\n- **Hashstone** allows it. The old signature is the smallest and no weakness in it is public, so let owners use it, ideally with a second door as a way out.\n\nWho's right depends on a thief you can't see. If someone breaks the old lock *and says nothing*, you'll go on using that door.",
-   "deep": "Hashstone's side has a good reply. If you never reuse an address, the old lock stays in its envelope until the moment you pay, so a silent thief has only the minutes before the payment is confirmed. The other side answers that people do reuse addresses, and that keys leak in other ways, for instance through wallet services.\n\nBoth drafts offer the same two new locks. One is a bigger elliptic curve, P-521. It's there because of the reported attacks *without* a quantum computer on smaller curves. A large quantum computer would open it too. The other is SHRINCS, built only on hashes, which Shor's method doesn't touch.\n\nThe price is space in the block, which is scarce. The old signature takes 64 bytes, P-521 takes 131, and SHRINCS between 548 and 5,777. Two locks on one door means paying for both, every time.\n\nPieter Wuille posted Waystone on 17 December, and James O'Beirne posted Hashstone on the 19th. Both build on an address format called BIP 360. Neither is finished, and neither has a start date. Other proposals exist too."
+   "h": "The quarrel, and who gave in",
+   "md": "In December 2026 two leading drafts for a new Bitcoin address appeared, two days apart. Both let a vault have several doors, with new locks that work alone or beside the old one.\n\nThey fell out over one door: the one with *only the old lock*. **Hashstone** allowed it. **Waystone** banned it, because an upgrade that still leans on the old lock isn't one.\n\nOn 30 December, Waystone gave in. Its authors still advise against that door, but Bitcoin changes only with broad agreement, and a ban wouldn't get it.\n\nNeither draft is live, and neither has a date. If one arrives, the old lock alone will be the cheapest door, because its signature is the smallest. Your *wallet* may well pick it for you.",
+   "deep": "Why keep the old lock at all? Its signature is the smallest, so paying costs less. And if you never reuse an address, the old lock stays in its envelope until the moment you pay, so a silent thief has only the minutes before the payment is confirmed. The other side answers that people do reuse addresses, and that keys leak in other ways, for instance through wallet services.\n\nBoth drafts offer the same two new locks. One is a bigger elliptic curve, P-521. It's there because of the reported attacks *without* a quantum computer on smaller curves. When the US government listed the cryptography to replace faster, also on 30 December, it left P-521 out and covered curves of Bitcoin's kind. A large quantum computer would open P-521 too. The other is SHRINCS, built only on hashes, which Shor's method doesn't touch.\n\nThe price is space in the block, which is scarce. The old signature takes 64 bytes, P-521 takes 131, and SHRINCS between 548 and 5,777. Two locks on one door means paying for both, every time.\n\nPieter Wuille posted Waystone on 17 December, and James O'Beirne posted Hashstone on the 19th. Matt Corallo announced Waystone's change of mind. Both build on an address format called BIP 360. Neither is finished, and neither has a start date. Other proposals exist too."
   },
   {
    "t": "ask",
@@ -99,7 +99,7 @@
   {
    "t": "say",
    "h": "Meanwhile, in the valley",
-   "md": "Brasa has moved her coins to an address that has never paid anyone. She's asked Teo about new locks, the ones made of mist. And she's stopped inviting her cousin to dinner.\n\nThat's about as much as a sensible dragon can do in 2026: keep the lock in its envelope, follow the upgrade, and be ready to move when it comes. Anyone who hurries you to move your coins to *their* safe new wallet is probably the Magpie.",
+   "md": "Brasa has moved her coins to an address that has never paid anyone. She's asked Teo about new locks. And she's stopped inviting her cousin to dinner.\n\nThat's about as much as a sensible dragon can do in 2026: keep the lock in its envelope, don't reuse an address, and follow the upgrade. On the day new addresses arrive, ask your wallet one thing: *which locks are on the door I pay from?*\n\nAnyone who hurries you to move your coins to *their* safe new wallet is probably the Magpie.",
    "viz": "saga",
    "opts": {
     "scene": "twin",
@@ -112,7 +112,7 @@
   "The quantum danger is to signatures, not to mining: Shor opens public keys, while Grover only speeds up a search that stays hopeless.",
   "Coins are exposed when their public key is visible for longer than the thief needs.",
   "Two locks on one door hold as long as either does. With a door each, the weaker one decides, unless it has never been seen.",
-  "In December 2026 Bitcoin has rival drafts for a new address, and no date. When it comes, you'll have to move your own coins."
+  "In December 2026 Bitcoin has two leading drafts for a new address, and no date. Both would allow a door with only the old lock, so when it comes, ask your wallet which locks it uses."
  ],
  "sources": [
   {
@@ -131,9 +131,19 @@
    "what": "The first draft, with its reasons and the size of each signature"
   },
   {
+   "name": "Corallo: Waystone updates (30 December 2026)",
+   "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+   "what": "Why Waystone dropped its ban on the old lock alone"
+  },
+  {
    "name": "O'Beirne: Hashstone",
    "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835",
    "what": "The rival, and the case for keeping the old lock"
+  },
+  {
+   "name": "Follow-up joint statement on post-quantum cryptography (30 December 2026)",
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "what": "The US list that leaves P-521 out"
   },
   {
    "name": "Bitcoin Optech: Quantum resistance",
@@ -157,6 +167,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2026-12-31",
+   "t": "The developers' quarrel has an ending: one side gave in on 30 December. What that means for you is one question to ask your wallet."
+  },
   {
    "d": "2026-12-29",
    "t": "A new puzzle: two locks on one door, or a door for each? Bitcoin's developers have been arguing about just that since two rival drafts came out in December."
