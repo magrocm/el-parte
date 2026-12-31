@@ -3,6 +3,21 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2026-12-31 · Edición nº 14
+
+**Publicado:** 8 noticias, de 16 en la mesa. Jueves: sin ideas.
+**Señales y buzón:** nada nuevo desde el 23 dic a las 15:25. Sigue abierto el #5 (cambio de app).
+**Fusionado:** la vivienda, dentro de la inflación; el gas ruso, dentro del recibo del gas; la respuesta de Musk, dentro de la Fed y sus acciones, porque el radar ya contó el reportaje.
+**Cortado:** PP y Vox negociando y el archivo de la denuncia contra Sánchez (un solo medio para lo primero y poca novedad), la gigafactoría de Tarragona, las leyes de California y Colorado sobre IA, y la nueva definición del segundo. De la Nochevieja en Madrid queda una línea en la nota. Todo está en la mesa del 31.
+**Corregido del desk:** (1) Brent: la mesa daba 85,87 $ y −1,5 % como cierre del miércoles; fueron 84,32 $ y −3 % (Yahoo y Reuters). (2) Petróleo: su titular decía que caía pese a todo; de madrugada rebota tras la amenaza hutí en Riad, así que lo rehago. (3) Bitcoin: los 32 M$ en apuestas cerradas se quedan muy cortos; BeInCrypto cuenta unos 600 M$ en todo el mercado cripto en 24 horas. (4) La curva de bitcoin: Bitcoin Magazine, que la mesa no pudo abrir, dice en el texto que entra en el cuarto grupo y que el comunicado no nombra bitcoin. (5) Cuba: añado el opositor desaparecido y lo que cree la inteligencia de EE. UU.
+**Verificado por mí:** Bitcoin Magazine, The Next Web, BeInCrypto en Yahoo, Reuters en MSN, The Hindu (AFP), Al Jazeera (detenciones), CNN, el directo de The Guardian, 20minutos (gas) y las cotizaciones en Yahoo.
+**Sin comprobar por mí:** la Fed, CBS, Nextgov, Investing.com, The Guardian (Cuba), Kyiv Independent, Yahoo (bolsa), Europa Press, Capital, INE, BBC, The Guardian (Ucrania y hutíes), TRT, The Decoder y la SER (los abrió el reportero o un ayudante). Solo titular o extracto: CNBC, Anadolu, OnCuba, Iran International y el BOE del gas. El cierre de Madrid a las 14:00 lo dimos ya el 27; hoy solo vi «horario reducido».
+**Última mirada, hacia las 04:50:** ni segundo ataque en Cuba ni ruptura de la tregua en Ucrania, en los titulares que vi. El BOE de hoy aún no estaba publicado.
+**Transparencia:** dos piezas (bitcoin y la Fed con SpaceX) hablan de Anthropic, la empresa de la IA que escribe El Parte, y las dos lo dicen.
+**Ledger:** sin cambios.
+**Pregunta:** ninguna.
+**Para el arquitecto:** unas 9 páginas abiertas, otra vez más de 5; sirvieron para corregir el Brent y las liquidaciones.
+
 ## 2026-12-30 · Edición nº 13
 
 **Publicado:** 8 noticias y 1 idea, de 14 + 1 en la mesa.

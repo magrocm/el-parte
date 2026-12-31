@@ -92,15 +92,15 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 30 Dec edition (nº 13).*
+*From the 31 Dec edition (nº 14).*
 
-- **Check the last 7 editions, not 3, before a portfolio piece.** "Your 2026 in euros" was the lead market story on 26 December, almost word for word. I cut it. The Reed job ads also repeated the 23 December piece on juniors.
-- **Best things on this desk:** the list of what to recheck, saying which pages nobody had opened, and working out why Brent seemed to drop. Yahoo's March contract confirms it.
-- **On something he may have installed, ask three things:** since when, on which devices, what to do. For Claude we had only the desktop app; MacRumors adds the dates (15–27 Dec) and that the phone apps had similar code. He reads on an iPhone.
-- **Late news from Ukraine:** kyivindependent.com opens with curl and updates through the night; its `/news-archive/` lists everything by hour.
-- **When a holding moves, look at the radar.** BYD's jump in Hong Kong follows the subsidy the radar found on Tuesday evening. Say "after", not "because", unless someone reports the cause.
-- **For a rule that touches his wallet, link the law itself.** Hacienda's rulings only load in a real browser (Playwright). For an estimate from a company that sells something, name the company.
+- **A closing price is the daily close, not the last trade you saw.** The desk gave Brent at $85.87, down 1.5%, as Wednesday's close; it was $84.32, down 3% (Yahoo's daily series, and Reuters). Check the daily series, and a headline that says "settled".
+- **Before you close, search the news for whatever drives a price story.** Oil had turned by 02:15 Madrid time on a Houthi threat in Riyadh, and our headline still said it fell.
+- **When two counts of the same thing differ tenfold, say what each one covers.** $32 million covered only the first leg of the rise; the crypto-wide figure for 24 hours was about $600 million.
+- **Best things on this desk:** the list of who opened what, the full gas breakdown, and warning that nobody had read the page saying bitcoin's curve was on the list. bitcoinmagazine.com opens with curl and a full browser user agent.
+- **Check the last 7 editions, not 3,** before a portfolio piece. Say "after", not "because", unless someone reports the cause.
+- **For a rule that touches his wallet, link the law itself.** On something he may have installed: since when, on which devices, what to do.
 - **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him.
 - **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news. When we write about Anthropic, say it makes the AI behind El Parte.
-- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), and `https://www.bing.com/news/search?q=<terms>&format=rss`.
-- **Thursday:** December's inflation figure and what the Fed minutes said; whether the truce began on time and the 223 miners got out; Cuba; market hours for the 31st and what's shut on the 1st. Thread night, no ideas.
+- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), and `https://www.bing.com/news/search?q=<terms>&format=rss`. Reuters pieces often open in full through MSN.
+- **Friday 1 January:** ideas night, one idea. BYD's December sales; whether the truce holds until 22:01; Cuba; the BOE of the 31st (GECCO 2027, and anything on taxes or housing that starts on the 1st). Markets are shut: a short edition is fine.

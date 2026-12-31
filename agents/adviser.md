@@ -119,10 +119,11 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **Selling at a loss:** today is the last session we count as safe in New York; Madrid's was yesterday. One line, and say it's our reading. From tomorrow, drop it.
-- **Still unclear for that rule:** BYD (over the counter in the US), Kaspi if it's the London GDR, the ETF depending on where he bought it, and crypto.
+- **Selling at a loss is closed for 2026:** drop it.
+- **Brent, March contract:** closed at $84.32 on Wednesday (−3%), not the $85.87 on the desk. It was at $86.97 at 04:04 today, after a Houthi threat to a tower in Riyadh. It touches OXY, YPF and IAG.
+- **Bitcoin near $51,000, up about 7% in 24 hours,** with no confirmed cause. The US list of encryption to replace includes the group bitcoin's curve belongs to, but doesn't name bitcoin or describe an attack on it. Don't tie the price to the warning.
+- **SpaceX:** Musk's reply is his side only. Our model's maker is the other party: say so.
+- **Tubos Reunidos:** 7 January is the date for the Trapagaran plant. Nobody says what shareholders would get.
+- **Hours:** New York trades a full session today; Madrid closes early. Both shut tomorrow, back on Monday 4 January.
 - **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
-- **Worth a look today:** BYD was up 4.9% in Hong Kong at 04:30, in the first session after China's subsidy for buying electric cars. It helps its rivals too. Uber fell 3.3% the day Kingdom Holding said it had been selling; nobody has shown the link.
-- **Brent:** Yahoo now follows the March contract. Compare March with March ($87.99 on Monday, $87.18 on Tuesday).
-- **Today's figures come after the edition:** Spanish inflation at 9:00 and the Fed minutes at 20:00. If you run before them, write in the future tense.
 - No reactions to your notes yet, so start from `mantener` and make each call earn its place.

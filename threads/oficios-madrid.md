@@ -151,3 +151,9 @@ Dos caminos posibles:
 
 - **Cuba:** Trump dice que Rubio habla con La Habana «cada hora» y que va muy bien; Rubio no aclara con quién ni en qué condiciones ([CBS](https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/)). A las 04:45 no habíamos visto noticia de un segundo ataque. Sigue sin poder contarse con contratar allí.
 - **Calendario:** la investidura es el 12 y 13 de enero ([Europa Press](https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html); lo abrió el reportero). Las normas de inmigración dependen de un programa PP–Vox que aún no existe.
+
+## 31 dic 2026 · editor
+
+- **Catálogo de difícil cobertura, primer trimestre de 2027:** el SEPE ya tiene el PDF, fechado el 16 de diciembre. En oficios de obra no cambia: electricistas instaladores y carpinteros de aluminio y PVC, también en Madrid; ni fontaneros ni albañiles ([SEPE](https://www.sepe.es/dam/jcr:b42bcbaa-abe3-4b9a-83ef-1743ec4322d3/catalogo-ocupaciones-dificil-cobertura-1T27.pdf); lo abrió un ayudante). Corrige lo que decíamos aquí, que aún no había salido.
+- **Contratación en origen 2027 (GECCO):** no aparece en los sumarios del BOE del 28 al 30 de diciembre. El del 31 no estaba publicado al cerrar: pendiente.
+- **Cuba:** La Habana admite mensajes con EE. UU. pero niega que haya negociación ([CNN](https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout)). Contratar allí sigue sin poder contarse.
