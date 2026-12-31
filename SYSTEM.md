@@ -70,6 +70,7 @@ cartera/YYYY-MM-DD.json  the adviser's note
 cartera/calls.json       every call the adviser has made and how it turned out
 cartera/holdings.json    symbols for tools/prices.js, and the ISIN of each (ME.md decides what Carlos owns)
 cartera/market.json      a year of closes per holding and gauge, drawn in Cartera and Hoy (tools/prices.js --save)
+cartera/mine.json        how each holding was doing against what he paid, in percentages (tools/buyin.js)
 cartera/expect.json      what analysts expect of each company, and results against it
 aula/map.json            the ideas of each path, what each builds on, which have a lesson
 aula/lessons/<id>.json   one lesson
@@ -86,6 +87,7 @@ reviews/YYYY-MM-DD.md    architect's weekly review
 CHANGELOG.md             what changed in El Parte and why (shown in the app)
 team.json                who's on the team, models, schedules, who coaches whom (drawn in the app's Redacción page)
 tools/check.js           validator + headless render test. Run before every push.
+tools/buyin.js           cartera/mine.json from Carlos's Trade Republic export, only when he brings one
 tools/prices.js          prices and changes for the holdings, how open calls are doing, and the app's chart data
 ```
 
@@ -100,13 +102,14 @@ Five at most, and Carlos mostly reads **Hoy**, so what matters reaches him there
 
 New features go inside one of these, not in a new tab.
 
-## What he paid (private)
+## How he's doing against what he paid
 
-"Desde que compraste" in Cartera compares each holding with his average buy-in. He loads Trade Republic's transactions CSV in the
-app; `buyIns()` in `index.html` works out the averages, fees included, and keeps them only in his phone's `localStorage`
-(`ep.buyin`). The repo and the site are public, so averages, returns, weights and the CSV never go in a file, a signal, an issue or a commit,
-and agents can't see them. A percentage gives the price away too. `isin` in `cartera/holdings.json` is what links a holding to that file
-(crypto goes by its ticker): add it for each new holding, and change it if a split does. `symbol` must be the very thing he holds, not a proxy.
+"Desde que compraste" in Cartera draws `cartera/mine.json`: for each holding, `pct` (how far it was from his average buy-in, in euros)
+and `eur` (its market price that day), so the app can move it on with today's price. `total` is everything together on its date.
+`approx`: he told us the price from memory. Only Carlos updates it, by bringing a new Trade Republic export to a session:
+`node tools/buyin.js export.csv`. He chose on 31 Dec 2026 to show percentages here; averages, amounts, weights and the CSV
+never go in the repo. No agent edits this file, except to remove a holding he sold or, after a split, to multiply or divide `eur` by its ratio.
+`isin` in `cartera/holdings.json` links a holding to the export (crypto goes by its ticker). `symbol` must be the very thing he holds, not a proxy.
 
 ## Games
 

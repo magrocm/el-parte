@@ -2,9 +2,10 @@
 
 ## 31 Dec 2026 · How you're doing against what you paid
 
-- **Cartera compares each holding with your average buy-in,** in euros and with fees, plus one figure for everything together. Percentages only, no amounts.
-- **To switch it on:** Cartera, *How am I doing?*, and choose the transactions CSV you export from Trade Republic. Load a new one now and then, because your regular buys move the average.
-- **It stays on your phone.** This site is public, so your averages are never published. The adviser can't see them either.
+- **Cartera shows each holding against your average buy-in,** in euros, and it moves with the price. Percentages only: no amounts and no purchase prices.
+- **To update it,** bring a new Trade Republic export to Claude. Your regular buys move the average, so do it now and then.
+- **OHLA and IAG are approximate,** from the prices you remember.
+- **Coca-Cola and EchoStar are out.** If you sell something, it now leaves Cartera without waiting for the next note.
 - **Your emerging markets fund now has its own price,** in euros. Until now the chart used a similar American fund.
 
 ## 25 Dec 2026 · You'll know if your reactions stop arriving

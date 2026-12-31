@@ -53,8 +53,8 @@ competitors, how others do it, real openings. (See `threads/oficios-madrid.md`.)
 ## My portfolio (for context)
 
 Stocks: Alphabet (GOOGL), Microsoft (MSFT), Amazon (AMZN), Uber (UBER),
-Occidental (OXY), YPF, BYD (BYDDF), Novo Nordisk (NVO), Coca-Cola (KO),
-Domino's (DPZ), EchoStar (SATS), Strategy (MSTR), IAG, OHLA, Tubos Reunidos,
+Occidental (OXY), YPF, BYD (BYDDF), Novo Nordisk (NVO),
+Domino's (DPZ), Strategy (MSTR), IAG, OHLA, Tubos Reunidos,
 Kaspi.kz (KSPI, GDR), Howard Hughes Holdings (HHH), SpaceX.
 ETFs: MSCI Emerging Markets (USD).
 Crypto: Bitcoin, Ethereum, Polkadot.
