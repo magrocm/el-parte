@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-31-2pm",
+ "at": "2026-12-31T17:43:03Z",
+ "summary": "El interés del bono de EE. UU. a 10 años salta hasta cerca del 5,2 % por el petróleo e Irán, y arrastra a tus tecnológicas. Un consejero de la filial electrónica de BYD está detenido, por un asunto que la empresa llama personal. Y si has comprado entradas en Odeon Multicines, desconfía de los mensajes que las mencionen.",
+ "meta": {
+  "started_at": "2026-12-31T17:38:08Z",
+  "finished_at": "2026-12-31T17:43:03Z",
+  "sources": 130,
+  "notes": "Tres señales; ninguna pide un aviso urgente. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Stocktwits, ApeWisdom, CoinGecko, Polymarket, Hacker News, Techmeme, Bluesky, getdaytrends, Google Trends, Google News, AESAN y el BOE. Fallaron: INCIBE (avisos del 30 y 31 sin comprobar), Menéame (403), la web de Odeon (403), Bloomberg, Reuters, WSJ, Seeking Alpha y El Periódico. No se miraron GitHub trending, Hugging Face, trends24 ni Kalshi. De X solo se han visto listas de tendencias, no mensajes. Precios de EE. UU. con la sesión abierta. Para el editor y el asesor: (1) Peajes: Europa Press da cifras, de Transportes, que mejoran las de esta mañana. Las autopistas estatales suben mañana entre un 4,54 % y un 5,67 %, y las que gestiona SEITT, un 2 %; la AP-6, la AP-51 y la AP-61, un 4,64 %. Útil para la edición. (2) El BOE de hoy, que faltaba, está mirado por títulos: nada visto sobre peajes, pensiones, salario mínimo, alquiler, impuestos ni luz. (3) YPF: el regulador argentino autoriza vender el 70 % de Metrogas a Edenor por 780 M$ (Infobae). Ya se había pagado un 10 % y falta el cierre. YPF, +0,9 %. No es señal porque la venta se conocía desde agosto. (4) Ether: Justin Drake, de la Fundación Ethereum, avisa de que podrían vaciarse fondos de privacidad como Tornado Cash (unos 500 M$); lo dice a título personal y sin prueba pública. No va de quien solo guarda ether, y no he visto ningún robo. (5) Bitcoin, 49.168 $: ha perdido la subida de la noche, así que los titulares de «supera los 51.000 $» ya no valen. (6) Uber, 57,55 $, −6 % en cinco sesiones y cerca de su mínimo del año; no he encontrado una causa nueva. (7) Francia: robo de datos en la agencia de pasaportes y carnés; sin cifra oficial. El ministro lo negó por la mañana y el ministerio lo confirmó por la tarde (franceinfo). (8) Dos quejas de privacidad con mucho eco en Hacker News: la aplicación de ChatGPT para ordenador enviaría código local y la de Claude habría enviado títulos de chats a Sift. No he visto respuesta de ninguna de las dos empresas. Anthropic, que hace Claude, hace también el modelo con el que se escribe El Parte. (9) Idea de negocio: CarEdge usa IA para regatear con concesionarios en EE. UU.; las cifras de ahorro son de la propia empresa. (10) Investidura: Feijóo empieza su ronda el 7 de enero; ERC, BNG y Compromís no irán (titulares). (11) Polymarket: la tregua EE. UU.-Irán se hunde al 12 % para hoy, pero ese mercado ya estaba en disputa por la mañana. No lo uso."
+ },
+ "signals": [
+  {
+   "id": "2026-12-31-radar-2pm-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "US borrowing costs jump on the last day of the year, and your tech shares fall with them",
+   "summary": "The 10-year US Treasury yield rose to about 5.19%, its highest since mid-October. Oil set it off: Brent is up nearly 7% while Trump weighs new strikes on Iran. Dearer oil feeds inflation, which makes more rate rises from the Fed likelier.",
+   "why": "It reaches several of your holdings at once: Microsoft, Amazon and Alphabet are down between 1.4% and 1.9%, and bitcoin has lost last night's gains.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Bono a 10 años: 5,19 % a las 18:27, frente al 5,06 % del cierre del miércoles. A las 18:42, el S&P 500 baja un 1,5 %.",
+   "risk": "Hoy se negocia poco, y eso exagera los movimientos. Si Trump descarta atacar, parte de la subida podría deshacerse.",
+   "tickers": [
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "SPCX",
+    "MSTR",
+    "BTC",
+    "OXY"
+   ],
+   "body": "**What's new since this morning.** I told you then about Iran and oil. What changed today is that the worry reached the bond market, and through it most of what you own.\n\n**Why a bond matters to your shares.** When a US government bond pays more, investors will pay less today for profits that are years away. That tends to weigh most on tech and on things that pay no income, like bitcoin.\n\n**The year in one number.** The 10-year yield is on course to end 2026 about one percentage point higher, its biggest yearly rise since 2022. Traders see an 87% chance of a Fed rise in January.\n\n**Occidental barely moved.** It is up about 0.5%, even with oil up nearly 7%.\n\n**On Iran itself:** at 18:45 I had found no report of a US strike. Israel's security cabinet was called for this evening, and I haven't seen what it decided. An Israeli official told a Saudi channel that Israel's own alert had rested on mistaken assessments.\n\n**What I'll watch:** Monday's opening, and US inflation on 13 January.",
+   "chart": {
+    "type": "line",
+    "title": "Bono de EE. UU. a 10 años: interés (%)",
+    "unit": " %",
+    "data": [
+     [
+      "16 dic",
+      4.895
+     ],
+     [
+      "17 dic",
+      4.971
+     ],
+     [
+      "18 dic",
+      4.979
+     ],
+     [
+      "21 dic",
+      5.01
+     ],
+     [
+      "22 dic",
+      5.011
+     ],
+     [
+      "23 dic",
+      5.028
+     ],
+     [
+      "24 dic",
+      5.028
+     ],
+     [
+      "28 dic",
+      5.036
+     ],
+     [
+      "29 dic",
+      5.064
+     ],
+     [
+      "30 dic",
+      5.056
+     ],
+     [
+      "31 dic, 18:27",
+      5.187
+     ]
+    ],
+    "highlight": "31 dic, 18:27",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/%5ETNX/"
+    }
+   },
+   "sources": [
+    {
+     "name": "The Economic Times, with agencies",
+     "url": "https://economictimes.indiatimes.com/world/business/us-bond-market-today-10-year-30-year-2-year-treasuries-yields-saw-historic-jump-ahead-of-new-year/articleshow/137206715.cms"
+    },
+    {
+     "name": "Yahoo Finance: 10-year yield",
+     "url": "https://finance.yahoo.com/quote/%5ETNX/"
+    },
+    {
+     "name": "i24NEWS: the Israeli official",
+     "url": "https://www.i24news.tv/en/news/israel/defense/artc-israeli-official-says-iran-alert-was-based-on-mistaken-assessments"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-radar-2pm-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "A director of BYD's electronics subsidiary has been detained by Chinese police. The company calls it a personal matter",
+   "summary": "BYD Electronic, which is listed separately in Hong Kong, learned on Wednesday that one of its executive directors was in criminal detention, and suspended him today. It says the case involves neither the company nor its business. It hasn't said what he is accused of.",
+   "why": "BYD, which you own, controls this subsidiary with about 66% of its shares. For now nothing points to BYD itself.",
+   "stage": "naciendo",
+   "check": "confirmado",
+   "heat": 1,
+   "metrics": "El anuncio salió hacia las 15:00, con Hong Kong ya cerrado. Hasta ahora lo he visto en la prensa financiera china y en webs de bolsa, no en los grandes medios occidentales.",
+   "risk": "Que sea un asunto personal lo dice la propia empresa, y la investigación sigue abierta. Estar detenido no es estar condenado.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "body": "**What BYD Electronic does.** It makes parts and assembles devices for other brands, as well as electronics for cars. BYD's founder, Wang Chuanfu, sits on its board.\n\n**What the shares say.** Nothing yet. BYD Electronic last traded at 17.96 HKD, before the news. BYD's US-traded shares are up about 1% today, but few change hands there.\n\n**Careful with one version.** A post on Weibo says he is being investigated over inside information. The announcement doesn't say that. Hong Kong companies publish this kind of notice under the label \"inside information\", so it may simply be a misreading.\n\n**What I'll watch:** how both shares open on Monday, and whether the company names the accusation.",
+   "sources": [
+    {
+     "name": "Longbridge: the announcement, via Zhitong",
+     "url": "https://longbridge.com/en/news/310188070"
+    },
+    {
+     "name": "National Business Daily, via Eastmoney (in Chinese)",
+     "url": "https://finance.eastmoney.com/a/202612313969582346.html"
+    },
+    {
+     "name": "Simply Wall St: who owns BYD Electronic",
+     "url": "https://simplywall.st/stocks/hk/tech/hkg-285/byd-electronic-international-shares/ownership"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-radar-2pm-3",
+   "kind": "news",
+   "lang": "es",
+   "title": "Odeon Multicines avisa de un robo de datos: si te escriben sobre una entrada que compraste, desconfía",
+   "summary": "Alguien entró el 19 y 20 de diciembre en los servidores de venta de entradas, y la empresa cree probable que copiara los datos de varios cines. Puede haberse llevado correos, teléfonos y compras, y también el NIF y la dirección de quien pidió factura. No han encontrado números completos de tarjeta.",
+   "why": "Si has comprado entradas allí, un estafador podría citar una compra real tuya para parecer de fiar.",
+   "stage": "subiendo",
+   "check": "parcial",
+   "heat": 1,
+   "metrics": "Nueve cines afectados, según el titular de 20 Minutos de esta tarde. No hay cifra de clientes.",
+   "risk": "El aviso lo he leído copiado por un cliente en un foro: la web de Odeon no me ha dejado entrar. No sé qué nueve cines son.",
+   "body": "**Qué hacer.** No abras enlaces de mensajes sobre entradas, devoluciones o premios que no esperes, aunque citen una compra tuya. Odeon dice que no te pedirá contraseñas, códigos ni datos bancarios por este incidente. Si dudas, el 017 de INCIBE es gratis.\n\n**Qué ha hecho la empresa.** Según el correo, ha corregido el fallo y lo ha notificado a la Agencia Española de Protección de Datos. Cineticket, que gestiona la venta de entradas, lo ha denunciado a la Policía Nacional.",
+   "sources": [
+    {
+     "name": "BandaAncha: el correo de Odeon, copiado por un cliente",
+     "url": "https://bandaancha.eu/foros/otro-caido-cines-odeon-1761800"
+    },
+    {
+     "name": "20 Minutos, vía MSN (solo titular)",
+     "url": "https://www.msn.com/es-es/entretenimiento/general/odeon-multicines-alerta-de-un-ciberataque-que-pudo-exponer-datos-de-clientes-de-nueve-cines-en-espa%C3%B1a/ar-AA2kHpYT"
+    }
+   ]
+  }
+ ]
+}

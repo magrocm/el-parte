@@ -106,6 +106,10 @@
     {
      "at": "2026-12-31T05:58:35Z",
      "t": "Los autores de Waystone aceptan mantener las firmas actuales de bitcoin y se acercan al plan rival, Hashstone; ninguno tiene fecha. Bitcoin, 51.247 $; Zcash pasa de 1.000 $. Unos 600 M$ en apuestas a la baja, cerradas a la fuerza."
+    },
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "Justin Drake, de la Fundación Ethereum, pide sacar el dinero de Tornado Cash, RAILGUN y Privacy Pools (unos 500 M$); a título personal y sin prueba pública. No he visto ningún robo. Bitcoin pierde la subida de la noche: 49.168 $. Zcash, 1.017 $."
     }
    ],
    "verdict": null
@@ -755,6 +759,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Se adelanta a lo que dije: la DGT vuelve a matricular desde el martes por la tarde, primero los expedientes completos. El resto, en tres fases y sin fechas; las transferencias siguen paradas. El detenido, en prisión sin fianza."
+    },
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "Los afectados no pagarán el impuesto de circulación de 2027 por las bajas pendientes (titulares de ABC y Antena 3)."
     }
    ],
    "verdict": null
@@ -895,6 +903,49 @@
     {
      "at": "2026-12-31T05:58:35Z",
      "t": "Reunión en Mar-a-Lago el 30 dic, sin decisión conocida. Brent de marzo, 87,27 $, +3,5 %. Cuaja si hay ataque; se apaga si Trump lo descarta o empiezan negociaciones. Cierre del seguimiento: 14 ene."
+    },
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "Sin ataque conocido a las 18:45. Irán dice estar listo para la guerra e Israel convoca a su gabinete de seguridad, sin decisión conocida. Brent de marzo, 89,99 $, +6,7 %; arrastra al bono de EE. UU., que sigo aparte."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "bono-eeuu-salto",
+   "title": "EE. UU.: el bono a 10 años salta hasta el 5,19 %",
+   "stage": "masivo",
+   "first_seen": "2026-12-31T17:43:03Z",
+   "log": [
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "5,19 % a las 18:27, frente al 5,06 % del miércoles; máximo desde mediados de octubre. Cuaja si el lunes 4 o el martes 5 cierra por encima del 5,15 %; se apaga si vuelve por debajo del 5,06 %. Cierre del seguimiento: 14 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "byd-electronic-detenido",
+   "title": "BYD Electronic: un consejero, detenido",
+   "stage": "naciendo",
+   "first_seen": "2026-12-31T17:43:03Z",
+   "log": [
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "La filial lo suspende y dice que es un asunto personal, ajeno a la empresa. Cuaja si la acusación toca a BYD o a la filial, o si la acción se descuelga claramente del mercado; se apaga si no hay nada nuevo. Cierre del seguimiento: 14 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "odeon-datos",
+   "title": "Odeon Multicines: datos de clientes, probablemente copiados",
+   "stage": "subiendo",
+   "first_seen": "2026-12-31T17:43:03Z",
+   "log": [
+    {
+     "at": "2026-12-31T17:43:03Z",
+     "t": "Acceso del 19 y 20 dic a la venta de entradas; nueve cines, sin cifra de clientes. Cuaja si da una cifra, aparecen estafas o lo recogen más medios grandes; se apaga si no hay nada nuevo. Cierre del seguimiento: 14 ene."
     }
    ],
    "verdict": null
