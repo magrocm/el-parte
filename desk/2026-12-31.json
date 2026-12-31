@@ -1,0 +1,630 @@
+{
+ "date": "2026-12-31",
+ "meta": {
+  "started_at": "2026-12-31T01:20:57Z",
+  "finished_at": "2026-12-31T01:26:17Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 5
+   }
+  ],
+  "sources": 45,
+  "notes": "Jueves: cuatro ayudantes Sonnet, sin mesa de ideas; el hilo de oficios fue con IA y negocios. Trajeron 19 noticias; dejo 16. Páginas pedidas según ellos: España 11, Mercados 13, Mundo 11, IA 12: 47 en total, algo más de lo previsto y con varias bloqueadas. Yo pedí unas 17 y tres no dieron texto. «sources» es aproximado: páginas distintas que dieron texto. El aviso de la NSA, la subida del gas y el reconocimiento de contactos por Cuba salieron de mi repaso, no como piezas de los ayudantes."
+ },
+ "notes_for_editor": "- **Señales y buzón:** nada nuevo desde el 23 dic a las 15:25.\n- **Si solo caben 9:** mercados-1, mercados-2, espana-1, mundo-1, espana-2, espana-3, mundo-2, ia-1 e ia-4. mercados-3 cabe en una línea de cartera; mundo-3, dentro de espana-3; mundo-4, en mercados.\n- **Antes de cerrar, mira otra vez:** (1) bitcoin: 51.471 $ a las 03:24, moviéndose deprisa; (2) si hay violaciones de la tregua en Ucrania o un segundo ataque en Cuba: no vi ninguno, y eso no prueba que no los haya; (3) el BOE del 31, que a las 02:30 no estaba: puede traer la orden de contratación en origen de 2027 (GECCO).\n- **Abiertas por mí:** actas de la Fed, CBS, The Next Web, Nextgov, Investing.com (SpaceX), 20minutos (gas), Libertad Digital (Supremo), Europa Press (novedades fiscales, no usada), Al Jazeera y The Guardian (Cuba), TRT (tregua) y Kyiv Independent (gas ruso).\n- **Abiertas solo por un ayudante:** Europa Press (IPC y vivienda), Capital, INE, BBC, The Guardian (Ucrania, hutíes y el segundo), Yahoo (bolsa), Bitcoin Magazine (precio), elDiario.es (solo el arranque), KQED, KKTV, The Decoder, Expansión, SER y El Diario de Madrid.\n- **Solo titular o extracto, sin abrir por nadie:** Bitcoin Magazine (aviso de la NSA; me bloqueó), CNBC, The New York Times, OKDiario, Notimérica, el BOE del gas, Antigua News (que Cuba reconoce contactos; otros titulares dicen lo mismo), OnCuba, Marine Log (cargamentos a España) e Iran International.\n- **mercados-1:** CBS y Nextgov no nombran bitcoin. Que su curva está en la lista lo dicen el titular y la entradilla de Bitcoin Magazine; The New York Times habla de criptomonedas, vía The Next Web. Que bitcoin usa una curva distinta de P-256 es conocimiento general (secp256k1). Los 48.200 y 51.500 $ son de Yahoo, por horas. No pongas el aviso como causa de la subida ni al revés. CoinDesk (30 dic, solo extracto) cuenta que los desarrolladores de Waystone acercan su propuesta a otra y se ve un posible acuerdo. El dato de los 32 M$ cubre la subida hasta 49.946 $, no la de después. «Nothing we read says…» no es un consejo de seguridad.\n- **mercados-2:** el 85 % es de antes de las actas; después solo vi Polymarket (88 %, titular). La fecha del 27 de enero es el segundo día de la reunión. Yahoo relaciona la caída con las expectativas de subidas, y también con la IA y la geopolítica: escribe «tras», no «por».\n- **mercados-3:** el radar de anoche ya contó el reportaje; lo nuevo es la respuesta de Musk. Es sobre la empresa que hace nuestro modelo, y así lo dice.\n- **espana-1:** la media del 3,6 % es cuenta mía (3,57 %). No sabemos qué esperaban los analistas. Las pensiones (+3,5 %) y el salario mínimo ya se contaron el 22 y el 23: no los repito.\n- **espana-3:** las etiquetas de TUR 1 a 3 siguen el orden de consumo; «menor consumo» es mío. Que el recibo de la comunidad pueda subir más es deducción por los porcentajes. Avisa de que quien esté en el mercado libre no se ve afectado.\n- **espana-4:** según elDiario.es, un solo medio, y solo el arranque. Poca novedad.\n- **espana-5:** el aforo no cuadra (14.000 o 15.000), por eso no lo pongo. Cercanías, sin comprobar.\n- **mundo-3:** la relación con los precios en España es razonamiento nuestro. Un extracto de OilPrice dice que las reservas europeas están en mínimos de cinco años; no está puesto.\n- **mundo-4:** lo de las minas es palabra de Irán, y parte puede solaparse con lo publicado el 27.\n- **ia-2:** son leyes ya conocidas; lo nuevo es que empiezan mañana. La pieza de KQED es del 14 de diciembre.\n- **ia-3:** el reparto del capital es el anunciado en junio. Lo de los electricistas es deducción nuestra.\n- **ia-1:** una sola fuente; no da la fecha de las normas.\n- **Horarios de bolsa:** Nueva York abre hoy la sesión completa (15:30–22:00 en Madrid), según el calendario de la NYSE. La edición del 27 habló de «media sesión el jueves»: en España sí se espera cierre a las 14:00, pero solo tengo un extracto («horario reducido»). Mañana, todo cerrado; vuelven el lunes 4.\n- **Fuera:** Tubos Reunidos (ya en el radar; va al hilo); Cie Automotive compra Zanini por 230 M€ (Expansión); la ONU empieza 2027 con una secretaria general interina, Catherine Pollard (solo extracto); Ayuso recurre al Constitucional el decreto de vivienda (El Mundo, abierto por un ayudante); matanza de 34 hombres en Mozambique (BBC, abierto); Grecia prohíbe las redes a menores de 15 años desde mañana (solo extracto).\n- **Agenda:** 3 de enero, nuevo Congreso de EE. UU.; 7, Tubos Reunidos; 8, empleo en EE. UU.; 10, tierras raras; 12 y 13, investidura; 13, inflación en EE. UU.; 14, IPC definitivo; 27, Fed.\n\n**Pulso (Yahoo, 03:24 del jueves 31; bolsas, cierre del 30):** BTC 51.471 $; ETH 1.650 $; DOT 0,553 $ (estos dos, hacia las 02:25); EUR/USD 1,0602. S&P 500 7.331,44 (−0,8 %), Nasdaq 24.729,82 (−0,8 %), IBEX 35 19.568,1 (+0,1 %), bono de EE. UU. a 10 años 5,056 %. Brent de marzo 85,87 $ (−1,5 %), oro 3.521,60 $ (−1,2 %). Lo que más se movió de lo suyo: SpaceX 151,00 $ (−2,3 %), BYD en EE. UU. 7,46 $ (+2,2 %), IAG 5,55 € (+1,5 %), Alphabet 282,05 $ y Novo 39,83 $ (−1,2 %). Refresca antes de publicar.",
+ "candidates": [
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mercados-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "The US names the encryption that AI has weakened, and bitcoin's family is on the list. Bitcoin still rose above $51,000 overnight",
+   "summary": "On Wednesday the NSA and four other US agencies named the methods companies should replace faster because of weaknesses found by AI labs. Three older or rarer ones need action immediately. The fourth, elliptic curves, helps protect messaging, web browsing, some online banking and cryptocurrency payments. Officials say there is no \"active widespread threat\", and breaking it would take far more resources.",
+   "why": "It's the main long-term risk to your bitcoin, now in an official document. Nothing we read says you need to move your coins today.",
+   "tags": [
+    "bitcoin",
+    "ia",
+    "ciberseguridad"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    },
+    {
+     "name": "Nextgov/FCW",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    },
+    {
+     "name": "Bitcoin Magazine: the warning",
+     "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+    },
+    {
+     "name": "Bitcoin Magazine: the price",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+    }
+   ],
+   "body": "**How hard is it to break?** For the first three, officials speak of a \"fairly low-resource attack\". For elliptic curves, The New York Times has reported that Anthropic's researchers put the cost at hundreds of millions to billions of dollars, according to The Next Web.\n\n**The deadline.** The US standards body will stop approving P-256, the most common web version, for new uses after 31 December 2027. Bitcoin uses a different curve from the same family.\n\n**Why did bitcoin go up?** Nobody has a confirmed cause. It was at about $48,200 at 22:00 in Madrid, after both the warning and the Fed minutes, and at about $51,500 by 03:00. Bitcoin Magazine says around $32 million of bets on a fall were forced to close on the way up. Some traders point to Waystone, a plan to protect wallets that its developers updated on Wednesday.\n\n**For transparency.** OpenAI and Anthropic found the weaknesses, and Anthropic makes the AI that writes El Parte. Both say they \"aren't an immediate threat to the public\"."
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mercados-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "Almost everyone at the Fed expects more rate rises, and a couple would consider bigger ones",
+   "summary": "The minutes of the December meeting show almost all officials think further rises are likely to be appropriate. Most say progress on inflation has stalled. A couple saw some merit in a half-point rise in December, and a couple said bigger steps could be needed if inflation doesn't improve. The S&P 500 closed down 0.8%, its third fall in a row.",
+   "why": "Dearer money usually weighs on tech shares and crypto, a good part of what you own. The next decision is on 27 January.",
+   "tags": [
+    "fed",
+    "tipos"
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve: the minutes",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    }
+   ],
+   "body": "**Less split than it looked.** The rise to 4–4.25% passed 12–0. The debate is about how far and how fast, not about direction.\n\n**What worries them.** Many fear high inflation is becoming entrenched, because companies have got used to raising prices. Almost all see the risk as tilted upwards.\n\n**What it doesn't say.** It doesn't announce a half-point rise in January. Before the minutes, markets saw about an 85% chance of a normal quarter-point one.\n\n**Next dates.** US jobs on 8 January, US inflation on 13 January."
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mercados-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "Musk says SpaceX wasn't cut off from Anthropic's AI: \"I cut them off\"",
+   "summary": "He was answering a New York Times report that SpaceX engineers secretly used Anthropic's Claude to help train Grok, against its terms. Musk calls the amount of Anthropic material \"microscopic\" and says the dispute was settled within days. He adds that Tesla signed a long-term deal with Anthropic last week. SpaceX closed at $151, down 2.3%.",
+   "why": "You own SpaceX. For now it looks like a reputational problem, not a broken business deal, but only Musk's side is on the record.",
+   "tags": [
+    "spacex",
+    "ia"
+   ],
+   "sources": [
+    {
+     "name": "Investing.com, via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ],
+   "body": "Anthropic makes the AI that writes El Parte. It declined to comment to the newspaper, according to last night's radar."
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-30",
+   "id": "2026-12-31-espana-1",
+   "lang": "es",
+   "kind": "news",
+   "title": "La inflación acaba el año en el 3,5 %, medio punto menos que en noviembre. La media de 2026 ronda el 3,6 %",
+   "summary": "Es el dato provisional del INE y el más bajo desde junio. La bajada se debe sobre todo a los carburantes. Sin energía ni alimentos frescos, los precios suben un 2,6 %, igual que en noviembre. El dato definitivo sale el 14 de enero.",
+   "why": "Si tu sueldo subió en 2026 menos de un 3,6 %, has perdido poder de compra: es la cifra que conviene llevar a la revisión salarial.",
+   "tags": [
+    "inflación",
+    "bolsillo"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html"
+    },
+    {
+     "name": "Capital",
+     "url": "https://capital.es/economia/el-ipc-baja-al-3-5-en-diciembre-de-2026-mientras-la-inflacion-subyacente-sigue-en-el-2-6/245197/"
+    },
+    {
+     "name": "INE, serie mensual",
+     "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76125?nult=13"
+    }
+   ],
+   "body": "**Lo que ha pasado en el año.** Empezó en el 2,3 %, llegó al 4,9 % en septiembre y octubre, y ha bajado dos meses seguidos.\n\n**Ayuda que sigue.** La rebaja de impuestos a los carburantes, 20 céntimos por litro en gasóleo y 15 en gasolina, dura hasta el 31 de enero.\n\n**La media del 3,6 %** es una cuenta nuestra con los doce datos del INE; coincide con la que publica 20minutos.",
+   "chart": {
+    "type": "line",
+    "title": "Inflación anual en España, 2026",
+    "unit": "%",
+    "data": [
+     [
+      "ene",
+      2.3
+     ],
+     [
+      "feb",
+      2.3
+     ],
+     [
+      "mar",
+      3.4
+     ],
+     [
+      "abr",
+      3.2
+     ],
+     [
+      "may",
+      3.2
+     ],
+     [
+      "jun",
+      3.2
+     ],
+     [
+      "jul",
+      3.6
+     ],
+     [
+      "ago",
+      4.3
+     ],
+     [
+      "sep",
+      4.9
+     ],
+     [
+      "oct",
+      4.9
+     ],
+     [
+      "nov",
+      4
+     ],
+     [
+      "dic",
+      3.5
+     ]
+    ],
+    "highlight": "dic",
+    "source": {
+     "name": "INE",
+     "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76125?nult=13"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-31-espana-2",
+   "lang": "es",
+   "kind": "news",
+   "title": "Se venden un 17 % menos de casas que hace un año, pero los pisos cuestan un 14,5 % más",
+   "summary": "En noviembre hubo 51.356 compraventas, según los notarios: once meses seguidos de caídas. El metro cuadrado de los pisos llegó a 2.587 €, tras 40 meses de subidas. Las hipotecas para comprar casa cayeron un 18,1 %, con un préstamo medio de 174.303 €.",
+   "why": "El parón de ventas todavía no baja los precios. Si piensas comprar o vender, esperar una rebaja inmediata no tiene apoyo en estos datos.",
+   "tags": [
+    "vivienda"
+   ],
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventas-vivienda-caen-169-noviembre-precio-pisos-sube-145-notarios-20261230120713.html"
+    },
+    {
+     "name": "OKDiario",
+     "url": "https://okdiario.com/economia/compraventa-viviendas-cae-17-noviembre-encadena-11-meses-consecutivos-bajadas-21492068"
+    }
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Vivienda, noviembre de 2026 frente a un año antes",
+    "unit": "%",
+    "data": [
+     [
+      "Compraventas",
+      -16.9
+     ],
+     [
+      "Hipotecas",
+      -18.1
+     ],
+     [
+      "Precio de los pisos",
+      14.5
+     ]
+    ],
+    "highlight": "Precio de los pisos",
+    "source": {
+     "name": "Notariado, vía Europa Press",
+     "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventas-vivienda-caen-169-noviembre-precio-pisos-sube-145-notarios-20261230120713.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-31-espana-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "El gas regulado sube mañana un 8,5 % de media, y más de un 10 % si tu calefacción es comunitaria con esa tarifa",
+   "summary": "Afecta a más de tres millones de hogares. Con caldera individual, la subida va del 7,2 % al 8,8 % según el consumo; en las comunidades de vecinos, del 10,8 % al 14,5 %. El Gobierno ha limitado el alza, pero lo que quede por encima del tope se devolverá en próximas revisiones.",
+   "why": "Mira en tu factura si pone «TUR». Si tu calefacción es central, pregunta al administrador: el recibo de la comunidad puede subir más que el tuyo.",
+   "tags": [
+    "gas",
+    "bolsillo"
+   ],
+   "sources": [
+    {
+     "name": "20minutos",
+     "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html"
+    },
+    {
+     "name": "Europa Press, vía Notimérica",
+     "url": "https://www.notimerica.com/economia/noticia-tarifa-gas-regulado-individual-sube-85-vecinal-108-145-partir-enero-20261230085746.html"
+    },
+    {
+     "name": "BOE, la nueva tarifa",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Subida de la tarifa regulada del gas el 1 de enero",
+    "unit": "%",
+    "data": [
+     [
+      "TUR 1 (menor consumo)",
+      7.2
+     ],
+     [
+      "TUR 2",
+      8.1
+     ],
+     [
+      "TUR 3",
+      8.8
+     ],
+     [
+      "Vecinal, mínima",
+      10.8
+     ],
+     [
+      "Vecinal, máxima",
+      14.5
+     ]
+    ],
+    "source": {
+     "name": "20minutos",
+     "url": "https://www.20minutos.es/nacional/tarifa-regulada-gas-que-tienen-mas-tres-millones-hogares-subira-enero-una-media-8-5_7079067_0.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-30",
+   "id": "2026-12-31-espana-4",
+   "lang": "es",
+   "kind": "news",
+   "title": "PP y Vox vuelven a negociar en silencio. El Supremo archiva la denuncia contra Sánchez por la amnistía",
+   "summary": "Según elDiario.es, Feijóo quiere a Vox dentro del Gobierno y Abascal se resiste por miedo al desgaste. El PP busca además algún apoyo aparte de Vox y UPN. Por otro lado, el Supremo no ve hechos que justifiquen investigar a Sánchez: la denuncia de Manos Limpias se apoyaba en una entrevista a Puigdemont.",
+   "why": "Lo que se firme antes del 12 de enero decidirá quién lleva Hacienda, vivienda e inmigración.",
+   "tags": [
+    "política"
+   ],
+   "sources": [
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+    },
+    {
+     "name": "Libertad Digital",
+     "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/"
+    }
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 2,
+   "published": "2026-12-30",
+   "id": "2026-12-31-espana-5",
+   "lang": "es",
+   "kind": "news",
+   "title": "Si sales esta noche por Madrid: el metro de Sol cierra a las 18:00 y los autobuses de día acaban sobre las 21:30",
+   "summary": "La Puerta del Sol se desaloja a las 21:00 y luego se entra por Mayor, Arenal, Alcalá y Carrera de San Jerónimo, con aforo limitado. El resto del metro mantiene su horario y mañana abre a las 7:00. Los búhos salen desde las 22:30. Noche despejada, entre 4 y 10 °C.",
+   "why": "Para volver a casa, no cuentes con la estación de Sol ni con el autobús de siempre.",
+   "tags": [
+    "madrid"
+   ],
+   "sources": [
+    {
+     "name": "Cadena SER",
+     "url": "https://cadenaser.com/cmadrid/2026/12/30/preuvas-y-campanadas-en-sol-aforo-maximo-de-15000-personas-controles-de-acceso-y-cierre-de-las-estaciones-de-metro-y-cercanias-radio-madrid/"
+    },
+    {
+     "name": "El Diario de Madrid",
+     "url": "https://www.eldiariodemadrid.es/sociedad/movilidad/horarios-transporte-publico-madrid-nochevieja-cuando-termina-metro-cuando-empiezan-buhos/20261230110252150354.html"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mundo-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "Cuba admits contact with the US but says there are no negotiations, contradicting Trump",
+   "summary": "Deputy foreign minister Carlos Fernández de Cossío denied any \"ongoing negotiation or structured dialogue process\" on Wednesday. Trump had said Rubio was speaking to Cuban officials daily and hourly. President Díaz-Canel said Cuba will never surrender. Germany now also says it can't conclude that the strike was legal.",
+   "why": "If there is no real channel, another strike stays possible. Hiring tradespeople from Cuba is still off the table.",
+   "tags": [
+    "cuba",
+    "geopolítica"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    },
+    {
+     "name": "Antigua News: the contacts",
+     "url": "https://antigua.news/2026/12/30/cuba-us-contact-no-negotiations-fernandez-de-cossio"
+    },
+    {
+     "name": "OnCuba: the flights",
+     "url": "https://oncubanews.com/cuba/air-europa-cancela-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-tras-la-alerta-de-seguridad-aerea/"
+    }
+   ],
+   "body": "**Both can be partly true.** Cuba accepts there have been messages, but not talks with an agenda. Washington still hasn't published its terms.\n\n**What Cuba says was hit.** Díaz-Canel claims some of the bombed sites were plants assembling kitchen appliances. The Guardian says that couldn't be verified.\n\n**For travellers from Spain.** Air Europa has cancelled its Madrid–Havana flights until 4 January, after the EU's air safety agency warned about Cuban airspace."
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mundo-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "The New Year truce in Ukraine has begun, after more than 50 Russian missiles in a day. All 223 trapped miners are out",
+   "summary": "It started at 22:01 in Madrid on Wednesday and should last until the same time on Friday. Before it, Zelensky says, Russia fired more than 50 missiles and about 350 drones. At least eight people died in Ukraine, by preliminary counts. In Russia, the Kursk governor says a Ukrainian drone strike killed 18.",
+   "why": "The pause is short, but there may be more to it: the Kremlin says a new round with Trump's envoys could be held in Abu Dhabi, perhaps in January.",
+   "tags": [
+    "ucrania"
+   ],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
+     "name": "TRT World: the hours",
+     "url": "https://www.trtworld.com/article/38a161d5dbf0"
+    }
+   ],
+   "body": "During the Christmas truce the big strikes stopped, but each side accused the other of thousands of violations. A third 48-hour truce is planned for Orthodox Christmas next week. An exchange of 700 prisoners from each side is also being carried out in stages."
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mundo-3",
+   "lang": "en",
+   "kind": "news",
+   "title": "From tomorrow the EU stops buying Russian liquefied gas. Russia's Arctic tankers are already almost all empty",
+   "summary": "The ban on gas shipped by sea now covers long-term contracts too. The EU was the biggest customer and paid Russia more than €10 billion for it in 2026. Of the 29 ships serving the Yamal plant, only four were loaded on 29 December, according to Urgewald, a group that campaigns for sanctions.",
+   "why": "Spain has received cargoes from Yamal. With less supply to choose from, a cold spell could push gas and electricity prices up more easily.",
+   "tags": [
+    "gas",
+    "rusia",
+    "energía"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/"
+    },
+    {
+     "name": "Marine Log: Spain",
+     "url": "https://www.marinelog.com/news/putins-arc7-lng-exports-stall-as-eu-and-u-k-bans-loom/"
+    }
+   ]
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2026-12-30",
+   "id": "2026-12-31-mundo-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Iran says six tankers hit mines near Hormuz in 24 hours, and the Houthis claim attacks on Saudi ports. Oil fell anyway",
+   "summary": "Iran's navy announced the sixth ship on Wednesday; the claims come from Tehran. In Yemen, the Houthis say they attacked four Saudi sites, including two ports, which Riyadh hadn't confirmed. Brent for March closed at $85.87, down 1.5%, after US crude stocks rose.",
+   "why": "Both routes for Gulf oil are under pressure, which matters for Occidental, YPF and IAG. The market isn't pricing in a cut in supply yet.",
+   "tags": [
+    "petróleo",
+    "irán"
+   ],
+   "sources": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612303231"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+    },
+    {
+     "name": "Yahoo Finance: Brent",
+     "url": "https://finance.yahoo.com/quote/BZH27.NYM/"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-30",
+   "id": "2026-12-31-ia-1",
+   "lang": "en",
+   "kind": "news",
+   "title": "South Korea tells its civil servants they can hang up on people's AI assistants",
+   "summary": "Government helplines are struggling with calls made by personal AI agents. New emergency guidelines let staff hang up if the machine keeps calling, blocks the line, is insulting or doesn't say it's an AI. Identity checks must be done by the person. One app that makes these calls, Pickle, reached about 1.17 million weekly users in early December, 50 times more than in late October.",
+   "why": "It's the first mass case of AI doing paperwork by phone. Any business with a phone line, a plumber's included, may soon get these calls.",
+   "tags": [
+    "ia",
+    "negocios"
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-14",
+   "id": "2026-12-31-ia-2",
+   "lang": "en",
+   "kind": "news",
+   "title": "From tomorrow, companies in California must say when AI is behind a mass layoff",
+   "summary": "They'll have to tell the state if AI or automation is a major reason, and the state will publish it. Colorado also starts new rules tomorrow: if AI helped turn you down for a job, a home, insurance or a loan, you can ask how it was used, correct your data and request a human review.",
+   "why": "Until now, counting jobs lost to AI was mostly guesswork. This could give the first official figures, if companies own up.",
+   "tags": [
+    "ia",
+    "empleo"
+   ],
+   "sources": [
+    {
+     "name": "KQED",
+     "url": "https://www.kqed.org/news/12114064/california-ai-layoff-reporting-law-goes-into-effect-january-1st"
+    },
+    {
+     "name": "KKTV",
+     "url": "https://www.kktv.com/news/local-news/new-colorado-ai-laws-taking-effect-jan-1-aim-to-protect-consumers-children"
+    }
+   ]
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-30",
+   "id": "2026-12-31-ia-3",
+   "lang": "es",
+   "kind": "news",
+   "title": "España pide a la UE una gigafactoría de IA de hasta 5.000 millones en Tarragona, con Telefónica, ACS y Santander",
+   "summary": "La candidatura se presentó ayer, último día de plazo. La sede sería Móra la Nova y se habla de ampliarla a Madrid. El Estado tendría el 47,99 % y cada una de las tres grandes empresas, el 15,67 %. Falta que Europa la elija.",
+   "why": "Si sale, habrá mucha demanda de electricistas e instaladores, además de una apuesta pública grande en IA.",
+   "tags": [
+    "ia",
+    "negocios"
+   ],
+   "sources": [
+    {
+     "name": "Expansión",
+     "url": "https://www.expansion.com/catalunya/2026/12/30/espana-oficializa-candidatura-acoger-gigafactoria-ia.html"
+    }
+   ],
+   "chart": {
+    "type": "hbar",
+    "title": "Quién pondría el capital de la gigafactoría",
+    "unit": "%",
+    "data": [
+     [
+      "Estado",
+      47.99
+     ],
+     [
+      "Telefónica",
+      15.67
+     ],
+     [
+      "ACS",
+      15.67
+     ],
+     [
+      "Santander",
+      15.67
+     ],
+     [
+      "Multiverse Computing",
+      4
+     ],
+     [
+      "Generalitat",
+      1
+     ]
+    ],
+    "highlight": "Estado",
+    "source": {
+     "name": "Expansión",
+     "url": "https://www.expansion.com/catalunya/2026/12/30/espana-oficializa-candidatura-acoger-gigafactoria-ia.html"
+    }
+   }
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-31",
+   "id": "2026-12-31-ia-4",
+   "lang": "en",
+   "kind": "news",
+   "title": "Tonight's countdown uses a second that is about to be redefined",
+   "summary": "In 2030 the world is due to decide on a new definition of the second, probably based on clocks that use lasers. Today's atomic clocks drift by about one second in 150 million years. The new ones could take 15 billion years to do it, longer than the universe has existed. They're already being tested on ships and satellites.",
+   "why": "A good one to tell over the grapes tonight.",
+   "tags": [
+    "ciencia"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second"
+    }
+   ]
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Catálogo de difícil cobertura, primer trimestre de 2027:** el SEPE ya tiene el PDF, fechado el 16 de diciembre. En oficios de obra es igual que el anterior: electricistas instaladores y carpinteros de aluminio y PVC, también en Madrid; ni fontaneros ni albañiles ([SEPE](https://www.sepe.es/dam/jcr:b42bcbaa-abe3-4b9a-83ef-1743ec4322d3/catalogo-ocupaciones-dificil-cobertura-1T27.pdf); lo abrió un ayudante).\n- **Contratación en origen 2027 (GECCO):** no aparece en los sumarios del BOE del 28, 29 y 30 de diciembre; falta mirar el del 31. **Cuba:** La Habana niega que haya negociación, aunque admite contactos ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana)). Nada nuevo de competidores ni de formación, en una búsqueda limitada."
+  },
+  {
+   "thread": "cartera",
+   "findings": "- **Tubos Reunidos:** la plantilla de Trapagaran entregó al juzgado un informe a favor de Welspun (27,5 M€) frente a Tubacex (algo más de 1 M€ y 150 despidos). Las dos ofertas son solo por esa planta, y el resultado se comunicará el 7 de enero ([Onda Vasca](https://www.ondavasca.com/la-plantilla-de-tubos-reunidos-de-trapagaran-traslada-al-juez-su-apuesta-por-el-grupo-indio-welspun/); lo abrió un ayudante). No dice qué recibirían los accionistas."
+  }
+ ],
+ "topic_ideas": [
+  "Un seguimiento corto de «bitcoin y la criptografía»: qué ha dicho cada organismo, qué proponen los desarrolladores y qué tendría que hacer él, y cuándo."
+ ]
+}
