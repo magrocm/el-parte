@@ -4,11 +4,13 @@
   {
    "ticker": "GOOGL",
    "symbol": "GOOGL",
+   "isin": "US02079K3059",
    "name": "Alphabet"
   },
   {
    "ticker": "MSFT",
    "symbol": "MSFT",
+   "isin": "US5949181045",
    "name": "Microsoft"
   },
   {
@@ -24,36 +26,43 @@
   {
    "ticker": "OXY",
    "symbol": "OXY",
+   "isin": "US6745991058",
    "name": "Occidental"
   },
   {
    "ticker": "YPF",
    "symbol": "YPF",
+   "isin": "US9842451000",
    "name": "YPF"
   },
   {
    "ticker": "BYDDF",
    "symbol": "BYDDF",
+   "isin": "CNE100000296",
    "name": "BYD"
   },
   {
    "ticker": "NVO",
    "symbol": "NVO",
+   "isin": "US6701002056",
    "name": "Novo Nordisk"
   },
   {
    "ticker": "KO",
    "symbol": "KO",
+   "isin": "US1912161007",
    "name": "Coca-Cola"
   },
   {
    "ticker": "DPZ",
    "symbol": "DPZ",
+   "isin": "US25754A2015",
    "name": "Domino's"
   },
   {
    "ticker": "MSTR",
    "symbol": "MSTR",
+   "isin": "US5949724083",
    "name": "Strategy"
   },
   {
@@ -74,29 +83,34 @@
   {
    "ticker": "TRG",
    "symbol": "TRG.MC",
+   "isin": "ES0180850416",
    "name": "Tubos Reunidos",
    "note": "Delisted by the CNMV on 6 Nov 2026 (register 3412); parent in liquidation since Oct 2026. Yahoo has no data: expected to fail. Tax loss arises when a judge declares the company extinct."
   },
   {
    "ticker": "KSPI",
    "symbol": "KSPI",
+   "isin": "US48581R2058",
    "name": "Kaspi.kz"
   },
   {
    "ticker": "HHH",
    "symbol": "HHH",
+   "isin": "US44267T1025",
    "name": "Howard Hughes"
   },
   {
    "ticker": "SPCX",
    "symbol": "SPCX",
+   "isin": "US84615Q1031",
    "name": "SpaceX"
   },
   {
    "ticker": "MSCI EM",
-   "symbol": "EEM",
+   "symbol": "HEMA.MI",
+   "isin": "IE000KCS7J59",
    "name": "MSCI Emerging Markets (ETF)",
-   "note": "EEM is only a proxy: we don't know which ETF Carlos holds."
+   "note": "HSBC MSCI Emerging Markets USD (Acc), the ETF Carlos holds, priced in euros in Milan. Until 31 Dec 2026 this used EEM as a proxy."
   },
   {
    "ticker": "BTC",

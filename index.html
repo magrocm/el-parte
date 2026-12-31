@@ -255,6 +255,8 @@ input[type=password],input[type=text]{width:100%;font:15px var(--sans);color:var
 .hb .hc{text-align:right} .hb .hc b{display:block;font:700 15.5px/1.2 var(--sans);font-variant-numeric:tabular-nums} .hb .hc b.up{color:var(--up)} .hb .hc b.down{color:var(--down)}
 .hb svg{display:block;width:92px;height:34px;overflow:visible}
 .hrow.open .hb b{font-size:19px}
+.hb small.me{color:var(--ink2);font-weight:600}
+.mine .hint{margin-top:10px} .mine .btn{margin:14px 10px 0 0} .mine input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 .hd-in{padding:2px 0 16px} .hd-in[hidden]{display:none}
 .hd-in h4{font-size:19px;line-height:1.28;font-weight:600;margin:14px 0 6px}
 .hd-in .say{font:15px/1.5 var(--sans);color:var(--ink2);margin-top:10px} .hd-in .say b{color:var(--ink)}
@@ -912,8 +914,9 @@ function sparkSVG(M, x, per, bench) {
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${bench ? `<path d="${line(bench)}" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="2.5 2.5" opacity=".8"/>` : ""}<path d="${line(x)}" fill="none" stroke="var(--mark)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${f1(X(n))}" cy="${f1(Y(rel(x, n)))}" r="2.6" fill="var(--mark)"/></svg>`;
 }
 // every holding as a column, best to worst
-function colsSVG(M, per) {
-  const xs = M.holdings.map(x => ({x, v:moves(M, x, per).v})).filter(o => o.v != null).sort((a, b) => b.v - a.v); if (xs.length < 3) return "";
+const colsSVG = (M, per) => colsOf(M.holdings.map(x => ({x, v:moves(M, x, per).v})));
+function colsOf(xs) {
+  xs = xs.filter(o => o.v != null).sort((a, b) => b.v - a.v); if (xs.length < 3) return "";
   const W = 340, T = 18, B = 18, ph = 74, H = T + ph + B, hi = Math.max(0, xs[0].v), lo = Math.min(0, xs[xs.length - 1].v), Y = v => T + (hi - v) / ((hi - lo) || 1) * ph, band = W / xs.length, bw = Math.min(16, band - 3);
   let s = `<line x1="0" x2="${W}" y1="${f1(Y(0))}" y2="${f1(Y(0))}" stroke="var(--muted)" stroke-opacity=".5"/>`; const pts = [];
   xs.forEach(({x, v}, i) => {
@@ -992,10 +995,81 @@ function expectHTML(e, x) {
     (e.results?.length ? `<div class="lbl">Resultados frente a lo esperado</div>${resultsSVG(e.results, e.unit || "")}${e.results_source ? `<p class="hint">Fuente: <a href="${esc(safeUrl(e.results_source.url))}" target="_blank" rel="noopener" data-src>${esc(e.results_source.name)}</a>.</p>` : ""}` : "") +
     (e.next?.d ? `<p class="say"><b>Próximos resultados:</b> ${esc(dRel(e.next.d + "T12:00:00"))}${e.next.exp ? ". " + inline(esc(e.next.exp)) : ""}</p>` : "");
 }
+/* His average buy-in, from Trade Republic's CSV export. PRIVATE: the site and the repo are public, so the file is read
+   here and only averages and weights are kept, in this phone's storage. Never put any of it in a signal, a file or a message. */
+function parseCSV(txt) {
+  const rows = []; let r = [], f = "", q = false; txt = txt.replace(/^\uFEFF/, "");
+  for (let i = 0; i < txt.length; i++) {
+    const c = txt[i];
+    if (q) { if (c !== '"') f += c; else if (txt[i + 1] === '"') { f += c; i++; } else q = false; }
+    else if (c === '"') q = true;
+    else if (c === ",") { r.push(f); f = ""; }
+    else if (c === "\n") { r.push(f.replace(/\r$/, "")); rows.push(r); r = []; f = ""; }
+    else f += c;
+  }
+  if (f || r.length) { r.push(f.replace(/\r$/, "")); rows.push(r); }
+  const h = rows.shift() || []; return rows.filter(x => x.length === h.length).map(x => Object.fromEntries(h.map((k, i) => [k, x[i]])));
+}
+// Average cost, fees included (as Trade Republic counts it). Selling leaves the average alone. Coins sent to another wallet are
+// still his; coins received for nothing (staking, or from another wallet) have no known price, so they don't count.
+function buyIns(rows) {
+  if (!rows.length || ["datetime", "date", "type", "symbol", "shares", "amount", "fee"].some(k => !(k in rows[0]))) throw new Error("format");
+  const P = {}, moved = {}, num = v => parseFloat(v) || 0, EPS = 1e-6; let upto = "";
+  const at = x => { const p = P[x.symbol] ||= {n:0, c:0, name:""}; p.name = x.name || p.name; return p; };
+  const take = (p, n) => { const k = p.n > 0 ? Math.min(1, n / p.n) : 0, c = p.c * k; p.n -= p.n * k; p.c -= c; if (p.n < EPS) p.n = p.c = 0; return c; };
+  // within a corporate action, what leaves comes before what arrives
+  const key = x => x.category === "CORPORATE_ACTION" ? x.datetime + (num(x.shares) < 0 ? "0" : "1") : x.datetime;
+  for (const x of [...rows].sort((a, b) => key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0)) {
+    if (x.date > upto) upto = x.date;
+    if (!x.symbol) continue;
+    const n = num(x.shares);
+    if (x.type === "BUY") { const p = at(x); p.n += n; p.c += -num(x.amount) - num(x.fee); }
+    else if (x.type === "SELL") take(at(x), Math.abs(n));
+    else if (x.category === "CORPORATE_ACTION") { // a split: the cost follows the shares, even to a new ISIN
+      const k = x.date + x.type;
+      if (n < 0) moved[k] = (moved[k] || 0) + take(at(x), -n); else if (n > 0) { const p = at(x); p.n += n; p.c += moved[k] || 0; moved[k] = 0; }
+    }
+  }
+  const held = Object.entries(P).filter(([, p]) => p.n > 0 && p.c > 0), all = held.reduce((a, [, p]) => a + p.c, 0);
+  if (!held.length) throw new Error("empty");
+  return {upto, by:Object.fromEntries(held.map(([k, p]) => [k, {name:p.name, avg:+(p.c / p.n).toPrecision(8), w:+(p.c / all).toFixed(5)}]))};
+}
+// % against his average, both in euros
+function mineOf(M, H) {
+  const B = LS.get("buyin", null); if (!B?.by || !M) return null;
+  const fx = M.by["EURUSD=X"]?.price, by = {}, no = [];
+  for (const [k, b] of Object.entries(B.by)) {
+    const h = H.find(o => (o.isin || o.ticker) === k), x = h && M.holdings.find(o => o.ticker === h.ticker && o.symbol === h.symbol);
+    const eur = !x ? null : x.cur === "EUR" ? x.price : x.cur === "USD" && fx ? x.price / fx : null;
+    if (eur == null) no.push(h?.name || b.name || k); else by[h.ticker] = {x, w:b.w, v:(eur / b.avg - 1) * 100};
+  }
+  const on = Object.values(by), w = on.reduce((a, o) => a + o.w, 0);
+  return {by, no, upto:B.upto, all:w ? on.reduce((a, o) => a + o.w * o.v, 0) / w : null};
+}
+const buyinPick = label => `<label class="btn small" lang="en">${label}<input type="file" id="buyin" accept=".csv,text/csv,text/plain"></label>`;
+function mineHTML() {
+  const m = S.cartera.mine;
+  if (!m) return `<details class="fold" lang="en"><summary><span>How am I doing?<small>Compare each holding with what you paid</small></span></summary><div><p class="hint">Choose the transactions CSV you export from Trade Republic. It's read on this phone and never leaves it: El Parte is public, so your averages aren't published, and the adviser doesn't see them either.</p>${buyinPick("Choose the CSV")}</div></details>`;
+  const on = Object.values(m.by), up = on.filter(o => o.v > 0).length;
+  return `<h2 class="kicker rule">Desde que compraste</h2>${m.all == null ? "" : `<p class="mk-big">Vas un ${p1(m.all)} sobre lo que pagaste. Ganas en ${up} de ${on.length}.</p>`}${colsOf(on)}
+    <p class="hint">En euros, contra tu precio medio con comisiones, por lo que tienes ahora: sin dividendos ni ventas pasadas.${m.no.length ? ` Sin precio aquí, y fuera de la cuenta: ${esc(m.no.join(", "))}.` : ""} Con tus compras hasta el ${esc(dRel(m.upto + "T12:00:00"))}.</p>
+    <details class="fold" lang="en"><summary><span>Update or delete<small>Only on this phone. Nobody else can see it</small></span></summary><div><p class="hint">Your regular buys move the average, so load a new export now and then. Coins you moved to another wallet still count as yours. Coins that arrived without a purchase (staking, or from another wallet) don't change your average.</p>${buyinPick("Load a new CSV")}<button type="button" class="btn small ghost" data-buyin-del>Delete from this phone</button></div></details>`;
+}
+function refreshMine() {
+  S.cartera.mine = mineOf(S.cartera.M, S.cartera.H);
+  const el = $("#mine"); if (el) el.innerHTML = mineHTML();
+  $("#mkt").innerHTML = marketHTML(perNow());
+}
+document.addEventListener("change", async e => {
+  if (e.target.id !== "buyin" || !e.target.files[0]) return;
+  try { LS.set("buyin", buyIns(parseCSV(await e.target.files[0].text()))); refreshMine(); toast("Done. It stays on this phone"); }
+  catch (err) { toast(err.message === "empty" ? "No holdings found in that file" : "That isn't Trade Republic's transactions CSV"); }
+});
+document.addEventListener("click", e => { if (e.target.closest("[data-buyin-del]")) { LS.del("buyin"); refreshMine(); toast("Deleted from this phone"); } });
 function rowHTML(x, per) {
-  const {M} = S.cartera, h = M?.holdings.find(o => o.ticker === x.ticker), t = STANCE[x.stance] || STANCE.mantener, m = h && moves(M, h, per), open = S.openTk?.has(x.ticker);
+  const {M, mine} = S.cartera, me = mine?.by[x.ticker], h = M?.holdings.find(o => o.ticker === x.ticker), t = STANCE[x.stance] || STANCE.mantener, m = h && moves(M, h, per), open = S.openTk?.has(x.ticker);
   return `<article class="item hrow${open ? " open" : ""}" data-id="${esc(x.id)}" data-tk="${esc(x.ticker)}">
-    <button class="hb" type="button" aria-expanded="${!!open}"><span><b>${esc(x.name)}</b><small>${x.stance !== "mantener" ? `<em class="${t[1]}">${t[0]}</em> · ` : ""}${esc(h ? money(h.price, h.cur) : x.price || "")}</small></span>
+    <button class="hb" type="button" aria-expanded="${!!open}"><span><b>${esc(x.name)}</b><small>${x.stance !== "mantener" ? `<em class="${t[1]}">${t[0]}</em> · ` : ""}${esc(h ? money(h.price, h.cur) : x.price || "")}</small>${me ? `<small class="me">Tú ${p1(me.v)}</small>` : ""}</span>
       <span>${h ? sparkSVG(M, h, per, m.bench) : ""}</span>
       <span class="hc">${m?.v != null ? `<b class="${dirCls(m.v)}">${p1(m.v)}</b>${m.b != null ? `<small>${esc({"^GSPC":"S&P", "^IBEX":"IBEX", "BTC-USD":"BTC"}[h.bench] || "índice")} ${p1(m.b)}</small>` : ""}` : `<small>${M ? "sin datos" : "ver"}</small>`}</span></button>
     <div class="hd-in" ${open ? "" : "hidden"}>${open ? holdHTML(x, h, per) : ""}</div></article>`;
@@ -1050,9 +1124,9 @@ async function showCartera(date) {
     const test = qfile("cartera"), last = await latestNote(), d0 = date && S.notesIdx.some(x => x.date === date) ? date : last?.date;
     if (!d0 && !test) { v.innerHTML = head + `<p class="empty">La primera nota está en camino. Llega de lunes a viernes a las 5:52.</p>` + foot; return; }
     const past = !!date && !!last && d0 !== last.date;
-    const [d, L, M0, E] = await Promise.all([getJSON(test || `cartera/${d0}.json`), getJSON(qfile("calls") || "cartera/calls.json").catch(() => ({calls:[]})), loadMarket(), getJSON(qfile("expect") || "cartera/expect.json").then(x => x.stocks || {}, () => ({}))]);
+    const [d, L, M0, E, H] = await Promise.all([getJSON(test || `cartera/${d0}.json`), getJSON(qfile("calls") || "cartera/calls.json").catch(() => ({calls:[]})), loadMarket(), getJSON(qfile("expect") || "cartera/expect.json").then(x => x.stocks || {}, () => ({})), getJSON("cartera/holdings.json").then(x => x.holdings, () => [])]);
     const M = past ? null : M0, per = perNow(); // an old note next to today's prices would mislead
-    S.cartera = {d, M, E:past ? {} : E};
+    S.cartera = {d, M, H, E:past ? {} : E, mine:mineOf(M, H)};
     const calls = L.calls || [], closed = calls.filter(c => c.status === "cerrada" && c.result).sort((a, b) => b.result.date.localeCompare(a.result.date)), open = calls.filter(c => c.status === "abierta");
     const good = closed.filter(c => c.result.verdict === "acertó").length, bad = closed.filter(c => c.result.verdict === "falló").length;
     const callRow = (c, right, sub) => `<li><div class="hd"><div class="t">${esc(STANCE[c.stance]?.[0] || c.stance)} ${esc(c.name)}</div><span>${right}</span></div><div class="s">${sub}</div></li>`;
@@ -1062,6 +1136,7 @@ async function showCartera(date) {
       `<p class="lede">${inline(esc(d.headline))}</p><p class="stampline">${esc(dShort(d.date))} · ${M ? "gráficos: " + esc(asofES(M)) : d.prices_asof ? "precios: " + esc(d.prices_asof) : ""}</p>` +
       (d.mood ? `<details class="more"><summary>Leer la nota completa</summary><div class="md">${md(d.mood)}</div></details>` : "") +
       (d.answers?.length ? `<section class="block"><h2 class="kicker rule">Me preguntaste</h2><ul class="rowlist">${d.answers.map(x => `<li><div class="t">${esc(x.q)}</div><div class="s">${inline(esc(x.a))}</div></li>`).join("")}</ul></section>` : "") +
+      (M ? `<section class="block mine" id="mine">${mineHTML()}</section>` : "") +
       (M ? `<div class="per"><div class="in" role="group" aria-label="Periodo">${PER.map(([k, l]) => `<button type="button" data-per="${k}" aria-pressed="${k === per}">${l}</button>`).join("")}</div></div>` : "") +
       `<div id="mkt">${marketHTML(per)}</div>` +
       (cal.length ? `<section class="block"><h2 class="kicker rule">Fechas que vienen</h2><ul class="cal">${cal.map(x => { const q = new Date(x.d + "T12:00:00"); return `<li><time datetime="${esc(x.d)}">${esc(q.toLocaleDateString("es-ES", {month:"short"}).replace(".", ""))}<b>${q.getDate()}</b></time><div><p>${esc(x.t)}</p>${past ? "" : `<small>${inD(x.d)}</small>`}</div></li>`; }).join("")}</ul></section>` : "") +

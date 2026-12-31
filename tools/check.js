@@ -400,6 +400,7 @@ async function render() {
     if (shotTeam) { await page.waitForTimeout(600); await page.screenshot({ path: shotTeam, fullPage: true }); }
     await aula(page, base);
     await charts(page);
+    if (holdings && fs.existsSync(path.join(root, "cartera/market.json"))) await buyin(browser, base);
     await signals(browser, base);
     await game(browser, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
@@ -420,6 +421,26 @@ async function charts(page) {
     d.remove(); return out;
   }, all);
   for (const id of bad) errors.push(`app: the chart of ${id} has texts on top of each other or cut off`);
+}
+
+/* his average buy-in (invented file): the averages are right, and nothing about them leaves the phone */
+async function buyin(browser, base) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage(), sent = [];
+  p.on("pageerror", e => errors.push(`app: ${e.message}`));
+  p.on("request", r => { if (r.method() !== "GET") sent.push(r.url()); });
+  await p.goto(base + "#cartera", { waitUntil: "domcontentloaded" });
+  await p.waitForSelector("#buyin", { state: "attached", timeout: 15000 });
+  const q0 = await p.evaluate(() => localStorage.getItem("ep.q"));
+  await p.setInputFiles("#buyin", path.join(root, "tools/fixture-buyin.csv"));
+  await p.waitForSelector("#mine .mk-big", { timeout: 5000 });
+  const got = await p.evaluate(() => LS.get("buyin").by), want = { BTC: 45050, US02079K3059: 100.25, US5949724083: 50, XX0000000003: 10 };
+  for (const k of new Set([...Object.keys(got), ...Object.keys(want)])) if (!got[k] || !want[k] || Math.abs(got[k].avg / want[k] - 1) > 1e-6) errors.push(`app: average buy-in of ${k} is ${got[k]?.avg}, expected ${want[k]}`);
+  const txt = await p.textContent("#mine"); if (/NaN|undefined|Infinity/.test(txt) || !txt.includes("Not in Cartera")) errors.push("app: 'Desde que compraste' has broken numbers or hides a holding without a price");
+  if (await p.$$eval("#mkt .me", x => x.length) < 1) errors.push("app: holdings don't show his own result");
+  if (sent.length || (await p.evaluate(() => localStorage.getItem("ep.q"))) !== q0) errors.push("app: importing his purchases sent or queued something: it must stay on the phone");
+  await p.evaluate(() => document.querySelector("[data-buyin-del]").click());
+  if (await p.evaluate(() => localStorage.getItem("ep.buyin") || document.querySelector("#mkt .me"))) errors.push("app: his buy-ins weren't deleted");
+  await ctx.close();
 }
 
 /* his signals: a refused key is announced in Hoy, nothing is lost, and they leave once GitHub accepts them (GitHub is faked here) */

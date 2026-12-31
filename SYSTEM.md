@@ -68,7 +68,7 @@ radar/watch.json         trends the radar follows, and how each one ended
 cartera/index.json       list of the adviser's notes, newest first
 cartera/YYYY-MM-DD.json  the adviser's note
 cartera/calls.json       every call the adviser has made and how it turned out
-cartera/holdings.json    symbols for tools/prices.js (ME.md decides what Carlos owns)
+cartera/holdings.json    symbols for tools/prices.js, and the ISIN of each (ME.md decides what Carlos owns)
 cartera/market.json      a year of closes per holding and gauge, drawn in Cartera and Hoy (tools/prices.js --save)
 cartera/expect.json      what analysts expect of each company, and results against it
 aula/map.json            the ideas of each path, what each builds on, which have a lesson
@@ -99,6 +99,14 @@ Five at most, and Carlos mostly reads **Hoy**, so what matters reaches him there
 - **Buzón y más**: writing to the editor, the Archivo, Radar, Redacción and Juegos pages, settings, connection, how it works.
 
 New features go inside one of these, not in a new tab.
+
+## What he paid (private)
+
+"Desde que compraste" in Cartera compares each holding with his average buy-in. He loads Trade Republic's transactions CSV in the
+app; `buyIns()` in `index.html` works out the averages, fees included, and keeps them only in his phone's `localStorage`
+(`ep.buyin`). The repo and the site are public, so averages, returns, weights and the CSV never go in a file, a signal, an issue or a commit,
+and agents can't see them. A percentage gives the price away too. `isin` in `cartera/holdings.json` is what links a holding to that file
+(crypto goes by its ticker): add it for each new holding, and change it if a split does. `symbol` must be the very thing he holds, not a proxy.
 
 ## Games
 

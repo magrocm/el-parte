@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 31 Dec 2026 · How you're doing against what you paid
+
+- **Cartera compares each holding with your average buy-in,** in euros and with fees, plus one figure for everything together. Percentages only, no amounts.
+- **To switch it on:** Cartera, *How am I doing?*, and choose the transactions CSV you export from Trade Republic. Load a new one now and then, because your regular buys move the average.
+- **It stays on your phone.** This site is public, so your averages are never published. The adviser can't see them either.
+- **Your emerging markets fund now has its own price,** in euros. Until now the chart used a similar American fund.
+
 ## 25 Dec 2026 · You'll know if your reactions stop arriving
 
 - **The app tells you when it can't send.** Until now, if GitHub refused your key, the only sign was a line on a page you rarely open. Now Hoy and the Aula say so, and *Buzón y más* explains why. Nothing is lost: it waits on your phone, and the app tries again every time you open it.
