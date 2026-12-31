@@ -102,6 +102,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Zcash, 949 $, +9,7 % desde medianoche (UTC). FXEmpire lo atribuye a apuestas a la baja obligadas a cerrar, entre otras causas. Bitcoin, 48.561 $."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Los autores de Waystone aceptan mantener las firmas actuales de bitcoin y se acercan al plan rival, Hashstone; ninguno tiene fecha. Bitcoin, 51.247 $; Zcash pasa de 1.000 $. Unos 600 M$ en apuestas a la baja, cerradas a la fuerza."
     }
    ],
    "verdict": null
@@ -515,6 +519,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Los hutíes dicen haber atacado una estación de bombeo de Aramco al este de Yanbu y piden evacuar siete puertos; sin confirmar. El Brent de marzo cae un 2,6 %, a 84,94 $, por los inventarios de EE. UU."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Misil contra Riad tras pedir que se evacuara una torre; la coalición saudí dice que lo derribó. El Brent de marzo sube a 87,27 $, también por Irán."
     }
    ],
    "verdict": null
@@ -718,9 +726,13 @@
     {
      "at": "2026-12-29T05:58:23Z",
      "t": "Aprobada por 405 a 7 y presentada a Trump el 22 dic; sin firmar a primera hora del lunes 28. Cuaja si entra en vigor o si China responde; se apaga si Trump la veta o caduca. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Trump la firma el 30 dic. BYD, +1,1 % en Hong Kong, a 59,90 HKD. Era la condición que puse: cuaja. La respuesta de China, si llega, se sigue en la tendencia de las tierras raras."
     }
    ],
-   "verdict": null
+   "verdict": "cuajó"
   },
   {
    "id": "dgt-matriculas",
@@ -811,6 +823,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "BYD cierra en 59,25 HKD, +6,4 %, frente al +1,0 % del Hang Seng. Falta ver si aguanta en los próximos días."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "BYD mantiene la subida: 59,90 HKD, +1,1 % en la media sesión de Hong Kong."
     }
    ],
    "verdict": null
@@ -845,6 +861,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Cierre: MiniMax, 191 HKD (−16 %), y Zhipu, 349 HKD (−12 %). The Standard lo atribuye al fin de los periodos en que los primeros inversores no podían vender."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Siguen cayendo: MiniMax, 184 HKD (−3,7 %), y Zhipu, 341 HKD (−2,3 %)."
     }
    ],
    "verdict": null
@@ -858,6 +878,23 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Solo The New York Times, repetido por muchos medios; SpaceX, 150,26 $, −2,7 %. Cuaja si una de las empresas lo confirma, hay demanda o cambia el contrato de alquiler de cálculo con Anthropic; se apaga si no hay nada nuevo. Cierre del seguimiento: 13 ene."
+    },
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Musk responde: disputa resuelta en días, uso «microscópico» de ejemplos de Claude y acuerdo a largo plazo de Tesla con Anthropic. Admite el uso, pero discute el relato; sin demanda ni cambios conocidos en el contrato."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "eeuu-iran-ataques",
+   "title": "EE. UU. estudia volver a atacar Irán",
+   "stage": "masivo",
+   "first_seen": "2026-12-31T05:58:35Z",
+   "log": [
+    {
+     "at": "2026-12-31T05:58:35Z",
+     "t": "Reunión en Mar-a-Lago el 30 dic, sin decisión conocida. Brent de marzo, 87,27 $, +3,5 %. Cuaja si hay ataque; se apaga si Trump lo descarta o empiezan negociaciones. Cierre del seguimiento: 14 ene."
     }
    ],
    "verdict": null

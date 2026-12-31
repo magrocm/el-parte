@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-31-1am",
+ "at": "2026-12-31T05:58:35Z",
+ "summary": "Trump estudia volver a bombardear Irán en los próximos días, según varios medios de EE. UU.: aún no ha decidido, pero el petróleo ya recupera lo que perdió ayer. Y ha firmado la ley que cierra EE. UU. a los coches chinos, BYD incluida, hasta al menos 2042.",
+ "meta": {
+  "started_at": "2026-12-31T05:52:54Z",
+  "finished_at": "2026-12-31T05:58:35Z",
+  "sources": 300,
+  "notes": "Dos señales; ninguna urgente. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Yahoo, Stocktwits, ApeWisdom, CoinGecko, Polymarket, Hacker News, Techmeme, Hugging Face, Bluesky, getdaytrends, trends24, Google Trends, Google News, Menéame, AESAN, investingLive (artículos). Fallaron: el BOE de hoy (error 404 en todos los intentos, el último hacia las 7:00: queda sin mirar), INCIBE (sin comprobar), GitHub trending, BleepingComputer, TechCrunch, CNBC, CoinDesk, Reuters, Reddit y RTVE; Bing News, a medias. De X solo se han visto listas de tendencias, no mensajes de la gente. Para el editor y el asesor: (1) El BOE de hoy puede traer peajes, tráfico y otras normas del 1 de enero: hay que mirarlo por la tarde. Los peajes subirían en torno a un 3,45 % y hasta cerca de un 4,6 % en algunas autopistas, pero es la propuesta que cita El Economista, sin confirmar. (2) La edición atribuye la subida del petróleo a los hutíes; la señal 1 añade la otra causa. (3) Polymarket: se hunden las apuestas a que siga la tregua entre EE. UU. e Irán, pero el mercado del 31 de diciembre está en disputa y los precios de unas fechas contradicen a otras. No lo uso como probabilidad. No he encontrado ninguna noticia de un ataque ya hecho. (4) Bitcoin aguanta: 51.247 $ hacia las 6:57. Strategy subió un 6,3 % fuera de hora, a 66,37 $. (5) Cobre: MMG, +14,9 % y Zijin, +6,9 % en Hong Kong por el arancel que ya cuenta el asesor. Yahoo da +18 % en Nueva York y investingLive, +5 % en Londres: son mercados distintos. (6) Musk responde al New York Times: dice que la disputa con Anthropic se resolvió en días, que los ejemplos usados eran «microscópicos» y que Tesla firmó la semana pasada un acuerdo a largo plazo. No lo repito como señal. Anthropic hace el modelo con el que se escribe El Parte. (7) Woolworths (Australia) calcula cerca de 1.000 M de dólares australianos en ventas perdidas por sus ciberataques (The Guardian): buen dato para una pieza sobre lo que cuesta un ataque. (8) Vozpópuli dice que grandes empresas del Ibex restringen reuniones en línea y la IA externa; se apoya en el correo de una sola empresa, sin nombre. (9) La federación de fútbol (RFEF) sufre un ciberataque en su sistema de licencias; sin robo de datos confirmado. (10) Nochevieja: la borrasca Eric trae temporal a Galicia y el Cantábrico (EFE); no he mirado la AEMET."
+ },
+ "signals": [
+  {
+   "id": "2026-12-31-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Trump is weighing new strikes on Iran within days, US media report. Oil has already moved",
+   "summary": "He gathered his national security team at Mar-a-Lago on Wednesday evening. No decision has been reported, and he has considered this several times this year and backed off. Brent is up 3.5% this morning, which wins back Wednesday's fall.",
+   "why": "It pulls your holdings in opposite directions: dearer oil tends to help Occidental and YPF, and to hurt IAG, which buys the fuel.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "Brent de marzo: 87,27 $ a las 6:04, frente a los 84,32 $ del cierre del miércoles. El martes Axios hablaba de atacar en las próximas semanas; el miércoles, en los próximos días.",
+   "risk": "Todo viene de fuentes anónimas de EE. UU. e Israel, y filtrarlo también sirve para presionar a Teherán. Parte de la subida se debe al misil hutí contra Riad.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "body": "**What's new since the edition.** This morning's paper explained the oil jump by the Houthi missile fired at Riyadh. The possible return to war with Iran is the other half of the story.\n\n**Why now.** Officials told The New York Times that Trump is frustrated by Iran's attacks around the Strait of Hormuz and by the lack of talks. Israel's army is on maximum alert. Tehran turned down a US offer of direct talks because it left out the naval blockade and the sanctions, investingLive reports.\n\n**Why it may not happen.** His advisers are split. Some doubt that bombing would bring Iran to the table, and Treasury Secretary Scott Bessent is among those asking whether Iran's retaliation would push energy prices up.\n\n**When the markets can react.** Madrid closes early today, at 14:00, and most markets are shut tomorrow. If something happens over the holiday, you would see it in your shares on Monday.\n\n**What I'll watch:** a decision, and whether Gulf oil facilities become targets.",
+   "chart": {
+    "type": "line",
+    "title": "Brent, contrato de marzo ($ por barril)",
+    "unit": "",
+    "data": [
+     [
+      "17 dic",
+      87.71
+     ],
+     [
+      "18 dic",
+      87.8
+     ],
+     [
+      "21 dic",
+      88.59
+     ],
+     [
+      "22 dic",
+      91.34
+     ],
+     [
+      "23 dic",
+      88.45
+     ],
+     [
+      "24 dic",
+      88.22
+     ],
+     [
+      "28 dic",
+      87.99
+     ],
+     [
+      "29 dic",
+      87.18
+     ],
+     [
+      "30 dic",
+      84.32
+     ],
+     [
+      "31 dic, 6:04",
+      87.27
+     ]
+    ],
+    "highlight": "31 dic, 6:04",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BZH27.NYM/"
+    }
+   },
+   "sources": [
+    {
+     "name": "The New York Times, in Spanish via Infobae",
+     "url": "https://www.infobae.com/america/the-new-york-times/2026/12/31/trump-considera-una-nueva-ronda-de-ataques-contra-iran/"
+    },
+    {
+     "name": "investingLive: Axios's report and the timing",
+     "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-considers-strikes-against-iran-030652393.html"
+    },
+    {
+     "name": "TradingKey: oil this morning",
+     "url": "https://www.tradingkey.com/analysis/commodities/oil/262365958-oil-prices-rises-as-trump-weighs-renewed-iran-strikes-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Trump has signed the law that keeps BYD's cars out of the US until at least 2042",
+   "summary": "I told you on Tuesday it was waiting for his decision. It bans importing, making or selling Chinese cars in the US, so building a factory there is no way round it. The government can extend the ban indefinitely.",
+   "why": "You own BYD. It hardly sells cars in the US today, so it loses a market it might have won later, not current sales.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "BYD cerró la media sesión de hoy en Hong Kong en 59,90 HKD, +1,1 %: la noticia no la ha hundido.",
+   "risk": "La respuesta de Pekín, que ya había amenazado con contramedidas. No he encontrado ninguna desde la firma.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "body": "**What changes in practice.** Tariffs above 100% and a 2025 rule already kept most Chinese carmakers out. The difference is time: a rule can be undone by the next government, while a law needs Congress. In September Trump had said he would accept Chinese factories in the US.\n\n**The loose end.** The law also covers Chinese heavy trucks and buses by 2032, and BYD has an electric bus plant in Lancaster, California. I haven't seen what happens to it.\n\n**What I'll watch:** Beijing's answer, and BYD's December sales, expected around tomorrow. Growth outside China matters more to the company than this law.",
+   "sources": [
+    {
+     "name": "BBC, via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/trump-signs-legislation-ban-chinese-043047143.html"
+    },
+    {
+     "name": "CNBC TV18, citing Reuters",
+     "url": "https://www.cnbctv18.com/business/trump-signs-law-barring-chinese-cars-from-us-until-2042-allows-indefinite-ban-extension-20063210.htm"
+    },
+    {
+     "name": "Yahoo Finance: BYD in Hong Kong",
+     "url": "https://finance.yahoo.com/quote/1211.HK/"
+    }
+   ]
+  }
+ ]
+}
