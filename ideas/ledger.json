@@ -376,7 +376,7 @@
    "status": "creciendo",
    "rating": "like",
    "first_seen": "2026-12-14",
-   "updated": "2026-12-23",
+   "updated": "2027-01-01",
    "log": [
     {
      "d": "2026-12-14",
@@ -397,6 +397,10 @@
     {
      "d": "2026-12-23",
      "t": "Construida (2026-12-23-ideas-1): cambia el cliente. De «te hacemos la solicitud» a «revisamos si te corresponde algo más» para quien solo recibe teleasistencia en la Comunidad de Madrid (27.137 personas; 2.787 de grado III). En Madrid esperan valoración 113 personas y prestación 10.206 (30-nov-2026; puede haber solicitudes sin grabar). Corrige la espera media: 268 días, no 341. Precios (40 € revisión, 200 € expediente) y umbrales: hipótesis. Prueba: 10 familias en enero; si menos de 3 pagarían, se aparca."
+    },
+    {
+     "d": "2027-01-01",
+     "t": "Construida (2027-01-01-ideas-1): resuelta la pregunta legal. La ley estatal (art. 29.3) permite pedir la revisión del PIA sin causa; el Decreto 54/2015 de Madrid (art. 30.4) exige una variación en el entorno, y la tramita el trabajador social municipal. El mercado se reduce a familias con un cambio demostrable: preparar la cita, 40 € (hipótesis). Pendiente: el decreto nuevo de Madrid, anunciado para 2026 y sin aprobación encontrada, y si prevalece la ley estatal. Prueba: dos centros de servicios sociales del 4 al 15 de enero y 10 familias hasta el 31; parar si menos de 3 tienen un cambio demostrable y pagarían."
     }
    ],
    "sources": [
@@ -463,6 +467,18 @@
     {
      "name": "Cronoshare, precios de abogados",
      "url": "https://www.cronoshare.com/cuanto-cuesta/abogado"
+    },
+    {
+     "name": "BOE: Ley 39/2006 de Dependencia (arts. 22, 29 y 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990"
+    },
+    {
+     "name": "BOCM: Decreto 54/2015 de la Comunidad de Madrid (arts. 28 a 30)",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2015/05/26/BOCM-20150526-1.PDF"
+    },
+    {
+     "name": "Comunidad de Madrid: guía sobre dependencia",
+     "url": "https://www.comunidad.madrid/node/75608"
     }
    ]
   },

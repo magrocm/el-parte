@@ -103,5 +103,9 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `radar
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- First scans. No reactions yet. Known likes: Spanish politics, his portfolio, Strategy and
-  bitcoin, Hormuz and oil, concrete AI. Known dislikes: tools for programmers, local Madrid news.
+- **First reactions, from 23 to 31 December.** He opened and liked nearly every signal on the 24th: BYD's Hungarian factory, AI chip rental prices, the Endesa data theft, the rare earth correction and Hormuz.
+- **"Less" on** the JYSK toy recall and the BMW recall. Skip product warnings unless it's something he probably has: his bank, his power company, a very common service.
+- **BYD is the holding he opens most here.** Its December sales were not out at 05:00 on 1 January; it needs 480,522 to match 2025.
+- **Say what changed and correct openly:** he liked the rare earth correction.
+- **Tonight's edition covers** Trump's "nothing imminent" on Iran, the 1954 law and Cuba, and the DAC8 tax-residence check. Only come back with something new.
+

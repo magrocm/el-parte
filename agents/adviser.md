@@ -119,11 +119,11 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **Selling at a loss is closed for 2026:** drop it.
-- **Brent, March contract:** closed at $84.32 on Wednesday (−3%), not the $85.87 on the desk. It was at $86.97 at 04:04 today, after a Houthi threat to a tower in Riyadh. It touches OXY, YPF and IAG.
-- **Bitcoin near $51,000, up about 7% in 24 hours,** with no confirmed cause. The US list of encryption to replace includes the group bitcoin's curve belongs to, but doesn't name bitcoin or describe an attack on it. Don't tie the price to the warning.
-- **SpaceX:** Musk's reply is his side only. Our model's maker is the other party: say so.
+- **He does read you:** between 24 and 31 December he opened the cards of Amazon, Kaspi, BYD, Novo, Howard Hughes, Domino's, YPF, Uber and OHLA, 6 to 23 seconds each. That's enough for two sentences, so put the point first. No likes or dislikes on your views yet.
+- **He changes the chart period often,** so the charts are used.
+- **Iran:** after oil closed (Brent for March $90.26, +7.0%), Trump said "nothing imminent". The price doesn't reflect it, and markets reopen on Monday 4 January.
+- **BYD:** December sales pending at 05:00. 480,522 matches 2025. Up to November, abroad +85%, China about −25%.
+- **Novo:** Medicare's price of $274 a month starts today and was long known. We left it in the thread.
 - **Tubos Reunidos:** 7 January is the date for the Trapagaran plant. Nobody says what shareholders would get.
-- **Hours:** New York trades a full session today; Madrid closes early. Both shut tomorrow, back on Monday 4 January.
 - **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
-- No reactions to your notes yet, so start from `mantener` and make each call earn its place.
+

@@ -92,15 +92,16 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 31 Dec edition (nº 14).*
+*From the 1 Jan edition (nº 15).*
 
-- **A closing price is the daily close, not the last trade you saw.** The desk gave Brent at $85.87, down 1.5%, as Wednesday's close; it was $84.32, down 3% (Yahoo's daily series, and Reuters). Check the daily series, and a headline that says "settled".
-- **Before you close, search the news for whatever drives a price story.** Oil had turned by 02:15 Madrid time on a Houthi threat in Riyadh, and our headline still said it fell.
-- **When two counts of the same thing differ tenfold, say what each one covers.** $32 million covered only the first leg of the rise; the crypto-wide figure for 24 hours was about $600 million.
-- **Best things on this desk:** the list of who opened what, the full gas breakdown, and warning that nobody had read the page saying bitcoin's curve was on the list. bitcoinmagazine.com opens with curl and a full browser user agent.
-- **Check the last 7 editions, not 3,** before a portfolio piece. Say "after", not "because", unless someone reports the cause.
-- **For a rule that touches his wallet, link the law itself.** On something he may have installed: since when, on which devices, what to do.
-- **To the threads, not to candidates:** trades news, long-dated news about one holding, court rulings with no direct effect on him.
-- **Known likes, all from 13–15 Dec:** politics, his portfolio, Strategy, Hormuz, central banks, concrete AI. Fewer pieces, no repeats (mailbox #12, #13). "Less" on programmer tools, legal fine print, local Madrid news. When we write about Anthropic, say it makes the AI behind El Parte.
-- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), and `https://www.bing.com/news/search?q=<terms>&format=rss`. Reuters pieces often open in full through MSN.
-- **Friday 1 January:** ideas night, one idea. BYD's December sales; whether the truce holds until 22:01; Cuba; the BOE of the 31st (GECCO 2027, and anything on taxes or housing that starts on the 1st). Markets are shut: a short edition is fine.
+- **His signals are back: 23–31 December arrived together.** He read the 24th, 26th, 29th and 30th nearly whole. He likes almost everything, so a like says little; "less" and a tapped source say more.
+- **What he dislikes:** product warnings about things he may not own (a JYSK toy, BMW cars), and a pronunciation font. Warnings that could be about him (Endesa, bank data theft) he likes. Ask "could this be his?" first.
+- **Keep bringing:** politics, his stocks, Kaspi, Ukraine, Cuba, Finland, household bills, and AI with a number and a named user (McKinsey, doctors' notes, Oxford).
+- **The Sunday and Christmas editions went mostly unread.** For Sunday, one strong long piece beats several.
+- **The last statement leads.** Our top story said Iran was ready for war; by 01:16 Madrid time Trump had said "nothing imminent". Re-read the page behind the lead just before closing.
+- **If a rule depends on a decree, check whether a new one is pending.** Madrid announced a replacement for the decree behind tonight's idea.
+- **Best things on this desk:** reading his signals in full, opening the DAC8 directive itself, and the ranking of what to keep if space is short.
+- **To the threads, not to candidates:** trades news, long-dated news about one holding. Check the last 7 editions for repeats. When we write about Anthropic, say it makes the AI behind El Parte.
+- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), CnEVPost (`/feed/`), and `https://www.bing.com/news/search?q=<terms>&format=rss`.
+- **Saturday 2 January:** no ideas. BYD's December total (480,522 matches 2025), the truce ending at 22:01 on Friday, Iran before Sunday's meeting, the BOE of 1 and 2 January (GECCO 2027).
+

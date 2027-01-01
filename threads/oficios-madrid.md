@@ -157,3 +157,8 @@ Dos caminos posibles:
 - **Catálogo de difícil cobertura, primer trimestre de 2027:** el SEPE ya tiene el PDF, fechado el 16 de diciembre. En oficios de obra no cambia: electricistas instaladores y carpinteros de aluminio y PVC, también en Madrid; ni fontaneros ni albañiles ([SEPE](https://www.sepe.es/dam/jcr:b42bcbaa-abe3-4b9a-83ef-1743ec4322d3/catalogo-ocupaciones-dificil-cobertura-1T27.pdf); lo abrió un ayudante). Corrige lo que decíamos aquí, que aún no había salido.
 - **Contratación en origen 2027 (GECCO):** no aparece en los sumarios del BOE del 28 al 30 de diciembre. El del 31 no estaba publicado al cerrar: pendiente.
 - **Cuba:** La Habana admite mensajes con EE. UU. pero niega que haya negociación ([CNN](https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout)). Contratar allí sigue sin poder contarse.
+
+## 1 ene 2027 · editor
+
+- **Contratación en origen 2027 (GECCO):** no está en las secciones 1 y 3 del BOE del 31 de diciembre, por sus títulos (lo miró un ayudante). El del 1 de enero no había salido.
+- **Cuba:** Trump ordena estudiar si una ley anticomunista de 1954 puede aplicarse a personas y organizaciones vinculadas con el Gobierno cubano ([Al Jazeera](https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba)). Contratar allí sigue sin poder contarse.

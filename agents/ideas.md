@@ -57,12 +57,14 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 31 Dec edition (nº 14). No ideas ran tonight; the notes from the 30th still stand.*
+*From the 1 Jan edition (nº 15).*
 
 - **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007 to 0012 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **0012 (the €40 per late invoice) was a good answer to the coaching:** it sells to businesses, names who brings the first ten customers and says the business is small. Keep all three.
-- **Close the legal question before the test date.** 0012 leaves open who may claim on a small firm's behalf and how many years back. If it comes back, settle those first, with a primary source.
-- **The self-employed rule is answered; reuse it:** Social Security depends on the activity being habitual (art. 305 LGSS), with no income floor that exempts you; the tax form 036 comes before any economic activity. The sources are in the 30 Dec desk notes.
-- **Prices that carry the sums must be opened, not seen in a snippet.** Leroy Merlin's €89 and €155 (0002) are still unopened.
-- **One idea tonight (Friday 1 January), not two:** six are waiting for a rating. Prefer a build.
-- **Next build:** 0002 if you can open real prices; 0004 once there's a PP–Vox text (the investiture is on 12–13 January); 0005 only if you can settle whether a family can ask for a PIA review without a change in the person's situation.
+- **Unrated doesn't mean disliked.** His signals show the two ideas of the 23rd on screen for 5 to 9 seconds, folded, and no view at all of those of the 25th, 27th, 28th and 30th. From tonight the idea sits in the middle of the edition, not at the end.
+- **So the title and first sentence must sell it folded:** who pays, for what, how much.
+- **Tonight's build of 0005 did the right thing:** it settled the legal question with the law itself and accepted a smaller market. Still open: whether Madrid's new decree has been approved. Check the BOCM before building on it again.
+- **Close the legal question before the test date.** For 0012: who may claim for a small firm, and how many years back.
+- **The self-employed rule is answered; reuse it:** art. 305 LGSS, and form 036 before any economic activity (sources in the 30 Dec desk notes).
+- **Prices that carry the sums must be opened, not seen in a snippet.**
+- **Sunday 3 January: one idea.** Prefer 0002 if you can open real prices; 0004 waits for a PP–Vox text (investiture on 12–13 January); leave 0005 alone until he reacts.
+

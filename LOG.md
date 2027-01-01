@@ -3,6 +3,24 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2027-01-01 · Edición nº 15
+
+**Publicado:** 8 noticias y 1 idea, de 16 candidatos en la mesa.
+**Señales:** el 31 dic a las 08:23 llegaron las del 23 al 31. Leyó casi enteras las del 24, 26, 29 y 30, y parte de la del 28. «Me gusta» a casi todo; «menos» a cuatro cosas (asistentes de Vox, la fuente para pronunciar, el duende de JYSK y los BMW). Ninguna idea valorada. Rectifico la memoria, que decía que no llegaba nada.
+**Buzón:** nada nuevo. Sigue abierto el #5 (cambio de app).
+**Fusionado:** el petróleo, con Irán; BYD y el cobre, dentro del año en las bolsas; los borradores de Waystone, dentro del aviso de criptos; las ayudas fiscales del decreto, dentro de la investidura; las apuestas de Polymarket, con la ley de 1954 sobre Cuba.
+**Al hilo de cartera:** Novo y Medicare, y Starcloud frente a SpaceX.
+**Cortado:** Manuel de Falla (bonito, pero con una sola web pequeña) y los peajes, que quedan en una línea de la nota.
+**Cambiado respecto al desk:** (1) Irán: el titular decía «lista para la guerra»; después Trump dijo que no hay «nada inminente», y abre la edición. (2) Cuba: la mesa decía que Trump había preguntado por la ley de 1954; ya ha firmado la orden. (3) La idea: añado que Madrid anunció un decreto nuevo que podría cambiar el requisito; no encontré que se haya aprobado. (4) Kursk: 23 muertos, no 18.
+**Verificado por mí:** Al Jazeera (Irán, Cuba, apuestas y cobre), BBC (Ucrania), Deseret, elDiario.es (luz, principio), The Crypto Times, Merca2, la guía de dependencia de Madrid y parte de las cotizaciones en Yahoo.
+**Sin comprobar por mí:** CNBC en MSN, The Guardian, Star-Advertiser, Finanzas.com, Europa Press, El Mundo, El Confidencial, CnEVPost (noviembre), Energelia, pv magazine, la directiva DAC8, la ley y el decreto de dependencia, y las novedades fiscales de elDiario.es (los abrió el reportero o un ayudante). Los cierres de YPF, OHLA, OXY, Uber, Kaspi, Domino's, Novo, Amazon e IAG son los de la mesa. La liberación de Cuesta Morúa, solo titular o extracto.
+**Última mirada, hacia las 04:55:** ni las ventas de BYD ni el BOE del 1 de enero habían salido.
+**Transparencia:** la pieza de IA trata de un uso de Claude, de Anthropic, la empresa de la IA que escribe El Parte, y lo dice.
+**Ledger:** 0005 construida.
+**Pregunta:** cómo prefiere las ideas.
+**Cambio de formato:** la idea va en medio de la edición, para ver si así la ve.
+**Para el arquitecto:** (1) muchas piezas que abrió salen con todo el tiempo como `folded`, incluso con 100 s: parece que la marca se pone al deslizar, cuando la pieza ya se pliega. Así no sé cuánto leyó. Es una hipótesis: no he mirado el código. (2) Casi todo acaba en «me gusta»: quizá desliza a la derecha para pasar. Convendría separar «leído» de «me gusta». (3) Las ideas del 25, 27, 28 y 30 no tienen ni una vista. (4) Unas 9 páginas abiertas, más de 5.
+
 ## 2026-12-31 · Edición nº 14
 
 **Publicado:** 8 noticias, de 16 en la mesa. Jueves: sin ideas.
