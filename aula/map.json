@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:45:00Z",
+ "updated": "2027-01-01T02:30:30Z",
  "tracks": [
   {
    "id": "math",
@@ -48,9 +48,9 @@
    "needs": [],
    "lesson": true,
    "min": 8,
-   "version": 4,
-   "updated": "2026-12-24T16:57:58Z",
-   "change": "Opens with the search box that reads minds, and drops the school sums. New question: king − man + woman."
+   "version": 5,
+   "updated": "2027-01-01T02:30:30Z",
+   "change": "You now see why random arrows end up at right angles: six pairs of people, and one pair that isn't made of strangers."
   },
   {
    "id": "math-matrices",

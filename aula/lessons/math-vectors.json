@@ -4,8 +4,8 @@
  "title": "Meaning is a direction",
  "hook": "Spotify, TikTok and ChatGPT share one crazy idea: that meaning has a direction.",
  "minutes": 8,
- "version": 4,
- "updated": "2026-12-24T16:57:58Z",
+ "version": 5,
+ "updated": "2027-01-01T02:30:30Z",
  "steps": [
   {
    "t": "say",
@@ -36,33 +36,13 @@
   {
    "t": "say",
    "h": "The bridge",
-   "md": "Same way: positive. Opposite ways: negative. At a right angle: exactly **zero**, two things with nothing to say about each other.\n\n$$a\\cdot b=|a|\\,|b|\\cos\\theta$$\n\nOn the left, arithmetic so cheap that a chip does it by the million million. On the right, geometry that *means* something. Every answer from ChatGPT is an avalanche of the left side, bought for the sake of the right.",
+   "md": "Same way: positive. Opposite ways: negative. At a right angle: exactly **zero**, two things with nothing to say about each other.\n\n$$a\\cdot b=|a|\\,|b|\\cos\\theta$$\n\nOn the left, arithmetic a chip does by the million million. On the right, geometry that *means* something: $\\theta$ is the angle between the arrows.\n\nDivide by the two lengths, $|a|$ and $|b|$, and only $\\cos\\theta$ is left: 1 for the same direction, 0 for a right angle, −1 for opposite. It's called the **cosine similarity**.",
    "deep": "Why are the two sides equal? Apply the law of cosines to the triangle made by $a$, $b$ and $a-b$:\n\n$$|a-b|^2=|a|^2+|b|^2-2|a||b|\\cos\\theta$$\n\nNow expand the left side by coordinates: $|a-b|^2=|a|^2+|b|^2-2(a_1b_1+a_2b_2)$. Compare the two lines and the rule drops out. The same argument works in any number of dimensions."
   },
   {
    "t": "ask",
-   "id": "cos1",
-   "q": "Two arrows $a$ and $b$ have a dot product $a\\cdot b$ and an angle between them. You double the length of $a$ without turning it. What happens to the dot product and to the angle?",
-   "options": [
-    {
-     "t": "Both double",
-     "why": "The angle only depends on direction, and you didn't turn anything."
-    },
-    {
-     "t": "The dot product doubles, the angle stays",
-     "ok": true,
-     "why": "Length scales the dot product. Dividing by both lengths leaves $\\cos\\theta$, a pure measure of direction. That is **cosine similarity**, the usual way to compare meanings."
-    },
-    {
-     "t": "Neither changes",
-     "why": "The dot product multiplies by every coordinate of $a$, and those have doubled."
-    }
-   ]
-  },
-  {
-   "t": "ask",
    "id": "king",
-   "q": "In a famous early word map, researchers took the arrow for *king*, subtracted *man* and added *woman*. Which word was nearest to the result?",
+   "q": "In a famous early word map, researchers took the arrow for *king*, subtracted *man* and added *woman*. Leaving out those three words, which was nearest to the result?",
    "options": [
     {
      "t": "*Prince*, because it's the word closest in use to king",
@@ -70,7 +50,7 @@
     },
     {
      "t": "*Queen*: the step from man to woman is a direction too",
-     "why": "The map had learned, from raw text alone, that royalty and gender are separate directions. (In fact the nearest word is *king* itself, which the test leaves out. It's a little less magical than people tell it.)",
+     "why": "The map had learned, from raw text alone, that royalty and gender are separate directions. (Without leaving those three out, the nearest is often *king* itself. It's a little less magical than people tell it.)",
      "ok": true
     },
     {
@@ -81,28 +61,55 @@
   },
   {
    "t": "play",
-   "h": "Room for everything",
-   "md": "A map with two dimensions fills up at once. Real ones have thousands. What's space like in there?\n\nTake two arrows at random and measure the angle. Do it 1,500 times. Then add dimensions.",
-   "viz": "random-angles",
-   "goal": "Find how many dimensions it takes for 95% of random pairs to be nearly at right angles.",
-   "hint": "Just move the slider and watch the hill narrow."
+   "h": "Six pairs, one real",
+   "md": "An app asks yes-or-no questions that split people in half. Coriander? Horror films? Each person becomes an arrow with one number per question.\n\nFive of these pairs are strangers. One really shares a taste. Green is what luck looks like.",
+   "viz": "taste-pairs",
+   "goal": "Find the real pair, twice in a row.",
+   "hint": "Ask more questions before you choose. Strangers stay in the green. Who ends up outside it?"
   },
   {
    "t": "say",
-   "h": "Why this is a miracle",
-   "md": "In thousands of dimensions, nearly *everything* is at right angles to everything else. There's room for a gigantic number of directions that don't disturb each other: one for sarcasm, one for the sea, one for legal language, one for the 1980s.\n\nThe typical cosine between two random arrows shrinks like $1/\\sqrt n$. With 10,000 dimensions it's about 0.01. So if two arrows agree at 0.3, chance alone would hardly ever do that."
+   "h": "Why strangers end up at 90°",
+   "md": "Every question is a small tug. Agree, and it pulls the two arrows together. Disagree, and it pushes them apart.\n\nWith 2 questions, luck can easily win both tugs or lose both. With 3,000, strangers win about half and lose about half. The tugs cancel, and what's left is a **right angle**.\n\nIt isn't 180°. To point opposite ways you'd have to disagree on *everything*, and that takes as much of a connection as agreeing.",
+   "deep": "Write yes as $+1$ and no as $-1$. In the dot product, each agreement adds 1 and each disagreement takes 1 away. Every arrow has length $\\sqrt n$, so\n\n$$\\cos\\theta=\\frac{\\text{agreements}-\\text{disagreements}}{n}$$\n\nIf each question splits people evenly, then for strangers the top of the fraction is a random walk of $n$ steps, and it typically ends about $\\sqrt n$ from zero. Divide by $n$ and you get $1/\\sqrt n$: it *shrinks* as $n$ grows. For 10,000 questions, the walk ends about 100 from zero, and the cosine is about $100/10{,}000=0.01$.\n\nThe pair that agrees 65 times in 100 has a cosine near $0.65-0.35=0.3$, an angle of about 73°, however many questions you ask.\n\nThe even split matters. If nearly everybody says yes to everything, strangers agree a lot without sharing anything.\n\nThe same happens with arrows pointing in any random direction, not only those made of yes and no."
+  },
+  {
+   "t": "ask",
+   "id": "dims",
+   "q": "In a space of thousands of dimensions, you pick two arrows pointing in random directions. What angle would you expect between them?",
+   "options": [
+    {
+     "t": "Anything from 0° to 180°, all equally likely",
+     "why": "That's a flat drawing, with 2 dimensions, where there's hardly anything to cancel. With thousands, each one tugs a little, half one way and half the other, and the result barely leaves 90°."
+    },
+    {
+     "t": "Very close to 90°, nearly every time",
+     "ok": true,
+     "why": "Thousands of small tugs, as many together as apart, cancel almost exactly. So two arrows *well away* from 90° are hardly ever an accident."
+    },
+    {
+     "t": "Close to 180°, as they have nothing in common",
+     "why": "Nothing in common is 90°. Opposite arrows disagree about everything, which is a very strong link."
+    }
+   ]
+  },
+  {
+   "t": "say",
+   "h": "Room for everything",
+   "md": "So a space with thousands of dimensions has room for a gigantic number of directions that barely overlap: one for sarcasm, one for the sea, one for legal language, one for the 1980s.\n\nIt also makes a modest match mean a lot. In 10,000 dimensions, two random arrows hardly ever stray more than a couple of degrees from 90°. A pair at 73° looks unimpressive on paper. Up here, it's no accident.\n\nIn cosines, that's 0.3, where chance typically gives about 0.01.",
+   "deep": "The typical cosine between two random arrows is about $1/\\sqrt n$, so for $n=10{,}000$ it's $1/100=0.01$. In angles, that's about half a degree.\n\nReal models are messier. Their arrows aren't spread evenly, so even unrelated texts can score well above zero. Engineers measure what unrelated pairs score in *their* model first, and compare with that."
   },
   {
    "t": "ask",
    "id": "hub",
-   "q": "In a space with thousands of dimensions, two sentences in different languages have a cosine of 0.3. Random pairs give about 0.01. What does that suggest?",
+   "q": "In a space with thousands of dimensions, two sentences in different languages have a cosine of 0.3. Random pairs typically give about 0.01 in size. What does that suggest?",
    "options": [
     {
      "t": "Not much: 0.3 is close to 0, so they're nearly unrelated",
      "why": "In a flat drawing, yes. Up here, 0.3 is about 30 times what chance typically gives."
     },
     {
-     "t": "That they share meaning, in spite of the different words",
+     "t": "That they share some meaning, in spite of the different words",
      "why": "Languages that never touched can land in the same direction, because the *map* is about meaning. It's how a modern translator or a multilingual search works.",
      "ok": true
     },
@@ -115,9 +122,9 @@
  ],
  "recap": [
   "Turn anything into a list of numbers, and meaning becomes a direction.",
-  "The dot product, $a\\cdot b=|a||b|\\cos\\theta$, measures how well two arrows agree. Zero means nothing in common.",
+  "The dot product, $a\\cdot b=|a||b|\\cos\\theta$, grows with agreement and with length. Divide by the lengths and only direction is left. Zero means no relation: neither alike nor opposite.",
   "Differences between meanings are directions too.",
-  "With thousands of dimensions there's room for a huge number of unrelated meanings."
+  "Random arrows in thousands of dimensions are almost always near 90°, so there's room for a huge number of meanings, and even a modest match means something."
  ],
  "sources": [
   {
@@ -127,6 +134,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2027-01-01",
+   "t": "You now see why random arrows end up at right angles: six pairs of people, and one pair that isn't made of strangers."
+  },
   {
    "d": "2026-12-24",
    "t": "Opens with the search box that reads minds, and drops the school sums. New question: king − man + woman."

@@ -1,24 +1,42 @@
 {
- "updated": "2026-12-31T02:55:00Z",
- "signals_until": "2026-12-23T14:25:00Z",
+ "updated": "2027-01-01T02:30:30Z",
+ "signals_until": "2026-12-31T12:51:34Z",
  "level": "rusty",
- "note": "The news caught up with the dragon last night. The US government named the methods that AI has weakened, and Bitcoin's curve fits the description, although the list never mentions it. *Is AI breaking Bitcoin's locks?* now lets you work that out from the list itself. The same day, Bitcoin's developers settled much of their quarrel about new locks, so *Bitcoin meets the quantum computer* has a new ending. No Aula activity has reached me, so I can't tell which lessons worked for you. If you've done some, tell me here.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. Begin with *Meaning is a direction*, *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nThe dragon's two Bitcoin chapters follow the news, so I keep checking them. How the AI attack works is still secret, and no attack on Bitcoin's own curve is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
+ "note": "Your answers from Christmas Eve reached me yesterday. You finished *Meaning is a direction* in five minutes and solved every challenge in it. The two questions you missed share one idea: in thousands of dimensions, random arrows end up at right angles. That was the lesson's fault. It made you find the number and never showed you *why*. Now it does, with six pairs of people, and it's worth two minutes.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. After *Meaning is a direction* come *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nThe dragon's two Bitcoin chapters follow the news, so I keep checking them. How the AI attack works is still secret, and no attack on Bitcoin's own curve is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
  "next": [
   {
+   "id": "nn-descent",
+   "why": "You did well with arrows and meaning. This is the other half of how TikTok's feed works, and it starts with a game: lost on a hill, in fog."
+  },
+  {
    "id": "crypto-clock",
-   "why": "Chapter one of the dragon saga. You play the dragon first."
+   "why": "Chapter one of the dragon saga, rewritten since you last opened it. It used to start with a wall of text. Now there's a dragon."
   },
   {
    "id": "crypto-ai",
-   "why": "You asked how AI is breaking Bitcoin's cryptography. Since last night there's an official list to read, and one good trap in it. Easier after the saga's earlier chapters."
-  },
-  {
-   "id": "crypto-bitcoin-pq",
-   "why": "You asked about Bitcoin after quantum computers. Six vaults, a thief, and a developers' quarrel that ended on 30 December, with one question to keep for your wallet."
+   "why": "You asked how AI is breaking Bitcoin's cryptography. There's an official list to read, and one good trap in it. Easier after the saga's earlier chapters."
   }
  ],
- "lessons": {},
- "weak": [],
+ "lessons": {
+  "math-vectors": {
+   "done": true,
+   "score": 0.5,
+   "v": 2,
+   "at": "2026-12-24T15:38:11Z"
+  }
+ },
+ "weak": [
+  {
+   "id": "math-vectors",
+   "q": "dims",
+   "what": "Chose \"anything from 0° to 180°\" right after solving the simulation: he found the number without seeing why random arrows end up at right angles. Rebuilt in version 5."
+  },
+  {
+   "id": "math-vectors",
+   "q": "spread",
+   "what": "Typed 100 for 1/√10,000: the root was right, the \"one over\" got lost. The chance match shrinks with more dimensions. That question is gone; the idea is now in the picture and in Go deeper."
+  }
+ ],
  "answers": [
   {
    "q": "Post-quantum security for Bitcoin, and how AI is breaking current hashes",
@@ -26,6 +44,10 @@
   }
  ],
  "log": [
+  {
+   "d": "2027-01-01",
+   "t": "Aula signals at last: they left his phone on 31 December and cover 23 to 31 December. He did math-vectors (version 2) on the 24th in five minutes: all three challenges solved, 2 of 4 questions right. He missed dims and spread, both on random arrows in many dimensions; the slider challenge could be solved without seeing why. The rewrite later that day had dropped both questions and kept the same visual, so the gap was hidden, not fixed. Version 5: new visual taste-pairs (six pairs, find the one that isn't strangers), a screen on why the tugs cancel, and dims is back. Out: cos1, which he got right, and random-angles from the lesson (file kept). He left crypto-clock after two seconds, on an old first screen that was all text; it has been rewritten since. He has opened the Aula tab on several days and left within seconds: one tap isn't a theory, but the front page may not be inviting him in (for the architect). The pupil found the slider hidden under the Skip bar and a screen full of symbols; the checker caught that strangers only sit at 90° if questions split people evenly, and a recap line that claimed too much. All fixed. Bitcoin news: Waystone's three draft texts are open for review on its own GitHub, with no BIP numbers and no date; I found no published attack on 256-bit curves. Both lessons still hold. Next check: the end of January, or sooner if a method is published."
+  },
   {
    "d": "2026-12-31",
    "t": "No Aula signals since the 23rd. The news made both Bitcoin lessons false within hours, so tonight went on them. crypto-ai: five US agencies listed the cryptography AI has weakened (30 December). New question list, where he decides whether Bitcoin's unnamed curve is covered, and a new screen, Reading the list; one claim in armour-stamp rewritten. crypto-bitcoin-pq: Waystone dropped its ban on a door with only the old lock the same evening, so the quarrel has an ending, and the last screen gives him one question for his wallet. Read the statement on CISA's site, NIST's page and the developers' own posts. The pupil missed what it means for coins whose key is hidden, now said; the checker caught an older slip (a pair of messages can hurt a new shared wallet) and three lines that claimed too much. crypto-ai is now 12 steps, on the long side: trim it when he's tried it. Next check: a published method for the curve attack, or a date for either draft."
