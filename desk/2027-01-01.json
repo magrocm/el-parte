@@ -1,0 +1,578 @@
+{
+ "date": "2027-01-01",
+ "meta": {
+  "started_at": "2027-01-01T01:21:12Z",
+  "finished_at": "2027-01-01T01:27:29Z",
+  "subagents": 5,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 5
+   },
+   {
+    "name": "Ideas",
+    "model": "opus",
+    "candidates": 1
+   }
+  ],
+  "sources": 45,
+  "notes": "Viernes de Año Nuevo: cuatro ayudantes Sonnet y la mesa de ideas con Opus (una sola idea, porque seis esperan valoración). Trajeron 20 noticias; dejo 16. Páginas abiertas según ellos: España 9, Mercados 10, Mundo 10, IA 10: 39 en total, y la mesa de ideas 5 documentos. Yo abrí unas 14, varias de ellas ya abiertas por un ayudante. «sources» es aproximado: páginas distintas que dieron texto. Las ventas de BYD y el BOE del 1 de enero no habían salido."
+ },
+ "notes_for_editor": "- **SEÑALES, lo más importante de hoy: Carlos sí ha leído.** El 31 de diciembre a las 08:23 reconectó el móvil y llegaron de golpe las señales del 23 al 31 (issue #1, comentarios del 31). Abrió la edición todos esos días y la leyó deslizando casi todo el 24, 26, 28 (en parte), 29 y 30. **Me gusta a casi todo:** política (constitución de las Cortes, investidura), sus acciones, Kaspi, Ucrania, Irak, Finlandia, Cuba, euríbor, luz, IA (McKinsey, médicos, Oxford, Claude Desktop) y los avisos de datos robados en bancos y Endesa. **Menos:** asistentes de Vox en la Eurocámara (24-espana-3), la fuente que enseña a pronunciar (26-ia-2, aunque abrió el enlace), el duende de JYSK (radar 26) y los BMW (radar 27): avisos de productos que no tiene. **Ideas:** ninguna valorada; miró la lista unos 75 segundos el 23 y volvió el 26. **Cartera:** abrió fichas de OHLA, AMZN, KSPI, BYD, Novo, HHH, DPZ, YPF y UBER. El 25 solo abrió la portada y el juego. Del 31 solo sé que abrió la edición y la ficha de BYD. Casi siempre lee entre las 7:00 y las 11:45. Tu memoria («no me ha llegado ninguna desde el 23») hay que corregirla. Aula: hizo math-vectors con la mitad de aciertos (para el Profesor).\n- **Buzón:** nada nuevo.\n- **Si solo caben 9:** mundo-1 con mercados-1 (una sola pieza), espana-1, espana-2, mercados-2, mundo-2, mercados-3, ia-1, mercados-5 y la idea. mercados-4 puede ir con mercados-3; espana-4 en una línea.\n- **Antes de cerrar, mira otra vez:** (1) **las ventas de BYD de diciembre**: CnEVPost (/feed/) y la bolsa de Hong Kong; si han salido, rehaz mercados-5. Necesita 480.522 para igualar 2025; (2) Irán y Cuba: ningún ataque nuevo en los titulares que vi; (3) el BOE de hoy, que aún no estaba.\n- **Abiertas por mí:** Al Jazeera (Irán y Starcloud), BBC (Ucrania), Deseret, elDiario.es (luz y novedades fiscales), Energelia, pv magazine, Merca2, la directiva DAC8 (leí el párrafo de los dos recordatorios y los 60 días), The Crypto Times, DonPorqué y Finanzas.com.\n- **Abiertas solo por un ayudante:** CNBC en MSN, Star-Advertiser, CnEVPost, Securities.io, Europa Press, El Mundo, El Confidencial, The Guardian (todas), Al Jazeera (apuestas) y las normas de la idea.\n- **Solo titular o extracto:** New York Post (Medicare) y Al Jazeera (liberación de Cuesta Morúa).\n- **mercados-1:** 90,33 $ es de CNBC; Yahoo da 90,26 $ para el contrato de marzo, +7,0 % frente a los 84,32 $ del miércoles. El +48 % anual es de CNBC.\n- **mercados-2:** «el doble que Wall Street» es cuenta mía (12,8 frente a 6,1). Su año en euros ya se contó el 26: no lo repito.\n- **mercados-3:** una sola noticia, que cita a Cointelegraph; la regla la comprobé en la directiva. No comprobé la ley española que la aplica ni qué plataforma usa él.\n- **mercados-4:** una sola fuente. GitHub no me dejó abrir los borradores. El aviso de la NSA ya se contó ayer; lo nuevo es el texto. La fuente añade que las agencias ponen el 31 de diciembre de 2027 como límite para las firmas con curvas de menos de 384 bits.\n- **mercados-5:** «un año menor que 2025» sale de restar cifras de CnEVPost.\n- **mercados-6:** precio conocido hace mucho. La fuente cita además una rebaja del precio de lista de Novo a 675 $, sin fecha comprobada.\n- **espana-1:** Coalición Canaria no está clara (titular y texto de Europa Press no coinciden). Junts no irá en persona y Frente Amplio lo decide después. «Los votos parecen estar» se apoya en los 184 escaños de PP y Vox ya publicados.\n- **espana-2:** el dato de 2026 es «más de 97». No cuadra con los 103 € de enero que dimos el 29, porque el hogar tipo puede ser otro: no los compares. The Guardian dice que España mantiene la luz barata; no la uso porque choca con estos datos.\n- **espana-3:** una sola fuente; no abrí el decreto ni sé desde qué ejercicio se aplica cada deducción.\n- **espana-4:** el radar tenía apuntados los peajes en sus notas, no como señal. El MEI se citó el 22 en una lista.\n- **mundo-2:** The Guardian habla de tregua del 6 al 8 y la BBC del 6 y 7. Nada posterior a la noche del jueves; un titular recoge que Ucrania cuenta casi 4.000 violaciones. En Kursk los muertos son ya 23 (dimos 18).\n- **ia-1:** las cifras son de la prensa. Trata de un uso de nuestro propio modelo y así lo dice.\n- **cultura-1:** una web pequeña. No encontré el listado de la Biblioteca Nacional, por eso no doy su cifra.\n- **Idea:** una sola, construcción de la 0005. Derecho a pedir la revisión sin causa: ya estaba en la ley de 2006, no es nuevo. La guía de Madrid es algo más amplia que el decreto (también admite cambios en las necesidades de apoyo). El decreto se leyó en su versión de 2015. No hay sentencia buscada sobre si prevalece la ley estatal.\n- **Hacienda:** el segundo acceso a datos (26 de diciembre) ya lo contó el radar del 29 por la tarde; no lo repito, aunque nunca ha salido en una edición. Dado que le gustan esos avisos, una línea con qué hacer le serviría: desconfiar de cartas «de Hacienda» y cotejar el código CSV en la sede ([elDiario.es](https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html), abierta).\n- **Fuera:** EE. UU. sube del 25 al 35 % el arancel a los coches de Canadá (The Guardian, abierto por un ayudante); la ONU empieza el año con Catherine Pollard como secretaria general interina, dos meses (jurada el 23 de diciembre); temporal con aviso naranja por olas en Galicia y el Cantábrico (Europa Press); Swipet, seguros de mascotas dentro de ChatGPT.\n- **Agenda:** 3 de enero, ministros en Teherán; 4, abren las bolsas; 6, tregua en Ucrania; 7, ronda de Feijóo y Tubos Reunidos; 8, empleo en EE. UU.; 10, tierras raras; 12 y 13, investidura; 27, Fed.\n\n**Pulso (Yahoo; bolsas, cierre del 31 de diciembre; criptos hacia las 02:30 del viernes):** BTC 49.135 $, ETH 1.589 $, DOT 0,522 $; EUR/USD 1,0597. S&P 500 7.265,6 (−0,9 %), Nasdaq 24.493,2 (−1,0 %), IBEX 35 19.522,1 (−0,2 %), bono de EE. UU. a 10 años 5,20 %. Brent de marzo 90,26 $ (+7,0 %), oro 3.588,9 $ (+1,6 %), cobre en Nueva York +10,9 % (el arancel de EE. UU. empieza hoy; el Asesor ya lo explicó). Lo suyo: MSTR 64,10 $ (+2,7 %), BYD en EE. UU. 7,53 $ (+1,1 %), YPF 38,41 $ (+1,0 %), SpaceX 152,34 $ (+0,9 %), OHLA 4,105 € (+0,6 %), OXY 53,13 $ (+0,5 %), Uber 58,37 $ y Kaspi 88,04 $ (+0,2 %), Domino's 378,11 $ (0,0 %), Alphabet 281,25 $ y Novo 39,70 $ (−0,3 %), Amazon 270,02 $ (−0,7 %), IAG 5,506 € (−0,8 %), Microsoft 457,31 $ (−1,1 %), HHH 71,66 $ (−1,4 %). Hoy no hay bolsa. Refresca las criptos.",
+ "candidates": [
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2027-01-01",
+   "id": "2027-01-01-mundo-1",
+   "title": "Iran says it is \"ready for war\" while Trump decides. Five foreign ministers plan to be in Tehran on Sunday",
+   "summary": "Foreign minister Abbas Araghchi said late on Thursday that Iran is \"more ready than any time before\", and the army promised an \"immediate and unlimited response\" to any attack. Trump's security team discussed options on Wednesday, and no decision has been reported. Axios says the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to travel to Tehran on Sunday. Qatar's emir spoke to Trump by phone on Thursday.",
+   "why": "Markets are shut until Monday, so a strike or a breakthrough this weekend would reach your oil, airline and tech shares all at once.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    }
+   ],
+   "tags": [
+    "Irán",
+    "geopolítica"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2026-12-31",
+   "id": "2027-01-01-mercados-1",
+   "title": "Brent ends the year above $90 after jumping 7% in a day, and up 48% in 2026",
+   "summary": "Brent closed at $90.33 on Thursday after The New York Times reported that Trump was seriously considering major new strikes on Iran. US crude settled at $80.87, up 5.9%. It is Brent's biggest annual gain in five years.",
+   "why": "It helps Occidental and YPF, and hurts IAG's fuel bill and the hope of lower interest rates.",
+   "sources": [
+    {
+     "name": "CNBC, via MSN",
+     "url": "https://www.msn.com/en-us/money/investment/oil-prices-post-biggest-annual-gain-in-5-years-as-trump-weighs-renewed-iran-strikes/ar-AA2kFxvm"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    }
+   ],
+   "tags": [
+    "petróleo",
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-mercados-2",
+   "title": "El Ibex gana un 12,8 % en 2026, el doble que Wall Street, que acaba el año con cuatro caídas seguidas",
+   "summary": "El S&P 500 bajó un 0,9 % el jueves y cierra el año con un 6,1 % de subida; el Nasdaq, con un 5,4 %. Para ambos es el año más flojo desde 2022. El Ibex cedió un 0,24 %, hasta 19.522 puntos, y encadena cuatro años de ganancias. Son cifras sin dividendos y cada una en su moneda.",
+   "why": "Es la vara con la que medir tu cartera: casi todas tus acciones están en Nueva York, y el dólar y el euro también cuentan.",
+   "sources": [
+    {
+     "name": "Honolulu Star-Advertiser",
+     "url": "https://www.staradvertiser.com/2026/12/31/breaking-news/u-s-stocks-stumble-to-end-year-with-mild-gains-for-2026/"
+    },
+    {
+     "name": "Finanzas.com",
+     "url": "https://www.finanzas.com/ibex-35/ibex-35-cierra-2026-subida-128-mete-mejores-europa.html"
+    },
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas-20261231142332.html"
+    }
+   ],
+   "tags": [
+    "bolsa",
+    "Ibex 35"
+   ],
+   "kind": "news",
+   "lang": "es",
+   "chart": {
+    "type": "hbar",
+    "title": "Las bolsas europeas en 2026, sin dividendos",
+    "unit": " %",
+    "data": [
+     [
+      "FTSE MIB (Italia), cerca de",
+      15
+     ],
+     [
+      "Ibex 35",
+      12.8
+     ],
+     [
+      "FTSE 100",
+      10.3
+     ],
+     [
+      "DAX",
+      8.55
+     ],
+     [
+      "CAC 40",
+      1.9
+     ]
+    ],
+    "highlight": "Ibex 35",
+    "source": {
+     "name": "Finanzas.com",
+     "url": "https://www.finanzas.com/ibex-35/ibex-35-cierra-2026-subida-128-mete-mejores-europa.html"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-mercados-3",
+   "title": "Si tienes criptos en una plataforma europea, mira si te pide tu residencia fiscal: sin ella puede acabar bloqueando las operaciones",
+   "summary": "La norma europea DAC8 obliga a las plataformas a saber dónde pagas impuestos y a comunicarlo a Hacienda. No crea ningún impuesto. El bloqueo no es inmediato: antes deben enviarte dos recordatorios y dejar pasar al menos 60 días. Míralo dentro de la aplicación y no desde un enlace que te llegue por correo.",
+   "why": "Tienes bitcoin, ether y polkadot. Si están en una plataforma europea, es una comprobación de dos minutos.",
+   "sources": [
+    {
+     "name": "Merca2",
+     "url": "https://www.merca2.es/2026/12/31/plazo-fiscal-cripto-ue-exchanges-sol-2596041/"
+    },
+    {
+     "name": "Directiva (UE) 2023/2226",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L2226"
+    }
+   ],
+   "tags": [
+    "cripto",
+    "impuestos"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-mercados-4",
+   "title": "Bitcoin's developers publish their plan against quantum computers a month early, and make the stronger protection optional",
+   "summary": "Three draft proposals for Waystone are now open for public review. Wallets could choose stronger signatures or keep using today's type on its own, a concession to developers who didn't want to drop it. The authors still recommend the stronger options and rule out freezing anyone's coins. Nothing has been approved, and a rival proposal is still alive.",
+   "why": "There is nothing to do with your bitcoin today, but this is the first full text of what you may one day be asked to move to.",
+   "sources": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/31/bitcoins-waystone-quantum-drafts-arrive-early-as-polymarket-odds-rise/"
+    }
+   ],
+   "tags": [
+    "bitcoin",
+    "criptografía"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2027-01-01",
+   "id": "2027-01-01-mercados-5",
+   "title": "BYD needs to have sold about 480,500 cars in December to avoid a smaller year than 2025",
+   "summary": "The December figure was not out when we closed. By the end of November BYD had sold 4.12 million vehicles in 2026, 1.4% fewer than a year earlier. Sales abroad were up 85%, to 1.69 million, while sales in China fell about 25%. In November it sold 500,170.",
+   "why": "You own BYD: the total shows whether growth abroad made up for a shrinking home market.",
+   "sources": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
+    }
+   ],
+   "tags": [
+    "BYD",
+    "coches eléctricos"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-01-mercados-6",
+   "title": "From today Medicare pays $274 a month for Ozempic and Wegovy, 71% below the 2024 list price",
+   "summary": "The price the US government negotiated with Novo Nordisk takes effect today for its public health insurance for older people. The cut looks bigger than it is, because insurers already got large discounts on the list price. About 2.3 million Medicare patients took these drugs in 2024.",
+   "why": "It lowers what Novo earns on part of its US sales. The market has known the price for a long time; only the start date is new.",
+   "sources": [
+    {
+     "name": "Securities.io",
+     "url": "https://www.securities.io/ozempic-medicare-price-2027/"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/"
+    }
+   ],
+   "tags": [
+    "NVO",
+    "salud"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-31",
+   "id": "2027-01-01-espana-1",
+   "title": "Feijóo empieza el día 7 a reunirse con los partidos. Irá el PSOE; ERC, BNG y Compromís le plantan",
+   "summary": "PNV y UPN también acudirán. ERC rechaza ir por el veto a Bildu; BNG y Compromís, por el pacto con Vox. El PSOE pregunta de qué van a hablar si nadie conoce ese acuerdo. A 11 días de la investidura no hemos encontrado ningún texto firmado entre PP y Vox.",
+   "why": "Los votos parecen estar. Lo que falta por saber es el programa, y de él dependen tus impuestos, la vivienda y la inmigración.",
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+    },
+    {
+     "name": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html"
+    },
+    {
+     "name": "El Confidencial",
+     "url": "https://www.elconfidencial.com/espana/2027-01-01/elecciones-generales-espana-2026-directo_4496825/"
+    }
+   ],
+   "tags": [
+    "política",
+    "investidura"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "espana",
+   "importance": 5,
+   "published": "2026-12-31",
+   "id": "2027-01-01-espana-2",
+   "title": "La luz en el mercado mayorista costó un 49 % más en 2026, aunque la solar fue por primera vez la primera fuente del año",
+   "summary": "La media superó los 97 €/MWh, la más alta desde 2023. El sol abarata el mediodía, pero de noche, sin baterías suficientes, manda el gas, que se disparó con la guerra de Irán. Un hogar tipo con tarifa regulada pagó 787 € en el año, un 10 % más. En 2027 los peajes y cargos del recibo bajan, así que no todo sube.",
+   "why": "Explica por qué tu recibo sube en un país con tanto sol, y qué lo arreglaría: baterías y redes.",
+   "sources": [
+    {
+     "name": "elDiario.es (EFE)",
+     "url": "https://www.eldiario.es/economia/gas-falta-viento-suben-precio-mayorista-luz-maximo-cuatro-anos_1_13766584.html"
+    },
+    {
+     "name": "Energelia",
+     "url": "https://energelia.com/legislacion/factura-electrica-sube-2026-energia-mas-cara"
+    },
+    {
+     "name": "pv magazine",
+     "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/"
+    }
+   ],
+   "tags": [
+    "energía",
+    "luz"
+   ],
+   "kind": "news",
+   "lang": "es",
+   "chart": {
+    "type": "bar",
+    "title": "Precio medio de la luz en el mercado mayorista (2026: algo más de 97)",
+    "unit": " €/MWh",
+    "data": [
+     [
+      "2022",
+      209.84
+     ],
+     [
+      "2023",
+      87.12
+     ],
+     [
+      "2024",
+      63.19
+     ],
+     [
+      "2025",
+      65.28
+     ],
+     [
+      "2026",
+      97
+     ]
+    ],
+    "highlight": "2026",
+    "source": {
+     "name": "elDiario.es, con el histórico de EFE",
+     "url": "https://www.eldiario.es/economia/gas-falta-viento-suben-precio-mayorista-luz-maximo-cuatro-anos_1_13766584.html"
+    }
+   }
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-espana-3",
+   "title": "Las ayudas fiscales a la vivienda y al ahorro del decreto de Sánchez empiezan el año en el aire",
+   "summary": "El decreto incluye una deducción del 10 % del alquiler para inquilinos con base imponible de hasta 33.000 €, otra para caseros que bajen la renta un 5 % y la cuenta Financia Europa, con hasta 10.000 € de ganancias exentas si se mantiene cinco años. Según elDiario.es, todo indica que PP y Vox lo derogarán, aunque no han aclarado hasta dónde.",
+   "why": "Si pensabas usar alguna, espera a ver el acuerdo entre PP y Vox antes de decidir nada contando con ella.",
+   "sources": [
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+    }
+   ],
+   "tags": [
+    "impuestos",
+    "vivienda"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2026-12-31",
+   "id": "2027-01-01-espana-4",
+   "title": "Desde hoy suben los peajes: un 2 % en las radiales de Madrid y hasta un 5,67 % en otras autopistas del Estado",
+   "summary": "Las radiales, la M-12 y la AP-41 a Toledo siguen gratis de 00:00 a 6:00. En la AP-6, la AP-51 y la AP-61 la subida es del 4,64 %, porque desaparece la subvención que quedaba desde 2023. También sube la cotización extra para pensiones: pasa al 1 %, y de tu nómina sale un 0,17 %.",
+   "why": "Lo notarás si vuelves a Madrid este fin de semana por la AP-6. En la nómina, el cambio es muy pequeño.",
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html"
+    },
+    {
+     "name": "elDiario.es",
+     "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+    }
+   ],
+   "tags": [
+    "transporte",
+    "bolsillo"
+   ],
+   "kind": "news",
+   "lang": "es",
+   "chart": {
+    "type": "hbar",
+    "title": "Cuánto suben los peajes en 2027",
+    "unit": " %",
+    "data": [
+     [
+      "AP-46 y AP-7 Alicante-Cartagena",
+      5.67
+     ],
+     [
+      "AP-9",
+      5.62
+     ],
+     [
+      "AP-6, AP-51, AP-61 y otras",
+      4.64
+     ],
+     [
+      "AP-66",
+      4.54
+     ],
+     [
+      "Radiales, M-12, AP-41",
+      2
+     ]
+    ],
+    "highlight": "Radiales, M-12, AP-41",
+    "source": {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html"
+    }
+   }
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-mundo-2",
+   "title": "The truce in Ukraine is mostly holding and ends tonight at 22:01. The next one starts on 6 January",
+   "summary": "Ukraine says three people have been killed and 11 injured since it began, among them a 16-year-old boy hit by a drone in Kharkiv. Moscow accuses Kyiv of hundreds of violations, but says there is less fire overall. Another 700 prisoners were exchanged on Thursday. Putin and Trump discussed new talks in Abu Dhabi in January.",
+   "why": "After the Christmas truce the missiles came back within about an hour, so tonight is the moment to watch.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+    }
+   ],
+   "tags": [
+    "Ucrania"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mundo",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-01-mundo-3",
+   "title": "61 new accounts bet $17,000 on a US strike on Cuba and won $143,000, an analysis firm says",
+   "summary": "The bets were on Polymarket. Betting Intelligence, the firm that found the pattern, calls its findings inconclusive. Separately, Trump has asked his attorney general whether a 1954 anti-communist law can be used against people who work with Cuba's government. In Havana, the dissident Manuel Cuesta Morúa was let out after 57 hours, into house arrest, an NGO says.",
+   "why": "If someone traded on a military secret, it matters to anyone who trusts these markets as a forecast. We quote them too.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    },
+    {
+     "name": "Al Jazeera (release)",
+     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+    }
+   ],
+   "tags": [
+    "Cuba",
+    "Polymarket"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2026-12-31",
+   "id": "2027-01-01-ia-1",
+   "title": "AI finds about 750 scientific papers with data that look like random numbers. The US says it will claw back money where there was fraud",
+   "summary": "Two groups used Claude to help go through 9 million papers and found published figures identical to what a random number generator produces. A few papers were co-authored by David Baker, a 2024 Nobel winner, who has apologised for \"abnormalities\" and is investigating. Researchers warn that AI also raises false alarms, and a match doesn't prove fraud. Claude is made by Anthropic, the company behind the AI that writes El Parte.",
+   "why": "It's a concrete job no human team could do at that scale, and it shows why a person still has to check the result.",
+   "sources": [
+    {
+     "name": "Deseret News",
+     "url": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    }
+   ],
+   "tags": [
+    "IA",
+    "ciencia"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "ia",
+   "importance": 3,
+   "published": "2026-12-31",
+   "id": "2027-01-01-ia-2",
+   "title": "SpaceX gets a licensed rival for data centres in space: Starcloud may launch up to 88,000 satellites",
+   "summary": "The US regulator approved the Nvidia-backed start-up on Thursday, after clearing SpaceX in November for up to one million. Starcloud expects to start in 2028. Astronomers warn that each satellite would last about five years, so some 17,600 would have to be replaced every year.",
+   "why": "You own SpaceX. A permit isn't a business yet, but it no longer has this idea to itself.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+    }
+   ],
+   "tags": [
+    "SpaceX",
+    "IA"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "cultura",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-01-cultura-1",
+   "title": "Desde hoy la música de Manuel de Falla es de todos",
+   "summary": "Falla murió en 1946, y en España los derechos de los autores de su época duran 80 años. Desde hoy cualquiera puede tocar, editar o adaptar El amor brujo sin pagar por la obra. Las grabaciones y los arreglos modernos siguen protegidos. También quedan libres los dramas de Eduardo Marquina.",
+   "why": "Un plan para la mañana de Año Nuevo: poner la Danza ritual del fuego. Y una idea: desde hoy se puede construir algo con ella.",
+   "sources": [
+    {
+     "name": "DonPorqué",
+     "url": "https://donporque.com/dominio-publico-2027-manuel-de-falla-marquina-que-se-puede-usar/"
+    }
+   ],
+   "tags": [
+    "cultura"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "ideas",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-01-ideas-1",
+   "kind": "idea",
+   "idea": "idea-0005",
+   "mode": "build",
+   "line": "cuidados",
+   "parent": null,
+   "lang": "es",
+   "tags": [
+    "cuidados"
+   ],
+   "title": "Pedir más ayuda que la teleasistencia: la ley no exige motivo, Madrid sí",
+   "summary": "La ley estatal deja que la familia pida revisar el plan de ayudas de una persona dependiente (el PIA) sin dar un motivo. El decreto madrileño sí pide que algo haya cambiado en su entorno, y el trabajador social municipal debe justificarlo. Así que «te revisamos si te toca más» no sirve para todos. Queda una versión más estrecha: familias con un cambio demostrable, a las que se les prepara la cita con servicios sociales.",
+   "why": "Te gustó la idea, y esta era la pregunta que decidía si seguir. La respuesta reduce el mercado, pero aclara qué se vende y qué preguntar en enero.",
+   "sources": [
+    {
+     "name": "BOE: Ley 39/2006 de Dependencia (arts. 22, 29 y 30)",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990"
+    },
+    {
+     "name": "BOCM: Decreto 54/2015 de la Comunidad de Madrid (arts. 28 a 30)",
+     "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2015/05/26/BOCM-20150526-1.PDF"
+    },
+    {
+     "name": "Comunidad de Madrid: guía sobre dependencia",
+     "url": "https://www.comunidad.madrid/node/75608"
+    },
+    {
+     "name": "Law&Trends: datos a 30 de noviembre de 2026",
+     "url": "https://www.lawandtrends.com/noticias/administrativo/en-veinte-anos-de-ley-de-dependencia-cuatro-millones-de-personas-fueron-atendidas-y-otro-millon-fallecio-en-listas-de-1.html"
+    }
+   ],
+   "body": "**Qué dice cada norma**\n\n- **Ley estatal (art. 29.3):** el PIA se revisa «a instancia de la persona interesada», sin pedir causa.\n- **Madrid (Decreto 54/2015, art. 30.4):** exige «una variación en la situación de su entorno». La solicitud pasa por el trabajador social municipal, que la motiva y propone la nueva ayuda.\n- **Plazo:** seis meses. Si no contestan, se entiende denegada. Contra la resolución hay un mes para recurrir.\n\n**Qué se vende ahora**\n\nUna cita bien preparada: cronología de lo que ha cambiado (una caída, un alta hospitalaria, una cuidadora que se va), informes ordenados, ayuda que se pide y aviso de plazos. La IA ordena; una persona revisa.\n\n**Números**\n\n- Solo con teleasistencia en Madrid: 27.137 personas, 2.787 de grado III. No se sabe cuántas tienen un cambio demostrable.\n- Precio de prueba: 40 €. Con hora y media por caso, unos 27 € brutos la hora. Las dos cifras de partida son hipótesis.\n\n**Primer paso**\n\n- **Del 4 al 15 de enero:** preguntar en dos centros de servicios sociales qué cambios aceptan y qué papeles faltan más.\n- **Hasta el 31 de enero:** hablar con 10 familias, sin cobrar.\n- **Parar** si menos de 3 tienen un cambio demostrable y pagarían 40 €.\n\n**Riesgo principal**\n\nEl trámite pasa por un profesional público que ya orienta a la familia. Si con él basta, nadie pagará."
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Contratación en origen 2027 (GECCO):** un ayudante revisó los títulos de las secciones 1 y 3 del BOE del 31 de diciembre y no está. El del 1 de enero aún no había salido."
+  },
+  {
+   "thread": "cartera",
+   "findings": "- **Novo:** desde hoy Medicare paga 274 $ al mes por Ozempic y Wegovy ([Securities.io](https://www.securities.io/ozempic-medicare-price-2027/); lo abrió un ayudante).\n- **BYD:** necesita 480.522 ventas en diciembre para igualar 2025 ([CnEVPost](https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/); lo abrió un ayudante).\n- **Strategy:** pausó las compras de bitcoin para recomprar 243 M$ de sus preferentes STRC ([24/7 Wall St](https://247wallst.com/investing/2026/12/31/michael-saylors-strategy-paused-its-bitcoin-buying-to-repurchase-preferred-stock-today-mstr-is-climbing-6-as-bitcoin-rebounds/); lo abrió un ayudante)."
+  }
+ ],
+ "topic_ideas": [
+  "«Tus datos robados»: una lista corta y al día de las empresas y organismos españoles con filtraciones, qué se llevaron y qué hacer. Le han gustado los avisos de bancos y de Endesa."
+ ]
+}
