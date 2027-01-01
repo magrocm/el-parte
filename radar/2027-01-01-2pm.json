@@ -1,0 +1,103 @@
+{
+ "id": "2027-01-01-2pm",
+ "at": "2027-01-01T17:44:22Z",
+ "summary": "BYD vendió 483.860 coches en diciembre, un 15 % más que hace un año, y salva 2026 por solo 3.338: crece fuera y cae en China. Y rectifico lo de esta mañana: en España CaixaBank también tiene cerradas varias webs secundarias por precaución; su web principal funciona y dice que la app también.",
+ "meta": {
+  "started_at": "2027-01-01T17:38:13Z",
+  "finished_at": "2027-01-01T17:44:22Z",
+  "sources": 300,
+  "notes": "Dos señales; ninguna pide un aviso urgente. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Google News, CnEVPost, Hacker News, Techmeme (RSS), Hugging Face, CoinGecko, Polymarket, Stocktwits, ApeWisdom, Google Trends, Bluesky, Menéame, el BOE (títulos del 1 de enero y una selección del 31 de diciembre: nada claro para él) e INCIBE (último aviso visto, del 22 de diciembre). Fallaron: getdaytrends (error 520, así que esta tarde no hay lista de X), los artículos de Europa Press, CNBC, Investing.com y Anadolu; AESAN no dio una lista con fechas. El artículo de ABC sobre CaixaBank solo se ha visto en titular. No se miraron Kalshi ni GitHub trending. Para el editor y el asesor: (1) Mañana sábado, aviso amarillo de Aemet en la sierra de Madrid por la borrasca Eric: viento de hasta 80 km/h de 3:00 a 18:00 y hasta 40 mm de lluvia en 12 horas, de 10:00 a 23:59 (Madrid Actual). Útil para la edición. (2) Vivienda: Casa 47, la empresa pública estatal, ha firmado 125 alquileres de las 1.577 viviendas ofertadas desde diciembre de 2025, un 7,9 % (Portal de Transparencia, vía Europa Press). La causa no está clara. La cuarta convocatoria, 312 viviendas en seis comunidades, sin Madrid, cierra el 20 de enero (Infobae). (3) Irán: los ministros de Exteriores de Arabia Saudí, Egipto, Turquía, Catar y Pakistán irán a Teherán. Irán dice que otros dos petroleros han chocado con minas; solo lo cuentan fuentes iraníes. UKMTO informa de un proyectil contra un petrolero cerca de Sohar (Omán), anoche, sin heridos. No he visto ningún ataque de EE. UU. o Israel confirmado hoy. (4) Cuba: según AP, los servicios de inteligencia de EE. UU. escribieron al Congreso sobre los drones cubanos sin aportar pruebas de un ataque inminente. Cuba dice que eran defensivos, e Irán niega haberle enviado armas (titulares). (5) China sigue sin concretar sus «contramedidas» por el veto a sus coches. (6) Cripto: Relay, un servicio para mover criptos entre redes, se para tras un posible robo de 10,9 M$, según el investigador ZachXBT; la empresa dice que los fondos de los usuarios están a salvo. Hacia las 18:41: bitcoin, 49.239 $ (+0,1 % en 24 horas); ether, 1.621 $ (+2,4 %); polkadot, 0,542 $ (+4,3 %). (7) Hakeem Jeffries, próximo presidente de la Cámara de EE. UU., pide una pausa en el desarrollo de la IA más avanzada (Financial Times, vía Techmeme, solo titular). Es una postura, no una ley. (8) OpenAI: un fallo de su aplicación de ordenador envió código de usuarios aun con las estadísticas desactivadas; lo ha desactivado. Quien la use para programar debería cambiar las claves que tuviera en esos archivos. (9) Idea de uso: TinyASR, de Telegram, pasa voz a texto sin conexión con modelos de unos 30-38 MB, español incluido; primero en Hugging Face. Su precisión la mide el propio autor. (10) Tesla no ha publicado sus entregas del trimestre."
+ },
+ "signals": [
+  {
+   "id": "2027-01-01-radar-2pm-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "BYD sells 483,860 vehicles in December, 15% more than a year ago, and ends 2026 just 3,338 ahead of 2025",
+   "summary": "The full-year total is 4,605,774, up 0.07%. Reuters calls it BYD's weakest growth in six years. Sales abroad rose 76.5% to 1.85 million, which made up for a sharp fall in China.",
+   "why": "You own BYD, and this is the number you were waiting for. It cleared the bar of 480,522, and growth picked up from 4.2% in November.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Diciembre: +15,1 % frente a un año antes; en noviembre fue un +4,2 %. Frente a noviembre, −3,3 %.",
+   "risk": "La comparación ayuda: diciembre de 2025 fue flojo. Las cifras las dio un directivo en Weibo, y aún falta el informe oficial a la bolsa, con el reparto entre eléctricos puros e híbridos.",
+   "tickers": [
+    "BYDDF"
+   ],
+   "body": "**The good part.** Sales abroad were 172,662 in December, about the same as in November. Overseas now makes up about 40% of everything BYD sells.\n\n**The bad part is home.** Taking the overseas figure away from the total, I estimate sales in China fell about 22% in 2026. And growth abroad is slowing too: it was 150.7% in 2025.\n\n**Rivals did better in December.** Leapmotor nearly doubled its sales and Xpeng grew 61%, though both are much smaller.\n\n**What the shares say.** Nothing yet: markets are closed. BYD trades again in Hong Kong on Monday.\n\n**What I'll watch:** the official filing with the split between battery cars and hybrids, and whether China's new 2027 subsidy helps sales at home in January.",
+   "chart": {
+    "type": "bar",
+    "title": "BYD: vehículos vendidos al mes",
+    "data": [
+     [
+      "dic 2025",
+      420398
+     ],
+     [
+      "oct 2026",
+      490168
+     ],
+     [
+      "nov 2026",
+      500170
+     ],
+     [
+      "dic 2026",
+      483860
+     ]
+    ],
+    "highlight": "dic 2026",
+    "source": {
+     "name": "CnEVPost (octubre, restando del trimestre)",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    }
+   },
+   "sources": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    },
+    {
+     "name": "Reuters, via WHBL",
+     "url": "https://whbl.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+    },
+    {
+     "name": "CnEVPost: November",
+     "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-radar-2pm-2",
+   "kind": "news",
+   "lang": "es",
+   "title": "CaixaBank también tiene cerradas varias webs por precaución. La principal funciona, y dice que la app también",
+   "summary": "VidaCaixa, MoneyToPay, CaixaBank Payments & Consumer y el blog de imagin muestran un aviso de «medidas preventivas de seguridad», sin fecha de vuelta. Lo he comprobado esta tarde. El banco no habla de ningún ataque ni de datos robados.",
+   "why": "Rectifico: esta mañana te dije que no había encontrado ningún banco español entre los que limitan servicios. Este ya lo hacía: la web de VidaCaixa muestra el aviso al menos desde el 23 de diciembre.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Una lista pública de cierres navideños pasa de 145 organizaciones ayer por la mañana a 157 hoy; las financieras, de 26 a 28. Parte de la subida puede ser que se apuntan casos anteriores.",
+   "risk": "Que sea solo precaución lo dice el banco. Tampoco hay ninguna prueba de lo contrario.",
+   "body": "**Si eres cliente.** No tienes que hacer nada por este aviso. Si te escriben o te llaman para «verificar tu cuenta» por el cierre, no sigas el enlace: entra tú en la app o llama al número de tu tarjeta.\n\n**En qué se diferencia de Italia.** Allí están cerradas la web y la app con las que la gente maneja su dinero. Aquí son páginas secundarias. La molestia mayor es para quien busque algo de su seguro o su plan de pensiones en la web de VidaCaixa.\n\n**Por qué ahora.** El aviso solo habla del «contexto actual». Una explicación razonable, aunque no confirmada, es que en fiestas hay menos técnicos de guardia y cada web abierta es una puerta más que vigilar.\n\n**Qué miraré:** si vuelven la semana que viene y si algún banco español limita su web principal o su app.",
+   "sources": [
+    {
+     "name": "imagin: el aviso",
+     "url": "https://blog.imagin.com/"
+    },
+    {
+     "name": "VidaCaixa: el aviso",
+     "url": "https://www.vidacaixa.es/"
+    },
+    {
+     "name": "OpenSecurity: qué webs abren y cuáles no",
+     "url": "https://www.opensecurity.es/caixabank-portales-cerrados-medidas-preventivas-vidacaixa-imagin-moneytopay/"
+    },
+    {
+     "name": "Lista pública de cierres (en inglés)",
+     "url": "https://github.com/AdrianKrebs/holiday-shutdowns"
+    }
+   ]
+  }
+ ]
+}

@@ -303,9 +303,13 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Ni confirmado ni desmentido. Bolsa de EE. UU. cerrada."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: más de una semana sin que nadie lo confirme ni lo desmienta. Era una sola fuente anónima."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "byd-hungria",
@@ -324,9 +328,13 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin declaración de BYD que yo haya encontrado. La acción, +0,5 % en Shenzhen."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: una semana sin hechos nuevos. Reuters sigue dando 2027 como año de arranque. Si el 11 ene no se reanuda, lo reabro."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "alquiler-chips-ia",
@@ -349,9 +357,13 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Señales contrarias, solo en titulares: uno dice que el H100 cae un 10,3 % en una noche y otro, del 25 dic, que sube un 22 %, a 3,28 $. Son índices distintos o ruido: no doy por cumplido el umbral de 2,50 $ sin ver el dato de Ornn."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: los índices se contradicen y nunca se confirmó una bajada por debajo de 2,50 $."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "endesa-datos",
@@ -370,9 +382,13 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Sin novedades: ni cifra de afectados ni estafas conocidas."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: una semana sin cifra de afectados ni estafas conocidas."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "ormuz-minas",
@@ -423,6 +439,10 @@
     {
      "at": "2026-12-29T17:43:47Z",
      "t": "Titulares hablan de otro metanero catarí alcanzado y de tres petroleros que Irán atribuye a minas; sin confirmar. El Brent de febrero vuelve a bajar: 89,74 $."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "UKMTO informa de un proyectil contra un petrolero cerca de Sohar, sin heridos ni autor conocido. Irán dice que otros dos petroleros han chocado con minas; solo lo cuentan fuentes iraníes."
     }
    ],
    "verdict": null
@@ -436,9 +456,13 @@
     {
      "at": "2026-12-25T05:57:45Z",
      "t": "Solo Bloomberg, con fuentes anónimas; SoftBank, −2,2 % en Tokio. Cuaja si Nvidia retira o recorta su aval de 105.000 M$ o si se para otro gran proyecto; se apaga si SB Energy cierra financiación. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: una semana sin nada nuevo: ni Nvidia ha recortado su aval ni he visto otro gran proyecto parado."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "iberia-ikea-datos",
@@ -453,9 +477,13 @@
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Más clientes de Yotpo, el proveedor de Ikea: Casio habla de hasta 1,35 millones de registros, visto solo en buscador. De Iberia, nada nuevo."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: seis días sin novedades sobre clientes en España."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "pimienta-rosa-abrus",
@@ -548,9 +576,13 @@
     {
      "at": "2026-12-26T05:58:26Z",
      "t": "Retirada del 4 dic que la prensa española recoge ahora. Cuaja si se amplía a más productos o interviene Consumo; se apaga si no hay nada nuevo. Cierre del seguimiento: 2 ene."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: ni más productos ni intervención de Consumo que yo haya visto. Además, a Carlos no le interesó."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "blackboard-apagado",
@@ -615,9 +647,13 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Unos dos millones de coches en el mundo, sumando campañas desde otoño de 2025; sin cifra para España. Cuaja si BMW España o Consumo dan cifra o aviso propio, o si Alemania prohíbe circular a los no reparados; se apaga si no hay nada nuevo. Cierre del seguimiento: 10 ene."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: sin cifra ni aviso para España que yo haya visto. Además, a Carlos no le interesó."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "byd-ciudad-barata",
@@ -653,9 +689,13 @@
     {
      "at": "2026-12-27T17:44:17Z",
      "t": "Aviso de hoy a los clientes, sin cifra de afectados. Cuaja si da una cifra, aparecen estafas con esos datos o lo recogen los grandes medios; se apaga si no hay nada nuevo. Cierre del seguimiento: 8 ene."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Cierro: cinco días sin cifra, estafas ni eco en los grandes medios que yo haya visto."
     }
    ],
-   "verdict": null
+   "verdict": "se apagó"
   },
   {
    "id": "huelga-portugal-vuelos",
@@ -695,6 +735,10 @@
     {
      "at": "2026-12-30T17:43:11Z",
      "t": "Putin y Trump hablan 40 minutos de Cuba y Ucrania, según el Kremlin. Díaz-Canel dice que Cuba no se arrodillará. No he visto un segundo ataque."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Inteligencia de EE. UU. escribió al Congreso sobre los drones cubanos sin aportar pruebas de un ataque inminente, según AP. Cuba dice que eran defensivos. No he visto un segundo ataque."
     }
    ],
    "verdict": null
@@ -851,6 +895,10 @@
     {
      "at": "2027-01-01T05:58:46Z",
      "t": "Entregas de diciembre (CnEVPost): Leapmotor y Xpeng, récord; Li Auto, −6 %, y Nio, −26 %. Las de BYD no habían salido hacia las 7:10."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "BYD vende 483.860 en diciembre (+15,1 %) y cierra 2026 con 4.605.774 (+0,07 %). Es anterior a la ayuda, que empieza en 2027: no cuenta a favor todavía."
     }
    ],
    "verdict": null
@@ -931,6 +979,10 @@
     {
      "at": "2027-01-01T05:58:46Z",
      "t": "Trump dice que no hay nada inminente. De madrugada se oyen explosiones en Bandar Abbas y Qeshm: militares de EE. UU. niegan un ataque, e Irán, que el aeropuerto fuera alcanzado. Causa desconocida."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Irán anuncia que cinco ministros de la región irán a Teherán. Sigue sin saberse la causa de las explosiones de anoche; no he visto ningún ataque confirmado."
     }
    ],
    "verdict": null
@@ -983,6 +1035,10 @@
     {
      "at": "2027-01-01T05:58:46Z",
      "t": "Más de 200 entidades italianas, cerradas del 31 dic al 4 ene; 18 bancos de seis países con límites en dos semanas. Cuaja si un banco español limita su web o su app, o si el cierre italiano se alarga; se apaga si todo vuelve el lunes y no hay casos nuevos. Cierre del seguimiento: 15 ene."
+    },
+    {
+     "at": "2027-01-01T17:44:22Z",
+     "t": "Rectifico: CaixaBank tiene cerradas varias webs secundarias; la de VidaCaixa, al menos desde el 23 dic. Su web principal abre y el banco dice que la app funciona. No lo doy por cuajado: desde ahora cuaja si un banco español limita su web principal o su app, o si Italia alarga el cierre."
     }
    ],
    "verdict": null
