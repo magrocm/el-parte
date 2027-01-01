@@ -85,8 +85,8 @@ End with 2 lines for Carlos, in English: what you improved or wrote, and why.
 - **Radar:** how many trends ended in `cuajó`, how many signals came before the edition or the press, how many repeat.
 - **Adviser:** is it too active, and how did its closed calls do against their benchmarks?
 - **Ideas:** how many wait for a rating.
-- **Cost:** the last `result` event of each run's session has its total (`list_events`, `limit` 10). Compare with
-  `reviews/2026-12-25.md`. Read only a few nights: those pages are long.
+- **Cost:** `get_session` gives each run's total in `external_metadata.usage.cost_usd` (short; `list_events` is very long). Compare with
+  `reviews/2027-01-01.md`. Look at the dispatcher first: its `context_usage` only grows.
 
 Proposals about schedules and models are Carlos's call: don't change scheduled tasks yourself.
 

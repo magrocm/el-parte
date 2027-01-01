@@ -111,7 +111,7 @@ const Aula = (() => {
     v.lang = "en";
     v.innerHTML = `<header class="page-h"><div class="kicker">El Parte</div><h1>Aula</h1><p>The ideas under the age of AI, five minutes at a time. An AI writes each lesson and reworks it from your answers.</p></header>
       ${(w => w && `<div class="fast">${w}</div>`)(troubleHTML())}
-      ${st.level ? "" : `<section class="a-lvl"><p>How is your maths today? The teacher pitches lessons to this, then to how you do.</p><div class="opts">${[["rusty", "Rusty"], ["school", "Fine with school maths"], ["uni", "University level"]].map(([k, l]) => `<button data-lvl="${k}">${l}</button>`).join("")}</div></section>`}
+      ${st.level || learner.level ? "" : `<section class="a-lvl"><p>How is your maths today? The teacher pitches lessons to this, then to how you do.</p><div class="opts">${[["rusty", "Rusty"], ["school", "Fine with school maths"], ["uni", "University level"]].map(([k, l]) => `<button data-lvl="${k}">${l}</button>`).join("")}</div></section>`}
       ${nx ? `<a class="a-next" href="#aula/${esc(nx.n.id)}">${emblem(nx.n.track)}${tkHTML(nx.n, ` · ${esc(nx.n.min)} min`)}<h2>${esc(nx.n.title)}</h2><p class="hk">${esc(nx.n.hook)}</p>${nx.why ? `<p class="wy">${esc(nx.why)}</p>` : ""}<span class="btn">${st.pos[nx.n.id] ? "Continue" : "Start"}</span></a>`
         : `<p class="empty">You've finished every lesson there is. Pick what comes next on the map below.</p>`}
       ${D.length ? `<a class="a-rev" href="#aula/review"><b>${D.length}</b><span>${D.length === 1 ? "question is" : "questions are"} about to slip your mind. Answering now fixes ${D.length === 1 ? "it" : "them"} for longer.</span><strong class="btn small">Review</strong></a>` : ""}
@@ -154,7 +154,7 @@ const Aula = (() => {
     if (typeof e.data.h === "number") { frame.style.height = Math.max(120, Math.min(900, e.data.h)) + "px"; frame.dataset.ready = "1"; }
     if (e.data.error) { console.error("Aula visual: " + String(e.data.error).slice(0, 200)); if (P?.goal) { P.goal = false; foot(); } }
     if (e.data.solved && P?.goal === true) {
-      P.goal = "ok"; $(".goal", $("#v-aula"))?.classList.add("ok");
+      P.goal = "ok"; P.step.won = true; $(".goal", $("#v-aula"))?.classList.add("ok");
       Sig.add("play", {id:P.L.id, viz:P.step.viz, ok:1, ms:Date.now() - P.stepAt}); foot();
     }
   });
@@ -195,7 +195,7 @@ const Aula = (() => {
   }
   function show() {
     const s = P.step = P.q[P.i]; if (!s) return finish();
-    frame = null; P.stepAt = Date.now(); P.goal = s.t === "play"; P.wait = isQ(s) && !s.ans;
+    frame = null; P.stepAt = Date.now(); P.goal = s.t === "play" && (s.won ? "ok" : true); P.wait = isQ(s) && !s.ans;
     if (P.mode === "lesson" && !s.again) { st.pos[P.L.id] = P.i; save(); }
     let h = s.from ? `<div class="from">From “${esc(s.from)}”</div>` : s.again ? `<div class="from">Once more, now that you've seen why</div>` : "";
     if (isQ(s)) {
@@ -207,8 +207,8 @@ const Aula = (() => {
       } else h += `<form class="nq"><input type="text" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" aria-label="Your answer" placeholder="Your answer">${s.unit ? `<span>${esc(s.unit)}</span>` : ""}</form>${s.hint ? `<details class="deep"><summary>Hint</summary><div class="md">${rich(s.hint)}</div></details>` : ""}`;
       h += `<div class="fbk" aria-live="polite"></div>`;
     } else {
-      h += `<h2 tabindex="-1">${line(s.h)}</h2><div class="md">${rich(s.md)}</div>${s.viz ? `<div class="vz"></div>` : ""}`;
-      if (s.t === "play") h += `<div class="goal"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>${line(s.goal)}</span></div>${s.hint ? `<details class="deep"><summary>Hint</summary><div class="md">${rich(s.hint)}</div></details>` : ""}`;
+      h += `<h2 tabindex="-1">${line(s.h)}</h2><div class="md">${rich(s.md)}</div>${s.t === "play" ? `<div class="goal${s.won ? " ok" : ""}"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>${line(s.goal)}</span></div>` : ""}${s.viz ? `<div class="vz"></div>` : ""}`; // the goal goes first: under a tall visual it was off the screen
+      if (s.t === "play") h += `${s.hint ? `<details class="deep"><summary>Hint</summary><div class="md">${rich(s.hint)}</div></details>` : ""}`;
       if (s.after) h += `<div class="md" style="margin-top:14px">${rich(s.after)}</div>`;
       if (s.deep) h += `<details class="deep" ${st.level === "uni" ? "open" : ""}><summary>Go deeper</summary><div class="md">${rich(s.deep)}</div></details>`;
     }

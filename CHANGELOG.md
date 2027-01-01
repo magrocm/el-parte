@@ -1,5 +1,15 @@
 # Novedades de El Parte
 
+## 1 Jan 2027 · Your shares, inside the story
+
+- **When a story touches something you own, you see how it's doing:** a small line with its last month and its last day. Tap it and it opens in Cartera. You asked for this in December. Radar signals have it today, and the edition's stories from tomorrow.
+- **Your reactions are arriving again.** Everything since 23 December came in together on the 31st, and nothing was lost.
+- **We now know what you really read.** The app was marking stories you had read as only glanced at, because swiping folds them. Fixed.
+- **No new ideas while five or more wait for your rating.** There are six, and you probably never saw the latest: they were at the end. One at a time will come back, in the middle of the edition.
+- **Aula:** *Start* is now on the first screen, each challenge says its goal before the drawing, and one you've solved stays solved if you go back.
+- **Radar:** fewer product recalls, only those likely to be yours.
+- **After our mistake with the two-month rule,** any tax or legal advice needs an official source. If there isn't one, we'll say we don't know.
+
 ## 31 Dec 2026 · How you're doing against what you paid
 
 - **Cartera shows each holding against your average buy-in,** in euros, and it moves with the price. Percentages only: no amounts and no purchase prices.

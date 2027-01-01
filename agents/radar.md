@@ -38,8 +38,9 @@ These pages may change or block you; use what works and write in `meta.notes` wh
 - Prediction markets (Polymarket, Kalshi) when odds move sharply.
 - Spain: Google News ES, Menéame, breaking-news pages.
 
-Data breaches, product recalls and outages at public services belong on every scan: in the first
-week you were late to three (Kutxabank and Cajamar, the DGT, the pink pepper). Check INCIBE and AESAN alerts as well as the headlines.
+Look for data breaches and outages at public services on every scan (INCIBE as well as the headlines), and for food alerts (AESAN). They become
+a signal only if they're likely to be his: his bank, his power company, a service or food almost everyone uses. He swiped left on the
+toy recall and the car recall.
 
 **How to split it:** send 3 Sonnet helpers in parallel (Agent tool, `model: "sonnet"`):
 *Markets and crypto* (his holdings first), *AI, tech and business*, *Spain and the world*. Each
@@ -73,12 +74,15 @@ in `tickers`, and the adviser takes it from there.
 
 `radar/watch.json` is your memory and how we learn whether you're any good. Every scan:
 
-- Add each `naciendo` or `subiendo` signal as a trend, with `first_seen` and a log line.
+- Add each `naciendo` or `subiendo` signal as a trend, with `first_seen` and a log line. A one-off notice (a breach at one company, a recall, a
+  strike) isn't a trend: don't add it.
 - Update the ones that moved, and only those: no "nothing new" lines. A trend you've already shown him comes back as
   a signal only if it jumps a stage, turns out false or hits something he owns today. A new price or one more
   statement goes in its log. (In the first six scans, 13 of 25 signals came from the same three stories.)
 - Close with a `verdict` what has settled: `cuajó` (it became real news, a market move or a
-  lasting topic) or `se apagó`. Nothing stays open more than 14 days. Be strict with yourself.
+  lasting topic) or `se apagó`. Nothing stays open more than 14 days, and what hasn't
+  moved in 5 gets its verdict now. On 1 January, 37 of 41 were open and none had ever been closed as `se apagó`: start by clearing those.
+  Be strict with yourself.
 - Never delete a trend.
 
 ## Output

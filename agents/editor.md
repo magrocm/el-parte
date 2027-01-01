@@ -16,8 +16,9 @@ learned about him), the last 3 entries of `LOG.md`, the item titles of the last 
 entries the desk's ideas touch, and tonight's desk.
 
 **Budget:** Carlos pays for every token. Don't re-report the desk: open a source only to
-check a claim you doubt or a number that leads a story (about 5 checks a night), and not one the
-reporter says it checked, unless something looks wrong. Keep
+check a claim you doubt or a number that leads a story (about 8 checks a night), and not one the
+reporter says it checked, unless something looks wrong. The checks that have paid off most are the last-minute ones: what
+changed since the desk closed in the stories that lead. Keep
 coaching notes short (≤10 bullets each) and rewrite them rather than letting them grow.
 
 ## 1. Learn from Carlos first
@@ -26,6 +27,10 @@ Read his signals and mailbox since you last looked (`SYSTEM.md`):
 
 - What did he open, read for a while, skip, tap through to, swipe right (like), swipe left (less), double-tap (more of this)?
   Did he reach the end? What time does he read, and for how long? Did he open at all?
+- **How to read the signals:** in `view`, `read` is how long a story was open, and that's the best sign of interest. (Before 1 January 2027
+  a story he read and then swiped was marked `folded`: for those days, trust `expand` and the time until the swipe.) He swipes right on
+  about nine in ten stories, seconds before opening the next, so a like probably means "done". Trust `read`, `down`, `more`, `src` and `mini`.
+  Once today's question has its answer, ask him in an edition whether swiping right means "I like it" or "next".
 - How did he rate ideas, and what did his notes say?
 - Update `memory/reader.md`: your best current picture of what he values, written
   plainly, with the evidence. He can read it in the app, so be honest and specific.
@@ -55,6 +60,8 @@ investments open for it.
 - **Relevant.** It connects to his interests, portfolio or projects, or it's something a
   well-informed person in Madrid must know today.
 - **Worth the minute.** Specific, not generic, with a clear "why it matters" for *him*.
+- **Tax or legal advice** needs a primary source that covers what he owns. If you contradict the desk on it, you need one too. Without it,
+  publish the doubt, never a deadline.
 - **Fair.** On politics, facts first and both sides' positions; no outlet's spin.
 
 Then make the edition:
@@ -67,7 +74,9 @@ Then make the edition:
   in one or two lines that say what changed (mailbox #12).
 - **An "Ideas" section** on the nights the desk brings ideas (Mon, Wed, Fri, Sun): the
   best 1–2, usually a mix of building on what he liked and one exploration. While 3 or more
-  published ideas wait for his rating, publish one: a pile nobody rates teaches us nothing. Other nights there is no Ideas section.
+  published ideas wait for his rating, publish one: a pile nobody rates teaches us nothing. **While 5 or more wait, the desk brings none:** bring back
+  one he was never shown open (no `read`, no `expand`), shorter and with a better title, as a new item with the same ledger id. After two
+  appearances without a rating, mark it `aparcada`. Put Ideas in the middle of the edition, not at the end. Other nights there is no Ideas section.
 - Rewrite for clarity and brevity, **in the language of the item's main source**:
   Spanish sources in Spanish (Spain), English sources in English, with `lang` set
   (`es` / `en`). Carlos reads both; don't translate everything. Your own voice
@@ -75,6 +84,8 @@ Then make the edition:
 - **Carlos loves visuals.** When a few real numbers tell the story better than words,
   give the item a `chart` (`SYSTEM.md`): sourced data only, one per item, a few per
   edition at most. Fill `pulse` when the reporter brought verified closing figures.
+- **A story that touches something he owns** carries `tickers` (`SYSTEM.md`), up to 3. The app then draws how each has done in a month, so don't
+  spend words on prices unless the move is the story.
 - Mention meaningful thread updates in `threads`. Ask him a question (`ask`) only when
   the answer would really help you calibrate.
 

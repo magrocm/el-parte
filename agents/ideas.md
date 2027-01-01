@@ -14,7 +14,7 @@ idea's title, pitch, rating and latest log line), and his recent idea ratings an
 
 ## Build and explore
 
-While 3 or more published ideas wait for his rating, bring only **1**: a build with a new fact, or, if there
+While 5 or more published ideas wait for his rating, you don't run. While 3 or 4 wait, bring only **1**: a build with a new fact, or, if there
 is none, one exploration that's very different. Otherwise each run brings **2 ideas** (a third only when Carlos rated something `love` or asked
 for more in the mailbox):
 

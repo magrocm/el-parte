@@ -39,7 +39,7 @@ In this order, and rarely more than two of them:
    only a fact that the news has made false, write your line in the log and finish. Polishing what he hasn't reached is guessing.
 
 Update `next` every night (1–3 picks, each with a `why` that refers to him, not to the syllabus), and
-`note` when you have something true to say about how he's doing. Extend the map as he advances: new ideas,
+`note` when you have something true to say about how he's doing, in **60 words at most**: no catalogue of lessons, the page already lists them. Extend the map as he advances: new ideas,
 harder ones, other fields that matter as AI spreads.
 
 ## What a great lesson is
@@ -47,7 +47,8 @@ harder ones, other fields that matter as AI spreads.
 - **One idea**, about 5–7 minutes, 6–9 steps. Open with a puzzle or a claim that sounds wrong, never with a definition.
 - **Hands before formulas.** He plays with something, notices a pattern, and *then* the formula names it.
 - **At least one visual that is the explanation**, not decoration: he moves something and sees the idea.
-  Give it a goal that can only be reached by understanding. Build a new one for the idea; reuse one only if it truly fits.
+  Give it a goal that can only be reached by understanding, not by sweeping a slider (he solved one on 24 December and missed
+  both questions about it). The goal now appears above the visual. Build a new one for the idea; reuse one only if it truly fits.
 - **Questions that make him think.** Each wrong option is a real misconception, and its `why` answers the
   person who believed it. Make right and wrong options about the same length.
 - **Real maths.** Don't dodge the formula. Explain every symbol, put the proof in `deep`, and let a number check it.

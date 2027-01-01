@@ -12,6 +12,7 @@
  *   node tools/check.js --lesson crypto-dh --shot-lesson dir   open every step of one Aula lesson and
  *     save screenshots there (--dark for dark mode). Without --lesson, the 3 newest are opened;
  *     --all-lessons opens all. --shot-aula a.png saves the Aula's front page.
+ *   --shot-mini m.png saves the chart inside a story.
  *   --shot-sync s.png saves Hoy when GitHub refuses the key.
  *   node tools/check.js --no-render     data checks only
  * Exit code 1 means: don't push.
@@ -38,6 +39,7 @@ function checkItem(it, where, ids) {
   else it.sources.forEach((s, i) => { if (!s || !isUrl(s.url)) errors.push(`${where} (${it.id}): source ${i} has no valid url`); });
   if (it.summary && it.summary.length > 900) warns.push(`${where} (${it.id}): summary is long (${it.summary.length} chars)`);
   if (it.chart !== undefined) checkChart(it.chart, `${where} (${it.id}) chart`);
+  if (it.tickers != null && (!Array.isArray(it.tickers) || it.tickers.some(t => typeof t !== "string" || t.includes(",")))) errors.push(`${where} (${it.id}): "tickers" must be a list like ["BYDDF"]`);
   if (it.lang !== undefined && !["es", "en"].includes(it.lang)) errors.push(`${where} (${it.id}): "lang" must be "es" or "en"`);
 }
 function checkChart(c, where) {
@@ -214,6 +216,7 @@ checkCalls("cartera/calls.json");
 const holdings = readJSON("cartera/holdings.json");
 if (holdings && (!Array.isArray(holdings.holdings) || holdings.holdings.some(h => !h.ticker || !h.symbol || !h.name))) errors.push(`cartera/holdings.json: every holding needs ticker, symbol and name`);
 const tickers = new Set((holdings?.holdings || []).map(h => h.ticker));
+if (latest) for (const it of (readJSON(`editions/${latest}.json`)?.sections || []).flatMap(s => s.items || [])) for (const t of Array.isArray(it.tickers) ? it.tickers : []) if (!tickers.has(t)) warns.push(`editions/${latest}.json (${it.id}): ${t} isn't a ticker in cartera/holdings.json, so it shows no chart`);
 function checkMarket(p) { // written by tools/prices.js --save; absent until its first run
   if (!fs.existsSync(path.join(root, p))) return warns.push(`${p} doesn't exist yet: Cartera shows no charts (node tools/prices.js --save)`);
   const m = readJSON(p); if (!m) return;
@@ -416,6 +419,7 @@ async function render() {
     await aula(page, base);
     await charts(page);
     await signals(browser, base);
+    await reading(browser, base);
     await game(browser, base);
     if (th?.threads?.[0]) { await page.evaluate(x => location.hash = x, "#hilos/" + th.threads[0].id); await page.waitForTimeout(300); }
   } catch (e) { errors.push(`app: ${e.message.split("\n")[0]}`); }
@@ -460,6 +464,41 @@ async function signals(browser, base) {
     if (await p.evaluate(() => Sig.trouble())) errors.push("app: the warning stays after a good send");
   } catch (e) { errors.push("app signals: " + e.message.split("\n")[0]); }
   await ctx.close();
+}
+
+/* a story's reading time survives the swipe that folds it, one he only passed by counts as folded, and its holdings get a chart that opens Cartera */
+async function reading(browser, base) {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  p.on("pageerror", e => errors.push("app reading: " + e.message));
+  try {
+    await p.goto(base + "?src=tools/fixture.json&market=tools/fixture-market.json", { waitUntil: "domcontentloaded" });
+    await p.waitForSelector("body[data-ready]", { timeout: 15000 });
+    const ids = await p.evaluate(() => { const a = [...document.querySelectorAll("#v-hoy .item.brief:not(.done)")].filter(x => !x.querySelector(".rate-wrap")); a[0].scrollIntoView({ block: "center" }); return [a[0].dataset.id, a[1].dataset.id]; });
+    await p.waitForTimeout(300);
+    await p.evaluate(id => document.querySelector(`#v-hoy .item[data-id="${id}"] .tog`).click(), ids[0]);
+    await p.waitForTimeout(1700);
+    await p.evaluate(id => setReaction(document.querySelector(`#v-hoy .item[data-id="${id}"]`), "up", "swipe"), ids[0]);
+    await p.waitForTimeout(1100); // it folds, and what's below moves up
+    await p.evaluate(id => document.querySelector(`#v-hoy .item[data-id="${id}"]`).scrollIntoView({ block: "center" }), ids[1]);
+    await p.waitForTimeout(1900);
+    const v = await p.evaluate(() => { Dwell.commit(); return Sig.q.filter(x => x.e === "view"); }), a = v.find(x => x.id === ids[0]), b = v.find(x => x.id === ids[1]);
+    if (!(a?.read >= 1500) || a.folded || a.read > a.ms) errors.push("app: a story he read and then swiped doesn't keep its reading time: " + JSON.stringify(a));
+    if (!b?.folded || b.read) errors.push("app: a story he never opened counts as read: " + JSON.stringify(b));
+    const bad = await p.evaluate(async () => {
+      const M = await loadMarket(), d = document.createElement("div"), out = [];
+      for (const h of M.holdings) { d.innerHTML = itemHTML({ id: "x", title: "x", summary: "x", sources: [], tickers: [h.ticker, "NOPE"] }); await minis(d); if (d.querySelectorAll(".mini").length !== (moves(M, h, "m1").v == null ? 0 : 1) || /NaN|undefined|Infinity/.test(d.innerHTML)) out.push(h.ticker); }
+      return out;
+    });
+    if (bad.length) errors.push("app: the chart inside a story is broken for " + bad.join(", "));
+    const tk = await p.evaluate(() => { const m = document.querySelector("#v-hoy .mini"); if (!m) return ""; m.closest(".item").classList.add("open"); return m.dataset.mini; });
+    if (!tk) errors.push("app: no chart inside the fixture's story");
+    else {
+      const sh = opt("--shot-mini"); if (sh) await p.locator("#v-hoy .item:has(.mini)").first().screenshot({ path: sh });
+      await p.evaluate(() => document.querySelector("#v-hoy .mini").click());
+      await p.waitForSelector(`#v-cartera .hrow.open[data-tk="${tk}"]`, { timeout: 8000 }).catch(() => errors.push("app: the chart inside a story doesn't open its holding in Cartera"));
+    }
+  } catch (e) { errors.push("app reading: " + e.message.split("\n")[0]); }
+  await p.close();
 }
 
 /* the game: every barrio builds, the bot plays a round, and the end screen and the city below open */

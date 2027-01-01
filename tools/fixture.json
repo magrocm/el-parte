@@ -141,6 +141,7 @@
       "items": [
         {
           "id": "fixture-mercados-1",
+          "tickers": ["BYDDF", "MSCI EM"],
           "kind": "analysis",
           "title": "Ejemplo de análisis con «Leer más»",
           "summary": "Las piezas largas muestran primero el resumen y esconden el resto detrás de «Leer más».",

@@ -442,6 +442,13 @@ main{zoom:var(--zoom,1)}
 .bm svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
 .item.brief:not(.open):not(.done) .bm{display:flex}
 .secmore{display:inline-block;font:600 13.5px/1.3 var(--sans);color:var(--accent);text-decoration:none;padding:12px 0}
+.minis:not(:empty){margin-top:14px;border-top:1px solid var(--rule)}
+.mini{display:grid;grid-template-columns:1fr 84px auto;gap:12px;align-items:center;min-height:52px;padding:7px 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;font:600 14.5px/1.25 var(--sans)}
+.mini svg{width:84px;height:31px} .mini span{text-align:right;font-variant-numeric:tabular-nums}
+.mini small{display:block;margin-top:2px;font-size:12px;font-weight:500;color:var(--muted)}
+.mini .up{color:var(--up)} .mini .down{color:var(--down)}
+.minis .hint{margin-top:7px;font-size:12.5px}
+.hrow{scroll-margin-top:70px}
 /* read = folded */
 .item.done:not(.open){padding:12px 0 10px;cursor:pointer}
 .item.done:not(.open) .sw-in > :not(h3):not(.foot):not(.tog){display:none}
@@ -632,29 +639,38 @@ function troubleHTML() {
   return t ? `<a class="warn" href="#buzon/conectar" lang="en"><b>${t[0]}</b>${t[1]}</a>` : "";
 }
 
-/* Dwell time: how long each item is actually on screen */
+/* Dwell time: how long each item is on screen (ms), and how much of that it was open (read) */
+const isFull = el => !!el && (el.classList.contains("open") || !(el.classList.contains("brief") || el.classList.contains("done")));
 const Dwell = {
-  acc: {}, start: {}, io: null,
+  acc: {}, start: {}, full: {}, io: null,
+  bank(id, now) { // closes the stretch that was running
+    if (this.start[id] == null) return;
+    const a = this.acc[id] ||= {ms:0, read:0}, d = now - this.start[id];
+    a.ms += d; if (this.full[id]) a.read += d; delete this.start[id];
+  },
+  turn(it) { // a story has just opened or folded: a new stretch begins
+    const id = it.dataset.id, now = performance.now(); if (this.start[id] == null) return;
+    this.bank(id, now); this.start[id] = now; this.full[id] = isFull(it);
+  },
   observe(els) {
-    this.io?.disconnect(); this.start = {};
+    this.io?.disconnect(); for (const id in this.start) this.bank(id, performance.now());
     this.io = new IntersectionObserver(entries => {
       const now = performance.now();
       for (const en of entries) {
         const id = en.target.dataset.id;
         const vis = en.isIntersecting && (en.intersectionRatio >= .5 || en.intersectionRect.height >= innerHeight * .4);
-        if (vis) { if (this.start[id] == null) this.start[id] = now; }
-        else if (this.start[id] != null) { this.acc[id] = (this.acc[id] || 0) + now - this.start[id]; delete this.start[id]; }
+        if (!vis) this.bank(id, now);
+        else if (this.start[id] == null) { this.start[id] = now; this.full[id] = isFull(en.target); }
       }
     }, {threshold:[0, .25, .5, .75, 1]});
     els.forEach(e => this.io.observe(e));
   },
   commit() {
     const now = performance.now();
-    for (const id in this.start) { this.acc[id] = (this.acc[id] || 0) + now - this.start[id]; this.start[id] = now; }
+    for (const id in this.start) { this.bank(id, now); this.start[id] = now; }
     for (const id in this.acc) {
-      const ms = Math.round(this.acc[id]); if (ms < 1500) continue;
-      const el = $(`.view.on .item[data-id="${CSS.escape(id)}"]`), folded = !!el && !el.classList.contains("open") && (el.classList.contains("brief") || el.classList.contains("done"));
-      Sig.add("view", folded ? {id, ms, folded:1} : {id, ms}); if (!folded) markRead(id);
+      const ms = Math.round(this.acc[id].ms), read = Math.round(this.acc[id].read); if (ms < 1500) continue;
+      Sig.add("view", read < 1000 ? {id, ms, folded:1} : {id, ms, read}); if (read >= 1500) markRead(id);
     }
     this.acc = {};
   },
@@ -725,6 +741,7 @@ function itemHTML(it) {
     ${it.why ? `<p class="why"><b>${en ? "Why it matters" : "Por qué te importa"}</b>${inline(esc(it.why))}</p>` : ""}
     ${it.chart ? chartHTML(it.chart) : ""}
     ${it._facts || ""}
+    ${it.tickers?.length ? `<div class="minis" data-tks="${esc(it.tickers.slice(0, 3).join(","))}"></div>` : ""}
     ${it.body ? `<details class="more"><summary>${en ? "Read more" : "Leer más"}</summary><div class="md">${md(it.body)}</div></details>` : ""}
     ${it.kind === "idea" ? `<div class="foot"><div class="srcs">${srcs}</div>${pill}</div>${rateHTML(ideaOf(it))}` : `<div class="foot">
       <div class="srcs">${srcs}</div>
@@ -806,7 +823,7 @@ async function showEdition(date, force) {
     v.innerHTML = html;
     v.dataset.latest = isLatest ? "1" : ""; v.dataset.key = key;
     syncSecs(true);
-    if (isLatest) { fastStrip(); radarInHoy(); }
+    if (isLatest) { fastStrip(); radarInHoy(); minis(v); }
     Dwell.observe($$(".item", v));
     const end = $("#end", v);
     new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { if (!S.endSeen.has(ed.date)) { S.endSeen.add(ed.date); Sig.add("end", {ed:ed.date}); } o.disconnect(); } }).observe(end);
@@ -846,7 +863,7 @@ async function radarInHoy() {
   if (at) at.before(box.firstChild); else $$(".isec", v).pop()?.after(box.firstChild);
   const nav = $(".secnav", v), chip = document.createElement("button");
   if (nav) { chip.dataset.go = "radar"; chip.dataset.scan = x.id; chip.innerHTML = `Radar <b>${d.signals.length}</b>`; const c = at && $(`[data-go="${at.dataset.sec}"]`, nav); if (c) c.before(chip); else nav.append(chip); }
-  syncSecs(true); if (S.view === "hoy") Dwell.observe($$(".item", v));
+  minis(v); syncSecs(true); if (S.view === "hoy") Dwell.observe($$(".item", v));
 }
 async function showRadar(id) {
   const v = $("#v-radar");
@@ -864,6 +881,7 @@ async function showRadar(id) {
       (live.length ? `<section class="block"><h2 class="kicker rule">En seguimiento</h2><ul class="rowlist">${live.map(t => `<li><details class="hold"><summary><div class="hd"><div class="t">${esc(t.title)}</div><span>${esc(STAGE[t.stage] || "")}</span></div><div class="s">Desde el ${esc(dRel(t.first_seen))}${t.log?.length ? ". " + inline(esc(t.log[t.log.length - 1].t)) : ""}</div></summary>${t.log?.length > 1 ? `<ul class="hist">${[...t.log].reverse().slice(1).map(x => `<li><time>${esc(dRel(x.at))}</time>${inline(esc(x.t))}</li>`).join("")}</ul>` : ""}</details></li>`).join("")}</ul></section>` : "") +
       (done.length ? `<section class="block"><h2 class="kicker rule">¿Acierta el radar?</h2><p class="score">De ${done.length} ${done.length === 1 ? "tendencia seguida" : "tendencias seguidas"} hasta el final, ${hit} ${hit === 1 ? "cuajó" : "cuajaron"} y ${done.length - hit} ${done.length - hit === 1 ? "se apagó" : "se apagaron"}.</p></section>` : "") +
       (old.length ? `<section class="block"><h2 class="kicker rule">Barridos anteriores</h2><ul class="rowlist">${old.map(x => `<li><a href="#radar/${encodeURIComponent(x.id)}"><div class="t">${esc(x.summary || x.id)}</div><div class="s">${esc(whenES2(x.at))}</div></a></li>`).join("")}</ul></section>` : "");
+    if (!id || id === last?.id) minis(v);
     Dwell.observe($$(".item", v));
   } catch (e) { console.warn(e); v.innerHTML = head + `<p class="empty">No se ha podido cargar el radar.</p>`; }
 }
@@ -912,6 +930,14 @@ function sparkSVG(M, x, per, bench) {
   const ok = vals.filter(v => v != null), lo = Math.min(...ok), hi = Math.max(...ok), Y = v => H - 4 - (v - lo) / ((hi - lo) || 1) * (H - 8);
   const line = s => pathOf({s:s.s.map((_, k) => rel(s, k))}, i, n, X, Y);
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${bench ? `<path d="${line(bench)}" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="2.5 2.5" opacity=".8"/>` : ""}<path d="${line(x)}" fill="none" stroke="var(--mark)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${f1(X(n))}" cy="${f1(Y(rel(x, n)))}" r="2.6" fill="var(--mark)"/></svg>`;
+}
+// inside a story: how each holding it touches has done in a month. Only next to today's news, because the prices are today's
+async function minis(root) {
+  const M = await loadMarket(); if (!M) return;
+  for (const box of $$(".minis", root)) {
+    const xs = box.dataset.tks.split(",").map(t => M.holdings.find(h => h.ticker === t)).filter(x => x && moves(M, x, "m1").v != null); if (!xs.length) continue;
+    box.innerHTML = xs.map(x => { const m = moves(M, x, "m1"); return `<a class="mini" href="#cartera" data-mini="${esc(x.ticker)}"><b>${esc(x.name)}</b>${sparkSVG(M, x, "m1")}<span><b class="${dirCls(m.v)}">${p1(m.v)}</b><small>${m.short ? "desde el " + esc(dRel(M.dates[m.i] + "T12:00:00")) : "1 mes"}${x.d1 == null ? "" : ` · 1 día ${p1(x.d1)}`}</small></span></a>`; }).join("") + `<p class="hint">Precios: ${esc(asofES(M))}. Toca para verla en Cartera.</p>`;
+  }
 }
 // every holding as a column, best to worst
 const colsSVG = (M, per) => colsOf(M.holdings.map(x => ({x, v:moves(M, x, per).v})));
@@ -1095,6 +1121,7 @@ async function showCartera(date) {
       (old.length ? fold("Notas anteriores", "", `<ul class="rowlist">${old.map(x => `<li><a href="#cartera/${esc(x.date)}"><div class="t">${esc(x.headline)}</div><div class="s">${esc(dShort(x.date))}</div></a></li>`).join("")}</ul>`) : "") + `</section>` + foot;
     if (last && d0 === last.date) { LS.set("carteraSeen", last.date); dots(); }
     Dwell.observe($$(".item.open", v));
+    if (S.goTk) { const r = $(`.hrow[data-tk="${CSS.escape(S.goTk)}"]`, v); S.goTk = null; r?.scrollIntoView({block:"start"}); }
   } catch (e) { console.warn(e); v.innerHTML = head + `<p class="empty">No se ha podido cargar la nota.</p>` + foot; }
 }
 
@@ -1955,7 +1982,7 @@ function syncItem(it, anim) {
     const d = !!stateOf(it);
     if (d === it.classList.contains("done") && !it.classList.contains("open")) return;
     const h0 = it.offsetHeight;
-    it.classList.toggle("done", d); it.classList.remove("open"); $(".tog", it)?.setAttribute("aria-expanded", "false");
+    it.classList.toggle("done", d); it.classList.remove("open"); $(".tog", it)?.setAttribute("aria-expanded", "false"); Dwell.turn(it);
     if (anim && !reduceMotion()) {
       const h1 = it.offsetHeight; it.style.height = h0 + "px"; it.classList.add("anim"); void it.offsetHeight; it.style.height = h1 + "px";
       setTimeout(() => { it.style.height = ""; it.classList.remove("anim"); }, 380);
@@ -2054,7 +2081,7 @@ document.addEventListener("click", e => {
   if (!it || (!tog && e.target.closest("a,button,input,textarea,summary,.rate-wrap,.cdata,svg[data-pts]"))) return;
   if (!it.classList.contains("open")) { it.classList.add("open"); Sig.add(it.classList.contains("done") ? "unfold" : "expand", it.classList.contains("done") ? {id:it.dataset.id} : {id:it.dataset.id, how:"card"}); }
   else if (tog || e.target.closest("h3")) { it.classList.remove("open"); if (it.getBoundingClientRect().top < 0) it.scrollIntoView({block:"start"}); }
-  $(".tog", it)?.setAttribute("aria-expanded", String(it.classList.contains("open")));
+  $(".tog", it)?.setAttribute("aria-expanded", String(it.classList.contains("open"))); Dwell.turn(it);
 });
 document.addEventListener("dblclick", e => {
   if (Date.now() - lastTouch < 800) return;
@@ -2090,6 +2117,8 @@ document.addEventListener("click", e => {
   }
   const nb = e.target.closest("[data-note]");
   if (nb) { const f = $(".note-form", nb.closest(".rate-wrap")); f.hidden = !f.hidden; if (!f.hidden) $("input", f).focus(); return; }
+  const mn = e.target.closest("[data-mini]"); // the link opens Cartera: with this holding open
+  if (mn) { (S.openTk ||= new Set()).add(mn.dataset.mini); S.goTk = mn.dataset.mini; (S.scroll ||= {}).cartera = 0; Sig.add("mini", {id:mn.closest(".item")?.dataset.id, v:S.goTk}); return; }
   const src = e.target.closest("a[data-src]");
   if (src) { Sig.add("src", {id:src.closest(".item")?.dataset.id, url:src.href}); return; }
   const op = e.target.closest(".opts button");

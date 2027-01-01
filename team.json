@@ -9,7 +9,7 @@
         "days": "daily",
         "time": "02:17"
       },
-      "role": "Plans the night, splits the reading among four helpers on a tight page budget, checks anything doubtful and leaves about 15 candidates on the desk.",
+      "role": "Plans the night, splits the reading among four helpers on a tight page budget, checks anything doubtful and leaves about 12 candidates on the desk.",
       "file": "agents/reporter.md",
       "helpers": [
         {
@@ -37,7 +37,7 @@
           "name": "Ideas desk",
           "model": "Opus",
           "file": "agents/ideas.md",
-          "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different. Only one a night while three or more wait for your rating."
+          "role": "Pitches business ideas on Mon, Wed, Fri and Sun: one that builds on what you like and one completely different. One while three or four wait for your rating, none while five or more do."
         }
       ],
       "paused": false

@@ -157,6 +157,9 @@ a line in `GAMES`, a check in `tools/check.js`.
   (never estimated or invented). `highlight` (optional) is the label the story is about.
   `unit` is shown after values (e.g. "%", " €", " M€").
 
+- `tickers` (optional): up to 3 things he owns that the story touches, as written in `cartera/holdings.json` (`["BYDDF"]`). When the story is
+  open, the app draws how each has done in a month; tapping it opens that holding in Cartera. Radar signals carry it too.
+
 - `id` is unique forever: `<date>-<section>-<n>`. When the editor publishes a desk
   candidate it keeps its `id`, so the app can trace it from desk to edition.
 - `sources`: at least one real URL you actually opened or saw in search results.
@@ -354,9 +357,10 @@ The app records what Carlos does and posts it as comments on a GitHub issue labe
 | `e` | Meaning | Fields |
 |---|---|---|
 | `open` | opened the app | `ed` (edition date shown) |
-| `view` | an item was on screen. `folded: 1` means he only saw the headline and two lines, not that he read it | `id`, `ms` (milliseconds visible), `folded` |
+| `view` | an item was on screen. `read` is how much of that time it was open. `folded: 1` means he only saw the headline and two lines (before 1 Jan 2027 it was also put, by mistake, on stories he read and then swiped) | `id`, `ms` (milliseconds visible), `read` (milliseconds open), `folded` |
 | `expand` | opened a story or a holding (`how: "card"`), or its "Leer más" (no `how`). Stories arrive folded, so opening one is the clearest sign of interest | `id`, `how` |
 | `src` | tapped a source link | `id`, `url` |
+| `mini` | tapped a holding's chart inside a story | `id` (story), `v` (ticker) |
 | `up` / `down` / `more` | On a news item: swipe right = like (`up`), swipe left = less of this (`down`), double-tap = more of this, dig deeper (`more`). Desktop shows buttons | `id`, `how` (`swipe` / `doubletap` / `button`) |
 | `clear` | undid a reaction or rating | `id` |
 | `rate` | rated an idea: `love` Me encanta, `like` Me gusta, `meh` No sé, `no` No | `id` (ledger id), `v` |
