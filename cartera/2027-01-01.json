@@ -1,0 +1,479 @@
+{
+ "date": "2027-01-01",
+ "at": "2027-01-01T05:00:00Z",
+ "prices_asof": "cierre del 31 dic (el ETF, del 30); cripto y euro, hacia las 6:00 de Madrid del 1",
+ "headline": "Yo no tocaría nada hoy. El lunes abren las bolsas y puede haber un salto por Irán, hacia arriba o hacia abajo: no vendería ni compraría por ese primer movimiento.",
+ "mood": "**No cambio ninguna opinión.** El jueves el petróleo subió un 7 % por la posibilidad de que EE. UU. vuelva a atacar Irán, y el bono de EE. UU. a 10 años pasó [del 5,06 % al 5,20 %](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html). Después del cierre, Trump dijo que no hay [«nada inminente»](https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps). El domingo van cinco ministros a Teherán. Las acciones no reaccionarán hasta el lunes; tus criptos cotizan todo el fin de semana.\n\n**Dos cosas pueden mover a la vez mucho de lo tuyo.** Una son los tipos: si siguen subiendo, suelen pesar más en SpaceX, Strategy, tus tecnológicas y Howard Hughes. La otra es el dólar: el euro está en su mínimo del año, y eso hace que tus acciones de EE. UU. valgan más en euros. Si el euro se recupera, perderás parte de esa ayuda aunque las acciones no bajen. No sé cuánto pesa cada cosa en tu cartera; eso importa más que cualquier opinión mía de hoy.\n\n**Dos rectificaciones.** El juicio de Amazon en California no empieza el 19 de enero, como te dije: la selección del jurado es [el 26 de enero y los alegatos iniciales, el 1 de febrero](https://oag.ca.gov/news/press-releases/ahead-2027-trial-attorney-general-bonta-secures-stunning-wins-amazon-price). Y el salto de bitcoin que te conté ayer se ha deshecho: vuelve a estar en unos 49.000 $.",
+ "views": [
+  {
+   "id": "2027-01-01-cartera-BYDDF",
+   "ticker": "BYDDF",
+   "name": "BYD",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "7,52 $",
+   "title": "Aún faltan las ventas de diciembre; un mes no cambia la idea",
+   "summary": "A las 6:00 no las había encontrado. Con 480.522 coches igualaría 2025, pero es un listón bajo: en noviembre vendió 500.170. Además, un consejero de su filial BYD Electronic está detenido; la empresa dice que no tiene que ver con el negocio.",
+   "bull": "En China, donde peor le va, la caída se estaba frenando en noviembre.",
+   "bear": "Ese mismo mes, el crecimiento total fue el más lento desde junio. Y dos rivales, Leapmotor y Xpeng, acaban de anunciar récord en diciembre. Lo del consejero solo lo sé por la empresa, y la investigación sigue abierta.",
+   "trigger": "Que en el primer trimestre venda en China menos de 379.298 coches, o que sus ventas fuera caigan frente a un año antes. Como lo segundo avisaría tarde, miraré también si ese crecimiento se frena mes a mes.",
+   "horizon": "3–6 meses",
+   "sources": [
+    {
+     "name": "CnEVPost, ventas de noviembre",
+     "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/"
+    },
+    {
+     "name": "CnEVPost, el consejero detenido",
+     "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/"
+    },
+    {
+     "name": "CnEVPost, récord de Leapmotor",
+     "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/"
+    },
+    {
+     "name": "CnEVPost, récord de Xpeng",
+     "url": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/BYDDF/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-SPCX",
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "152,34 $",
+   "title": "Sin cambios: su mayor cliente podrá irse pronto, pero nadie ha dicho que lo haga",
+   "summary": "No he encontrado nada nuevo sobre el contrato. Según la prensa, ese cliente es Anthropic, que hace la IA con la que escribo: soy parte interesada. Podrá cancelar avisando con 90 días cuando acaben los periodos sin salida, entre enero y marzo.",
+   "bull": "Poder irse no es querer irse, y SpaceX podría alquilar esos ordenadores a otro.",
+   "bear": "Vale en bolsa unas 65 veces lo que ingresa en un año. Si hubiera cancelación, el precio caería antes de que yo pudiera avisarte.",
+   "trigger": "Pasaría a «reducir» si una de las dos empresas confirma la cancelación y SpaceX baja sus previsiones o no encuentra otro cliente, o si emite acciones nuevas por más de un 5 % de las que ya hay. Volvería a «mantener» si alargan el contrato sin esa salida.",
+   "horizon": "Hasta el verano de 2027",
+   "sources": [
+    {
+     "name": "SEC, folleto de Anthropic, 2 nov",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+    },
+    {
+     "name": "SEC, tercer trimestre de SpaceX",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+     "name": "Yahoo Finance, el cliente es Anthropic según Bloomberg (visto en búsqueda)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-accounts-over-third-spacex-014451805.html"
+    },
+    {
+     "name": "StockAnalysis, valor en bolsa e ingresos",
+     "url": "https://stockanalysis.com/stocks/spcx/"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/SPCX/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-MSTR",
+   "ticker": "MSTR",
+   "name": "Strategy",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "64,10 $",
+   "title": "Sin cambios: vale casi lo mismo que sus bitcoins, sin descuento",
+   "summary": "Abrió el jueves por encima de 66 $ y perdió parte de la subida cuando bitcoin se dio la vuelta. En bolsa vale más o menos lo mismo que sus bitcoins y su caja, restadas deuda y preferentes. Ni ganga ni alarma.",
+   "bull": "Tiene unos 4.800 M$ en dólares, así que no parece obligada a vender bitcoin pronto.",
+   "bear": "Mi límite de la deuda llega tarde: con lo que debe hoy, saltaría con bitcoin cerca de 30.000 $, y para entonces la acción ya habría caído mucho.",
+   "trigger": "Añado un aviso previo: si deuda y preferentes, descontada la caja, pasan del 40 % de sus bitcoins (hoy, un 31 %), lo revisaré a fondo. Para «reducir», los de siempre: dos informes semanales seguidos en los que valga menos del 95 % de sus bitcoins y su caja, descontadas deuda y preferentes, mientras emite acciones; pasar del 50 %; o dejar de pagar las preferentes.",
+   "horizon": "6–12 meses",
+   "sources": [
+    {
+     "name": "Strategy, deuda, caja y valor en bolsa",
+     "url": "https://api.strategy.com/btc/mstrKpiData"
+    },
+    {
+     "name": "Strategy, bitcoins",
+     "url": "https://api.strategy.com/btc/bitcoinKpis"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/MSTR/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-YPF",
+   "ticker": "YPF",
+   "name": "YPF",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "38,41 $",
+   "title": "Un paso más para vender Metrogas; el día 8, el Supremo de EE. UU.",
+   "summary": "El regulador argentino autoriza la venta de Metrogas a Edenor por 780 M$. YPF ya ha cobrado 78 M$; falta cerrar la operación. Lo que más puede moverla sigue siendo el recurso por la expropiación, que los jueces miran el viernes 8.",
+   "bull": "La venta le daría dinero para Vaca Muerta, su gran apuesta. Y el Supremo rechaza la gran mayoría de los recursos.",
+   "bear": "La venta se conocía desde agosto, así que no es motivo para comprar. Del Supremo, lo que sorprendería es lo malo, y puede que ese día no haya respuesta.",
+   "trigger": "Que el Supremo admita el caso (solo querría decir que lo estudia, no que Argentina pierda), que el riesgo país pase de 1.000 puntos o que el Brent cierre 20 sesiones seguidas por debajo de 75 $.",
+   "horizon": "1–10 meses",
+   "sources": [
+    {
+     "name": "Infobae, 31 dic",
+     "url": "https://www.infobae.com/economia/2026/12/31/el-gobierno-autorizo-la-compra-del-70-de-metrogas-por-parte-de-edenor-por-usd-780-millones/"
+    },
+    {
+     "name": "SEC, cuentas de Edenor (el anticipo)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001395213/000129281426005172/ednfs3q26_6k.htm"
+    },
+    {
+     "name": "Tribunal Supremo de EE. UU., expediente 26-442",
+     "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-442.html"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/YPF/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-UBER",
+   "ticker": "UBER",
+   "name": "Uber",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "58,37 $",
+   "title": "Sin cambios: cerca del mínimo del año, pero eso no la hace barata",
+   "summary": "No he encontrado una causa única para la mala semana. Pesan el miedo al coche sin conductor y que algunos analistas esperan menos beneficio.",
+   "bull": "Si los robotaxis se abaratan y hay muchas marcas, su red de clientes podría valer más. Lo defiende Bill Ackman, que es accionista.",
+   "bear": "El trimestre puede salir bien y la duda de fondo seguir igual.",
+   "trigger": "Que las reservas del cuarto trimestre queden por debajo de 63.250 M$, el mínimo de su previsión, o que lo que prevea para el siguiente apunte a un frenazo.",
+   "horizon": "Hasta febrero; la duda de fondo, 2–3 años",
+   "sources": [
+    {
+     "name": "24/7 Wall St., 31 dic",
+     "url": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/"
+    },
+    {
+     "name": "TIKR, la opinión de Ackman (vista en búsqueda)",
+     "url": "https://www.tikr.com/blog/bill-ackman-backs-the-bull-case-on-uber-commoditized-robotaxis-help-its-network"
+    },
+    {
+     "name": "TIKR (previsión de reservas, vista en búsqueda)",
+     "url": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-uber-wall-street-still-sees-97"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/UBER/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-NVO",
+   "ticker": "NVO",
+   "name": "Novo Nordisk",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "39,70 $",
+   "title": "Hoy baja su precio en Medicare, pero ya se sabía",
+   "summary": "Desde hoy, el seguro público de EE. UU. para mayores paga 274 $ al mes por Ozempic y Wegovy. Se conocía hace tiempo. Lo que decide es lo que prevea para 2027, el 3 de febrero.",
+   "bull": "Mucho pesimismo ya está en el precio, y la pastilla de Wegovy va bien.",
+   "bear": "Si la previsión decepciona, la acción caerá antes de que puedas reaccionar. Y Lilly crece mucho más deprisa.",
+   "trigger": "Que la empresa prevea para 2027 una caída del beneficio claramente mayor que el 2 % que esperan los analistas, o que las recetas de la pastilla dejen de crecer.",
+   "horizon": "Hasta el 3 de febrero",
+   "sources": [
+    {
+     "name": "Securities.io, el precio de Medicare",
+     "url": "https://www.securities.io/ozempic-medicare-price-2027/"
+    },
+    {
+     "name": "Novo Nordisk, calendario (en MFN)",
+     "url": "https://mfn.se/one/a/novo-nordisk/novo-nordisk-a-s-share-repurchase-programme-1f868ec8"
+    },
+    {
+     "name": "TIKR, 15 dic",
+     "url": "https://www.tikr.com/blog/novo-nordisk-is-down-20-in-2026-despite-the-strongest-ever-glp-1-launch-by-volume-time-to-buy"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/NVO/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-GOOGL",
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 1,
+   "price": "281,25 $",
+   "title": "Sin cambios: Google sigue sin aclarar el robo",
+   "summary": "Sigue sin decir si se llevaron los «pesos» de Gemini, lo que permitiría usar el modelo sin pagarle.",
+   "bull": "El negocio no depende solo de Gemini: la nube creció un 103 % en el tercer trimestre.",
+   "bear": "Que no diga nada no es una noticia, y un robo no tendría por qué dañar el beneficio. Quizá peco de prudente.",
+   "trigger": "Por el robo: que Google confirme que salieron los pesos o datos de clientes. Aparte, por el negocio: que la nube crezca menos de un 75 % en los próximos resultados. Volvería a «mantener» si lo aclara sin daño.",
+   "horizon": "Hasta los resultados, previsiblemente a principios de febrero",
+   "sources": [
+    {
+     "name": "TechTimes, 30 dic",
+     "url": "https://www.techtimes.com/articles/333170/20261230/gemini-code-theft-google-has-not-said-whether-christmas-hack-reached-model-weights.htm"
+    },
+    {
+     "name": "SEC, comunicación de Alphabet del 29 dic",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/GOOGL/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-TRG",
+   "ticker": "TRG",
+   "name": "Tubos Reunidos",
+   "stance": "vigilar",
+   "changed": false,
+   "conviction": 3,
+   "price": "Fuera de bolsa",
+   "title": "Sin cambios: la daría por perdida",
+   "summary": "Nada nuevo. El 7 de enero se debería conocer qué pasa con la planta de Trapagaran; no veo que quede nada para el accionista.",
+   "bull": "Si al vender todo sobrara dinero después de pagar a los acreedores, cobrarías tu parte. No he visto nada que apunte a eso.",
+   "bear": "Que yo no encuentre la extinción no demuestra que no exista. Y puede haber otras vías para declarar la pérdida que no he comprobado.",
+   "trigger": "Que el juez concluya el concurso y declare extinguida la sociedad: ahí nacería la pérdida fiscal. Guarda los justificantes de compra y pregunta a tu bróker si te cobra custodia. Antes de declararla, confírmalo con un asesor.",
+   "horizon": "Meses, quizá más",
+   "sources": [
+    {
+     "name": "Bilbao Hiria, las dos ofertas",
+     "url": "https://bilbaohiria.com/bizkaia/tubos-reunidos-trapagaran-welspun-tubacex-7-enero-despidos"
+    },
+    {
+     "name": "CNMV, exclusión de negociación, 6 nov",
+     "url": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP?nreg=3412"
+    },
+    {
+     "name": "CNMV, auto de liquidación, 26 oct",
+     "url": "https://www.cnmv.es/portal/Informacion-Privilegiada/Resultado-IP?nreg=3370"
+    },
+    {
+     "name": "Hacienda, consulta V0063-26 (en SuperContable)",
+     "url": "https://www.supercontable.com/informacion/impuesto_renta_IRPF/Consulta_Vinculante_V0063-26.Imputacion_de_perdida_.html"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-BTC",
+   "ticker": "BTC",
+   "name": "Bitcoin",
+   "stance": "mantener",
+   "changed": false,
+   "price": "49.074 $",
+   "summary": "Ha devuelto el salto del jueves de madrugada. Sin cambios: ni compraría ni vendería por estos vaivenes.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-ETH",
+   "ticker": "ETH",
+   "name": "Ethereum",
+   "stance": "mantener",
+   "changed": false,
+   "price": "1.587 $",
+   "summary": "Un investigador de la Fundación Ethereum avisa de un posible fallo en servicios como Tornado Cash. Si solo guardas ether en una cartera normal, no te afecta.",
+   "sources": [
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/ethereum-privacy-pools-500m-cryptographic-risk/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-DOT",
+   "ticker": "DOT",
+   "name": "Polkadot",
+   "stance": "mantener",
+   "changed": false,
+   "price": "0,52 $",
+   "summary": "Sin novedades. No metería más dinero."
+  },
+  {
+   "id": "2027-01-01-cartera-AMZN",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "stance": "mantener",
+   "changed": false,
+   "price": "270,02 $",
+   "summary": "Corrijo la fecha del juicio de California por precios: el jurado se elige el 26 de enero y se empieza el 1 de febrero. Sin más cambios.",
+   "sources": [
+    {
+     "name": "Fiscalía de California, 17 dic",
+     "url": "https://oag.ca.gov/news/press-releases/ahead-2027-trial-attorney-general-bonta-secures-stunning-wins-amazon-price"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-MSFT",
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "stance": "mantener",
+   "changed": false,
+   "price": "457,31 $",
+   "summary": "Bajó con el resto por el bono, no por nada suyo que haya visto."
+  },
+  {
+   "id": "2027-01-01-cartera-OXY",
+   "ticker": "OXY",
+   "name": "Occidental",
+   "stance": "mantener",
+   "changed": false,
+   "price": "53,13 $",
+   "summary": "El petróleo subió un 7 % y ella, solo un 0,5 %. Un día no demuestra nada, pero no cuentes con que te proteja de cada susto en Irán.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/OXY/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-IAG",
+   "ticker": "IAG",
+   "name": "IAG",
+   "stance": "mantener",
+   "changed": false,
+   "price": "5,51 €",
+   "summary": "Madrid cerró a las 14:00, horas antes que Nueva York: parte de la reacción al petróleo y a Trump puede verse el lunes. No la tocaría.",
+   "sources": [
+    {
+     "name": "Yahoo Finance (precios)",
+     "url": "https://finance.yahoo.com/quote/IAG.MC/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-cartera-MSCI-EM",
+   "ticker": "MSCI EM",
+   "name": "MSCI Emerging Markets (ETF)",
+   "stance": "mantener",
+   "changed": false,
+   "price": "15,11 € (30 dic)",
+   "summary": "Sin cambios. Lo próximo es China y las tierras raras, hacia el 10 de enero. Desde hoy te doy el precio de tu ETF, no el de uno parecido."
+  },
+  {
+   "id": "2027-01-01-cartera-DPZ",
+   "ticker": "DPZ",
+   "name": "Domino's",
+   "stance": "mantener",
+   "changed": false,
+   "price": "378,11 $",
+   "summary": "Sin novedades."
+  },
+  {
+   "id": "2027-01-01-cartera-KSPI",
+   "ticker": "KSPI",
+   "name": "Kaspi.kz",
+   "stance": "mantener",
+   "changed": false,
+   "price": "88,04 $",
+   "summary": "Sin novedades. Su filial turca deja Nasdaq hacia el 7 de enero."
+  },
+  {
+   "id": "2027-01-01-cartera-OHLA",
+   "ticker": "OHLA",
+   "name": "OHLA",
+   "stance": "mantener",
+   "changed": false,
+   "price": "4,11 €",
+   "summary": "Sin novedades. Hoy entra el nuevo director financiero, ya anunciado."
+  },
+  {
+   "id": "2027-01-01-cartera-HHH",
+   "ticker": "HHH",
+   "name": "Howard Hughes",
+   "stance": "mantener",
+   "changed": false,
+   "price": "71,66 $",
+   "summary": "Sin noticias propias. Un bono más alto le complica el negocio inmobiliario: paciencia."
+  }
+ ],
+ "macro": [
+  {
+   "label": "Bono EE. UU. a 10 años",
+   "now": "5,20 % (31 dic)",
+   "means": "Saltó en un día con poca gente operando. Si se queda ahí, pesa sobre SpaceX, tus tecnológicas y Howard Hughes."
+  },
+  {
+   "label": "Subida de la Fed el 27 de enero",
+   "now": "Cerca del 85 % (31 dic, dato visto en una web que lo recopila)",
+   "means": "Casi se da por hecha. Lo que te movería es cuántas más vengan después."
+  },
+  {
+   "label": "VIX, el miedo en Wall Street",
+   "now": "17,7 (31 dic)",
+   "means": "Sube algo, sin pánico. Con esta calma, un ataque este fin de semana podría pillar por sorpresa."
+  },
+  {
+   "label": "Brent",
+   "now": "90,26 $ (31 dic)",
+   "means": "Cerró antes de que Trump hablara. Caro ayuda a YPF y Occidental y perjudica a IAG."
+  },
+  {
+   "label": "Euro",
+   "now": "1,055 $",
+   "means": "En su mínimo del año: infla en euros tus acciones de EE. UU. Si rebota, pasará al revés."
+  },
+  {
+   "label": "Cobre en Nueva York",
+   "now": "6,03 $ la libra (31 dic)",
+   "means": "Aflojó desde el pico que te di ayer. Hoy empieza el arancel; no movería nada por esto."
+  }
+ ],
+ "risks": [
+  "Un ataque a Irán, o un acuerdo, este fin de semana: el lunes se moverían a la vez petróleo, bonos y tus tecnológicas.",
+  "Que la Fed suba más de lo previsto después de enero: daría a la vez en SpaceX, Strategy y tus criptos.",
+  "Que el euro rebote desde su mínimo: restaría a casi todo lo que tienes en EE. UU."
+ ],
+ "calendar": [
+  {
+   "d": "2027-01-01",
+   "t": "Bolsas cerradas. BYD: ventas de diciembre, sin hora ni fecha confirmadas."
+  },
+  {
+   "d": "2027-01-03",
+   "t": "Cinco ministros de la región tienen previsto reunirse con Irán en Teherán."
+  },
+  {
+   "d": "2027-01-04",
+   "t": "Vuelven las bolsas. Strategy: próximo informe semanal esperado."
+  },
+  {
+   "d": "2027-01-07",
+   "t": "Tubos Reunidos: resultado de la venta de Trapagaran. Hepsiburada, filial de Kaspi, deja Nasdaq hacia esta fecha."
+  },
+  {
+   "d": "2027-01-08",
+   "t": "Empleo de diciembre en EE. UU. YPF: el Supremo de EE. UU. habla de si admite el recurso; la respuesta puede tardar."
+  },
+  {
+   "d": "2027-01-10",
+   "t": "Acaba la pausa de la norma de EE. UU. sobre filiales de empresas chinas vetadas y, según algunos medios, la de China sobre las tierras raras."
+  },
+  {
+   "d": "2027-01-13",
+   "t": "Inflación (IPC) de diciembre en EE. UU., la última antes de la reunión de la Fed del 26 y 27."
+  }
+ ],
+ "answers": []
+}

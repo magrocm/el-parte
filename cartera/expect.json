@@ -1,7 +1,7 @@
-{"updated": "2026-12-31", "stocks": {
+{"updated": "2027-01-01", "stocks": {
  "GOOGL": {"asof":"2026-12-21","target":391.43,"low":300,"high":500,"n":61,"source":{"name":"Aktiencheck, vía buscador","url":"https://aktiencheck.de/en/artikel/alphabet-aktie-prognose-konsens-kursziel-391-dollar-spanne-300-bis-500-21-12"}},
  "MSFT": {"asof":"2026-12-22","target":634.14,"low":440,"high":870,"n":58,"source":{"name":"MarketScreener, vía buscador","url":"https://www.marketscreener.com/quote/stock/MICROSOFT-CORPORATION-4835/consensus/"}},
- "AMZN": {"asof":"2026-12-14","target":332.42,"low":250,"high":400,"n":31,"source":{"name":"Benzinga, vía buscador","url":"https://www.benzinga.com/quote/AMZN/analyst-ratings"}},
+ "AMZN": {"asof":"2026-12-21","target":327.2,"low":230,"high":405,"n":63,"source":{"name":"StockAnalysis","url":"https://stockanalysis.com/stocks/amzn/forecast/"}},
  "UBER": {"asof":"2026-12-11","target":96.65,"low":46,"high":150,"n":51,"source":{"name":"MarketScreener, vía buscador","url":"https://www.marketscreener.com/quote/stock/UBER-TECHNOLOGIES-INC-57860975/consensus/"}},
  "OXY": {"asof":"2026-12-24","target":69.54,"low":60,"high":90,"n":29,"source":{"name":"StockAnalysis","url":"https://stockanalysis.com/stocks/oxy/forecast/"}},
  "YPF": {"asof":"2026-12-22","target":60.83,"n":6,"source":{"name":"MarketBeat, vía buscador","url":"https://www.marketbeat.com/instant-alerts/price-ypf-sociedad-annima-nyse-ypf-shares-climb-37-heres-what-happened-2026-12-22/"}},
