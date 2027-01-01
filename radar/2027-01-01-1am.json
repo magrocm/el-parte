@@ -1,0 +1,121 @@
+{
+ "id": "2027-01-01-1am",
+ "at": "2027-01-01T05:58:46Z",
+ "summary": "Más de 200 entidades financieras italianas tienen la web y la app cerradas hasta el lunes para protegerse de ciberataques; en España no he visto ninguna. Anthropic admite que envió títulos de chats de Claude a otra empresa durante más de dos años. Y SpaceX presenta Grok 5, mucho mejor que su IA anterior, aunque aún con acceso limitado.",
+ "meta": {
+  "started_at": "2027-01-01T05:53:34Z",
+  "finished_at": "2027-01-01T05:58:46Z",
+  "sources": 110,
+  "notes": "Tres señales; ninguna urgente para sus valores. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Google News, Google Trends, Bluesky, getdaytrends, Menéame (RSS), Hacker News, Techmeme, Hugging Face, The Record, CnEVPost, CoinGecko, Yahoo (precios, no el petróleo), Stocktwits, ApeWisdom, Polymarket, Iran International y Europa Press. Fallaron: el BOE del 1 de enero (sin mirar: errores 404 y 503), los avisos técnicos de INCIBE, GitHub trending, BleepingComputer, Times of Israel y trends24. No se miró Kalshi. De X solo se han visto listas de tendencias, no mensajes. Anthropic, protagonista de la señal 2 y rival de Grok 5, hace el modelo con el que se escribe El Parte. Para el editor y el asesor: (1) BYD: sus ventas de diciembre no han salido en las fuentes miradas hasta cerca de las 7:10; mirar por la tarde. Rivales, según CnEVPost, diciembre frente a un año antes: Leapmotor 118.848 (cerca de +97 %, récord), Xpeng 60.252 (+61 %, récord), Li Auto 41.553 (−6 %), Nio 35.581 (−26 %). (2) China promete «contramedidas firmes» por el veto a sus coches, sin detalle ni fecha (AFP, 6:42). No es señal porque aún no hay medida. (3) ETF de emergentes: Corea exportó en diciembre 141.300 M$ (+103 %), récord; los chips, 74.450 M$ (+258 %). Buena parte puede ser precio de la memoria. Bolsas cerradas (Seoul Economic Daily). (4) Irán: varias explosiones oídas en Bandar Abbas y Qeshm de madrugada. Militares de EE. UU. niegan un ataque y Irán niega que el aeropuerto fuera alcanzado; causa desconocida. Es posterior a lo que cuenta la edición. (5) EE. UU. sube del 25 al 35 % el arancel a coches y piezas clave de Canadá; entra en vigor tras un aviso oficial pendiente (Casa Blanca). (6) Gasolina: la rebaja pasa hoy de 20 a 15 céntimos, unos 6 céntimos más por litro con IVA; el gasóleo la mantiene hasta el 31 de enero. La edición ya contó el decreto en diciembre. (7) OpenAI publica 45 manuscritos matemáticos hechos con IA; uno dice probar la gran hipótesis de Riemann. Sin revisión externa: la propia OpenAI avisa de que los no formalizados pueden tener fallos. (8) Cuba: un viceministro hablaría de una posible reunión con EE. UU.; solo lo he visto en un titular de CiberCuba. (9) Nochevieja: unos 20 heridos al explotar una hoguera en Montataire, al norte de París; causa desconocida. En España no he encontrado incidentes graves, pero es pronto. (10) Bitcoin, 49.097 $, estable esta noche."
+ },
+ "signals": [
+  {
+   "id": "2027-01-01-radar-1am-1",
+   "kind": "news",
+   "lang": "es",
+   "title": "Más de 200 entidades financieras italianas pasan el puente con la web y la app cerradas, por miedo a otro ciberataque",
+   "summary": "El consorcio CSE, que les lleva la informática, sufrió una intrusión en Navidad y ha cerrado el acceso por internet desde la tarde del 31 hasta la mañana del lunes 4. Afecta a unos cinco millones de usuarios. Las tarjetas deberían seguir funcionando.",
+   "why": "Es un corte a propósito, y no es el único: al menos 18 bancos de seis países europeos han limitado servicios en dos semanas. No he encontrado ninguno español entre ellos.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Italia contó 1.422 ciberincidentes entre el 1 de octubre y el 28 de diciembre, frente a 137 en las mismas fechas de 2025.",
+   "opportunity": "Ayudar a pymes y ayuntamientos a seguir cobrando y pagando si su banco se apaga: un segundo banco, copias de seguridad y un plan escrito. Riesgo: es un servicio que cuesta vender antes del susto.",
+   "risk": "Ninguna autoridad ha dicho que los ataques estén conectados. Que la IA esté detrás lo afirman el Gobierno italiano y el jefe de CSE; no he visto pruebas públicas.",
+   "body": "**Qué haría yo.** Tener una segunda tarjeta de otro banco y algo de efectivo en casa. Una responsable de supervisión del BCE recomendó hace unos días guardar algo de dinero para emergencias, según Reuters.\n\n**Lo que ya ha pasado fuera de Italia**\n\n- **Países Bajos:** BNG Bank, que mueve las ayudas sociales de casi todos los municipios, cerró su portal tras un incidente, al menos hasta ayer. Algunos ayuntamientos han repartido dinero en mano.\n- **Malta:** el mayor banco del país confirmó que se vieron datos de clientes, sin movimientos de dinero no autorizados.\n- **Estados Unidos:** Virginia declaró ayer 45 días de emergencia y movilizó a la Guardia Nacional tras ataques a sus servicios sociales. Según varios medios, es el quinto estado que lo hace en diciembre.\n\n**Cuidado con las llamadas.** Un cierre así es la excusa perfecta para un estafador que dice ser de tu banco. Cuelga y llama tú al número de la tarjeta.\n\n**Qué miraré:** si los bancos italianos vuelven el lunes y si alguno español limita su web o su app.",
+   "chart": {
+    "type": "bar",
+    "title": "Ciberincidentes en Italia, del 1 de octubre al 28 de diciembre",
+    "data": [
+     [
+      "2025",
+      137
+     ],
+     [
+      "2026",
+      1422
+     ]
+    ],
+    "highlight": "2026",
+    "source": {
+     "name": "Gobierno italiano, vía The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+   },
+   "sources": [
+    {
+     "name": "EFE, vía Infobae",
+     "url": "https://www.infobae.com/america/agencias/2026/12/31/varios-bancos-italianos-suspenden-sus-servicios-digitales-hasta-el-4-de-enero-ante-ataques/"
+    },
+    {
+     "name": "The Record (en inglés)",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "name": "Reuters, vía Cyprus Mail (en inglés)",
+     "url": "https://cyprus-mail.com/2026/12/30/banks-worldwide-restrict-services-over-cyber-threats"
+    },
+    {
+     "name": "Gobernadora de Virginia (en inglés)",
+     "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "Anthropic admits Claude sent the titles of people's chats to an outside company for more than two years",
+   "summary": "The titles went to Sift, a firm it uses to detect fraud, from June 2024 to December 2026. They are usually short summaries, but can quote what you typed. Anthropic says full conversations weren't shared and that Sift is deleting the data.",
+   "why": "If you use Claude on the web or in its desktop app, your titles were probably among them. Anthropic also makes the AI that writes El Parte, so weigh this with that in mind.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Anthropic actualizó su página de ayuda a las 3:04 de hoy. La denuncia original suma 792 puntos en Hacker News en unas 14 horas.",
+   "risk": "Lo que no se envió y lo que se está borrando lo dice la propia Anthropic, que sigue investigando y podría ampliar la lista.",
+   "body": "**What to do, in two minutes**\n\n1. Refresh any open Claude tabs and restart the desktop app.\n2. On your phone, check that the app is version 1.260709 or later.\n3. If you ever gave the mobile app access to your location, decide whether it still needs it.\n\n**What else was sent.** In limited cases, the phone's location, from app versions released between September 2025 and July 2026. Also some page addresses, which could include a prompt if you opened Claude from a link that had one filled in.\n\n**This isn't the fraud test you read about this week.** That one collected technical details about the computer. This is a separate admission.\n\n**What wasn't affected,** according to Anthropic: the API, Claude through Amazon, Google or Microsoft's clouds, and Claude Code in the terminal.",
+   "sources": [
+    {
+     "name": "Anthropic's help page",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": "Hacker News (the discussion)",
+     "url": "https://news.ycombinator.com/item?id=51130170"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-radar-1am-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "SpaceX launches Grok 5, a big jump for its AI. The best models from Anthropic and OpenAI still score higher",
+   "summary": "It scores 60 on Artificial Analysis's independent index, up 25 points from SpaceX's previous best, Grok 4.7. That is level with Google's Gemini 4 Neon. For now it is a beta and you have to ask for access.",
+   "why": "You own SpaceX, and AI is one of the things its share price depends on. A model that competes on quality and costs less per task makes that part easier to believe.",
+   "stage": "masivo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Primero en Hacker News, con 864 puntos en unas nueve horas. El índice pasa de 35 a 60 puntos.",
+   "risk": "Que supera a todos en ingeniería lo dicen pruebas de SpaceX y Tesla, no de terceros. Y una buena nota no son ingresos: aún no hay datos de clientes.",
+   "tickers": [
+    "SPCX",
+    "GOOGL"
+   ],
+   "body": "**The price.** $2 per million tokens (chunks of text) going in and $6 coming out, half that during the beta. Artificial Analysis puts Grok 5's cost per task 52% to 89% below Grok 4.7's, depending on the setting.\n\n**How it was made.** SpaceX says it trained the model on 220,000 Nvidia chips in 11 days.\n\n**What the shares say.** Almost nothing yet. The launch came about 20 minutes before Wall Street closed on Thursday. SpaceX ended at $152.34, up 0.9% on the day. Monday is the first full session with the news.\n\n**The open question** is the one from Wednesday: how much earlier Grok models learned from Claude. I haven't seen SpaceX say whether Grok 5 did too.\n\n**What I'll watch:** when it opens to everyone, and whether outside testers confirm the engineering claims.",
+   "sources": [
+    {
+     "name": "SpaceX",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "name": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    }
+   ]
+  }
+ ]
+}
