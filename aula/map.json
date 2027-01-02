@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:30:30Z",
+ "updated": "2027-01-02T02:30:00Z",
  "tracks": [
   {
    "id": "math",
@@ -225,9 +225,9 @@
    ],
    "lesson": true,
    "min": 8,
-   "version": 6,
-   "updated": "2026-12-31T02:45:00Z",
-   "change": "The developers' quarrel has an ending: one side gave in on 30 December. What that means for you is one question to ask your wallet."
+   "version": 7,
+   "updated": "2027-01-02T02:30:00Z",
+   "change": "Waystone's draft texts are out, so Go deeper now says what they change: they would replace the older BIP 360, not build on it."
   },
   {
    "id": "crypto-zero",

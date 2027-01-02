@@ -4,8 +4,8 @@
  "title": "Bitcoin meets the quantum computer",
  "hook": "Brasa's cousin sees a lock and knows its key. Which of your coins can she see?",
  "minutes": 8,
- "version": 6,
- "updated": "2026-12-31T02:45:00Z",
+ "version": 7,
+ "updated": "2027-01-02T02:30:00Z",
  "steps": [
   {
    "t": "say",
@@ -54,7 +54,7 @@
    "t": "say",
    "h": "The quarrel, and who gave in",
    "md": "In December 2026 two leading drafts for a new Bitcoin address appeared, two days apart. Both let a vault have several doors, with new locks that work alone or beside the old one.\n\nThey fell out over one door: the one with *only the old lock*. **Hashstone** allowed it. **Waystone** banned it, because an upgrade that still leans on the old lock isn't one.\n\nOn 30 December, Waystone gave in. Its authors still advise against that door, but Bitcoin changes only with broad agreement, and a ban wouldn't get it.\n\nNeither draft is live, and neither has a date. If one arrives, the old lock alone will be the cheapest door, because its signature is the smallest. Your *wallet* may well pick it for you.",
-   "deep": "Why keep the old lock at all? Its signature is the smallest, so paying costs less. And if you never reuse an address, the old lock stays in its envelope until the moment you pay, so a silent thief has only the minutes before the payment is confirmed. The other side answers that people do reuse addresses, and that keys leak in other ways, for instance through wallet services.\n\nBoth drafts offer the same two new locks. One is a bigger elliptic curve, P-521. It's there because of the reported attacks *without* a quantum computer on smaller curves. When the US government listed the cryptography to replace faster, also on 30 December, it left P-521 out and covered curves of Bitcoin's kind. A large quantum computer would open P-521 too. The other is SHRINCS, built only on hashes, which Shor's method doesn't touch.\n\nThe price is space in the block, which is scarce. The old signature takes 64 bytes, P-521 takes 131, and SHRINCS between 548 and 5,777. Two locks on one door means paying for both, every time.\n\nPieter Wuille posted Waystone on 17 December, and James O'Beirne posted Hashstone on the 19th. Matt Corallo announced Waystone's change of mind. Both build on an address format called BIP 360. Neither is finished, and neither has a start date. Other proposals exist too."
+   "deep": "Why keep the old lock at all? Its signature is the smallest, so paying costs less. And if you never reuse an address, the old lock stays in its envelope until the moment you pay, so a silent thief has only the minutes before the payment is confirmed. The other side answers that people do reuse addresses, and that keys leak in other ways, for instance through wallet services.\n\nBoth drafts offer the same two new locks. One is a bigger elliptic curve, P-521. It's there because of the reported attacks *without* a quantum computer on smaller curves. When the US government listed the cryptography to replace faster, also on 30 December, it left P-521 out and covered curves of Bitcoin's kind. A large quantum computer would open P-521 too. The other is SHRINCS, built only on hashes, which Shor's method doesn't touch.\n\nThe price is space in the block, which is scarce. The old signature takes 64 bytes, P-521 takes 131, and SHRINCS between 548 and 5,777. Two locks on one door means paying for both, every time.\n\nPieter Wuille posted Waystone on 17 December, and James O'Beirne posted Hashstone on the 19th. Matt Corallo announced Waystone's change of mind. Both use a kind of address first drafted as BIP 360. Waystone published its own draft texts on 30 December, and they're meant to replace it. Neither upgrade is approved, and neither has a start date. Other proposals exist too."
   },
   {
    "t": "ask",
@@ -167,6 +167,10 @@
   }
  ],
  "changes": [
+  {
+   "d": "2027-01-02",
+   "t": "Waystone's draft texts are out, so Go deeper now says what they change: they would replace the older BIP 360, not build on it."
+  },
   {
    "d": "2026-12-31",
    "t": "The developers' quarrel has an ending: one side gave in on 30 December. What that means for you is one question to ask your wallet."

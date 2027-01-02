@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T02:30:30Z",
- "signals_until": "2026-12-31T12:51:34Z",
+ "updated": "2027-01-02T02:30:00Z",
+ "signals_until": "2027-01-01T14:51:30Z",
  "level": "rusty",
- "note": "Your answers from Christmas Eve reached me yesterday. You finished *Meaning is a direction* in five minutes and solved every challenge in it. The two questions you missed share one idea: in thousands of dimensions, random arrows end up at right angles. That was the lesson's fault. It made you find the number and never showed you *why*. Now it does, with six pairs of people, and it's worth two minutes.\n\n**The valley of Brasa** is a saga about a dragon who hears everything. It covers cryptography from the first lock to quantum computers. Follow it in order: *The clock that keeps secrets*, *A secret agreed in public*, *Fingerprints for anything*, *Adding points on a curve*, *Proof it was you*, *Is AI breaking Bitcoin's locks?*, *Bitcoin meets the quantum computer*, *Locks for the quantum age*.\n\n**Loop** is a small app that wants to beat TikTok, and you've just been hired. After *Meaning is a direction* come *Learning is rolling downhill* and *How the feed knows you*, and end with *A language model, end to end*.\n\nThe dragon's two Bitcoin chapters follow the news, so I keep checking them. How the AI attack works is still secret, and no attack on Bitcoin's own curve is public.\n\nThe rest stand alone: a casino that can't lose, a song in a noisy bar, a burglar with two doors. If one of them bores you, tell me at which screen.",
+ "note": "On Christmas Eve you solved every challenge in *Meaning is a direction*. The two questions you missed share one idea: in thousands of dimensions, random arrows end up at right angles. The lesson never showed you why. Now it does, with six pairs of people, and it's worth two minutes.\n\nIf a lesson bores you, tell me at which screen.",
  "next": [
   {
    "id": "nn-descent",
@@ -44,6 +44,10 @@
   }
  ],
  "log": [
+  {
+   "d": "2027-01-02",
+   "t": "Light run: nothing from the Aula in the signals of 1 January, and math-vectors was improved last night, so no helpers and no rewrite. Checked the news behind crypto-ai and crypto-bitcoin-pq. One line in crypto-bitcoin-pq (Go deeper) was out of date: it said both drafts build on BIP 360, but Waystone's texts of 30 December are meant to replace it. Checked that in the developers' own thread and a press report; I didn't open the draft texts. crypto-ai is unchanged: I found no published method for the curve attack, no practical attack on Bitcoin's curve, and no real pair beyond 38 steps of SHA-256. Cut my note to Carlos to the 60-word limit. In the thread, Matt Corallo expects wallets to default to P-521 plus SHRINCS, while others fear the old lock alone will win on price: worth adding when a wallet decides. Next check: the end of January, or sooner if a method is published or a draft gets a date."
+  },
   {
    "d": "2027-01-01",
    "t": "Aula signals at last: they left his phone on 31 December and cover 23 to 31 December. He did math-vectors (version 2) on the 24th in five minutes: all three challenges solved, 2 of 4 questions right. He missed dims and spread, both on random arrows in many dimensions; the slider challenge could be solved without seeing why. The rewrite later that day had dropped both questions and kept the same visual, so the gap was hidden, not fixed. Version 5: new visual taste-pairs (six pairs, find the one that isn't strangers), a screen on why the tugs cancel, and dims is back. Out: cos1, which he got right, and random-angles from the lesson (file kept). He left crypto-clock after two seconds, on an old first screen that was all text; it has been rewritten since. He has opened the Aula tab on several days and left within seconds: one tap isn't a theory, but the front page may not be inviting him in (for the architect). The pupil found the slider hidden under the Skip bar and a screen full of symbols; the checker caught that strangers only sit at 90° if questions split people evenly, and a recap line that claimed too much. All fixed. Bitcoin news: Waystone's three draft texts are open for review on its own GitHub, with no BIP numbers and no date; I found no published attack on 256-bit curves. Both lessons still hold. Next check: the end of January, or sooner if a method is published."
