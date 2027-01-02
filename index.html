@@ -837,7 +837,7 @@ async function showEdition(date, force) {
   function done(n) { document.body.dataset.items = n; document.body.dataset.ready = "1"; }
 }
 
-/* ---------- Radar: what's starting to move, twice a day ---------- */
+/* ---------- Radar: what's starting to move, every morning ---------- */
 const STAGE = {naciendo:"Naciendo", subiendo:"Subiendo", masivo:"Ya está en todas partes"};
 const CHECK = {confirmado:["Confirmado", "good"], parcial:["Sin confirmar del todo", ""], rumor:["Rumor", "bad"]};
 const whenES2 = iso => { const m = madrid(new Date(iso)), t = madrid(); return (m.date === t.date ? "hoy" : m.date === madrid(new Date(Date.now() - 86400000)).date ? "ayer" : dRel(iso)) + ", " + clock(m.min); };
@@ -870,7 +870,7 @@ async function showRadar(id) {
   const head = `<a class="back" href="#hoy">‹ Hoy</a><header class="page-h" style="padding-top:8px"><h1>Radar</h1><p>Lo que empieza a moverse y aún no está en todas partes. Lo último sale también en Hoy.</p></header>`;
   try {
     const test = qfile("radar"), last = await latestScan(), sid = id && S.radarIdx.some(x => x.id === id) ? id : last?.id;
-    if (!sid && !test) { v.innerHTML = head + `<p class="empty">El primer barrido está en camino. Llegan a las 6:52 y a las 18:37.</p>`; return; }
+    if (!sid && !test) { v.innerHTML = head + `<p class="empty">El primer barrido está en camino. Llega cada día a las 6:52.</p>`; return; }
     const [d, w] = await Promise.all([getJSON(test || `radar/${sid}.json`), getJSON(qfile("watch") || "radar/watch.json").catch(() => ({trends:[]}))]);
     const sig = d.signals || [], live = (w.trends || []).filter(t => !t.verdict), done = (w.trends || []).filter(t => t.verdict);
     const hit = done.filter(t => t.verdict === "cuajó").length, old = S.radarIdx.filter(x => x.id !== d.id).slice(0, 10);
@@ -1263,7 +1263,7 @@ function showMailbox(arg) {
     <details class="fold" lang="en"><summary><span>How it works</span></summary><div class="md">
     <p>Every night around 2:15, <strong>the reporter</strong> splits the reading among several helpers, one per beat, runs the ideas desk and leaves the candidates on the desk. Around 4:45 <strong>the editor</strong> judges them: drops repeats, weak stories and anything that doesn't add to your day, and publishes the edition. Each story stays in the language of its source; nothing is translated for the sake of it.</p>
     <p>The editor learns from how you use El Parte: what you read and for how long, what you open, which stories you <strong>swipe right</strong> (like) or <strong>left</strong> (less of this), which ones you <strong>double-tap</strong> (more of this, dig deeper, in blue), how you rate ideas and what you write here. Any of those marks the story as read: it folds into one line, and when a whole section is read it folds too. Stories arrive as headlines: tap one to read it. The chips show what's left in each section, and the number on <em>Hoy</em> what's left today. It uses all that to coach the reporter and the ideas desk.</p>
-    <p>Twice a day, <strong>the radar</strong> looks for what's starting to move in X's trend lists, forums and the press, and follows it to see whether it was really something; what it finds after the edition lands in <em>Hoy</em>. On weekdays <strong>the adviser</strong> turns the macro picture and the news into an opinion on your holdings, has a sceptic attack it, and keeps score of its own calls. It's a friend's view, not financial advice.</p>
+    <p>Every morning, <strong>the radar</strong> looks for what's starting to move in X's trend lists, forums and the press, and follows it to see whether it was really something; what it finds after the edition lands in <em>Hoy</em>. On weekdays <strong>the adviser</strong> turns the macro picture and the news into an opinion on your holdings, has a sceptic attack it, and keeps score of its own calls. It's a friend's view, not financial advice.</p>
     <p>In <a href="#aula">Aula</a>, <strong>the teacher</strong> turns advanced maths, cryptography, neural networks and physics into short visual lessons. Every night it reads what you got right and wrong, reworks what didn't land and writes what you need next. Questions come back over days and weeks so they stick.</p>
     <p>On Friday afternoons, before your weekly usage resets, <strong>the architect</strong> looks at the whole week and improves the app and how the team works. No agent edits its own instructions; every change shows up under <em>Novedades</em>.</p>
     <p>See it all, visually, in <a href="#redaccion">Redacción</a>.</p>
@@ -1892,7 +1892,7 @@ async function showTeam() {
     ${numbersHTML(desk, ed)}
     ${cutHTML(desk, ed)}
     <section class="block"><h2 class="kicker rule">A day at El Parte</h2><p class="hint" style="margin-top:10px">When each of them works${readingWindow() ? ", and when you usually read" : ". After a few days of reading you'll also see here when you read"}.</p>${dialSVG(ctx)}</section>
-    <section class="block"><h2 class="kicker rule">Your usage week</h2><p class="hint" style="margin-top:10px">Your weekly usage resets on Friday at 17:00 (↻). The reporter and the editor work every night, the radar twice a day, the teacher nightly and the adviser on weekdays; the architect on Friday just before the reset.</p>
+    <section class="block"><h2 class="kicker rule">Your usage week</h2><p class="hint" style="margin-top:10px">Your weekly usage resets on Friday at 17:00 (↻). The reporter and the editor work every night, the radar every morning, the teacher nightly and the adviser on weekdays; the architect on Friday just before the reset.</p>
       <div class="keys"><span><i class="dot"></i>Done</span><span><i class="dot ring"></i>Scheduled</span><span><i class="bar"></i>Now</span></div>${weekSVG(ctx)}</section>
     <section class="block"><h2 class="kicker rule">Who coaches whom</h2>${chainHTML(team)}</section>
     <p class="hint" style="margin:26px 0 8px">The team is described in <a href="https://github.com/${OWNER}/${REPO}/blob/main/team.json" target="_blank" rel="noopener">team.json</a>; the architect keeps it true to how the team really works.</p>`;

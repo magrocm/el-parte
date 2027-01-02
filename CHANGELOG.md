@@ -1,5 +1,10 @@
 # Novedades de El Parte
 
+## 2 Jan 2027 · One Radar a day
+
+- **The 18:37 Radar is off,** as you decided. The 6:52 one now covers the whole day before. You almost never opened the app after the evening one, and it cost about $3.75 a day.
+- **Your charts in Cartera** now update in the morning only.
+
 ## 1 Jan 2027 · Your shares, inside the story
 
 - **When a story touches something you own, you see how it's doing:** a small line with its last month and its last day. Tap it and it opens in Cartera. You asked for this in December. Radar signals have it today, and the edition's stories from tomorrow.

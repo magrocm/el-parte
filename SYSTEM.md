@@ -12,7 +12,7 @@ Judgment, taste and priorities live in `ME.md` and `agents/*.md`, not here.
 | Nightly ~04:45 | **Editor** (`agents/editor.md`) | Opus | Learns from Carlos's signals, judges the desk, publishes `editions/YYYY-MM-DD.json`, keeps the ideas ledger and threads, coaches the reporter and ideas desk |
 | Friday ~13:40 | **Architect** (`agents/architect.md`) | Opus | Looks at the whole week, improves the app and how the agents work together, writes `CHANGELOG.md`. Runs before Carlos's weekly usage resets (Friday 17:00) |
 | Mon–Fri ~05:52 | **Adviser** (`agents/adviser.md`) | Opus, with two Sonnet helpers and an Opus sceptic | Turns macro, the edition and the radar into an opinion on each holding, writes `cartera/YYYY-MM-DD.json` and keeps score of its calls |
-| Daily ~06:52 and ~18:37 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X trend lists, forums, press; free sources only), writes `radar/YYYY-MM-DD-1am.json` / `-2pm.json` and follows each trend |
+| Daily ~06:52 | **Radar** (`agents/radar.md`) | Opus, leading three Sonnet helpers | Finds what's starting to move (X trend lists, forums, press; free sources only), writes `radar/YYYY-MM-DD-1am.json` and follows each trend |
 | Nightly ~03:26 | **Teacher** (`agents/teacher.md`) | Opus, with a Sonnet test pupil and an Opus checker | Reads how Carlos did in the Aula, reworks lessons and visuals that didn't land, writes the next ones in `aula/` |
 | Morning | **Carlos** | | Reads on his iPhone, reacts, rates ideas, writes to the editor |
 
@@ -63,7 +63,7 @@ editions/YYYY-MM-DD.json the published edition (what the app shows)
 editions/index.json      list of editions, newest first
 ideas/ledger.json        every idea El Parte has proposed, its lineage and Carlos's ratings
 radar/index.json         list of radar scans, newest first
-radar/<date>-1am.json    morning scan (-2pm.json: evening scan)
+radar/<date>-1am.json    the day's scan (-2pm.json: evening scans, until 1 Jan 2027)
 radar/watch.json         trends the radar follows, and how each one ended
 cartera/index.json       list of the adviser's notes, newest first
 cartera/YYYY-MM-DD.json  the adviser's note
@@ -239,7 +239,7 @@ figures read on a source page from the last trading day, with the source.
 latest rating (`love` | `like` | `meh` | `no`). `parent` is the idea it grew from.
 The editor assigns ids (`idea-0001`, …) and keeps everything; nothing is deleted.
 
-### Radar scan: `radar/YYYY-MM-DD-1am.json` (06:52) and `-2pm.json` (18:37)
+### Radar scan: `radar/YYYY-MM-DD-1am.json` (06:52; `-2pm.json` were the evening scans, until 1 Jan 2027)
 
 ```json
 {

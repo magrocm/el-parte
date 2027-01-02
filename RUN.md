@@ -53,8 +53,7 @@ and what you learned or changed.
 
 ## Radar
 
-Brief: `agents/radar.md`. Two scans a day: if it's before 14:00 in Madrid, this is the morning
-scan (`-1am`); otherwise the evening one (`-2pm`). Write the scan, `radar/index.json` and
+Brief: `agents/radar.md`. One scan a day, in the morning (`-1am`). Write the scan, `radar/index.json` and
 `radar/watch.json`. Then run `node tools/prices.js --save`, so Carlos's portfolio charts are fresh too; if it
 fails, leave `cartera/market.json` as it was and go on.
 End with 2 lines for Carlos, in Spanish: the signal worth his minute, and any source that

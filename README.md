@@ -9,7 +9,7 @@ Mi diario personal. Lo escribe un pequeño equipo de agentes (Claude):
 - **El asesor** (de lunes a viernes, ~5:52, Opus): da su opinión sobre cada cosa de mi cartera,
   como un amigo que sigue la macro, y lleva la cuenta de sus aciertos y fallos en `cartera/`.
   No es asesoramiento financiero.
-- **El radar** (cada día, ~6:52 y ~18:37, Opus): busca lo que empieza a moverse en X, foros y
+- **El radar** (cada día, ~6:52, Opus): busca lo que empieza a moverse en X, foros y
   prensa, y lo sigue para ver si era algo de verdad. Escribe en `radar/`.
 - **El profesor** (cada noche, ~3:26, Opus): lee cómo me ha ido en el Aula, mejora las lecciones que no
   funcionaron y escribe las siguientes, con visuales interactivos. Escribe en `aula/`.
