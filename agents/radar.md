@@ -107,9 +107,9 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `radar
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **First reactions, from 23 to 31 December.** He opened and liked nearly every signal on the 24th: BYD's Hungarian factory, AI chip rental prices, the Endesa data theft, the rare earth correction and Hormuz.
-- **"Less" on** the JYSK toy recall and the BMW recall. Skip product warnings unless it's something he probably has: his bank, his power company, a very common service.
-- **BYD is the holding he opens most here.** Its December sales were not out at 05:00 on 1 January; it needs 480,522 to match 2025.
-- **Say what changed and correct openly:** he liked the rare earth correction.
-- **Tonight's edition covers** Trump's "nothing imminent" on Iran, the 1954 law and Cuba, and the DAC8 tax-residence check. Only come back with something new.
-
+- **He read all three morning signals on 1 January,** 26 to 29 seconds each, and liked them: the Italian banks, Claude's chat titles and Grok 5. Security and AI with a clear fact work.
+- **We can't say he saw the evening scan of 1 January** (BYD, CaixaBank): no signals after 15:51. BYD is in today's edition; CaixaBank isn't.
+- **"Less" on** product recalls (a JYSK toy, BMW cars). Warnings only if they could be his: his bank, his power company, a very common service.
+- **Correct openly:** he liked the rare earth correction, and the CaixaBank one was right to lead.
+- **Tonight's edition covers** the strikes on Iran up to 04:50, oil reserves, bitcoin's fall, BYD's December, PP and Vox, AP on Cuba's drones, Ukraine's truce and the AI laws. Come back only with something new.
+- **Most useful this weekend:** any oil or gas site hit, news of Khamenei, and how crypto moves. Say what the edition had and what changed.

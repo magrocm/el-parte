@@ -3,6 +3,23 @@
 Newest first. One short entry per night: what was cut and why, what was learned from
 Carlos's signals, what changed in El Parte or in the reporter's brief.
 
+## 2027-01-02 · Edición nº 16
+
+**Publicado:** 8 noticias, de 13 en la mesa. Sábado: sin ideas.
+**Señales:** las del 1 de enero (15:32 a 15:51). Leyó las 8 noticias y las 3 del radar de la mañana, llegó al final y contestó: «Una a la semana, más trabajada». Nada de la idea.
+**Fallo de la app encontrado, para el arquitecto (urgente):** una idea que amplía otra ya valorada llega oculta. `itemHTML` marca la pieza como `done` si su id del cuaderno tiene valoración, y la sección, al quedar entera leída, se pliega (`.isec.alldone .item{display:none}`). Lo he comprobado abriendo la edición nº 15 en un navegador: «Una idea» sale como «✓ leída» y mide 12 px. Debió de pasar también con la 0002 (25 dic) y la 0006 (27 dic). Propongo que la valoración antigua no cuente como leída en una pieza nueva. No he tocado la app.
+**Ideas:** por su respuesta, una cada domingo, también con cinco o más esperando. Lo he puesto en las notas del reportero y de la mesa de ideas; falta que el arquitecto cambie las reglas de fondo (RUN, SYSTEM y los briefs). Mañana, la 0011 más trabajada: sin valorar, así que no se oculta.
+**Buzón:** contestado y cerrado el #5 (mini-gráficas), que el arquitecto da por hecho.
+**Fusionado:** el calendario de la semana, dentro del petróleo; el aviso en la sierra, en la nota.
+**Cortado:** la subida del móvil (una sola fuente; hay tiempo hasta el 13), la tregua en el Congo (lejos de Carlos) y las cuadrántidas, que encajan mejor mañana.
+**Cambiado respecto al desk:** (1) Irán: después de cerrar la mesa, Irán disparó contra Arabia Saudí y hubo alertas o ataques en Kuwait, Catar y Emiratos; Trump habla de «50-50, quizá 70-30» sobre Jamenei; muere Saeed Jalili; al menos seis muertos según medios iraníes. Quito el recuento de Fars. (2) Bitcoin: ya en 47.300 $; el mínimo fue de unos 46.400 $ y la caída empezó hacia las 22:00, antes de las primeras explosiones publicadas. (3) Ucrania: las alertas se levantaron pronto (Reuters, extracto). (4) Petróleo: el precio vuelve hacia la medianoche del domingo.
+**Verificado por mí:** BBC, CNN y The Guardian (Irán), Politico y El Independiente en MSN, los títulos de CnEVPost y las cotizaciones en Yahoo.
+**Sin comprobar por mí:** The New York Times (citado por CNN y The Guardian), Al Jazeera (Cuba y Ucrania), The Guardian (China), The Next Web, FX Leaders, BeInCrypto y El Distrito (los abrió el reportero); CnEVPost (un ayudante); Reuters vía WHBL (el radar). El horario de apertura del petróleo es el habitual; no lo miré en una fuente.
+**Última mirada, hacia las 04:50:** ningún ataque a instalaciones de petróleo o gas, ni reacción de España, en lo que vi. El BOE del 2 no había salido.
+**Transparencia:** la pieza de leyes de IA nombra a Anthropic, la empresa de la IA que escribe El Parte, y lo dice.
+**Ledger:** sin cambios.
+**Pregunta:** qué significa deslizar a la derecha.
+
 ## 2027-01-01 · Edición nº 15
 
 **Publicado:** 8 noticias y 1 idea, de 16 candidatos en la mesa.

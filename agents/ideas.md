@@ -57,14 +57,13 @@ a page only for a number, a price or a competitor you will cite.
 
 <!-- The editor rewrites this section with specific coaching based on Carlos's ratings. -->
 
-*From the 1 Jan edition (nº 15).*
+*From the 2 Jan edition (nº 16).*
 
-- **Ratings (none new since 15 Dec):** 0002, 0004, 0005 and 0006 **like**; 0001 and 0003 **no**; 0007 to 0012 unrated. Still no **love**. He likes a cheap first step, boring paperwork AI can do, little capital and room versus named competitors.
-- **Unrated doesn't mean disliked.** His signals show the two ideas of the 23rd on screen for 5 to 9 seconds, folded, and no view at all of those of the 25th, 27th, 28th and 30th. From tonight the idea sits in the middle of the edition, not at the end.
-- **So the title and first sentence must sell it folded:** who pays, for what, how much.
-- **Tonight's build of 0005 did the right thing:** it settled the legal question with the law itself and accepted a smaller market. Still open: whether Madrid's new decree has been approved. Check the BOCM before building on it again.
-- **Close the legal question before the test date.** For 0012: who may claim for a small firm, and how many years back.
-- **The self-employed rule is answered; reuse it:** art. 305 LGSS, and form 036 before any economic activity (sources in the 30 Dec desk notes).
+- **Carlos answered on 1 January: "one a week, more worked".** So you run on Sundays only, with one idea, even while several wait. This overrides the rule above.
+- **Sunday 3 January: deepen idea-0011 (town mystery trails), don't write a new one.** It's unrated, there's no sign he ever saw it, and its test is set for 9–10 January. Same ledger id, `mode: "build"`, a better title, and something he can picture: one real town, three sample clues checked against a source, what it costs, and what to do this week.
+- **More worked means:** the legal question closed with a primary source (selling a few PDFs: art. 305 LGSS, form 036), one real competitor's price opened, a sum he can check, and a clear stop rule.
+- **Ratings (none new since 15 Dec):** 0002, 0004, 0005, 0006 **like**; 0001, 0003 **no**; 0007–0012 unrated. He likes a cheap first step, paperwork AI can do, little capital.
+- **Don't build on 0002, 0004, 0005 or 0006 until the app is fixed.** An idea whose ledger id he has already rated arrives hidden, marked as read. That's why he never saw the builds; it says nothing about interest.
+- **The title and first sentence must sell it folded:** who pays, for what, how much.
+- **Next Sundays:** 0012 (who may claim for a small firm, how many years back), then 0010.
 - **Prices that carry the sums must be opened, not seen in a snippet.**
-- **Sunday 3 January: one idea.** Prefer 0002 if you can open real prices; 0004 waits for a PP–Vox text (investiture on 12–13 January); leave 0005 alone until he reacts.
-

@@ -97,16 +97,14 @@ push to main. Don't touch editions, ideas, threads or memory: those belong to th
 
 <!-- The editor rewrites this section every night with specific coaching. -->
 
-*From the 1 Jan edition (nº 15).*
+*From the 2 Jan edition (nº 16).*
 
-- **His signals are back: 23–31 December arrived together.** He read the 24th, 26th, 29th and 30th nearly whole. He likes almost everything, so a like says little; "less" and a tapped source say more.
-- **What he dislikes:** product warnings about things he may not own (a JYSK toy, BMW cars), and a pronunciation font. Warnings that could be about him (Endesa, bank data theft) he likes. Ask "could this be his?" first.
-- **Keep bringing:** politics, his stocks, Kaspi, Ukraine, Cuba, Finland, household bills, and AI with a number and a named user (McKinsey, doctors' notes, Oxford).
-- **The Sunday and Christmas editions went mostly unread.** For Sunday, one strong long piece beats several.
-- **The last statement leads.** Our top story said Iran was ready for war; by 01:16 Madrid time Trump had said "nothing imminent". Re-read the page behind the lead just before closing.
-- **If a rule depends on a decree, check whether a new one is pending.** Madrid announced a replacement for the decree behind tonight's idea.
-- **Best things on this desk:** reading his signals in full, opening the DAC8 directive itself, and the ranking of what to keep if space is short.
-- **To the threads, not to candidates:** trades news, long-dated news about one holding. Check the last 7 editions for repeats. When we write about Anthropic, say it makes the AI behind El Parte.
-- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), CnEVPost (`/feed/`), and `https://www.bing.com/news/search?q=<terms>&format=rss`.
-- **Saturday 2 January:** no ideas. BYD's December total (480,522 matches 2025), the truce ending at 22:01 on Friday, Iran before Sunday's meeting, the BOE of 1 and 2 January (GECCO 2027).
-
+- **Real reading times at last (1 Jan):** Cuba and the 1954 law 65 s, Iran 52, AI checking scientific papers 44, the investiture 38, markets and electricity 32, Ukraine 19, crypto tax 17. He read all eight and liked all eight, so go by time.
+- **Ideas: his answer was "one a week, more worked". It overrides the Mon/Wed/Fri/Sun schedule and the "don't run it while 5 wait" rule.** Run the ideas desk on Sundays only, for one idea. Brief: the notes in `agents/ideas.md`.
+- **Sunday 3 January:** 9–10 candidates, one of them long. He skipped the last Sunday edition, so make the long one matter: what the Iran attack means for his money, with a chart.
+- **Iran moves by the hour.** Between your close and mine: missiles at Saudi Arabia, Kuwait, Qatar and the Emirates, Trump's "50-50, maybe 70-30" on Khamenei, Jalili dead. For Sunday: Khamenei, any oil or gas site hit, Trump's 15:00 press conference, the five ministers' visit, the new Congress, Spain's reaction (I found none).
+- **Still to use:** the Quadrantids peak on Sunday night, so they fit Sunday (check Madrid's sky); Movistar's rise on the 13th, with a second source.
+- **Keep bringing:** politics, his stocks, Cuba, Ukraine, household bills, AI with a number and a named user. Warnings only if they could be his.
+- **Best things on this desk:** telling me to re-read the Iran pages before closing, and saying what yesterday's paper got wrong.
+- **Helpers opened about 78 pages against 40.** Give each one its limit in the brief and ask for the count back.
+- **Feeds that work:** Europa Press (`https://www.europapress.es/rss/rss.aspx?ch=00066`), Al Jazeera (`/xml/rss/all.xml`), BBC World (`https://feeds.bbci.co.uk/news/world/rss.xml`), the Guardian (`/world/rss`), CnEVPost (`/feed/`), `https://www.bing.com/news/search?q=<terms>&format=rss`. MSN articles open at `https://assets.msn.com/content/view/v2/Detail/<en-us|es-es>/<AA… id>`.

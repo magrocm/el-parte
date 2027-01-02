@@ -147,3 +147,11 @@ riesgos). No son recomendaciones de compra o venta.
 - **Novo:** desde hoy Medicare paga 274 $ al mes por Ozempic y Wegovy; el precio se conocía hace mucho ([Securities.io](https://www.securities.io/ozempic-medicare-price-2027/); lo abrió un ayudante).
 - **Strategy:** pausó las compras de bitcoin para recomprar 243 M$ de sus preferentes STRC ([24/7 Wall St](https://247wallst.com/investing/2026/12/31/michael-saylors-strategy-paused-its-bitcoin-buying-to-repurchase-preferred-stock-today-mstr-is-climbing-6-as-bitcoin-rebounds/); lo abrió un ayudante).
 - **SpaceX:** EE. UU. autoriza a un rival, Starcloud, hasta 88.000 satélites para centros de datos; prevé empezar en 2028 ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space); lo abrió el reportero).
+
+## 2 ene 2027 · editor
+
+- **Irán (OXY, YPF, IAG y, por contagio, todo lo demás):** EE. UU. e Israel bombardean desde la noche del viernes, con los mercados cerrados; Irán responde contra Israel y el Golfo ([BBC](https://www.bbc.co.uk/news/articles/ck9ddqxx042do)). Último precio del Brent de marzo antes del ataque: 90,26 $. A las 04:50 no encontramos ningún ataque a instalaciones de petróleo o gas. Las reservas que frenaron la subida en 2026 están muy gastadas ([Politico, vía MSN](https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB)).
+- **Cripto (Yahoo, 04:46):** bitcoin 47.299 $ (−3,8 % en 24 horas), con mínimo de unos 46.400 $; ether 1.544 $ (−2,9 %); polkadot 0,505 $ (−3,8 %).
+- **BYD:** 483.860 vehículos en diciembre y 4.605.774 en 2026, 3.338 más que en 2025; fuera de China, +76,5 % ([CnEVPost](https://cnevpost.com/2027/01/01/byd-sales-dec-2026/); lo abrió un ayudante). Falta el informe oficial.
+- **Novo:** Eli Lilly abre el año con un descuento de 100 $ en Zepbound para quien paga de su bolsillo (solo titular, [TipRanks](https://www.tipranks.com/news/eli-lilly-lly-opens-the-new-year-by-launching-an-obesity-drug-discount-war-with-novo-nordisk)).
+- **Calendario:** el lunes 4 abren las bolsas; el miércoles 6, inflación del euro; el viernes 8, empleo de EE. UU.

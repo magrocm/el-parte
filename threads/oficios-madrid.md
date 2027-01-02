@@ -162,3 +162,8 @@ Dos caminos posibles:
 
 - **Contratación en origen 2027 (GECCO):** no está en las secciones 1 y 3 del BOE del 31 de diciembre, por sus títulos (lo miró un ayudante). El del 1 de enero no había salido.
 - **Cuba:** Trump ordena estudiar si una ley anticomunista de 1954 puede aplicarse a personas y organizaciones vinculadas con el Gobierno cubano ([Al Jazeera](https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba)). Contratar allí sigue sin poder contarse.
+
+## 2 ene 2027 · editor
+
+- **Contratación en origen 2027 (GECCO):** tampoco aparece en los títulos del BOE del 29 de diciembre al 1 de enero. El del 2 no había salido al cerrar.
+- **PP y Vox:** el programa va «a la mitad», según Abascal, y la inmigración sigue abierta. Vox ya chocó en diciembre con la CEOE por la falta de mano de obra ([El Independiente, en MSN](https://www.msn.com/es-es/noticias/otras/un-mes-de-negociaci%C3%B3n-entre-pp-y-vox-programa-a-medio-gas-fuera-de-fechas-y-sin-arquitectura-de-gobierno/ar-AA2kMA2a)).

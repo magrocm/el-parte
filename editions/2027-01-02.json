@@ -1,0 +1,358 @@
+{
+ "date": "2027-01-02",
+ "number": 16,
+ "meta": {
+  "started_at": "2027-01-02T03:44:49Z",
+  "finished_at": "2027-01-02T03:48:23Z",
+  "desk_candidates": 13,
+  "published": 8
+ },
+ "essential": [
+  "EE. UU. e Israel vuelven a bombardear Irán, que responde contra Israel y el Golfo. Trump cree que el líder supremo puede haber muerto; nadie lo ha confirmado.",
+  "Bitcoin baja a unos 47.300 $. El petróleo y tus acciones no reaccionarán hasta la apertura del lunes, y esta vez quedan menos reservas para frenar una subida.",
+  "PP y Vox llevan un mes negociando: tienen los votos, pero el programa va «a la mitad» y no se sabe si gobernarán juntos."
+ ],
+ "editor_note": "Ayer abrimos con que Trump no veía «nada inminente» en Irán, y por la noche empezó el ataque. Me pediste una idea a la semana, más trabajada: así será, los domingos. Ayer la idea te salió escondida, como si ya la hubieras leído, por un fallo de la app; sigue en Ideas. Y si hoy pensabas ir a la sierra, hay aviso amarillo: viento de hasta 80 km/h hasta las 18:00 y mucha lluvia desde las 10:00.",
+ "pulse": [
+  {
+   "label": "Bitcoin",
+   "value": "47.299 $",
+   "change": "−3,8 % en 24 horas",
+   "asof": "sáb 2 ene, 04:46",
+   "source": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "label": "Ether",
+   "value": "1.544 $",
+   "change": "−2,9 % en 24 horas",
+   "asof": "sáb 2 ene, 04:46",
+   "source": "https://finance.yahoo.com/quote/ETH-USD/"
+  },
+  {
+   "label": "Polkadot",
+   "value": "0,505 $",
+   "change": "−3,8 % en 24 horas",
+   "asof": "sáb 2 ene, 04:46",
+   "source": "https://finance.yahoo.com/quote/DOT-USD/"
+  },
+  {
+   "label": "Brent (marzo)",
+   "value": "90,26 $",
+   "change": "+7,0 %",
+   "asof": "cierre jue 31 dic, antes del ataque",
+   "source": "https://finance.yahoo.com/quote/BZH27.NYM/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "mundo",
+   "title": "Irán",
+   "items": [
+    {
+     "id": "2027-01-02-mundo-1",
+     "title": "The US and Israel are bombing Iran again, and Iran is firing at Israel and the Gulf. Trump says the supreme leader may be dead",
+     "summary": "The strikes began late on Friday, a day after Trump said there was \"nothing imminent\". He puts the chance that Mojtaba Khamenei was killed at \"50-50, maybe 70-30\"; nobody has confirmed it. Iran has fired missiles at Israel, and Saudi Arabia says it shot down five. Kuwait, Qatar and the Emirates also report attacks or threats. Israel's prime minister says it \"may be a prolonged effort\".",
+     "why": "Yesterday's lead said an attack didn't look imminent, and that is now out of date. Almost everything you own can't react until Monday.",
+     "sources": [
+      {
+       "name": "BBC: what we know",
+       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+      },
+      {
+       "name": "CNN (live)",
+       "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+      },
+      {
+       "name": "The Guardian (live)",
+       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      }
+     ],
+     "tags": [
+      "Irán",
+      "geopolítica"
+     ],
+     "kind": "deep",
+     "lang": "en",
+     "body": "**What is known, as of about 04:50 in Madrid**\n\n- **The leaders.** Trump told The New York Times that the US hit a meeting of senior officials, with Khamenei and the head of the Revolutionary Guards believed to be there. Iranian state media report at least one death at the top: Saeed Jalili, a former nuclear negotiator.\n- **Casualties.** Iranian media report at least six people killed, children among them. In Israel, 40 people were treated for injuries on the way to shelters. These counts are early.\n- **Nuclear sites.** Iran says the Fordow plant was hit and that there is no radiation risk.\n- **The Gulf.** Explosions were heard in Dubai, and Emirates stopped check-in there. We found no report of an oil or gas site being hit.\n\n**Why now**\n\nTrump accuses Iran of plotting to kill US officials and, the BBC notes, gives no evidence. An Israeli officer says the aim is to damage Iran's nuclear, chemical and missile programmes, not to change the regime.\n\n**Who is against it**\n\nSaudi Arabia calls for an end to the escalation. In Washington, Democrats take over both houses of Congress on Sunday and promise a vote to end the war. Trump could veto it.\n\n**What to watch**\n\n- **Today at 15:00 Madrid time:** Trump's press conference.\n- **Energy sites.** Trump says that if Iran attacks any in the region, its own energy and economy will be \"obliterated\".\n- **Sunday:** five foreign ministers were due in Tehran. We found nothing saying whether they still are."
+    }
+   ]
+  },
+  {
+   "id": "mercados",
+   "title": "Tu dinero",
+   "items": [
+    {
+     "id": "2027-01-02-mercados-1",
+     "title": "Oil could jump more than last time: the reserves that kept prices down are largely used up",
+     "summary": "Oil hasn't traded since the strikes began. Brent had already closed the year above $90, and the first real price comes when trading reopens, around midnight on Sunday in Madrid. Analysts told Politico that the stocks that softened the blow last year are largely gone: the world has drained nearly 1 billion barrels since the war began, according to an Emirati minister in November.",
+     "why": "Dearer oil usually helps Occidental and YPF and hurts IAG, which buys jet fuel. It also reaches your petrol, inflation and mortgage rates.",
+     "sources": [
+      {
+       "name": "Politico, via MSN",
+       "url": "https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB"
+      },
+      {
+       "name": "FX Leaders: the week ahead",
+       "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+      }
+     ],
+     "tags": [
+      "petróleo",
+      "Irán"
+     ],
+     "kind": "analysis",
+     "lang": "en",
+     "tickers": [
+      "OXY",
+      "YPF",
+      "IAG"
+     ],
+     "body": "**What decides the price.** Analysts are watching one thing above all: whether Iran hits oil and gas sites in the Gulf, especially loading terminals and the pipelines that avoid the Strait of Hormuz.\n\n**The rest of your week**\n\n- **Monday 4:** stock markets reopen. BYD trades first, in Hong Kong.\n- **Wednesday 6, 11:00:** first estimate of December inflation in the euro zone. It was 3.7% in November, and it feeds into the Euribor ([FX Leaders](https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/)).\n- **Friday 8, 14:30:** US jobs for December. About 70,000 new ones are expected, after a loss of 6,000."
+    },
+    {
+     "id": "2027-01-02-mercados-2",
+     "title": "Bitcoin fell to about $46,400 overnight and is back at $47,300. Crypto is the only part of your portfolio trading this weekend",
+     "summary": "At 04:45 in Madrid it was down 3.8% in 24 hours, ether 2.9% (about $1,544) and Polkadot 3.8% ($0.50). The slide started soon after 22:00, about an hour before the first explosions were reported. By the early hours, about $265 million of bets on a rise made with borrowed money had been closed by force.",
+     "why": "You hold all three. Strategy, which tends to move with bitcoin, doesn't trade until Monday, and weekend prices can swing either way.",
+     "sources": [
+      {
+       "name": "BeInCrypto, via Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html"
+      },
+      {
+       "name": "Yahoo Finance: bitcoin",
+       "url": "https://finance.yahoo.com/quote/BTC-USD/"
+      }
+     ],
+     "tags": [
+      "cripto",
+      "bitcoin"
+     ],
+     "kind": "news",
+     "lang": "en",
+     "tickers": [
+      "BTC",
+      "ETH",
+      "MSTR"
+     ],
+     "chart": {
+      "type": "line",
+      "title": "Bitcoin esta noche, cada media hora (miles de $)",
+      "unit": "",
+      "data": [
+       [
+        "18:30",
+        49.2
+       ],
+       [
+        "22:00",
+        48.8
+       ],
+       [
+        "22:30",
+        47.9
+       ],
+       [
+        "00:30",
+        47.0
+       ],
+       [
+        "01:30",
+        46.6
+       ],
+       [
+        "03:30",
+        47.2
+       ],
+       [
+        "04:45",
+        47.3
+       ]
+      ],
+      "highlight": "01:30",
+      "source": {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/quote/BTC-USD/"
+      }
+     }
+    },
+    {
+     "id": "2027-01-02-mercados-4",
+     "title": "BYD cleared the bar: 483,860 vehicles in December, so 2026 ends just 3,338 ahead of 2025",
+     "summary": "December was up 15% on a year earlier. The year's total is 4,605,774, a rise of only 0.07%. Sales abroad grew 76.5% to 1.85 million, which makes up for a sharp fall in China. BYD's formal report, with the split between battery cars and hybrids, wasn't out when we last looked.",
+     "why": "This is the figure we were waiting for yesterday. The shares can first react in Hong Kong on Monday, when Iran may weigh more.",
+     "sources": [
+      {
+       "name": "CnEVPost",
+       "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+      },
+      {
+       "name": "Reuters, via WHBL",
+       "url": "https://whbl.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+      }
+     ],
+     "tags": [
+      "BYD",
+      "coches"
+     ],
+     "kind": "news",
+     "lang": "en",
+     "tickers": [
+      "BYDDF"
+     ],
+     "chart": {
+      "type": "bar",
+      "title": "BYD: vehículos vendidos al mes",
+      "unit": "",
+      "data": [
+       [
+        "dic 2025",
+        420398
+       ],
+       [
+        "nov 2026",
+        500170
+       ],
+       [
+        "dic 2026",
+        483860
+       ]
+      ],
+      "highlight": "dic 2026",
+      "source": {
+       "name": "CnEVPost",
+       "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "espana",
+   "title": "España",
+   "items": [
+    {
+     "id": "2027-01-02-espana-1",
+     "title": "Un mes de negociación entre PP y Vox: los votos están, pero el programa va «a la mitad» y no se sabe quién gobernará",
+     "summary": "Feijóo cuenta con 186 votos para la investidura del 12 y 13 de enero, incluido uno de UPN, según El Independiente. Lo demás sigue abierto. Abascal admite que el programa está «a la mitad» y que quedarse fuera del Gobierno «no es ningún drama». El PP quiere una coalición y llegar con Gobierno al Consejo Europeo del 21 y 22 de enero. El PSOE critica que nadie conozca el acuerdo.",
+     "why": "De la fórmula depende que las leyes de vivienda, impuestos e inmigración salgan de un pacto o se negocien una a una.",
+     "sources": [
+      {
+       "name": "El Independiente, en MSN",
+       "url": "https://www.msn.com/es-es/noticias/otras/un-mes-de-negociaci%C3%B3n-entre-pp-y-vox-programa-a-medio-gas-fuera-de-fechas-y-sin-arquitectura-de-gobierno/ar-AA2kMA2a"
+      },
+      {
+       "name": "Europa Press",
+       "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+      }
+     ],
+     "tags": [
+      "política",
+      "investidura"
+     ],
+     "kind": "news",
+     "lang": "es",
+     "body": "**Las tres fórmulas.** Abascal sigue dando un 33 % a cada una: entrar en el Gobierno, apoyarlo desde fuera con un pacto de legislatura o votar la investidura y negociar después ley a ley.\n\n**Lo que pide cada uno.** Abascal teme que acabe habiendo «dos gobiernos» y reclama un mecanismo para resolver los desacuerdos. Feijóo resta importancia a las diferencias, incluidas las de Cuba.\n\n**Lo ya pactado.** El reparto de las Mesas del Congreso y del Senado, y un observador de Vox en el traspaso de poderes."
+    }
+   ]
+  },
+  {
+   "id": "mundo-2",
+   "title": "Mundo",
+   "items": [
+    {
+     "id": "2027-01-02-mundo-3",
+     "title": "US spies saw no sign of an imminent attack from Cuba before Trump bombed it, AP reports",
+     "summary": "That comes from a letter about the intelligence sent to Congress on Friday. It also says Cuba depends heavily on China for drone parts, and possibly on Russia. Trump had said the targets were a direct threat to the US. The director of the bombed complex in Havana confirms that it made drones, but says they were only for defence.",
+     "why": "It undercuts the reason given for Monday's strike, just as Democrats, who can investigate it, take over Congress.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+      }
+     ],
+     "tags": [
+      "Cuba",
+      "EE. UU."
+     ],
+     "kind": "news",
+     "lang": "en"
+    },
+    {
+     "id": "2027-01-02-mundo-2",
+     "title": "Ukraine's truce ended with missile alerts within minutes, but they were soon lifted. The next pause is due from 5 to 7 January",
+     "summary": "The 48 hours ran out at 22:00 Madrid time on Friday. Kyiv and other areas went on alert, and we've seen no report of a strike landing. Ukraine says six civilians were killed and 15 people injured during the truce, twice the deaths it had counted a day earlier. The US military calls it a \"notable milestone\", because neither side launched a big long-range attack.",
+     "why": "After the Christmas truce, missiles hit Kyiv within about an hour. This time, at least at first, they didn't. Yesterday we said the next one started on the 6th; Al Jazeera says the 5th.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+      },
+      {
+       "name": "Reuters, via MSN",
+       "url": "https://www.msn.com/en-gb/news/world/authorities-issue-then-lift-missile-alerts-in-kyiv-after-new-year-ceasefire-expires/ar-AA2kM7gb"
+      }
+     ],
+     "tags": [
+      "Ucrania"
+     ],
+     "kind": "news",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "title": "IA",
+   "items": [
+    {
+     "id": "2027-01-02-ia-1",
+     "title": "China drafts a law that lets it shut down dangerous AI, and the next US House speaker wants to pause the most advanced models",
+     "summary": "China's draft, published on New Year's Eve, has 81 articles and covers AI that escapes human control. Officials could cut systems off after a serious incident, but companies would assess their own safety. In the US, Hakeem Jeffries, due to become speaker on Sunday, told the Financial Times that companies should \"pause\" their most advanced models. He can't order it: it would take a law, and Trump could veto it.",
+     "why": "Trump's argument against limits is that China has none. If that weakens, rules could reach Alphabet, Microsoft, Amazon and SpaceX sooner. They would also reach Anthropic, which makes the AI behind El Parte.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+      }
+     ],
+     "tags": [
+      "IA",
+      "regulación"
+     ],
+     "kind": "news",
+     "lang": "en",
+     "tickers": [
+      "GOOGL",
+      "MSFT",
+      "AMZN"
+     ]
+    }
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "cartera",
+   "title": "Tu cartera: qué vigilar",
+   "update": "Qué puede mover cada posición el lunes tras el ataque a Irán, y las ventas de BYD en diciembre."
+  }
+ ],
+ "ask": {
+  "id": "2027-01-02-q1",
+  "q": "Cuando deslizas una noticia a la derecha, ¿qué quieres decirme?",
+  "options": [
+   "Me gusta",
+   "Ya está, siguiente",
+   "Un poco de las dos"
+  ]
+ }
+}

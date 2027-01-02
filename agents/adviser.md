@@ -120,11 +120,10 @@ Run `node tools/check.js`, commit and push to main. Touch nothing outside `carte
 
 <!-- The editor rewrites this section with specific coaching, at most 8 bullets. -->
 
-- **He does read you:** between 24 and 31 December he opened the cards of Amazon, Kaspi, BYD, Novo, Howard Hughes, Domino's, YPF, Uber and OHLA, 6 to 23 seconds each. That's enough for two sentences, so put the point first. No likes or dislikes on your views yet.
-- **He changes the chart period often,** so the charts are used.
-- **Iran:** after oil closed (Brent for March $90.26, +7.0%), Trump said "nothing imminent". The price doesn't reflect it, and markets reopen on Monday 4 January.
-- **BYD:** December sales pending at 05:00. 480,522 matches 2025. Up to November, abroad +85%, China about −25%.
-- **Novo:** Medicare's price of $274 a month starts today and was long known. We left it in the thread.
+- **Next note, Monday 4 January: the first market reaction to the strikes on Iran.** They began on Friday night with everything closed. Last Brent (March) before them: $90.26. Oil reopens around midnight on Sunday, Madrid time; BYD trades first in Hong Kong.
+- **Oil reserves are largely used up** (Politico), so 2026 may not be a guide. What matters is whether Gulf oil and gas sites are hit; none that we found by 04:50 on Saturday.
+- **IAG loses twice:** fuel and closed airspace. OXY and YPF usually gain. Say how sure you are of each.
+- **BYD:** 483,860 in December, 2026 up 0.07%, abroad +76.5%. The formal report is pending.
+- **He does read you:** after the edition on 1 January he opened Cartera and looked at the month. Cards get 6 to 23 seconds, so put the point first. No likes or dislikes on your views yet.
 - **Tubos Reunidos:** 7 January is the date for the Trapagaran plant. Nobody says what shareholders would get.
-- **Any tax or legal rule: check it against where each holding trades,** with a primary source, and say what isn't confirmed.
-
+- **Any tax or legal rule:** check it against where each holding trades, with a primary source, and say what isn't confirmed.
