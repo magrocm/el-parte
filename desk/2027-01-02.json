@@ -1,0 +1,396 @@
+{
+ "date": "2027-01-02",
+ "meta": {
+  "started_at": "2027-01-02T01:21:18Z",
+  "finished_at": "2027-01-02T01:26:10Z",
+  "subagents": 4,
+  "beats": [
+   {
+    "name": "Política y España",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mercados y cartera",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "Mundo",
+    "model": "sonnet",
+    "candidates": 4
+   },
+   {
+    "name": "IA y negocios",
+    "model": "sonnet",
+    "candidates": 4
+   }
+  ],
+  "sources": 40,
+  "notes": "Sábado: cuatro ayudantes Sonnet, sin mesa de ideas. Trajeron 16 noticias; dejo 13, tres de ellas añadidas o rehechas por mí. Páginas y consultas según ellos: España 10, Mercados unas 28, Mundo 12, IA unas 28: 78 en total, muy por encima del límite de 10 por ayudante (cuentan también canales de noticias, búsquedas y precios). Yo abrí unas 16 páginas, más de las 10 previstas, sobre todo por los ataques a Irán. «sources» es aproximado: páginas distintas que dieron texto."
+ },
+ "notes_for_editor": "- **Lo de Irán cambia la portada de ayer.** Dijimos «nada inminente» y esta medianoche han empezado los ataques. Convendría decirlo claro arriba. **Antes de cerrar, relee el directo de The Guardian y Al Jazeera:** Jamenei, víctimas, ataques a instalaciones de energía del Golfo, la visita del domingo a Teherán y la reacción de España (no la busqué a fondo; no encontré ninguna). Mi última lectura fue hacia las 02:25.\n- **Si solo caben 8:** mundo-1, mercados-1 con mercados-2, espana-1, mundo-3, mundo-2, ia-1, mercados-4 y espana-3. mercados-3 puede ser una línea. Es sábado y la noticia es grande: mejor pocas piezas.\n- **Señales del 1 de enero (issue #1):** leyó la edición 15 entera, entre las 15:33 y las 15:51, y llegó al final. «Me gusta» a las 8 noticias y a las 3 del radar de la mañana. Lo que más tiempo tuvo abierto: Cuba y la ley de 1954 (65 s), Irán (52 s), la IA y los artículos científicos (44 s) y la investidura (38 s). **Contestó a la pregunta:** «Una a la semana, más trabajada». **De la idea del día no hay ni vista ni valoración**, aunque iba en medio. Después abrió Cartera.\n- **Para el ideas desk de mañana:** su respuesta pide una idea a la semana y más trabajada. Tú decides si eso cambia el domingo.\n- **Buzón:** nada nuevo.\n- **Abiertas por mí:** The Guardian (directo de Irán, China, Congo, cuadrántidas), Al Jazeera (Irán, Ucrania, Cuba), Politico y El Independiente en MSN, BeInCrypto en Yahoo, El Debate, El Distrito, FX Leaders, JorgAI, The Next Web (principio), las cotizaciones de Yahoo y los sumarios del BOE.\n- **Abiertas solo por un ayudante:** Libertad Digital y CnEVPost (BYD). **Solo titular o extracto:** Europa Press (ronda de Feijóo). Reuters vía WHBL viene del radar; nadie la abrió esta noche.\n- **mundo-1:** lo de Jamenei es de Axios y Reuters con fuentes anónimas, y The Guardian no lo ha verificado. Los heridos y el niño muerto, solo de Fars. Que Trump podría vetar la ley es contexto mío.\n- **mercados-1:** el efecto en OXY, YPF e IAG es razonamiento nuestro, no de la fuente. El titular de Politico dice que el petróleo ya sube, pero su texto aclara que el mercado estaba cerrado. El dato de 1.000 millones de barriles es del 2 de noviembre.\n- **mercados-2:** los porcentajes de 24 horas son aproximados, con velas de Yahoo. Hay un hueco en la serie entre las 21:30 y la 01:00, así que el mínimo puede haber sido otro. Actualiza el precio al cerrar.\n- **mercados-3:** la fecha y la hora de la inflación del euro salen solo de FX Leaders; no abrí Eurostat. El empleo lo confirman las dos fuentes.\n- **mercados-4:** ya lo contó el radar de ayer por la tarde; aquí va por si no lo vio. Las cifras las dio un directivo en Weibo. La caída en China sale de restar.\n- **espana-1:** la cifra de 186 es de El Independiente; nosotros dimos 184 de PP y Vox. Lo del 33 % ya salió el 30: lo nuevo es «a la mitad» y el plazo del 21 de enero.\n- **espana-2:** una sola fuente. No comprobé las condiciones de cada operador ni si se puede cancelar sin penalización.\n- **mundo-2:** ayer dijimos que la próxima tregua empezaba el 6; Al Jazeera dice del 5 al 7. Ayer dimos 3 muertos y 11 heridos.\n- **mundo-3:** lo de la falta de amenaza inminente es de AP, citada por Al Jazeera; no he leído la carta.\n- **ia-1:** la entrevista del FT es de pago; leí el resumen de The Next Web. Nombra a Anthropic y lo dice.\n- **cultura-1:** los consejos son para el Reino Unido; no busqué la hora del máximo ni de la luna en Madrid.\n- **BOE:** la orden de contratación en origen para 2027 (GECCO) no aparece en los títulos del 29 al 31 de diciembre ni del 1 de enero. El del 2 aún no había salido.\n- **Fuera de la mesa:** Relay, un puente entre redes cripto, parado tras un posible robo de 10,9 M$ (solo importa si usa MetaMask o Phantom; [crypto.news](https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/)); el fallo de la aplicación de OpenAI que enviaba código (para programadores); el tope del 2 % a las subidas de alquiler (es de octubre y solo lo vimos en extractos); la cláusula de IPC en la luz del mercado libre (ya salió el 29). No encontramos nada sólido de empresas españolas ni un uso nuevo de IA con cifra y nombre.",
+ "candidates": [
+  {
+   "section": "mundo",
+   "importance": 5,
+   "published": "2027-01-02",
+   "id": "2027-01-02-mundo-1",
+   "title": "The US and Israel are bombing Iran again, a day after Trump said \"nothing imminent\". Iran has fired missiles at Israel",
+   "summary": "The strikes began around midnight, Madrid time. Explosions were reported in at least 11 Iranian cities, including Tehran and Mashhad. Israel's prime minister, Gadi Eisenkot, says it \"may be a prolonged effort\". Trump says that if Iran attacks energy sites in the region, its own energy and economy will be \"obliterated\". Iran says its \"crushing and decisive response\" has begun.",
+   "why": "Yesterday's lead told you Trump saw nothing imminent. That is out of date, and markets can't react until Monday.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    },
+    {
+     "name": "The Guardian (live)",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    }
+   ],
+   "tags": [
+    "Irán",
+    "geopolítica"
+   ],
+   "kind": "deep",
+   "lang": "en",
+   "body": "**What is known, as of about 02:20 in Madrid**\n\n- **The target.** Axios and Reuters, citing unnamed sources, say Israel tried to kill the supreme leader, Mojtaba Khamenei, in Mashhad. Nobody has said what state he is in. His father was killed in the first strikes, in February 2026.\n- **Casualties.** An Iranian news agency, Fars, reports a two-year-old killed and four children in critical condition. There is no overall count yet.\n- **Israel.** Sirens sounded from 1:00 local time (midnight in Madrid). Footage shows missiles being intercepted.\n- **Flights.** Iran, Israel, Syria and Iraq closed their airspace. Iran's closure runs until at least 05:30 Madrid time.\n\n**Why now**\n\nTrump accuses Iran of plotting to assassinate him and other US leaders and of developing chemical weapons. The reports we read give no evidence for either. Eisenkot says Washington decided that diplomacy had \"run its course\".\n\n**Who is against it**\n\nSaudi Arabia calls for an end to the escalation, and a source told Reuters that its crown prince tried to talk Trump out of it. In Washington, Democrats take control of both houses of Congress on Sunday and promise a binding law to end the war early next week. Trump could veto it.\n\n**What to watch**\n\n- Whether Iran hits oil and gas sites in the Gulf. That is the line Trump drew.\n- News of Khamenei.\n- Sunday's planned visit to Tehran by five foreign ministers. We found nothing saying whether it still stands."
+  },
+  {
+   "section": "mercados",
+   "importance": 5,
+   "published": "2027-01-02",
+   "id": "2027-01-02-mercados-1",
+   "title": "Why this round could push oil higher than the last: the reserves that kept prices down are mostly used up",
+   "summary": "Oil markets were shut when the strikes began, so the first real price comes when trading resumes after the weekend. Brent had already closed 2026 above $90. Analysts told Politico that governments and companies have drained the stocks that softened the blow last year: nearly 1 billion barrels since the war began, according to the UAE's industry minister in November. The big question is whether Iran hits oil and gas sites in the Gulf.",
+   "why": "Dearer oil usually helps Occidental and YPF and hurts IAG, which buys jet fuel. It also feeds into your petrol, and into inflation and mortgage rates.",
+   "sources": [
+    {
+     "name": "Politico, via MSN",
+     "url": "https://www.msn.com/en-us/news/other/trump-escalates-iran-attacks-sending-oil-prices-higher/ar-AA2kN0mB"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    }
+   ],
+   "tags": [
+    "petróleo",
+    "Irán"
+   ],
+   "kind": "analysis",
+   "lang": "en",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ]
+  },
+  {
+   "section": "mercados",
+   "importance": 4,
+   "published": "2027-01-02",
+   "id": "2027-01-02-mercados-2",
+   "title": "Bitcoin fell below $47,000 after the strikes on Iran. Crypto is the only part of your portfolio trading this weekend",
+   "summary": "It traded at about $46,900 at 02:23 in Madrid, down roughly 4.5% in 24 hours, and touched about $46,600 around 01:00. Ether was near $1,540 (−3%) and Polkadot near $0.50 (−3%). Traders who had bet on a rise with borrowed money had about $265 million of positions closed by force since midnight in New York.",
+   "why": "You hold all three, and Strategy, which moves with bitcoin, doesn't trade again until Monday. A weekend price with few traders can swing either way.",
+   "sources": [
+    {
+     "name": "BeInCrypto, via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/us-israel-strikes-iran-wipe-233623931.html"
+    },
+    {
+     "name": "Yahoo Finance: bitcoin",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   ],
+   "tags": [
+    "cripto",
+    "bitcoin"
+   ],
+   "kind": "news",
+   "lang": "en",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "MSTR"
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Bitcoin, hora de Madrid (miles de $)",
+    "unit": "",
+    "data": [
+     [
+      "vie 18:00",
+      49.2
+     ],
+     [
+      "vie 21:30",
+      48.8
+     ],
+     [
+      "sáb 01:00",
+      46.6
+     ],
+     [
+      "sáb 02:23",
+      46.9
+     ]
+    ],
+    "highlight": "sáb 01:00",
+    "source": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    }
+   }
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-02-mercados-3",
+   "title": "Your week in the markets: the first reaction to Iran on Monday, euro zone inflation on Wednesday, US jobs on Friday",
+   "summary": "Stock markets reopen on Monday the 4th. On Wednesday at 11:00 comes the first estimate of December inflation in the euro zone, which was 3.7% in November. On Friday at 14:30 the US publishes December jobs: about 70,000 new ones are expected, after a loss of 6,000 in November. It is the last jobs report before the Fed decides on rates on 27 January.",
+   "why": "Euro zone inflation feeds into the Euribor, and US jobs into your American shares. This week, though, Iran could drown out both.",
+   "sources": [
+    {
+     "name": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+    },
+    {
+     "name": "JorgAI: calendar",
+     "url": "https://jorgai.com/blog/stock-market-week-january-4-2027"
+    }
+   ],
+   "tags": [
+    "calendario",
+    "tipos"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mercados",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-02-mercados-4",
+   "title": "BYD cleared the bar: 483,860 vehicles in December, and 2026 ends just 3,338 ahead of 2025",
+   "summary": "December was 15% up on a year earlier. The year's total is 4,605,774, a rise of 0.07%. Sales abroad grew 76.5% to 1.85 million, which means sales in China fell sharply. The official filing, with the split between battery cars and hybrids, hasn't appeared yet.",
+   "why": "You own BYD and were waiting for this number. Its shares can first react in Hong Kong on Monday, on a day when Iran may matter more.",
+   "sources": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    },
+    {
+     "name": "Reuters, via WHBL",
+     "url": "https://whbl.com/2027/01/01/byd-sells-4-6-million-vehicles-in-2026-as-growth-stays-flat/"
+    }
+   ],
+   "tags": [
+    "BYD",
+    "coches"
+   ],
+   "kind": "news",
+   "lang": "en",
+   "tickers": [
+    "BYDDF"
+   ]
+  },
+  {
+   "section": "espana",
+   "importance": 4,
+   "published": "2027-01-02",
+   "id": "2027-01-02-espana-1",
+   "title": "Un mes de negociación entre PP y Vox: los votos están, pero el programa va «a la mitad» y no se sabe quién gobernará",
+   "summary": "Feijóo cuenta con 186 votos para la investidura del 12 y 13 de enero, incluido el de UPN, según El Independiente. Falta lo demás: Abascal admitió el martes que el programa está «a la mitad» y da un 33 % a cada opción: entrar en el Gobierno, apoyarlo desde fuera con un pacto o negociar ley a ley. El PP quiere coalición y llegar con Gobierno formado al Consejo Europeo del 21 y 22 de enero. El PSOE critica que nadie conozca el acuerdo.",
+   "why": "De la fórmula depende que las leyes de vivienda, impuestos e inmigración salgan de un pacto o se negocien una a una.",
+   "sources": [
+    {
+     "name": "El Independiente, en MSN",
+     "url": "https://www.msn.com/es-es/noticias/otras/un-mes-de-negociaci%C3%B3n-entre-pp-y-vox-programa-a-medio-gas-fuera-de-fechas-y-sin-arquitectura-de-gobierno/ar-AA2kMA2a"
+    },
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html"
+    }
+   ],
+   "tags": [
+    "política",
+    "investidura"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-02-espana-2",
+   "title": "El móvil y la fibra suben en enero: Movistar un 3,2 % desde el día 13, Orange un 3 % y Vodafone 1,77 € al mes",
+   "summary": "Son subidas medias; la de Movistar ronda los 3,9 €, según El Debate, y cambia con cada tarifa. Digi se queda al margen. El mismo repaso recuerda que siguen los descuentos del transporte, con un 40 % en total en los abonos de Madrid, y el abono mensual de Renfe de 20 €. Las autopistas de peaje del Estado suben entre un 4,45 % y un 4,65 %.",
+   "why": "Si tienes Movistar, te quedan once días para comparar antes de que suba.",
+   "sources": [
+    {
+     "name": "El Debate",
+     "url": "https://www.eldebate.com/economia/20270101/pensiones-gas-vivienda-telefonia-todo-sube-baja-2027_495689.html"
+    }
+   ],
+   "tags": [
+    "facturas",
+    "telefonía"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "espana",
+   "importance": 3,
+   "published": "2027-01-01",
+   "id": "2027-01-02-espana-3",
+   "title": "Hoy, mal día para la sierra: viento de hasta 80 km/h, 40 litros de lluvia y avisos en 15 comunidades",
+   "summary": "La Aemet tiene a la sierra de Madrid en aviso amarillo por viento de 3:00 a 18:00 y por lluvia de 10:00 a medianoche; en las cumbres puede pasar de 100 km/h. Es la borrasca Eric, que trae olas de hasta 7 metros en la costa. El domingo puede nevar más abajo, con unos 5 cm en las zonas avisadas de la sierra entre las 6:00 y las 20:00.",
+   "why": "Si pensabas salir a la sierra o volver por carretera este fin de semana, mira el aviso antes: los horarios pueden cambiar.",
+   "sources": [
+    {
+     "name": "El Distrito (datos de Aemet)",
+     "url": "https://eldistrito.es/aviso-amarillo-sierra-madrid-2-enero-2027/"
+    },
+    {
+     "name": "Libertad Digital",
+     "url": "https://www.libertaddigital.com/servicios/eltiempo/2027-01-01/la-borrasca-eric-pone-en-alerta-a-quince-comunidades-autonomas-por-viento-oleaje-y-nieve-7511725/"
+    }
+   ],
+   "tags": [
+    "tiempo"
+   ],
+   "kind": "news",
+   "lang": "es"
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2027-01-01",
+   "id": "2027-01-02-mundo-2",
+   "title": "Missile alerts sounded across Ukraine within minutes of the truce ending. The next one is due from 5 to 7 January",
+   "summary": "The 48-hour truce ran out at 22:01 Madrid time on Friday, and Kyiv and the north and centre of the country went on alert. We haven't seen reports of a strike landing. Ukraine says six civilians were killed and 15 people injured during the truce, twice the deaths it had counted a day earlier. The US military still calls it a \"notable milestone\", because neither side launched a big long-range attack.",
+   "why": "After the Christmas truce, Russian missiles hit Kyiv almost at once, so this weekend shows whether the pauses are leading anywhere.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    }
+   ],
+   "tags": [
+    "Ucrania"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mundo",
+   "importance": 4,
+   "published": "2027-01-01",
+   "id": "2027-01-02-mundo-3",
+   "title": "US spy agencies saw no imminent threat from Cuba before Trump bombed it, AP reports",
+   "summary": "That comes from a letter about the intelligence sent to Congress on Friday. It also says Cuba depends heavily on China for drone parts, and possibly on Russia. Trump had said the targets were a direct threat to the US. The director of the bombed complex in Havana confirms that it made drones, but says they were only for defence.",
+   "why": "It undercuts the reason given for Monday's strike, just as Democrats, who can investigate it, take over Congress.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+    }
+   ],
+   "tags": [
+    "Cuba",
+    "EE. UU."
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "mundo",
+   "importance": 2,
+   "published": "2027-01-01",
+   "id": "2027-01-02-mundo-4",
+   "title": "A month's truce in eastern Congo, so that doctors can reach the Ebola outbreak",
+   "summary": "The government and a rebel alliance that includes the M23 stopped fighting late on Thursday in North and South Kivu. The country has 14,324 confirmed cases and more than 7,000 deaths since May, and almost a third of the cases are in North Kivu. The US, Qatar, Switzerland and Togo helped broker the deal. An earlier peace agreement, from late 2025, was barely carried out.",
+   "why": "It is the first hopeful turn in the outbreak we told you about on Monday.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    }
+   ],
+   "tags": [
+    "Congo",
+    "salud"
+   ],
+   "kind": "news",
+   "lang": "en"
+  },
+  {
+   "section": "ia",
+   "importance": 4,
+   "published": "2027-01-01",
+   "id": "2027-01-02-ia-1",
+   "title": "China drafts a law that lets it shut down dangerous AI, and the next US House speaker wants to pause the most advanced models",
+   "summary": "China's draft, published on New Year's Eve, has 81 articles and covers AI that escapes human control. Officials could cut systems off after a serious incident, but companies would assess their own safety. In the US, Hakeem Jeffries, due to become speaker on Sunday, told the Financial Times that companies should \"pause\" their most advanced models. He can't order it: it would take a law, and Trump could veto it.",
+   "why": "Trump's argument against limits is that China has none. If that weakens, rules could reach Alphabet, Microsoft, Amazon and SpaceX sooner. They would also reach Anthropic, which makes the AI behind El Parte.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+    }
+   ],
+   "tags": [
+    "IA",
+    "regulación"
+   ],
+   "kind": "news",
+   "lang": "en",
+   "tickers": [
+    "GOOGL",
+    "MSFT",
+    "AMZN"
+   ]
+  },
+  {
+   "section": "cultura",
+   "importance": 2,
+   "published": "2027-01-01",
+   "id": "2027-01-02-cultura-1",
+   "title": "Sunday night brings one of the year's best meteor showers, and hardly anyone watches it",
+   "summary": "The Quadrantids can reach 120 meteors an hour, but the peak lasts only a few hours, from Sunday night into early Monday. In practice, expect one every few minutes from a dark place. Let your eyes adjust for about 20 minutes and look east or west. The moon won't get in the way until shortly before dawn.",
+   "why": "It's free and needs no equipment, only a clear sky. Check the forecast first, because snow is possible in the sierra on Sunday.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
+    }
+   ],
+   "tags": [
+    "ciencia",
+    "planes"
+   ],
+   "kind": "news",
+   "lang": "en"
+  }
+ ],
+ "thread_research": [
+  {
+   "thread": "oficios-madrid",
+   "findings": "- **Contratación en origen 2027 (GECCO):** no aparece en los títulos del BOE del 29, 30 y 31 de diciembre ni del 1 de enero. El del 2 aún no estaba publicado. La de 2026 salió el 30 de diciembre de 2025, según un ayudante."
+  },
+  {
+   "thread": "cartera",
+   "findings": "- **Irán:** ataques de EE. UU. e Israel desde la medianoche del 2 de enero. Las bolsas y el petróleo no reaccionan hasta después del fin de semana.\n- **BYD:** 483.860 en diciembre y 4.605.774 en 2026 ([CnEVPost](https://cnevpost.com/2027/01/01/byd-sales-dec-2026/)). Falta el informe oficial.\n- **Novo:** el precio de 274 $ en Medicare ya está en vigor; Eli Lilly abre el año con un descuento de 100 $ en Zepbound para quien paga de su bolsillo (solo titular, [TipRanks](https://www.tipranks.com/news/eli-lilly-lly-opens-the-new-year-by-launching-an-obesity-drug-discount-war-with-novo-nordisk))."
+  }
+ ],
+ "topic_ideas": []
+}
