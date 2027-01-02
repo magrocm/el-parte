@@ -443,6 +443,10 @@
     {
      "at": "2027-01-01T17:44:22Z",
      "t": "UKMTO informa de un proyectil contra un petrolero cerca de Sohar, sin heridos ni autor conocido. Irán dice que otros dos petroleros han chocado con minas; solo lo cuentan fuentes iraníes."
+    },
+    {
+     "at": "2027-01-02T05:58:43Z",
+     "t": "Irán prohíbe a los petroleros atracar en las terminales del Golfo desde las 14:30 del 2 de enero; lo sigo aparte. Por Ormuz pasaban 10,9 millones de barriles al día a finales de diciembre, casi dos tercios de lo normal (Kpler)."
     }
    ],
    "verdict": null
@@ -983,9 +987,13 @@
     {
      "at": "2027-01-01T17:44:22Z",
      "t": "Irán anuncia que cinco ministros de la región irán a Teherán. Sigue sin saberse la causa de las explosiones de anoche; no he visto ningún ataque confirmado."
+    },
+    {
+     "at": "2027-01-02T05:58:43Z",
+     "t": "EE. UU. e Israel bombardean Irán desde la noche del 1 de enero. Cuajó: de «lo estudia» a guerra abierta en dos días. Sigo aparte el veto a los petroleros y el destino de Jamenei."
     }
    ],
-   "verdict": null
+   "verdict": "cuajó"
   },
   {
    "id": "bono-eeuu-salto",
@@ -1065,6 +1073,45 @@
     {
      "at": "2027-01-01T05:58:46Z",
      "t": "Beta con acceso limitado; índice independiente de 60, frente a 35 de Grok 4.7. Cuaja si se abre a todos o si terceros confirman sus pruebas de ingeniería; se apaga si sigue cerrado. Cierre del seguimiento: 15 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "iran-veto-petroleros",
+   "title": "Irán prohíbe atracar a los petroleros en el Golfo",
+   "stage": "subiendo",
+   "first_seen": "2027-01-02T05:58:43Z",
+   "log": [
+    {
+     "at": "2027-01-02T05:58:43Z",
+     "t": "Desde las 14:30 del 2 de enero, con amenaza de atacar las terminales. Brent en Hyperliquid, 97 $. Cuaja si atacan una terminal o caen las cargas; se apaga si los barcos siguen cargando sin incidentes. Cierre del seguimiento: 16 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "iran-jamenei",
+   "title": "Irán: ¿ha muerto Mojtaba Jamenei?",
+   "stage": "masivo",
+   "first_seen": "2027-01-02T05:58:43Z",
+   "log": [
+    {
+     "at": "2027-01-02T05:58:43Z",
+     "t": "Israel cree que sí, según Axios; Irán no lo confirma. Polymarket: 73 % a un cambio de líder antes del 31 ene. Cuaja si se confirma; se apaga si aparece con vida. Cierre del seguimiento: 16 ene."
+    }
+   ],
+   "verdict": null
+  },
+  {
+   "id": "iphone-d0wnp0ur",
+   "title": "iPhone: ataque por web a iOS 27 sin actualizar",
+   "stage": "subiendo",
+   "first_seen": "2027-01-02T05:58:43Z",
+   "log": [
+    {
+     "at": "2027-01-02T05:58:43Z",
+     "t": "Afecta de iOS 27.0 a 27.2.1; aún falla a menudo y se ha visto en pocas webs. Cuaja si hay robos confirmados o llega a webs grandes; se apaga si no hay nada nuevo. Cierre del seguimiento: 16 ene."
     }
    ],
    "verdict": null

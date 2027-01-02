@@ -1,0 +1,158 @@
+{
+ "id": "2027-01-02-1am",
+ "at": "2027-01-02T05:58:43Z",
+ "summary": "Irán prohíbe a los petroleros atracar en las terminales del Golfo desde las 14:30 de hoy y amenaza con atacar las que no obedezcan; en un mercado que abre el fin de semana, el Brent ya ronda los 97 $. Israel cree que mató al líder supremo, sin confirmar. Y si tienes iPhone, comprueba que está en iOS 27.3.1.",
+ "meta": {
+  "started_at": "2027-01-02T05:52:50Z",
+  "finished_at": "2027-01-02T05:58:43Z",
+  "sources": 150,
+  "notes": "Tres señales; ninguna pide un aviso urgente por sus valores, porque no cotizan hasta el lunes. Fuentes: cuenta aproximada de páginas, consultas y búsquedas de los tres ayudantes y mías; muchas son solo titulares. Funcionaron: Google News, Iran International, BNO, BBC, The Guardian, Hyperliquid, CoinGecko, Polymarket, Stocktwits, ApeWisdom, getdaytrends, trends24, Menéame, Google Trends, Hacker News, iVerify y Apple. Fallaron: el BOE del 2 de enero (404, aún sin publicar hacia las 7:00), Times of Israel, BleepingComputer, Gulf News y Arabian Business (bloqueados), los artículos de Europa Press (solo titulares), los listados de INCIBE y GitHub trending. Axios y Reuters no se han abierto: se han leído a través del buscador y de otros medios. No se miraron Kalshi ni AESAN. De X solo se han visto listas de tendencias, no mensajes. Para el editor y el asesor: (1) Cripto a las 6:56: bitcoin, 46.957 $ (−4,4 % en 24 horas); ether, 1.527 $ (−4,1 %); polkadot, 0,496 $ (−5,6 %). Algo por debajo de la edición. (2) Hyperliquid a esa hora, frente a 24 horas antes: WTI, 87,9 $ (+9,0 %); S&P 500, −1,1 %; Nasdaq 100, −1,6 %; Strategy, −5,4 % (60,5 $). Son contratos de fin de semana, no precios oficiales. (3) SpaceX: contrato del Pentágono sin concurso de hasta 2.840 M$ (Fortune y Military.com, solo titulares; conviene comprobarlo). (4) Occidental: Barron's la cita como posible objetivo de compra; es una opinión, no una oferta. (5) No he encontrado postura del Gobierno español sobre este ataque ni uso confirmado de Rota o Morón. (6) The National habla en un titular de un muerto y dos heridos por un proyectil en el puerto saudí de Yazán; sin fecha ni más detalle comprobados. (7) Polymarket: un análisis de una sola persona cuenta 174 cuentas nuevas que apostaron por el ataque antes de que ocurriera; el propio autor dice que 126 copiaban a una cartera que se hizo viral. No prueba información privilegiada. (8) A2A, energética italiana: robo de datos de clientes el 24 de diciembre; dice que los atacantes usaron IA, sin explicar cómo (Reuters). (9) Relay, robo de 10,9 M$: figura ya en el registro de DefiLlama. (10) Borrasca Éric en Francia: 550.000 hogares sin luz y alerta roja en Las Landas y Gironda (titulares). (11) OpenAI y la hipótesis de Riemann: sin comprobaciones nuevas."
+ },
+ "signals": [
+  {
+   "id": "2027-01-02-radar-1am-1",
+   "kind": "news",
+   "lang": "en",
+   "title": "Iran bans oil tankers from docking at Gulf terminals from 14:30 today, and says it will strike any terminal that disobeys",
+   "summary": "The Revolutionary Guards announced it on state media around 06:00 Madrid time. It covers oil terminals in the Persian Gulf and the Gulf of Oman, with no list, exceptions or end date. This morning's edition had no oil site hit, and we still haven't found one. What's new is the deadline.",
+   "why": "The Gulf of Oman includes Fujairah, the port the Emirates use to avoid the Strait of Hormuz. Dearer oil usually helps Occidental and YPF and hurts IAG.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 3,
+   "metrics": "Brent en Hyperliquid, una plataforma cripto que abre el fin de semana: 97 $ a las 6:56, frente a unos 90 $ el viernes por la tarde.",
+   "risk": "Está confirmado el anuncio, no que vayan a cumplirlo. Y ese precio de fin de semana mueve poco dinero: el de verdad llega hacia la medianoche del domingo.",
+   "tickers": [
+    "OXY",
+    "YPF",
+    "IAG"
+   ],
+   "body": "**Why it could matter more than the strikes themselves.** About 10.9 million barrels a day were passing through Hormuz in late December, nearly two thirds of the pre-war level, according to Kpler. Saudi Arabia and the Emirates send part of the rest by pipeline to Yanbu, on the Red Sea, and Fujairah. The ban reaches Fujairah but not Yanbu.\n\n**What could follow.** Trump has warned that if Iran attacks energy sites in the region, he will destroy Iran's own. So one hit on a terminal could start a chain.\n\n**What an analyst expects.** Umud Shokri, of George Mason University, told The National that Brent could approach $95 in the coming days. Staying above $100 would depend on how far Iran goes.\n\n**What I'll watch**\n\n- **14:30:** whether tankers keep loading after the deadline.\n- **15:00:** Trump's press conference.\n- **Around midnight on Sunday:** the first real oil price.",
+   "chart": {
+    "type": "line",
+    "title": "Brent en Hyperliquid, hora de Madrid ($)",
+    "unit": "",
+    "data": [
+     [
+      "vie 17:00",
+      89.8
+     ],
+     [
+      "21:00",
+      91.1
+     ],
+     [
+      "22:00",
+      93.3
+     ],
+     [
+      "00:00",
+      94.0
+     ],
+     [
+      "01:00",
+      93.3
+     ],
+     [
+      "03:00",
+      95.5
+     ],
+     [
+      "05:00",
+      95.6
+     ],
+     [
+      "06:56",
+      97.0
+     ]
+    ],
+    "highlight": "06:56",
+    "source": {
+     "name": "Hyperliquid (contrato perpetuo, no el precio oficial)",
+     "url": "https://app.hyperliquid.xyz/trade/xyz:BRENTOIL"
+    }
+   },
+   "sources": [
+    {
+     "name": "Iran International (live)",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "name": "Business Today: the statement",
+     "url": "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02"
+    },
+    {
+     "name": "WANA (Iranian agency)",
+     "url": "https://wanaen.com/irgc-bans-oil-tanker-berthing-at-persian-gulf-and-gulf-of-oman-terminals/"
+    },
+    {
+     "name": "The National: oil",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-radar-1am-2",
+   "kind": "news",
+   "lang": "en",
+   "title": "If you have an iPhone, check it's on iOS 27.3.1: hacked websites are attacking older versions of iOS 27",
+   "summary": "Opening a page is enough, with nothing to download or tap. The attack, named d0wnp0ur, targets iOS 27.0 to 27.2.1. Apple fixed the main flaw on 14 December. Researchers at iVerify say the attack still fails often, and they haven't seen it steal anyone's passwords or messages.",
+   "why": "It takes two minutes to rule out: Settings > General > Software Update. Worth passing on to family too.",
+   "stage": "subiendo",
+   "check": "confirmado",
+   "heat": 2,
+   "metrics": "Los atacantes lo usaban en webs reales unas 14 horas después de publicarse el código, y lo cambiaron al menos 449 veces hasta la noche del 30 de diciembre.",
+   "risk": "Lo cuentan dos empresas de seguridad, que viven de vender protección. De momento se ha visto en pocas webs, sobre todo turcas de vídeo.",
+   "body": "**What it's after.** The code tries to take Safari cookies, which can open your accounts without a password. iVerify managed it on a test phone after a small change to the code, so it thinks the attackers are close.\n\n**How many phones.** About one in three iPhones ran the targeted versions in November, by iVerify's estimate. Fewer do now, because the fix came out later.\n\n**If yours was out of date,** update first. Then sign out of other sessions in your email and bank: a new password alone doesn't always cancel a stolen cookie.\n\n**iPads** on version 27 need 27.3.1 too. Those staying on version 26 need 26.7.4.",
+   "sources": [
+    {
+     "name": "iVerify: the research",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+     "name": "SecurityOnline",
+     "url": "https://securityonline.info/d0wnp0ur-ios-27-exploit-kit/"
+    },
+    {
+     "name": "Apple: latest versions",
+     "url": "https://support.apple.com/en-us/100100"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-radar-1am-3",
+   "kind": "news",
+   "lang": "en",
+   "title": "Israel has told the US it believes it killed Iran's supreme leader. Iran hasn't confirmed it",
+   "summary": "Axios reports that Israel passed on \"strong indications\" that Mojtaba Khamenei was inside a compound in Mashhad when it was destroyed. This morning's edition had only Trump's guess of \"50-50, maybe 70-30\". Iranian media now also report the death of Ali Bagheri Kani, the deputy national security chief.",
+   "why": "Who rules Iran decides whether this lasts days or months, and that is what will move oil and your shares from Monday.",
+   "stage": "masivo",
+   "check": "parcial",
+   "heat": 3,
+   "metrics": "Polymarket da un 73 % a que Jamenei deje de ser el líder antes del 31 de enero; un día antes, alrededor del 7 %.",
+   "risk": "Israel y EE. UU. son parte en la guerra y nadie ha mostrado pruebas. La cifra de Polymarket son apuestas, no información.",
+   "body": "**What isn't known.** Whether he was there. The Axios report rests on unnamed officials, and the New York Times says Israel was still assessing the result.\n\n**What bettors expect.** A new leader, not a new system: the odds of the regime falling by 31 March are only about 6%.\n\n**Also new since the edition**\n\n- Debris from an intercepted missile killed one person in Dubai and injured two, the authorities there say.\n- The Emirates have partly closed their airspace, and Dubai airport reports delays and cancellations. If you or anyone you know is flying through the Gulf, check with the airline before leaving for Barajas.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    },
+    {
+     "name": "BNO News, on the Axios report",
+     "url": "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/"
+    },
+    {
+     "name": "Iran International (live)",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "name": "Reuters: Dubai airport",
+     "url": "https://www.reuters.com/world/middle-east/dubai-airport-says-some-flights-are-delayed-or-cancelled-2027-01-02/"
+    },
+    {
+     "name": "Polymarket",
+     "url": "https://polymarket.com/event/iran-leadership-change-by"
+    }
+   ]
+  }
+ ]
+}
