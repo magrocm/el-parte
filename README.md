@@ -27,6 +27,7 @@ Léelo en el iPhone: https://magrocm.github.io/el-parte/ (Compartir → Añadir 
 | `agents/*.md` | Las instrucciones de cada agente. Ninguno edita las suyas. |
 | `ideas/ledger.json` | El cuaderno de ideas: todas, con su historia y mi nota. |
 | `threads/` | Hilos: investigación continua sobre temas concretos. |
+| `voices/` | Voces: gente cuya forma de pensar me gusta, para que el asesor la tenga en cuenta. |
 | `memory/reader.md` | Lo que el editor ha aprendido de mí. |
 | `LOG.md` | La bitácora del editor: qué cortó, qué cambió y por qué. |
 | `SYSTEM.md` | La fontanería: formatos, archivos y reglas para los agentes. |

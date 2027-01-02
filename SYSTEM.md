@@ -48,6 +48,7 @@ sees every change.
 | `aula/lessons/`, `aula/visuals/`, `aula/map.json`, `aula/learner.json` | Teacher |
 | `aula/aula.js`, `aula/aula.css`, `aula/kit.js` | Architect, Carlos |
 | `reviews/`, `CHANGELOG.md` | Architect |
+| `voices/` | Carlos (through Claude). The architect only fills in results of claims whose check date has passed |
 
 Never delete history (past editions, desks, ideas, log entries, scans, notes, calls). Git keeps
 everything, so any change can be reverted.
@@ -78,6 +79,8 @@ aula/visuals/<name>.js   interactive visuals, each run in a sandbox with aula/ki
 aula/learner.json        the teacher's model of Carlos as a learner, its picks and its log
 aula/aula.js, aula.css   the lesson player (katex/ draws the maths)
 juegos/<id>/             one game, on its own page (the app's Juegos page lists them). See "Games"
+voices/README.md         people whose way of thinking Carlos wants used, and the rules for using them
+voices/<name>.md         one voice: its questions, its claims to score, how far to trust it (read by the adviser)
 threads/index.json       list of threads (long-running research on one topic)
 threads/<id>.md          one thread
 memory/reader.md         the editor's model of Carlos as a reader (shown in the app)

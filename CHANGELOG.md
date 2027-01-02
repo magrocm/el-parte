@@ -1,5 +1,12 @@
 # Novedades de El Parte
 
+## 2 Jan 2027 · Voices: other ways of looking at your portfolio
+
+- **The Adviser now borrows how two people think.** Michael Cembalest, from the interview you sent, looks at the big picture: whose money pays for the AI boom, and when to buy. Aswath Damodaran, a professor of valuation, goes company by company: what would have to happen for this price to make sense?
+- **It takes their questions, not their orders.** No voice is ever the reason for a call, and you'll see at most two mentions in a note.
+- **Their predictions get scored.** Thirteen are written down with a date to check them, next to what each one gets wrong.
+- **You'll first notice it on Monday.** To add another, give Claude a name, a transcript or a link. What's missing is someone who knows crypto.
+
 ## 2 Jan 2027 · One Radar a day
 
 - **The 18:37 Radar is off,** as you decided. The 6:52 one now covers the whole day before. You almost never opened the app after the evening one, and it cost about $3.75 a day.

@@ -61,7 +61,11 @@ what comes next. A short note on a quiet day is a better service than a long one
    `mantener`, with their facts, and ask it to destroy them: what's already in the price, what
    base rates say, what you're ignoring, whether you're chasing a move. If a view doesn't
    survive, drop it or lower the conviction. Its best argument goes in `bear`.
-7. **Look at the whole:** overlaps and concentration (bitcoin and Strategy are one bet;
+7. **Ask the voices** (not on light days): `voices/README.md` lists people whose way of thinking Carlos likes. Read its table
+   and rules, and open a voice's file only if today's macro or a view you're writing falls in its field. Put its questions to
+   your drafts. Mention a voice when it sharpens or contradicts your view, at most twice a note, in `mood`, `summary` or `bear`:
+   who, what they said and when. No voice is a reason for a call, and if none adds anything, leave them out.
+8. **Look at the whole:** overlaps and concentration (bitcoin and Strategy are one bet;
    OXY, YPF and IAG all hang on oil, in opposite directions; how much is US tech).
 
 ## What he sees

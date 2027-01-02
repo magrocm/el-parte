@@ -83,6 +83,7 @@ End with 2 lines for Carlos, in English: what you improved or wrote, and why.
   later, did rewrites raise the scores? Take a lesson yourself.
 - **Radar:** how many trends ended in `cuajó`, how many signals came before the edition or the press, how many repeat.
 - **Adviser:** is it too active, and how did its closed calls do against their benchmarks?
+- **Voices:** score any claim in `voices/` whose check date has passed. Does the adviser use them well, or just drop names?
 - **Ideas:** how many wait for a rating.
 - **Cost:** `get_session` gives each run's total in `external_metadata.usage.cost_usd` (short; `list_events` is very long). Compare with
   `reviews/2027-01-01.md`. Look at the dispatcher first: its `context_usage` only grows.
